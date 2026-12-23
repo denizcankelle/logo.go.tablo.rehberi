@@ -4,9 +4,9 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_PAYTRANS`](#lg_xxx_xx_paytrans) | Ödeme/tahsilat hareketleri ve borç kapama bilgileri | 58 |
-| [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | Ödeme planları * | 28 |
-| [`LG_XXX_PAYLINES`](#lg_xxx_paylines) | Ödeme planı satırları * | 17 |
+| [`LG_XXX_XX_PAYTRANS`](#lg_xxx_xx_paytrans) | Ödeme/tahsilat hareketleri ve borç kapama bilgileri | 60 |
+| [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | Ödeme planları | 28 |
+| [`LG_XXX_PAYLINES`](#lg_xxx_paylines) | Ödeme planı satırları | 17 |
 | [`LG_XXX_REPAYPLANS`](#lg_xxx_repayplans) | Banka geri ödeme planları * | 27 |
 | [`LG_XXX_REPAYPLANSLN`](#lg_xxx_repayplansln) | Banka geri ödeme planı satırları * | 19 |
 | [`LG_XXX_XX_EXCDIFFTRANS`](#lg_xxx_xx_excdifftrans) | Kur farkı hareketleri * | 13 |
@@ -21,7 +21,7 @@
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOGICALREF` | int |  | Kayıt numarası |
 | `CARDREF` | int |  | Cari Hesap Kartı referansı |
 | `DATE_` | datetime |  | Tarih |
 | `MODULENR` | smallint |  | Kart modül numarası (4: fatura 5: cari hesap 6: çek/senet 7: banka 10: kasa hareketi 61-62: çek/senet - cari hesap hareketi) |
@@ -33,8 +33,8 @@
 | `PAID` | float |  | Ödenen tutar |
 | `EARLYINTRATE` | float |  | Erken ödeme faizi * |
 | `LATELYINTRATE` | float |  | Geç Ödeme * |
-| `CROSSREF` | int |  | Kapanmış İşlem referansı * |
-| `PAIDINCASH` | smallint |  | Ödenmiş * |
+| `CROSSREF` | int |  | Kapanmış İşlem referansı |
+| `PAIDINCASH` | smallint |  | Ödenmiş |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
 | `PROCDATE` | datetime |  | Hareket tarihi |
 | `TRCURR` | smallint |  | İD Türü |
@@ -58,7 +58,7 @@
 | `BANKPAYDATE` | datetime |  | Geri Ödeme Tarihi (Banka) * |
 | `POSCOMSN` | float |  | Hizmet * |
 | `POINTCOMSN` | float |  | Komisyon * |
-| `BANKACCREF` | int |  | Banka Hesabı referansı * |
+| `BANKACCREF` | int |  | Banka Hesabı referansı |
 | `PAYMENTTYPE` | smallint |  | Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı) * |
 | `CASHACCREF` | int |  | Kasa referansı * |
 | `TRNET` | float |  | Malzeme Fişleri Referansı * |
@@ -76,6 +76,8 @@
 | `INSTALTYPE` | smallint |  | Taksit Türü (1: Taksit Ödemesi; 2: Tahsilat) * |
 | `INSTALREF` | int |  | Taksit referansı * |
 | `MAININSTALREF` | int |  | Taksit referansı * |
+| `APPROVENUM` | - |  | POS onay numarası † |
+| `DEVIRPROCDATE` | datetime |  | Devir işlemine ait tarih † |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -104,7 +106,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
 ## LG_XXX_PAYPLANS
 
-Ödeme planları *
+Ödeme planları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -112,9 +114,9 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
-| `CODE` | varchar | 17 | Ödeme planı kodu * |
-| `DEFINITION_` | varchar | 51 | Ödeme planı açıklaması * |
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CODE` | varchar | 17 | Ödeme planı kodu |
+| `DEFINITION_` | varchar | 51 | Ödeme planı açıklaması |
 | `SPECODE` | varchar | 11 | Özel Kod * |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu * |
 | `EARLYINTEREST` | float |  | Erken ödeme faizi * |
@@ -142,7 +144,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_PAYLINES
 
-Ödeme planı satırları *
+Ödeme planı satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -151,14 +153,14 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `PAYPLANREF` | int |  | Ödeme Planı Referansı * |
-| `LINENO_` | smallint |  | Satır Numarası * |
+| `PAYPLANREF` | int |  | Ödeme Planı Referansı |
+| `LINENO_` | smallint |  | Satır Numarası |
 | `AFTERDAYS` | smallint |  | Tarihe eklenecek değer * |
 | `FORMULA` | varchar | 31 | Formül * |
 | `CONDITION` | varchar | 51 | Koşul * |
-| `DAY_` | varchar | 8 | Gün * |
-| `MOUNTH` | varchar | 6 | Ay * |
-| `YEAR_` | varchar | 6 | Yıl * |
+| `DAY_` | varchar | 8 | Gün |
+| `MOUNTH` | varchar | 6 | Ay |
+| `YEAR_` | varchar | 6 | Yıl |
 | `RNDVALUE` | int |  | Yuvarlama tabanı * |
 | `ABSDATE` | datetime |  | Tarih * |
 | `DATETYPE` | smallint |  | Tarih Türü * |

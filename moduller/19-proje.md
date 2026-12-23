@@ -4,11 +4,11 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_PROJECT`](#lg_xxx_project) | Proje kartları * | 29 |
+| [`LG_XXX_PROJECT`](#lg_xxx_project) | Proje kartları | 29 |
 
 ## LG_XXX_PROJECT
 
-Proje kartları *
+Proje kartları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -16,9 +16,9 @@ Proje kartları *
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
-| `CODE` | varchar | 17 | Proje kodu * |
-| `NAME` | varchar | 51 | Proje açıklaması * |
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CODE` | varchar | 17 | Proje kodu |
+| `NAME` | varchar | 51 | Proje açıklaması ‡ |
 | `SPECODE` | varchar | 11 | Proje özel kodu * |
 | `CYPHCODE` | varchar | 11 | Proje yetki kodu * |
 | `ACTIVE` | smallint |  | Kullanım durumu (kullanımda / kullanım dışı) * |

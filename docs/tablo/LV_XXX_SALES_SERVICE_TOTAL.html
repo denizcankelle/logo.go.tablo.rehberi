@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_SALES_SERVICE_TOTAL tablosu: Hizmet hareketlerinin hizmet kartı, fatura türü ve zaman bazında toplamları | Logo GO</title>
+<meta name="description" content="Logo GO LV_XXX_SALES_SERVICE_TOTAL tablosu: Hizmet hareketlerinin hizmet kartı, fatura türü ve zaman bazında toplamları. 44 alanın Türkçe açıklaması ve tipi: PERIOD, SRVCARD_CODE, INVOICE_GRPCODE, INVOICE_GRPCODE_TIPI, STLINE_CANCELLED, STLINE_CANCELLED_AÇIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_SALES_SERVICE_TOTAL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_SALES_SERVICE_TOTAL", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_SALES_SERVICE_TOTAL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m24">LV Görünümleri</a></nav>
+<h1><code>LV_XXX_SALES_SERVICE_TOTAL</code> tablosu</h1>
+<p>Hizmet hareketlerinin hizmet kartı, fatura türü ve zaman bazında toplamları ‡. Logo GO veritabanında, LV Görünümleri modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LV_001_SALES_SERVICE_TOTAL</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PERIOD</code></td><td>Dönem numarası ‡</td><td>int</td></tr>
+<tr><td><code>SRVCARD_CODE</code></td><td>Hizmet kartı: Hizmet Kartı Kodu ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>INVOICE_GRPCODE</code></td><td>Fatura: Grup Kodu (1: Alış Faturası; 2: Satış Faturası) ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_GRPCODE_TIPI</code></td><td>Fatura: Grup Kodu (metin karşılığı) ‡</td><td>varchar (40)</td></tr>
+<tr><td><code>STLINE_CANCELLED</code></td><td>Hareket: İptal Edilmiş (1: Evet, 0: Hayır) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_CANCELLED_AÇIKLAMA</code></td><td>Hareket: İptal Edilmiş (metin karşılığı) ‡</td><td>varchar (43)</td></tr>
+<tr><td><code>STLINE_YEAR</code></td><td>Hareket tarihinden yıl ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_QUARTER</code></td><td>Hareket tarihinden çeyrek ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_HALF</code></td><td>Hareket tarihinden yarıyıl ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_MONTH</code></td><td>Hareket tarihinden ay ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_WEEK</code></td><td>Hareket tarihinden hafta ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_DAY</code></td><td>Hareket tarihinden gün ‡</td><td>int</td></tr>
+<tr><td><code>CAPIDIV_NR</code></td><td>İşyeri: Numara ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIDEPT_NR</code></td><td>Bölüm: Numara ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIWHOUSE_NR</code></td><td>Ambar: Numara ‡</td><td>smallint</td></tr>
+<tr><td><code>SLSMAN_CODE</code></td><td>Satış elemanı: Satış Temsilcisi Kodu ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>STLINE_INPUT_AMOUNT</code></td><td>Hareket: Miktar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_AMOUNT</code></td><td>Hareket: Miktar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_PRICE</code></td><td>Hareket: Birim fiyat (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_PRICE</code></td><td>Hareket: Birim fiyat (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_TOTAL</code></td><td>Hareket: Toplam (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_TOTAL</code></td><td>Hareket: Toplam (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTCOST</code></td><td>Hareket: Satıra Dağıtılan Maliyet (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTCOST</code></td><td>Hareket: Satıra Dağıtılan Maliyet (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTDISC</code></td><td>Hareket: Satıra Dağıtılan İndirim (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTDISC</code></td><td>Hareket: Satıra Dağıtılan İndirim (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTEXP</code></td><td>Hareket: Satıra Dağıtılan Masraf (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTEXP</code></td><td>Hareket: Satıra Dağıtılan Masraf (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTPROM</code></td><td>Hareket: Satıra Dağıtılan Promosyon (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTPROM</code></td><td>Hareket: Satıra Dağıtılan Promosyon (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_VATAMNT</code></td><td>Hareket: Net KDV Tutarı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_VATAMNT</code></td><td>Hareket: Net KDV Tutarı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_VATMATRAH</code></td><td>Hareket: KDV matrahı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_VATMATRAH</code></td><td>Hareket: KDV matrahı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_OUTCOST</code></td><td>Hareket: Çıkış fişi maliyeti (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_OUTCOST</code></td><td>Hareket: Çıkış fişi maliyeti (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_LINENET</code></td><td>Hareket: Net Satır Toplamı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_LINENET</code></td><td>Hareket: Net Satır Toplamı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFPRCOST</code></td><td>Hareket: Fiyat Farkı Maliyeti (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFPRCOST</code></td><td>Hareket: Fiyat Farkı Maliyeti (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFREPPRICE</code></td><td>Hareket: Toplam fiyat farkı (RD) (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFREPPRICE</code></td><td>Hareket: Toplam fiyat farkı (RD) (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFPRCRCOST</code></td><td>Hareket: Fiyat farkıyla oluşan RD maliyeti (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFPRCRCOST</code></td><td>Hareket: Fiyat farkıyla oluşan RD maliyeti (çıkışlarda) ‡</td><td>float</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/25-lv-gorunumleri.md#lv_xxx_sales_service_total">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

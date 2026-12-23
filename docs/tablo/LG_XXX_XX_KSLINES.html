@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_KSLINES tablosu: Kasa işlemleri | Logo GO</title>
-<meta name="description" content="Logo GO LG_XXX_XX_KSLINES tablosu: Kasa işlemleri. 59 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, VCARDREF, TRANSREF, ACCREF, CENTERREF.">
+<meta name="description" content="Logo GO LG_XXX_XX_KSLINES tablosu: Kasa işlemleri. 61 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, VCARDREF, TRANSREF, ACCREF, CENTERREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_KSLINES.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -21,7 +21,7 @@
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
 <tr><td><code>CARDREF</code></td><td>Kasa kart referansı *</td><td>int</td></tr>
 <tr><td><code>VCARDREF</code></td><td>Virman yapılan kasa referansı *</td><td>int</td></tr>
-<tr><td><code>TRANSREF</code></td><td>Tanımlanmış modül hareketleri referansı *</td><td>int</td></tr>
+<tr><td><code>TRANSREF</code></td><td>Tanımlanmış modül hareketleri referansı</td><td>int</td></tr>
 <tr><td><code>ACCREF</code></td><td>Genel Muhasebe Hesabı referansı *</td><td>int</td></tr>
 <tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı *</td><td>int</td></tr>
 <tr><td><code>CSACCREF</code></td><td>Karşı Kasanın Genel Muhasebe Hesabı referansı *</td><td>int</td></tr>
@@ -77,6 +77,8 @@
 <tr><td><code>VATTOT</code></td><td>KDV tutarı *</td><td>float</td></tr>
 <tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
 <tr><td><code>DOCODE</code></td><td>Belge numarası</td><td>varchar</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td>Muhasebe satırı referansı</td><td>int</td></tr>
+<tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID) †</td><td>varchar</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
 <h2>Bağlandığı tablolar</h2>
@@ -98,12 +100,12 @@
 <tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></p>
+<p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_KSDISTDETLINES.html"><code>LG_XXX_XX_KSDISTDETLINES</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LV_XXX_XX_CSH_TRX.html"><code>LV_XXX_XX_CSH_TRX</code></a></p>
 <h2>İndeksler</h2>
 <p>CARDREF + DATE_ + HOUR_ + MINUTE_ + FICHENO; CARDREF + FICHENO; TRANSREF; SIGN; ACCFICHEREF; SITEID + ORGLOGICREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/09-kasa.md#lg_xxx_xx_kslines">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

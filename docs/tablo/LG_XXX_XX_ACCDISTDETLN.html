@@ -14,24 +14,24 @@
 <main>
 <nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m12">Genel Muhasebe</a></nav>
 <h1><code>LG_XXX_XX_ACCDISTDETLN</code> tablosu</h1>
-<p>Muhasebe fişi satırlarının dağıtım detayları *. Logo GO veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p>Muhasebe fişi satırlarının dağıtım detayları ‡. Logo GO veritabanında, Genel Muhasebe modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_ACCDISTDETLN</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
 <tr><td><code>ACCFICHEREF</code></td><td>EMFICHE LOGICALREF *</td><td>int</td></tr>
 <tr><td><code>LINENR</code></td><td>Satır Numarası *</td><td>smallint</td></tr>
-<tr><td><code>ACCOUNTREF</code></td><td>EMUHACC LOGICALREF *</td><td>int</td></tr>
-<tr><td><code>PREVLINEREF</code></td><td>Proje referansı *</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Muhasebe hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Proje referansı ‡</td><td>int</td></tr>
 <tr><td><code>CENTERREF</code></td><td>EMCENTER LOGICALREF *</td><td>int</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Proje referansı *</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje referansı ‡</td><td>int</td></tr>
 <tr><td><code>BRANCH</code></td><td>İşyeri *</td><td>smallint</td></tr>
-<tr><td><code>DISTRATE</code></td><td>Dağıtım Oranı *</td><td>float</td></tr>
-<tr><td><code>CREDEBNET</code></td><td>Borç/Alacak Net Tutar *</td><td>float</td></tr>
+<tr><td><code>DISTRATE</code></td><td>Dağıtım Oranı ‡</td><td>float</td></tr>
+<tr><td><code>CREDEBNET</code></td><td>Borç/Alacak Net Tutar ‡</td><td>float</td></tr>
 <tr><td><code>EMUCREDEBNET</code></td><td>Borç/Alacak Net Tutar (EURO) *</td><td>float</td></tr>
 <tr><td><code>TRCURR</code></td><td>İD Türü *</td><td>smallint</td></tr>
 <tr><td><code>TRRATE</code></td><td>İşlem dövizi kuru *</td><td>float</td></tr>
-<tr><td><code>TRNET</code></td><td>İşlem dövizi tutarı *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>İşlem dövizi tutarı ‡</td><td>float</td></tr>
 <tr><td><code>REPORTRATE</code></td><td>RD Kuru *</td><td>float</td></tr>
 <tr><td><code>REPORTNET</code></td><td>RD Tutarı *</td><td>float</td></tr>
 <tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır) *</td><td>smallint</td></tr>
@@ -51,7 +51,7 @@
 <p>PREVLINEREF; CENTERREF + DATE_ + TSIGN; PROJECTREF + DATE_ + TSIGN</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/13-muhasebe.md#lg_xxx_xx_accdistdetln">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

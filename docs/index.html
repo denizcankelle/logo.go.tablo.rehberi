@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Logo GO Tablo Rehberi: tablo, alan ve hazır sorgu arama</title>
-<meta name="description" content="Logo GO veritabanındaki 200 tabloyu Türkçe açıklamalarıyla arayın, hazır SQL sorgularını kendi firma ve dönem numaranızla kopyalayın. Resmî olmayan, ücretsiz rehber.">
+<meta name="description" content="Logo GO veritabanındaki 321 tabloyu Türkçe açıklamalarıyla arayın, hazır SQL sorgularını kendi firma ve dönem numaranızla kopyalayın. Resmî olmayan, ücretsiz rehber.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/">
 <link rel="icon" href="data:,">
 <style>
@@ -64,8 +64,8 @@ td:nth-child(3){color:var(--mut);white-space:nowrap}
 </form>
 <p id="d" role="status">Yükleniyor…</p>
 <div id="s"></div>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. RD raporlama dövizi, İD işlem dövizi demektir. LV_ ile başlayan adlar görünümdür. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
-<p><a href="tablolar.html">Bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/">bütün programlarda ara</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger tablo rehberi</a>, <a href="https://denizcankelle.github.io/netsis.tablo.rehberi/">Netsis tablo rehberi</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP tablo rehberi</a></p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. RD raporlama dövizi, İD işlem dövizi demektir. LV_ ile başlayan adlar görünümdür. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="tablolar.html">Bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/">on programda birden ara</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/">Tiger tablo rehberi</a>, <a href="https://denizcankelle.github.io/netsis.tablo.rehberi/">Netsis tablo rehberi</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP tablo rehberi</a></p>
 <p><a id="sur" href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/DEGISIKLIKLER.md">Sürüm ve değişiklikler</a></p>
 </main>
 <script>
@@ -75,7 +75,7 @@ const kac=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const oku=(k)=>{try{return localStorage.getItem(k)||''}catch{return''}},yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const firma=()=>$('f').value?$('f').value.padStart(3,'0'):'',donem=()=>$('n').value?$('n').value.padStart(2,'0'):'';
 // LG_XXX_XX_INVOICE -> LG_001_01_INVOICE
-const tad=t=>t.replace(/^LG_XXX_XX_/,`LG_${firma()||'XXX'}_${donem()||'XX'}_`).replace(/^LG_(NET_)?XXX/,(_,a)=>`LG_${a||''}${firma()||'XXX'}`);
+const tad=t=>t.replace(/^(L[GV])_XXX_XX_/,`$1_${firma()||'XXX'}_${donem()||'XX'}_`).replace(/^LV_XXX/,`LV_${firma()||'XXX'}`).replace(/^LG_(NET_)?XXX/,(_,a)=>`LG_${a||''}${firma()||'XXX'}`);
 const sorgu=s=>s.replace(/(L[GV])_001_01_/g,`$1_${firma()||'001'}_${donem()||'01'}_`).replace(/LG_001_/g,`LG_${firma()||'001'}_`).replace(/FIRMNR = 1\b/g,`FIRMNR = ${+(firma()||1)}`);
 // Açıklaması eşleşen ana tablolar öne alınır.
 const ANA=new Set('CLCARD CLFLINE ITEMS STLINE STFICHE GNTOTST INVOICE ORFICHE ORFLINE EMUHACC EMFICHE EMFLINE KSCARD KSLINES BNCARD BANKACC BNFLINE CSCARD CSTRANS PAYTRANS PAYPLANS PRCLIST SLSMAN UNITBARCODE SERILOTN SLTRANS FAREGIST EMCENTER PROJECT SRVCARD SHIPINFO GNTOTCL UNITSETL BNFICHE CLFICHE EMUHTOT CRDACREF'.split(' '));
@@ -94,7 +94,7 @@ async function kopya(b,m){const e=b.textContent;try{await navigator.clipboard.wr
 function kart(ozet,ic){const e=document.createElement('details');e.innerHTML=`<summary>${ozet}</summary>`;
  e.ac=()=>{if(e.dataset.y)return;e.dataset.y=1;const c=document.createElement('div');c.className='ic';ic(c);e.append(c)};
  e.addEventListener('toggle',()=>e.open&&e.ac());return e}
-function git(t){tekil=t;$('q').value=t.replace(/^LG_XXX_XX_|^LG_XXX_/,'');$('m').value='';ara();scrollTo(0,0)}
+function git(t){tekil=t;$('q').value=t.replace(/^L[GV]_XXX_(XX_)?/,'');$('m').value='';ara();scrollTo(0,0)}
 function tabloKart(t,a,k,p){
  const ek=a.length&&p>=1.5?`<span>Eşleşen alanlar: ${a.slice(0,6).map(x=>'<code>'+vurgu(x.v[0],k)+'</code>').join(', ')}${a.length>6?` ve ${a.length-6} alan daha`:''}</span>`:'';
  return kart(`<code>${vurgu(tad(t.t),k)}</code><span>${vurgu(t.d,k)} (${kac(V.m[t.m][0])})</span>${ek}`,c=>{
@@ -124,7 +124,8 @@ function ara(){
   const w1=k.map(w=>w.replace(/^l[gv]_\d{3}_(\d{2}_)?/,'')||w),w2=w1.map(kars);
   const a=t.a.filter(x=>var_(w2,x.s));
   let p=tekil===t.t||t.kis===w1.join('')||t.ad===w1.join('')?0:w1.every(w=>t.ad.includes(w))?1:w1.every(w=>t.s.includes(w))?1.5:var_(w2,t.s)?2:a.length?3:var_(w2,t.s+' '+t.h)?4:-1;
-  if(p>1&&ANA.has(t.t.replace(/^LG_XXX_(XX_)?/,''))&&var_(w2,t.s))p=.9;
+  if(p>1&&ANA.has(t.t.replace(/^L[GV]_XXX_(XX_)?/,''))&&var_(w2,t.s))p=.9;
+  if(p===0&&/^lv_/.test(k[0])&&!t.t.startsWith('LV_'))p=.5;
   if(p>=0)r.push([tekil===t.t?-1:p,t,a]);
  }
  r.sort((x,y)=>x[0]-y[0]);
@@ -133,7 +134,7 @@ function ara(){
  tekil='';
 }
 fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
- V=v;if(v.s)$('sur').textContent=`Sürüm ${v.s} ve değişiklikler`;T=v.t.map(([t,m,d,c,i,x,y])=>{const a=c.map(x=>({v:x,s:sade(x[0]+' '+x[3])}));return{t,m,d,a,i,x,y,ad:sade(t),kis:sade(t.replace(/^LG_XXX_XX_|^LG_XXX_|^LG_|^L_/,'')),s:sade(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ V=v;if(v.s)$('sur').textContent=`Sürüm ${v.s} ve değişiklikler`;T=v.t.map(([t,m,d,c,i,x,y])=>{const a=c.map(x=>({v:x,s:sade(x[0]+' '+x[3])}));return{t,m,d,a,i,x,y,ad:sade(t),kis:sade(t.replace(/^L[GV]_XXX_(XX_)?|^LG_|^L_/,'')),s:sade(t+' '+d),h:a.map(x=>x.s).join(' ')}});
  R=v.r.map(x=>({v:x,s:sade(x.join(' '))}));
  v.m.forEach((x,i)=>$('m').add(new Option(x[0],i)));
  const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.findIndex(x=>x[0]===u.get('m'));if(i>=0)$('m').value=i;if(u.get('g')==='sorgular')gor='r';

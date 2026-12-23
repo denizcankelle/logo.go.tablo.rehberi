@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_PRDCOST`](#lg_xxx_xx_prdcost) | Maliyet dönemi kapama kayıtları * | 20 |
+| [`LG_XXX_XX_PRDCOST`](#lg_xxx_xx_prdcost) | Maliyet dönemi kapama kayıtları ‡ | 20 |
 | [`LG_XXX_XX_COSTDISTFC`](#lg_xxx_xx_costdistfc) | Maliyet dağıtım fişleri * | 32 |
 | [`LG_XXX_XX_COSTDISTLN`](#lg_xxx_xx_costdistln) | Maliyet dağıtım satırları * | 19 |
 | [`LG_XXX_XX_COSTDISTPEG`](#lg_xxx_xx_costdistpeg) | Dağıtılan maliyetlerin hareket bağlantıları * | 35 |
@@ -12,7 +12,7 @@
 
 ## LG_XXX_XX_PRDCOST
 
-Maliyet dönemi kapama kayıtları *
+Maliyet dönemi kapama kayıtları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 

@@ -54,6 +54,35 @@ erDiagram
     CLCARD ||--o{ CRDACREF : "CARDREF"
 ```
 
+## Satış, fiyat ve tedarik tanımları
+
+```mermaid
+erDiagram
+    LG_SLSMAN ||--o{ INVOICE : "SALESMANREF"
+    LG_SLSMAN ||--o{ ORFICHE : "SALESMANREF"
+    LG_SLSMAN ||--o{ SLSCLREL : "SALESMANREF"
+    CLCARD ||--o{ SLSCLREL : "CLIENTREF"
+    CLCARD ||--o{ SHIPINFO : "CLIENTREF"
+    ITEMS ||--o{ INVDEF : "ITEMREF"
+    ITEMS ||--o{ SUPPASGN : "ITEMREF"
+    CLCARD ||--o{ SUPPASGN : "CLIENTREF"
+    ITEMS ||--o{ VARIANT : "ITEMREF"
+    PURCHOFFER ||--o{ PURCHOFFERLN : "ORDFICHEREF"
+```
+
+## Toplam görünümleri
+
+```mermaid
+erDiagram
+    ITEMS ||--o{ LV_STINVTOT : "STOCKREF"
+    ITEMS ||--o{ LV_GNTOTST : "STOCKREF"
+    VARIANT ||--o{ LV_VRNTINVTOT : "VARIANTREF"
+    CLCARD ||--o{ LV_GNTOTCL : "CARDREF"
+    CLCARD ||--o{ LV_CLTOTFIL : "CARDREF"
+    SRVCARD ||--o{ LV_SRVTOT : "CARDREF"
+    EMUHACC ||--o{ LV_EMUHTOT : "ACCOUNTREF"
+```
+
 ## Birleştirme koşulları
 
 | Bağlantı | Koşul |

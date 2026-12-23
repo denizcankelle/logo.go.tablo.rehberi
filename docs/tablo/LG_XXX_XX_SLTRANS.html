@@ -18,28 +18,28 @@
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_SLTRANS</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
-<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası ‡</td><td>int</td></tr>
 <tr><td><code>STFICHEREF</code></td><td>Malzeme Fişi referansı</td><td>int</td></tr>
 <tr><td><code>STTRANSREF</code></td><td>Malzeme Hareketi referansı</td><td>int</td></tr>
-<tr><td><code>INTRANSREF</code></td><td>Giriş Malzeme Hareket referansı *</td><td>int</td></tr>
+<tr><td><code>INTRANSREF</code></td><td>Giriş Malzeme Hareket referansı ‡</td><td>int</td></tr>
 <tr><td><code>INSLTRANSREF</code></td><td>Giriş Lot / Seri / Stok Yeri Hareket referansı *</td><td>int</td></tr>
 <tr><td><code>INSLAMOUNT</code></td><td>Miktar (Giriş hareket birimi) *</td><td>float</td></tr>
 <tr><td><code>LINENR</code></td><td>Satır Numarası *</td><td>smallint</td></tr>
-<tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı *</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı ‡</td><td>int</td></tr>
 <tr><td><code>DATE_</code></td><td>Tarih *</td><td>datetime</td></tr>
-<tr><td><code>IOCODE</code></td><td>Girdi / Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı) *</td><td>smallint</td></tr>
+<tr><td><code>IOCODE</code></td><td>Girdi / Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı) ‡</td><td>smallint</td></tr>
 <tr><td><code>INVENNO</code></td><td>Ambar Numarası</td><td>smallint</td></tr>
-<tr><td><code>FICHETYPE</code></td><td>Bağlı fiş türü *</td><td>smallint</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Bağlı fiş türü ‡</td><td>smallint</td></tr>
 <tr><td><code>SLTYPE</code></td><td>Lot / Seri Türü (1: Lot; 2: Seri) *</td><td>smallint</td></tr>
 <tr><td><code>SLREF</code></td><td>Lot / Seri Kayıt referansı</td><td>int</td></tr>
 <tr><td><code>LOCREF</code></td><td>Stok Yeri Kaydı referansı *</td><td>int</td></tr>
 <tr><td><code>MAINAMOUNT</code></td><td>Miktar (ana birim) *</td><td>float</td></tr>
-<tr><td><code>UOMREF</code></td><td>Birim referansı *</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı ‡</td><td>int</td></tr>
 <tr><td><code>AMOUNT</code></td><td>Miktar (satır birimi) *</td><td>float</td></tr>
-<tr><td><code>REMAMOUNT</code></td><td>Ana birim kalan miktar *</td><td>float</td></tr>
-<tr><td><code>REMLNUNITAMNT</code></td><td>Satır birimi kalan miktar *</td><td>float</td></tr>
-<tr><td><code>UINFO1</code></td><td>Çevrim Katsayısı *</td><td>float</td></tr>
-<tr><td><code>UINFO2</code></td><td>Çevrim Katsayısı *</td><td>float</td></tr>
+<tr><td><code>REMAMOUNT</code></td><td>Ana birim kalan miktar ‡</td><td>float</td></tr>
+<tr><td><code>REMLNUNITAMNT</code></td><td>Satır birimi kalan miktar ‡</td><td>float</td></tr>
+<tr><td><code>UINFO1</code></td><td>Çevrim Katsayısı ‡</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Çevrim Katsayısı ‡</td><td>float</td></tr>
 <tr><td><code>UINFO3 … UINFO8</code></td><td>Boyut Katsayısı (6 alan) *</td><td>float</td></tr>
 <tr><td><code>EXPDATE</code></td><td>Son Kul.T. *</td><td>datetime</td></tr>
 <tr><td><code>RATESCORE</code></td><td>Not *</td><td>smallint</td></tr>
@@ -85,7 +85,7 @@
 <p>STTRANSREF + LINENR; SLREF; ITEMREF + INVENNO + IOCODE + DATE_; INSLTRANSREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_xx_sltrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

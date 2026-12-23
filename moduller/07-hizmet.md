@@ -4,10 +4,10 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_SRVCARD`](#lg_xxx_srvcard) | Alınan ve verilen hizmet kartları | 27 |
+| [`LG_XXX_SRVCARD`](#lg_xxx_srvcard) | Alınan ve verilen hizmet kartları | 33 |
 | [`LG_XXX_SRVUNITA`](#lg_xxx_srvunita) | Hizmet kartına atanan birimler | 5 |
-| [`LG_XXX_XX_SRVTOT`](#lg_xxx_xx_srvtot) | Hizmet kartlarının aylık alış/satış toplamları * | 9 |
-| [`LG_XXX_XX_SRVNUMS`](#lg_xxx_xx_srvnums) | Hizmet kartlarının toplamları * | 7 |
+| [`LG_XXX_XX_SRVTOT`](#lg_xxx_xx_srvtot) | Hizmet kartlarının aylık alış/satış toplamları (yeni sürümlerde yerini LV_XXX_XX_SRVTOT görünümü aldı, bu tabloya artık yazılmıyor) | 9 |
+| [`LG_XXX_XX_SRVNUMS`](#lg_xxx_xx_srvnums) | Hizmet kartlarının toplamları (yeni sürümlerde yerini LV_XXX_XX_SRVNUMS görünümü aldı, bu tabloya artık yazılmıyor) | 7 |
 
 ## LG_XXX_SRVCARD
 
@@ -24,7 +24,7 @@ Alınan ve verilen hizmet kartları
 | `CARDTYPE` | smallint |  | Kart tipi (1: Alınan hizmet kartları, 2: Verilen hizmet kartları) * |
 | `CODE` | varchar | 17 | Hizmet Kartı Kodu |
 | `DEFINITION_` | varchar | 51 | Hizmet Kartı Açıklaması |
-| `SPECODE` | varchar | 11 | Özel Kod * |
+| `SPECODE` | varchar | 11 | Özel Kod |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu * |
 | `VAT` | float |  | KDV * |
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı * |
@@ -33,6 +33,12 @@ Alınan ve verilen hizmet kartları
 | `WFSTATUS` | int |  | Kullanımda Değil * |
 | `RETURNVAT` | float |  | Satışlar KDV Oranı * |
 | `IMPORTEXPNS` | smallint |  | İthalat Giderleri * |
+| `SPECODE2` | varchar |  | Özel kod 2 |
+| `SPECODE3` | varchar |  | Özel kod 3 |
+| `SPECODE4` | varchar |  | Özel kod 4 |
+| `SPECODE5` | varchar |  | Özel kod 5 |
+| `CPACODE` | varchar |  | CPA (ürün sınıflandırma) kodu † |
+| `CANDEDUCT` | smallint |  | Tevkifat uygulanabilir (0: hayır, 1: evet) ‡ |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -74,7 +80,7 @@ Hizmet kartına atanan birimler
 
 ## LG_XXX_XX_SRVTOT
 
-Hizmet kartlarının aylık alış/satış toplamları *
+Hizmet kartlarının aylık alış/satış toplamları (yeni sürümlerde yerini LV_XXX_XX_SRVTOT görünümü aldı, bu tabloya artık yazılmıyor)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -103,7 +109,7 @@ Hizmet kartlarının aylık alış/satış toplamları *
 
 ## LG_XXX_XX_SRVNUMS
 
-Hizmet kartlarının toplamları *
+Hizmet kartlarının toplamları (yeni sürümlerde yerini LV_XXX_XX_SRVNUMS görünümü aldı, bu tabloya artık yazılmıyor)
 
 **Birincil anahtar:** `LOGICALREF`
 

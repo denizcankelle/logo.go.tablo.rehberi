@@ -1,22 +1,25 @@
 # Genel Tanımlar Modülü
 
-[← Ana sayfa](../README.md) · 13 tablo
+[← Ana sayfa](../README.md) · 16 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`LG_XXX_SPECODES`](#lg_xxx_specodes) | Özel kodlar ve yetki kodları | 11 |
-| [`LG_XXX_LNGEXCSETS`](#lg_xxx_lngexcsets) | Kayıtların diğer dillerdeki açıklamaları * | 6 |
-| [`L_COUNTRY`](#l_country) | Ülkeler * | 5 |
-| [`L_CITY`](#l_city) | Şehirler * | 3 |
-| [`L_TOWN`](#l_town) | İlçeler * | 10 |
+| [`LG_XXX_LNGEXCSETS`](#lg_xxx_lngexcsets) | Kayıtların diğer dillerdeki açıklamaları ‡ | 6 |
+| [`L_COUNTRY`](#l_country) | Ülkeler ‡ | 5 |
+| [`L_CITY`](#l_city) | Şehirler ‡ | 3 |
+| [`L_TOWN`](#l_town) | İlçeler ‡ | 10 |
 | [`L_DISTRICT`](#l_district) | Semtler/mahalleler * | 10 |
-| [`L_POSTCODE`](#l_postcode) | Posta kodları * | 4 |
+| [`L_POSTCODE`](#l_postcode) | Posta kodları ‡ | 4 |
 | [`L_CURRENCYLIST`](#l_currencylist) | Döviz türleri | 17 |
-| [`L_DAILYEXCHANGES`](#l_dailyexchanges) | Günlük döviz kurları * | 7 |
+| [`L_DAILYEXCHANGES`](#l_dailyexchanges) | Günlük döviz kurları ‡ | 8 |
 | [`LG_EXCHANGE`](#lg_exchange) | Firma döviz kurları * | 11 |
-| [`L_LDOCNUM`](#l_ldocnum) | Belge numaralama şablonları * | 176 |
-| [`L_SHPAGENT`](#l_shpagent) | Taşıyıcı (sevkiyat) firmaları * | 6 |
-| [`L_SHPTYPES`](#l_shptypes) | Teslimat şekilleri * | 3 |
+| [`L_LDOCNUM`](#l_ldocnum) | Belge numaralama şablonları | 176 |
+| [`L_SHPAGENT`](#l_shpagent) | Taşıyıcı (sevkiyat) firmaları | 6 |
+| [`L_SHPTYPES`](#l_shptypes) | Teslimat şekilleri ‡ | 3 |
+| [`L_CURRENCYPARS`](#l_currencypars) | Döviz parametreleri * | 27 |
+| [`L_PRICEINDEX`](#l_priceindex) | Fiyat endeksi değerleri * | 4 |
+| [`L_PRICEINDEXTYP`](#l_priceindextyp) | Fiyat endeksi türleri * | 3 |
 
 ## LG_XXX_SPECODES
 
@@ -44,7 +47,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_LNGEXCSETS
 
-Kayıtların diğer dillerdeki açıklamaları *
+Kayıtların diğer dillerdeki açıklamaları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -64,7 +67,7 @@ Kayıtların diğer dillerdeki açıklamaları *
 
 ## L_COUNTRY
 
-Ülkeler *
+Ülkeler ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -83,7 +86,7 @@ Kayıtların diğer dillerdeki açıklamaları *
 
 ## L_CITY
 
-Şehirler *
+Şehirler ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -100,7 +103,7 @@ Kayıtların diğer dillerdeki açıklamaları *
 
 ## L_TOWN
 
-İlçeler *
+İlçeler ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -146,7 +149,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## L_POSTCODE
 
-Posta kodları *
+Posta kodları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -172,11 +175,11 @@ Döviz türleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOGICALREF` | int |  | Kayıt numarası |
 | `FIRMNR` | smallint |  | Firma Numarası |
 | `CURTYPE` | smallint |  | Döviz türü numarası † |
 | `CURCODE` | varchar |  | Döviz kodu † |
-| `CURNAME` | varchar |  | Döviz adı * |
+| `CURNAME` | varchar |  | Döviz adı † |
 | `COEF` | smallint |  | Katsayı * |
 | `SUBDIGITS` | smallint |  | Küsurat hane sayısı * |
 | `SUBNAME` | varchar |  | Küsurat adı * |
@@ -184,7 +187,7 @@ Döviz türleri
 | `EMUCURR` | smallint |  | Euro bölgesi para birimi * |
 | `EURORATE` | float |  | Euro kuru * |
 | `SUBLIMIT` | smallint |  | Küsurat sınırı * |
-| `CURSYMBOL` | varchar |  | Döviz simgesi * |
+| `CURSYMBOL` | varchar |  | Döviz simgesi ‡ |
 | `ROUNDMTD` | smallint |  | Yuvarlama yöntemi * |
 | `TRIEXCH` | smallint |  | Çapraz (üçlü) kur * |
 | `CURINUSE` | smallint |  | Döviz kullanımda * |
@@ -195,7 +198,7 @@ Döviz türleri
 
 ## L_DAILYEXCHANGES
 
-Günlük döviz kurları *
+Günlük döviz kurları ‡
 
 **Alanlar**
 
@@ -203,11 +206,12 @@ Günlük döviz kurları *
 |---|---|---|---|
 | `LREF` | int |  | Fiziksel adres * |
 | `DATE_` | datetime |  | Tarih * |
-| `CRTYPE` | smallint |  | Döviz türü * |
-| `RATES1` | float |  | Oran1 * |
+| `CRTYPE` | smallint |  | Döviz türü ‡ |
+| `RATES1` | float |  | Oran1 ‡ |
 | `RATES2` | float |  | Oran2 * |
 | `RATES3` | float |  | Oran3 * |
 | `RATES4` | float |  | Oran4 * |
+| `EDATE` | datetime |  | Tarih (tarih tipinde) ‡ |
 
 **İndeksler:** `LREF`; `CRTYPE` + `DATE_`
 
@@ -237,7 +241,7 @@ Firma döviz kurları *
 
 ## L_LDOCNUM
 
-Belge numaralama şablonları *
+Belge numaralama şablonları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -425,7 +429,7 @@ Belge numaralama şablonları *
 
 ## L_SHPAGENT
 
-Taşıyıcı (sevkiyat) firmaları *
+Taşıyıcı (sevkiyat) firmaları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -433,9 +437,9 @@ Taşıyıcı (sevkiyat) firmaları *
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
-| `CODE` | varchar |  | Sevkiyat firması kodu * |
-| `TITLE` | varchar |  | Sevkiyat firması unvanı * |
+| `LOGICALREF` | int |  | Kayıt numarası ‡ |
+| `CODE` | varchar |  | Sevkiyat firması kodu |
+| `TITLE` | varchar |  | Sevkiyat firması unvanı ‡ |
 | `EMAIL` | varchar |  | E-mail adresi * |
 | `WEBADDR` | varchar |  | İnternet adresi * |
 | `TRACKINGFORM` | varchar |  | İzleme formu * |
@@ -445,7 +449,7 @@ Taşıyıcı (sevkiyat) firmaları *
 
 ## L_SHPTYPES
 
-Teslimat şekilleri *
+Teslimat şekilleri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -458,3 +462,79 @@ Teslimat şekilleri *
 | `SDEF` | varchar |  | Sevkiyat türü açıklaması * |
 
 **İndeksler:** `SCODE`
+
+
+## L_CURRENCYPARS
+
+Döviz parametreleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `EXCTYPHEADS1` | varchar |  | Kur türü başlığı 1 * |
+| `EXCTYPHEADS2` | varchar |  | Kur türü başlığı 2 * |
+| `EXCTYPHEADS3` | varchar |  | Kur türü başlığı 3 * |
+| `EXCTYPHEADS4` | varchar |  | Kur türü başlığı 4 * |
+| `USEEXCTYPE` | smallint |  | Kullanılacak kur türü * |
+| `PTOLERPERC` | smallint |  | Pozitif tolerans yüzdesi * |
+| `NTOLERPERC` | smallint |  | Negatif tolerans yüzdesi * |
+| `CHKTOLER` | smallint |  | Tolerans kontrolü * |
+| `CHKTOLEREXC` | smallint |  | Kurda tolerans kontrolü * |
+| `CHKTOLERTRN` | smallint |  | Harekette tolerans kontrolü * |
+| `MONFRAC` | smallint |  | Para küsurat hanesi * |
+| `USEEXCTYPEITM` | smallint |  | Malzemede kullanılacak kur türü * |
+| `USEEXCTYPEPRCH` | smallint |  | Satınalmada kullanılacak kur türü * |
+| `USEEXCTYPESALE` | smallint |  | Satışta kullanılacak kur türü * |
+| `USEEXCTYPECL` | smallint |  | Cari hesapta kullanılacak kur türü * |
+| `USEEXCTYPECS` | smallint |  | Çek/senette kullanılacak kur türü * |
+| `USEEXCTYPEBN` | smallint |  | Bankada kullanılacak kur türü * |
+| `USEEXCTYPECASH` | smallint |  | Kasada kullanılacak kur türü * |
+| `USEEXCTYPEIMPORT` | smallint |  | İthalatta kullanılacak kur türü * |
+| `USEEXCTYPEEXPORT` | smallint |  | İhracatta kullanılacak kur türü * |
+| `CHSEXCCOL3` | smallint |  | Seçilen kur sütunu 3 * |
+| `CHSEXCCOL4` | smallint |  | Seçilen kur sütunu 4 * |
+| `CHSEXCCOL1` | smallint |  | Seçilen kur sütunu 1 * |
+| `CHSEXCCOL2` | smallint |  | Seçilen kur sütunu 2 * |
+| `CHKCURRTRNS` | smallint |  | Döviz hareketi kontrolü * |
+
+**İndeksler:** `FIRMNR`
+
+
+## L_PRICEINDEX
+
+Fiyat endeksi değerleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `IDXTYPREF` | int |  | Endeks türü referansı * |
+| `IDXDATE` | datetime |  | Endeks tarihi * |
+| `PRICEIDX` | float |  | Fiyat endeksi * |
+
+**İndeksler:** `IDXTYPREF` + `IDXDATE`
+
+
+## L_PRICEINDEXTYP
+
+Fiyat endeksi türleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TYPID` | smallint |  | Tür kimliği * |
+| `TYPNAME` | varchar |  | Tür adı * |
+
+**İndeksler:** `TYPID` + `TYPNAME`

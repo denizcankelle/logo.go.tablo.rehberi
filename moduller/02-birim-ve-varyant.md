@@ -1,20 +1,23 @@
 # Birim, Barkod ve Varyant Modülü
 
-[← Ana sayfa](../README.md) · 11 tablo
+[← Ana sayfa](../README.md) · 14 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`LG_XXX_UNITSETF`](#lg_xxx_unitsetf) | Birim setleri | 21 |
 | [`LG_XXX_UNITSETL`](#lg_xxx_unitsetl) | Birim setindeki birimler | 21 |
-| [`LG_XXX_UNITSETC`](#lg_xxx_unitsetc) | Birim setleri arasındaki çevrim katsayıları * | 5 |
+| [`LG_XXX_UNITSETC`](#lg_xxx_unitsetc) | Birim setleri arasındaki çevrim katsayıları ‡ | 5 |
 | [`LG_XXX_ITMUNITA`](#lg_xxx_itmunita) | Malzemeye atanan birimler, ölçüler ve kullanım yerleri | 33 |
 | [`LG_XXX_UNITBARCODE`](#lg_xxx_unitbarcode) | Malzeme birimlerinin barkodları | 23 |
 | [`LG_XXX_BARCODETMP`](#lg_xxx_barcodetmp) | Barkod şablonları * | 19 |
-| [`LG_XXX_VARIANT`](#lg_xxx_variant) | Malzeme varyantları * | 40 |
+| [`LG_XXX_VARIANT`](#lg_xxx_variant) | Malzeme varyantları ‡ | 40 |
 | [`LG_XXX_VRNTCHARASGN`](#lg_xxx_vrntcharasgn) | Varyanta atanan özellik değerleri * | 10 |
 | [`LG_XXX_XX_GNTOTVRNT`](#lg_xxx_xx_gntotvrnt) | Varyantların ambar bazında genel toplamları * | 42 |
-| [`LG_XXX_XX_VRNTINVENS`](#lg_xxx_xx_vrntinvens) | Varyantların aylık alış/satış toplamları * | 20 |
-| [`LG_XXX_XX_VRNTINVTOT`](#lg_xxx_xx_vrntinvtot) | Varyantların günlük ambar toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_VRNTINVTOT görünümünden okunuyor) | 45 |
+| [`LG_XXX_XX_VRNTINVENS`](#lg_xxx_xx_vrntinvens) | Varyantların aylık alış/satış toplamları (yeni sürümlerde yerini LV_XXX_XX_VRNTINVENS görünümü aldı, bu tabloya artık yazılmıyor) | 20 |
+| [`LG_XXX_XX_VRNTINVTOT`](#lg_xxx_xx_vrntinvtot) | Varyantların günlük ambar toplamları (yeni sürümlerde yerini LV_XXX_XX_VRNTINVTOT görünümü aldı, bu tabloya artık yazılmıyor) | 45 |
+| [`LG_XXX_VRNTGENERICINF`](#lg_xxx_vrntgenericinf) | Varyant ek bilgileri * | 8 |
+| [`LG_XXX_DISTTEMP`](#lg_xxx_disttemp) | Dağıtım şablonları ‡ | 19 |
+| [`LG_XXX_DISTLINE`](#lg_xxx_distline) | Dağıtım şablonu satırları ‡ | 5 |
 
 ## LG_XXX_UNITSETF
 
@@ -28,7 +31,7 @@ Birim setleri
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CODE` | varchar | 25 | Birim seti kodu |
-| `NAME` | varchar | 51 | Birim seti açıklaması * |
+| `NAME` | varchar | 51 | Birim seti açıklaması |
 | `CARDTYPE` | smallint |  | Kayıt türü (1: Uzunluk ölçüleri, 2: Alan ölçüleri, 3: Hacim ölçüleri, 4: Ağırlık ölçüleri, 5: Kullanıcı tanımlı ölçüler) * |
 | `SPECITEM` | smallint |  | Malzeme/hizmet kartına özel (0: Hayır, 1: Evet) * |
 | `SPECODE` | varchar | 11 | Özel Kod * |
@@ -51,13 +54,13 @@ Birim setindeki birimler
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CODE` | varchar | 11 | Birim kodu * |
-| `NAME` | varchar | 51 | Birim açıklaması * |
+| `CODE` | varchar | 11 | Birim kodu |
+| `NAME` | varchar | 51 | Birim açıklaması |
 | `UNITSETREF` | int |  | Birim Seti Referansı |
 | `LINENR` | smallint |  | Satır Numarası * |
-| `MAINUNIT` | smallint |  | Ana birim (0: Hayır, 1: Evet) * |
-| `CONVFACT1` | float |  | Çevrim Katsayısı * |
-| `CONVFACT2` | float |  | Çevrim Katsayısı * |
+| `MAINUNIT` | smallint |  | Ana birim (0: Hayır, 1: Evet) |
+| `CONVFACT1` | float |  | Çevrim Katsayısı |
+| `CONVFACT2` | float |  | Çevrim Katsayısı |
 | `WIDTH` | float |  | Genişlik * |
 | `LENGTH` | float |  | Uzunluk * |
 | `HEIGHT` | float |  | Yükseklik * |
@@ -89,7 +92,7 @@ Birim setindeki birimler
 
 ## LG_XXX_UNITSETC
 
-Birim setleri arasındaki çevrim katsayıları *
+Birim setleri arasındaki çevrim katsayıları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -126,7 +129,7 @@ Malzemeye atanan birimler, ölçüler ve kullanım yerleri
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı (ITEMS) |
 | `LINENR` | smallint |  | Satır Numarası |
-| `UNITLINEREF` | int |  | Birim referansı(UNITSETL) * |
+| `UNITLINEREF` | int |  | Birim referansı(UNITSETL) |
 | `BARCODE` | varchar | 25 | Barkod * |
 | `MTRLCLAS` | smallint |  | Malzeme Yönetimi Kullanım Yeri * |
 | `PURCHCLAS` | smallint |  | Satınalma Kullanım Yeri * |
@@ -147,7 +150,7 @@ Malzemeye atanan birimler, ölçüler ve kullanım yerleri
 | `VOLUMEREF` | int |  | Birim hacim referansı * |
 | `WEIGHTREF` | int |  | Ağırlık birim referansı * |
 | `GROSSVOLUME` | float |  | Brüt Hacim * |
-| `GROSSWEIGHT` | float |  | Brüt Ağırlık * |
+| `GROSSWEIGHT` | float |  | Brüt Ağırlık |
 | `GROSSVOLREF` | int |  | Brüt Hacim Birim referansı * |
 | `GROSSWGHTREF` | int |  | Brüt Ağırlık Birim referansı * |
 | `CONVFACT1` | float |  | Çevrim Katsayısı |
@@ -227,7 +230,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_VARIANT
 
-Malzeme varyantları *
+Malzeme varyantları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -235,11 +238,11 @@ Malzeme varyantları *
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOGICALREF` | int |  | Kayıt numarası ‡ |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı * |
 | `CARDTYPE` | smallint |  | Kart Türü * |
-| `CODE` | varchar |  | Kod * |
-| `NAME` | varchar |  | Ad/açıklama * |
+| `CODE` | varchar |  | Kod ‡ |
+| `NAME` | varchar |  | Ad/açıklama ‡ |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) * |
 | `SPECODE` | varchar |  | Özel Kod * |
 | `CYPHCODE` | varchar |  | Yetki Kodu * |
@@ -349,7 +352,7 @@ Varyantların ambar bazında genel toplamları *
 
 ## LG_XXX_XX_VRNTINVENS
 
-Varyantların aylık alış/satış toplamları *
+Varyantların aylık alış/satış toplamları (yeni sürümlerde yerini LV_XXX_XX_VRNTINVENS görünümü aldı, bu tabloya artık yazılmıyor)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -383,7 +386,7 @@ Varyantların aylık alış/satış toplamları *
 
 ## LG_XXX_XX_VRNTINVTOT
 
-Varyantların günlük ambar toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_VRNTINVTOT görünümünden okunuyor)
+Varyantların günlük ambar toplamları (yeni sürümlerde yerini LV_XXX_XX_VRNTINVTOT görünümü aldı, bu tabloya artık yazılmıyor)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -438,3 +441,82 @@ Varyantların günlük ambar toplamları (GO 3 ve GO Wings sorgularında LV_XXX_
 | `PLNRSRVWHOUSEOUT` | float |  | Planlanan rezerve (ambar çıkışı) * |
 
 **İndeksler:** `VARIANTREF` + `INVENNO` + `DATE_`; `STOCKREF` + `VARIANTREF` + `INVENNO` + `DATE_`; `INVENNO` + `STOCKREF` + `VARIANTREF` + `DATE_`
+
+
+## LG_XXX_VRNTGENERICINF
+
+Varyant ek bilgileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TYP` | smallint |  | Tür * |
+| `CARDREF` | int |  | Kart Referansı * |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İndeksler:** `TYP` + `CARDREF`; `TYP` + `ITEMREF`
+
+
+## LG_XXX_DISTTEMP
+
+Dağıtım şablonları ‡
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `CODE` | varchar | 25 | Dağıtım Şablonu Kodu * |
+| `NAME` | varchar | 51 | Dağıtım Şablonu Açıklaması * |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı * |
+| `UOMREF` | int |  | Birim referansı * |
+| `SPECODE` | varchar | 11 | Özel Kod * |
+| `CYPHCODE` | varchar | 11 | Yetki Kodu * |
+| `BEGDATE` | datetime |  | Başlangıç tarihi * |
+| `ENDDATE` | datetime |  | Bitiş Tarihi * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `UOMREF` | [`LG_XXX_UNITSETL`](#lg_xxx_unitsetl) |  |
+
+**İndeksler:** `UOMREF` + `ITEMREF` + `CODE`; `UOMREF` + `ITEMREF` + `NAME`; `BEGDATE` + `ENDDATE` + `ITEMREF` + `UOMREF` + `LOGICALREF`; `UOMREF` + `LOGICALREF`
+
+
+## LG_XXX_DISTLINE
+
+Dağıtım şablonu satırları ‡
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `DISTTEMPREF` | int |  | Dağıtım Şablonu referansı * |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı * |
+| `DISTFACT` | float |  | Dağıtım Katsayısı * |
+| `LINENO_` | smallint |  | Satır Numarası * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](#lg_xxx_disttemp) |  |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+
+**İndeksler:** `DISTTEMPREF` + `LINENO_`; `ITEMREF` + `LOGICALREF`

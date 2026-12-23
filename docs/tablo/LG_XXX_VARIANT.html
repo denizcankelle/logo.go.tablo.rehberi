@@ -14,15 +14,15 @@
 <main>
 <nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m1">Birim, Barkod ve Varyant</a></nav>
 <h1><code>LG_XXX_VARIANT</code> tablosu</h1>
-<p>Malzeme varyantları *. Logo GO veritabanında, Birim, Barkod ve Varyant modülünde yer alır.</p>
+<p>Malzeme varyantları ‡. Logo GO veritabanında, Birim, Barkod ve Varyant modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_VARIANT</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
-<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası ‡</td><td>int</td></tr>
 <tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı *</td><td>int</td></tr>
 <tr><td><code>CARDTYPE</code></td><td>Kart Türü *</td><td>smallint</td></tr>
-<tr><td><code>CODE</code></td><td>Kod *</td><td>varchar</td></tr>
-<tr><td><code>NAME</code></td><td>Ad/açıklama *</td><td>varchar</td></tr>
+<tr><td><code>CODE</code></td><td>Kod ‡</td><td>varchar</td></tr>
+<tr><td><code>NAME</code></td><td>Ad/açıklama ‡</td><td>varchar</td></tr>
 <tr><td><code>ACTIVE</code></td><td>Kullanım durumu (0: kullanımda, 1: kullanım dışı) *</td><td>smallint</td></tr>
 <tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar</td></tr>
 <tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar</td></tr>
@@ -47,11 +47,13 @@
 <tr><td><code>IMAGE2INC</code></td><td>İkinci resim var *</td><td>smallint</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LV_XXX_XX_STINVTOT.html"><code>LV_XXX_XX_STINVTOT</code></a>, <a href="LV_XXX_XX_GNTOTST.html"><code>LV_XXX_XX_GNTOTST</code></a>, <a href="LV_XXX_XX_STINVENS.html"><code>LV_XXX_XX_STINVENS</code></a>, <a href="LV_XXX_XX_VRNTINVTOT.html"><code>LV_XXX_XX_VRNTINVTOT</code></a>, <a href="LV_XXX_XX_VRNTINVENS.html"><code>LV_XXX_XX_VRNTINVENS</code></a>, <a href="LV_XXX_XX_GNTOTVRNT.html"><code>LV_XXX_XX_GNTOTVRNT</code></a></p>
 <h2>İndeksler</h2>
 <p>ITEMREF + CODE; ITEMREF + NAME; ITEMREF + ACTIVE + CODE; ITEMREF + ACTIVE + NAME; ACTIVE + ITEMREF + CODE + NAME; ITEMREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/02-birim-ve-varyant.md#lg_xxx_variant">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

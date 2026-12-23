@@ -29,9 +29,9 @@ def csv_oku(yol):
 
 
 def genel_ad(tablo):
-    """LG_001_01_INVOICE -> LG_XXX_XX_INVOICE, LV_001_01_GNTOTST -> LG_XXX_XX_GNTOTST"""
-    tablo = re.sub(r"^L[GV]_\d{3}_\d{2}_", "LG_XXX_XX_", tablo.strip().upper())
-    return re.sub(r"^LG_\d{3}_", "LG_XXX_", tablo)
+    """LG_001_01_INVOICE -> LG_XXX_XX_INVOICE, LV_001_01_GNTOTST -> LV_XXX_XX_GNTOTST"""
+    tablo = re.sub(r"^(L[GV])_\d{3}_\d{2}_", r"\1_XXX_XX_", tablo.strip().upper())
+    return re.sub(r"^(L[GV])_\d{3}_", r"\1_XXX_", tablo)
 
 
 def rehber_oku():
@@ -39,14 +39,14 @@ def rehber_oku():
     rehber, isaretli = {}, set()
     for ad, _, tablo_aciklama, alanlar, _, _, sistem in veri["t"]:
         r = rehber[ad] = {}
-        if tablo_aciklama.endswith("*"):
+        if tablo_aciklama.endswith(("*", "‡")):
             isaretli.add(ad)
         for alan, tip, uzunluk, aciklama in alanlar:
             seri = re.fullmatch(r"(\w*?)(\d+) … (\w*?)(\d+)", alan)
             adlar = ([f"{seri[1]}{i}" for i in range(int(seri[2]), int(seri[4]) + 1)]
                      if seri else [alan])
             for a in adlar:
-                r[a] = ("" if tip == "-" else tip, uzunluk)
+                r[a.upper()] = ("" if tip == "-" else tip, uzunluk)
         for a in filter(None, (x.strip() for x in sistem.split(","))):
             r[a] = ("", "")
     return rehber, isaretli
@@ -88,10 +88,10 @@ def main():
     ozet = [f"- Karşılaştırılan tablo: {len(ortak)}", f"- Tamamen uyuşan: {tamam}",
             f"- Rehberde olmayan tablo: {len(yeni)}", f"- Sizde olmayan tablo: {len(yok)}"]
     dogrulanan = [t for t in ortak if t in isaretli]
-    ozet.append(f"- Rehberde * işaretli olup sizde bulunan tablo: {len(dogrulanan)}")
+    ozet.append(f"- Rehberde * veya ‡ işaretli olup sizde bulunan tablo: {len(dogrulanan)}")
     o = ["# Fark Raporu", ""] + ozet + [""]
     if dogrulanan:
-        o += ["## Rehberde * işaretli, sizde bulunan tablolar", "", liste(dogrulanan), ""]
+        o += ["## Rehberde * veya ‡ işaretli, sizde bulunan tablolar", "", liste(dogrulanan), ""]
     if yeni:
         o += ["## Rehberde olmayan tablolar", "", liste(yeni), ""]
     if yok:

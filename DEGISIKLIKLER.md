@@ -2,6 +2,16 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.1.0 (2026-12-23)
+
+- 88 yeni tablo: özellik setleri, malzeme kategorileri, tedarikçi değerlendirme, onay ve zamanlanmış görev, kayıt geçmişi, yansıtma, e-belge ve GİB tanımları, rol ve yetki, SMS ve mobil bilgilendirme, rapor tasarımı
+- Yeni bölüm: 33 `LV_` görünümü, sütunlarıyla
+- Yeni GO kaynaklarıyla işaretler güncellendi: GO'da görülen tablo sayısı 42'den 81'e çıktı (11 tanesi görünüm)
+- Yeni `‡` işareti: yalnızca GO ve Tiger için ortak kaynaklarda görülen tablo ve alanlar
+- DBS limitleri, muhasebe satırı referansları ve ek özel kodlar gibi yeni alanlar eklendi
+- 4 yeni rapor: seviye altındaki stoklar, satış elemanı satışları, cari ekstre, aylık hesap hareketleri
+- Aylık stok toplamlarında satınalma tutarının (RD) yanlış yazılmış açıklaması düzeltildi
+
 ## 1.0.0 (2026-12-23)
 
 - İlk sürüm: 23 modül, 200 tablo, 14 hazır rapor

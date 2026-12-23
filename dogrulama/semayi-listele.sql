@@ -14,7 +14,7 @@ JOIN sys.columns c ON c.object_id = t.object_id
 JOIN sys.types y ON y.user_type_id = c.user_type_id
 WHERE t.type IN ('U', 'V')
   AND (t.name LIKE 'LG[_]' + @FIRMA + '[_]' + @DONEM + '[_]%'
-   OR t.name LIKE 'LV[_]' + @FIRMA + '[_]' + @DONEM + '[_]%'
+   OR t.name LIKE 'LV[_]' + @FIRMA + '[_]%'
    OR (t.name LIKE 'LG[_]' + @FIRMA + '[_]%'
        AND t.name NOT LIKE 'LG[_]' + @FIRMA + '[_][0-9][0-9][_]%')
    OR (t.name LIKE 'LG[_]%' AND t.name NOT LIKE 'LG[_][0-9][0-9][0-9][_]%' AND t.name NOT LIKE 'LG[_]NET[_]%')

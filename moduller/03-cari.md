@@ -4,15 +4,15 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_CLCARD`](#lg_xxx_clcard) | Cari hesap kartları (alıcı ve satıcılar) | 132 |
+| [`LG_XXX_CLCARD`](#lg_xxx_clcard) | Cari hesap kartları (alıcı ve satıcılar) | 154 |
 | [`LG_XXX_XX_CLFICHE`](#lg_xxx_xx_clfiche) | Cari hesap fişlerinin başlık bilgileri | 85 |
 | [`LG_XXX_XX_CLFLINE`](#lg_xxx_xx_clfline) | Cari hesap hareketleri | 130 |
-| [`LG_XXX_XX_CLTOTFIL`](#lg_xxx_xx_cltotfil) | Cari hesapların aylık borç/alacak toplamları * | 7 |
-| [`LG_XXX_XX_GNTOTCL`](#lg_xxx_xx_gntotcl) | Cari hesap genel toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_GNTOTCL görünümünden okunuyor) | 7 |
-| [`LG_XXX_XX_CLRNUMS`](#lg_xxx_xx_clrnums) | Cari hesap risk bilgileri ve toplamları * | 41 |
-| [`LG_XXX_CLINTEL`](#lg_xxx_clintel) | Cari hesap istihbarat bilgileri * | 4 |
-| [`LG_XXX_SHIPINFO`](#lg_xxx_shipinfo) | Cari hesabın sevkiyat adresleri * | 65 |
-| [`LG_XXX_TRGPAR`](#lg_xxx_trgpar) | Müşteri risk parametreleri * | 8 |
+| [`LG_XXX_XX_CLTOTFIL`](#lg_xxx_xx_cltotfil) | Cari hesapların aylık borç/alacak toplamları (yeni sürümlerde yerini LV_XXX_XX_CLTOTFIL görünümü aldı, bu tabloya artık yazılmıyor) | 7 |
+| [`LG_XXX_XX_GNTOTCL`](#lg_xxx_xx_gntotcl) | Cari hesap genel toplamları (yeni sürümlerde yerini LV_XXX_XX_GNTOTCL görünümü aldı, bu tabloya artık yazılmıyor) | 7 |
+| [`LG_XXX_XX_CLRNUMS`](#lg_xxx_xx_clrnums) | Cari hesap risk bilgileri ve toplamları | 41 |
+| [`LG_XXX_CLINTEL`](#lg_xxx_clintel) | Cari hesap istihbarat bilgileri ‡ | 4 |
+| [`LG_XXX_SHIPINFO`](#lg_xxx_shipinfo) | Cari hesabın sevkiyat adresleri | 65 |
+| [`LG_XXX_TRGPAR`](#lg_xxx_trgpar) | Müşteri risk parametreleri ‡ | 8 |
 | [`LG_XXX_XX_CLCOLLATRLRISK`](#lg_xxx_xx_clcollatrlrisk) | Cari hesabın teminat risk toplamları * | 28 |
 | [`LG_XXX_XX_REMINDHIST`](#lg_xxx_xx_remindhist) | Cari hesaplara gönderilen ihtar geçmişi * | 13 |
 
@@ -27,8 +27,8 @@ Cari hesap kartları (alıcı ve satıcılar)
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `ACTIVE` | smallint |  | Durum (0: Kullanımda, 1: Kullanım dışı) * |
-| `CARDTYPE` | smallint |  | Kart tipi (1: Alıcı, 2: Satıcı, 3: Alıcı+Satıcı) * |
+| `ACTIVE` | smallint |  | Durum (0: Kullanımda, 1: Kullanım dışı) |
+| `CARDTYPE` | smallint |  | Kart tipi (1: Alıcı, 2: Satıcı, 3: Alıcı+Satıcı) |
 | `CODE` | varchar | 17 | Cari Hesap Kodu |
 | `DEFINITION_` | varchar | 51 | Cari Hesap Ünvanı |
 | `SPECODE` | varchar | 11 | Özel Kod |
@@ -36,19 +36,19 @@ Cari hesap kartları (alıcı ve satıcılar)
 | `ADDR1` | varchar | 51 | Adres İlk Satır |
 | `ADDR2` | varchar | 51 | Adres İkinci Satır |
 | `CITY` | varchar | 21 | Şehir Açıklaması |
-| `COUNTRY` | varchar | 21 | Ülke Açıklaması * |
-| `POSTCODE` | varchar | 11 | Posta kodu * |
-| `TELNRS1` | varchar | 16 | Telefon Numarası 1 * |
-| `TELNRS2` | varchar | 16 | Telefon Numarası 2 * |
-| `FAXNR` | varchar | 16 | Faks Numarası * |
+| `COUNTRY` | varchar | 21 | Ülke Açıklaması ‡ |
+| `POSTCODE` | varchar | 11 | Posta kodu ‡ |
+| `TELNRS1` | varchar | 16 | Telefon Numarası 1 |
+| `TELNRS2` | varchar | 16 | Telefon Numarası 2 |
+| `FAXNR` | varchar | 16 | Faks Numarası ‡ |
 | `TAXNR` | varchar | 16 | Vergi numarası |
 | `TAXOFFICE` | varchar | 16 | Vergi dairesi |
-| `INCHARGE` | varchar | 21 | İlgili * |
+| `INCHARGE` | varchar | 21 | İlgili |
 | `DISCRATE` | float |  | İndirim yüzdesi * |
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı * |
 | `PAYMENTREF` | int |  | Ödeme Planı Referansı |
 | `EMAILADDR` | varchar | 31 | E-Posta Adresi |
-| `WEBADDR` | varchar | 41 | WEB adresi * |
+| `WEBADDR` | varchar | 41 | WEB adresi |
 | `WARNMETHOD` | smallint |  | İhtar metodu * |
 | `WARNEMAILADDR` | varchar | 31 | E-Posta Adresi (İhtar) * |
 | `WARNFAXNR` | varchar | 16 | Faks Numarası * |
@@ -59,10 +59,10 @@ Cari hesap kartları (alıcı ve satıcılar)
 | `BANKACCOUNTS1` … `BANKACCOUNTS7` | varchar | 17 | Banka Hesabı Numarası (7 alan) * |
 | `DELIVERYMETHOD` | varchar | 13 | Teslimat Şekli * |
 | `DELIVERYFIRM` | varchar | 13 | Taşıyıcı * |
-| `CCURRENCY` | smallint |  | Döviz Türü * |
+| `CCURRENCY` | smallint |  | Döviz Türü ‡ |
 | `TEXTINC` | smallint |  | Detay açıklama var (0: Hayır, 1: Evet) * |
-| `EDINO` | varchar | 25 | Veri Aktarım No * |
-| `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu * |
+| `EDINO` | varchar | 25 | Veri Aktarım No |
+| `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
 | `PAYMENTPROC` | smallint |  | Borç izleme (0: döviz (1; karma)) * |
 | `CRATEDIFFPROC` | smallint |  | Belirsiz * |
 | `WFSTATUS` | int |  | Kullanımda Değil * |
@@ -72,7 +72,7 @@ Cari hesap kartları (alıcı ve satıcılar)
 | `TOWNCODE` | varchar | 13 | İlçe kodu * |
 | `TOWN` | varchar | 51 | İlçe açıklaması |
 | `DISTRICTCODE` | varchar | 13 | Semt Kodu * |
-| `DISTRICT` | varchar | 51 | Semt Açıklaması * |
+| `DISTRICT` | varchar | 51 | Semt Açıklaması |
 | `CITYCODE` | varchar | 13 | Şehir Kodu * |
 | `COUNTRYCODE` | varchar | 13 | Ülke Kodu * |
 | `ORDSENDMETHOD` | smallint |  | Sipariş formu gönderim metodu * |
@@ -114,17 +114,17 @@ Cari hesap kartları (alıcı ve satıcılar)
 | `LTRSENDFAXNR` | varchar | 16 | Faks Numarası * |
 | `LTRSENDFORMAT` | smallint |  | Mektup Yollama Formatı * |
 | `IMAGEINC` | smallint |  | Resim * |
-| `CELLPHONE` | varchar |  | GSM Nr. * |
+| `CELLPHONE` | varchar |  | GSM Nr. |
 | `SAMEITEMCODEUSE` | smallint |  | Aynı malzeme kodları kullanılacak * |
 | `STATECODE` | varchar | 13 | Eyalet Kodu * |
 | `STATENAME` | varchar | 41 | Eyalet İsmi * |
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı * |
 | `SPECODE2` | varchar |  | Özel kod 2 |
-| `SPECODE3` | varchar |  | Özel kod 3 * |
-| `SPECODE4` | varchar |  | Özel kod 4 * |
-| `SPECODE5` | varchar |  | Özel kod 5 * |
-| `NAME` | varchar |  | Ad (şahıs şirketi) * |
-| `SURNAME` | varchar |  | Soyadı (şahıs şirketi) * |
+| `SPECODE3` | varchar |  | Özel kod 3 |
+| `SPECODE4` | varchar |  | Özel kod 4 |
+| `SPECODE5` | varchar |  | Özel kod 5 |
+| `NAME` | varchar |  | Ad (şahıs şirketi) ‡ |
+| `SURNAME` | varchar |  | Soyadı (şahıs şirketi) ‡ |
 | `TCKNO` | varchar |  | T.C. kimlik numarası |
 | `ISPERSCOMP` | smallint |  | Şahıs şirketi (0: hayır, 1: evet; evet ise vergi numarası yerine TCKNO kullanılır) * |
 | `ACCEPTEINV` | smallint |  | e-Fatura mükellefi (0: hayır, 1: evet) * |
@@ -133,6 +133,13 @@ Cari hesap kartları (alıcı ve satıcılar)
 | `LONGITUDE` | varchar |  | Boylam * |
 | `LATITUTE` | varchar |  | Enlem (alan adı veritabanında da böyle yazılır) * |
 | `TELCODES1` | varchar |  | Telefon numarası 1 alan kodu |
+| `DBSLIMIT1` … `DBSLIMIT7` | - |  | Banka DBS (doğrudan borçlandırma sistemi) limitleri † |
+| `DBSTOTAL1` … `DBSTOTAL7` | - |  | Banka DBS (doğrudan borçlandırma sistemi) toplamları † |
+| `FAXCODE` | varchar |  | Faks alan kodu ‡ |
+| `DEFINITION2` | varchar | 51 | Cari hesap unvanı 2 ‡ |
+| `BANKNAMES1` … `BANKNAMES2` | - |  | Banka adları ‡ |
+| `BANKIBANS1` … `BANKIBANS2` | - |  | Banka IBAN numaraları ‡ |
+| `BANKBICS1` … `BANKBICS2` | - |  | Banka BIC (SWIFT) kodları ‡ |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
 
@@ -184,7 +191,7 @@ Cari hesap fişlerinin başlık bilgileri
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `CLCARDREF` | int |  | Müşteri Kartı referansı * |
 | `BANKACCREF` | int |  | Banka Hesabı referansı * |
-| `BNACCREF` | int |  | EMUHACC LOGICALREF * |
+| `BNACCREF` | int |  | Muhasebe hesabı referansı * |
 | `BNCENTERREF` | int |  | EMCENTER LOGICALREF * |
 | `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu * |
 | `POSCOMMACCREF` | int |  | Genel Muhasebe Hesapları Referansı * |
@@ -406,7 +413,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CRE
 
 ## LG_XXX_XX_CLTOTFIL
 
-Cari hesapların aylık borç/alacak toplamları *
+Cari hesapların aylık borç/alacak toplamları (yeni sürümlerde yerini LV_XXX_XX_CLTOTFIL görünümü aldı, bu tabloya artık yazılmıyor)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -415,11 +422,11 @@ Cari hesapların aylık borç/alacak toplamları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `CARDREF` | int |  | Müşteri Kartı referansı * |
-| `TOTTYP` | smallint |  | Cari Hesap Toplam Türü * |
+| `CARDREF` | int |  | Müşteri Kartı referansı ‡ |
+| `TOTTYP` | smallint |  | Cari Hesap Toplam Türü ‡ |
 | `MONTH_` | smallint |  | Ay * |
-| `DEBIT` | float |  | Borç * |
-| `CREDIT` | float |  | Alacak * |
+| `DEBIT` | float |  | Borç ‡ |
+| `CREDIT` | float |  | Alacak ‡ |
 | `YEAR_` | smallint |  | Yıl * |
 
 **İlişkiler**
@@ -433,7 +440,7 @@ Cari hesapların aylık borç/alacak toplamları *
 
 ## LG_XXX_XX_GNTOTCL
 
-Cari hesap genel toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_GNTOTCL görünümünden okunuyor)
+Cari hesap genel toplamları (yeni sürümlerde yerini LV_XXX_XX_GNTOTCL görünümü aldı, bu tabloya artık yazılmıyor)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -442,8 +449,8 @@ Cari hesap genel toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_GNTOTCL g
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `CARDREF` | int |  | Müşteri Kartı referansı * |
-| `TOTTYP` | smallint |  | Cari Hesap Toplam Türü * |
+| `CARDREF` | int |  | Müşteri Kartı referansı ‡ |
+| `TOTTYP` | smallint |  | Cari Hesap Toplam Türü ‡ |
 | `DEBIT` | float |  | Borç |
 | `CREDIT` | float |  | Alacak |
 | `BRANCH` | smallint |  | İşyeri * |
@@ -454,7 +461,7 @@ Cari hesap genel toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_GNTOTCL g
 
 ## LG_XXX_XX_CLRNUMS
 
-Cari hesap risk bilgileri ve toplamları *
+Cari hesap risk bilgileri ve toplamları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -463,7 +470,7 @@ Cari hesap risk bilgileri ve toplamları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `CLCARDREF` | int |  | Cari Hesap referansı * |
+| `CLCARDREF` | int |  | Cari Hesap referansı |
 | `RISKTYPE` | smallint |  | Risk Türü * |
 | `RISKOVER` | smallint |  | Risk Kontrolü * |
 | `PS` | float |  | Protestolu Senetler * |
@@ -515,7 +522,7 @@ Cari hesap risk bilgileri ve toplamları *
 
 ## LG_XXX_CLINTEL
 
-Cari hesap istihbarat bilgileri *
+Cari hesap istihbarat bilgileri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -539,7 +546,7 @@ Cari hesap istihbarat bilgileri *
 
 ## LG_XXX_SHIPINFO
 
-Cari hesabın sevkiyat adresleri *
+Cari hesabın sevkiyat adresleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -547,37 +554,37 @@ Cari hesabın sevkiyat adresleri *
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOGICALREF` | int |  | Kayıt numarası |
 | `CLIENTREF` | int |  | Cari Hesap referansı * |
-| `CODE` | varchar | 25 | Kod * |
-| `NAME` | varchar | 51 | Açıklama * |
+| `CODE` | varchar | 25 | Kod ‡ |
+| `NAME` | varchar | 51 | Açıklama ‡ |
 | `SPECODE` | varchar | 11 | Özel Kod * |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu * |
-| `ADDR1` | varchar | 51 | Adres İlk Satır * |
-| `ADDR2` | varchar | 51 | Adres İkinci Satır * |
-| `CITY` | varchar | 21 | Şehir Açıklaması * |
-| `COUNTRY` | varchar | 21 | Ülke Açıklaması * |
-| `POSTCODE` | varchar | 11 | Posta kodu * |
-| `TELNRS1` | varchar | 16 | Telefon Numarası 1 * |
+| `ADDR1` | varchar | 51 | Adres İlk Satır |
+| `ADDR2` | varchar | 51 | Adres İkinci Satır |
+| `CITY` | varchar | 21 | Şehir Açıklaması |
+| `COUNTRY` | varchar | 21 | Ülke Açıklaması ‡ |
+| `POSTCODE` | varchar | 11 | Posta kodu ‡ |
+| `TELNRS1` | varchar | 16 | Telefon Numarası 1 ‡ |
 | `TELNRS2` | varchar | 16 | Telefon Numarası 2 * |
-| `FAXNR` | varchar | 16 | Faks Numarası * |
+| `FAXNR` | varchar | 16 | Faks Numarası ‡ |
 | `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu * |
 | `VATNR` | varchar | 33 | KDV numarası * |
-| `TAXNR` | varchar | 16 | Vergi numarası * |
-| `TAXOFFICE` | varchar | 16 | Vergi dairesi * |
+| `TAXNR` | varchar | 16 | Vergi numarası ‡ |
+| `TAXOFFICE` | varchar | 16 | Vergi dairesi ‡ |
 | `TOWNCODE` | varchar | 13 | İlçe kodu * |
-| `TOWN` | varchar | 51 | İlçe açıklaması * |
+| `TOWN` | varchar | 51 | İlçe açıklaması |
 | `DISTRICTCODE` | varchar | 13 | Semt Kodu * |
-| `DISTRICT` | varchar | 51 | Semt Açıklaması * |
+| `DISTRICT` | varchar | 51 | Semt Açıklaması ‡ |
 | `CITYCODE` | varchar | 13 | Şehir Kodu * |
 | `COUNTRYCODE` | varchar | 13 | Ülke Kodu * |
 | `ACTIVE` | smallint |  | Kullanım durumu * |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir * |
-| `EMAILADDR` | varchar |  | E-Posta Adresi * |
+| `EMAILADDR` | varchar |  | E-Posta Adresi ‡ |
 | `INCHANGE` | varchar |  | İlgili kişi * |
-| `TELCODES1` | varchar |  | Telefon alan kodu 1 * |
+| `TELCODES1` | varchar |  | Telefon alan kodu 1 ‡ |
 | `TELCODES2` | varchar |  | Telefon alan kodu 2 * |
-| `FAXCODE` | varchar |  | Faks alan kodu * |
+| `FAXCODE` | varchar |  | Faks alan kodu ‡ |
 | `LONGITUDE` | varchar |  | Boylam * |
 | `LATITUTE` | varchar |  | Enlem * |
 | `CITYID` | varchar |  | Şehir kimliği * |
@@ -590,14 +597,14 @@ Cari hesabın sevkiyat adresleri *
 | `SHIPENDTIME3` | int |  | Sevkiyat bitiş saati 3 * |
 | `POSTLABELCODE` | varchar |  | Posta kutusu etiketi (PK) * |
 | `SENDERLABELCODE` | varchar |  | Gönderici birim etiketi (GB) * |
-| `TITLE` | varchar |  | Unvan/başlık * |
+| `TITLE` | varchar |  | Unvan/başlık ‡ |
 | `DEFAULTFLG` | smallint |  | Öndeğer * |
 | `POSTCODELEDESP` | varchar |  | e-İrsaliye posta kutusu etiketi * |
 | `SENDERCODELEDESP` | varchar |  | e-İrsaliye gönderici birim etiketi * |
 | `ISPERSCOMP` | smallint |  | Şahıs şirketi * |
 | `TCKNO` | varchar |  | T.C. kimlik numarası * |
-| `SNAME` | varchar |  | Şahıs adı * |
-| `SSURNAME` | varchar |  | Şahıs soyadı * |
+| `SNAME` | varchar |  | Şahıs adı ‡ |
+| `SSURNAME` | varchar |  | Şahıs soyadı ‡ |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -613,7 +620,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_TRGPAR
 
-Müşteri risk parametreleri *
+Müşteri risk parametreleri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 

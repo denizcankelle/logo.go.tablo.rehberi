@@ -67,7 +67,7 @@ WHERE DATE_ >= '20260101' AND DATE_ < '20260201'
 
 ## 10. Toplamları eski tabloda aramak
 
-Eski sorgular stok toplamını `LG_001_01_STINVTOT` veya `LG_001_01_GNTOTST` tablosundan okur. İncelenen GO 3 ve GO Wings sorguları aynı adın `LV_` ile başlayan görünümünü kullanıyor. Tablo bulunamadı hatası alırsanız ya da toplam boş gelirse görünümü deneyin:
+Eski sorgular toplamları `LG_001_01_STINVTOT` veya `LG_001_01_GNTOTCL` gibi tablolardan okur. GO Plus sürüm notlarına göre bu toplamlar görünümlere taşındı: 2.14'te muhasebe (`EMUHTOT`), 2.19'da stok ve hizmet (`STINVTOT`, `STINVENS`, `VRNTINVTOT`, `VRNTINVENS`, `SRVTOT`, `SRVNUMS`), 2.34'te cari (`GNTOTCL`, `CLTOTFIL`). Eski tablolar silinmez ama artık yazılmaz; bu yüzden sorgu hata vermeden eski ya da boş sonuç döndürebilir. Aynı adın `LV_` ile başlayan görünümünü kullanın:
 
 ```sql
 SELECT INVENNO, SUM(ONHAND) AS STOK
@@ -80,6 +80,24 @@ GROUP BY INVENNO;
 
 GO ile Tiger'ın ortak tabloları aynı adları taşır, bu yüzden çoğu sorgu GO'da da çalışır. Üretim, dağıtım, teklif gibi GO'da bulunmayan modüllerin tabloları ise boş olabilir veya hiç bulunmayabilir. Sorguyu taşımadan önce [Tiger farklarına](tiger-farklari.md) bakın.
 
-## 12. Veritabanına doğrudan yazmak
+## 12. Satış elemanını firma süzmeden bağlamak
+
+`LG_SLSMAN` bütün firmaların ortak tablosudur. Listeyi doğrudan okurken `FIRMNR` koşulu yazılmazsa diğer firmaların satış elemanları da gelir:
+
+```sql
+SELECT CODE, DEFINITION_
+FROM LG_SLSMAN
+WHERE FIRMNR = 1;
+```
+
+## 13. Rapor görünümlerinin her kurulumda olduğunu varsaymak
+
+`LV_001_01_SALES_INV_TRX` gibi Türkçe sütun adlı görünümler ortak bir kaynakta görüldü, GO'da bulundukları doğrulanmadı. Kullanmadan önce varlığını kontrol edin:
+
+```sql
+SELECT name FROM sys.views WHERE name LIKE 'LV[_]001[_]%' ORDER BY name;
+```
+
+## 14. Veritabanına doğrudan yazmak
 
 Logo, bir fişi kaydederken toplam ve bağlantı tablolarını da günceller. SQL ile kayıt eklemek veya değiştirmek toplamları bozabilir. Veri yazmak için Logo'nun kendi aktarım araçlarını kullanın, sorgularda yalnızca okuma yetkisi olan bir kullanıcıyla bağlanın.

@@ -18,11 +18,15 @@
 | [Mizan](12-mizan.sql) | Muhasebe hesaplarının borç, alacak ve bakiyesi |
 | [Portföydeki çekler](13-portfoydeki-cekler.sql) | Eldeki müşteri çek ve senetleri, vade sırasıyla |
 | [Banka hesap bakiyeleri](14-banka-bakiyeleri.sql) | Banka hesaplarına giriş, çıkış ve bakiye |
+| [Seviye altındaki stoklar](15-seviye-altindaki-stoklar.sql) | Asgari veya emniyet seviyesinin altına düşen malzemeler |
+| [Satış elemanı bazında satış](16-satis-elemani-satislari.sql) | Satış elemanlarının fatura sayısı, satışı, iadesi ve net satışı |
+| [Cari hesap ekstresi](17-cari-ekstre.sql) | Tek carinin hareketleri, devreden ve yürüyen bakiyesiyle |
+| [Muhasebe hesaplarının aylık hareketi](18-aylik-hesap-hareketleri.sql) | Fiş satırlarından hesap ve ay bazında borç ve alacak |
 
 - `001` firma, `01` dönem numarasıdır; kendinize göre değiştirin.
 - Tarihleri dosyaların başındaki `DECLARE` satırlarından değiştirin.
 - Stok ve muhasebe toplamları `LV_` ile başlayan görünümlerden okunur. Eski sürümde görünüm yoksa `LG_` ile deneyin.
-- Raporlardaki bütün tablo ve alanlar GO 3 veya GO Wings kaynaklarında görüldü; `*` işaretli alan kullanılmadı.
+- Raporlardaki bütün tablo ve alanlar GO kaynaklarında görüldü; `*` veya `‡` işaretli alan kullanılmadı.
 - Sorgular yalnızca seçtiğiniz dönemi okur. Önceki dönemler, devir fişi yoksa sonuca girmez.
 - Sorgular yalnızca okuma yapar.
 - Sorgular uydurma örnek veriyle, SQL Server dışında bir veritabanına çevrilerek sınandı. Sonuçları kendi GO raporlarınızla karşılaştırmadan kullanmayın.

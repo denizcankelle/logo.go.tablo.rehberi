@@ -1,17 +1,18 @@
 # Kasa Modülü
 
-[← Ana sayfa](../README.md) · 4 tablo
+[← Ana sayfa](../README.md) · 5 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_KSCARD`](#lg_xxx_kscard) | Kasa kartları * | 23 |
-| [`LG_XXX_XX_KSLINES`](#lg_xxx_xx_kslines) | Kasa işlemleri | 73 |
-| [`LG_XXX_XX_CSHTOTS`](#lg_xxx_xx_cshtots) | Kasaların günlük toplamları * | 7 |
+| [`LG_XXX_KSCARD`](#lg_xxx_kscard) | Kasa kartları ‡ | 23 |
+| [`LG_XXX_XX_KSLINES`](#lg_xxx_xx_kslines) | Kasa işlemleri | 75 |
+| [`LG_XXX_XX_CSHTOTS`](#lg_xxx_xx_cshtots) | Kasaların günlük toplamları ‡ | 7 |
 | [`LG_XXX_XX_GNTOTCSH`](#lg_xxx_xx_gntotcsh) | Kasa genel toplamları * | 5 |
+| [`LG_XXX_XX_KSDISTDETLINES`](#lg_xxx_xx_ksdistdetlines) | Kasa işlemlerinin muhasebe dağıtım detayları * | 26 |
 
 ## LG_XXX_KSCARD
 
-Kasa kartları *
+Kasa kartları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -48,7 +49,7 @@ Kasa işlemleri
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CARDREF` | int |  | Kasa kart referansı * |
 | `VCARDREF` | int |  | Virman yapılan kasa referansı * |
-| `TRANSREF` | int |  | Tanımlanmış modül hareketleri referansı * |
+| `TRANSREF` | int |  | Tanımlanmış modül hareketleri referansı |
 | `ACCREF` | int |  | Genel Muhasebe Hesabı referansı * |
 | `CENTERREF` | int |  | Masraf Merkezi referansı * |
 | `CSACCREF` | int |  | Karşı Kasanın Genel Muhasebe Hesabı referansı * |
@@ -104,6 +105,8 @@ Kasa işlemleri
 | `VATTOT` | float |  | KDV tutarı * |
 | `PROJECTREF` | int |  | Proje Referansı * |
 | `DOCODE` | varchar |  | Belge numarası |
+| `EMFLINEREF` | int |  | Muhasebe satırı referansı |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) † |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`
 
@@ -132,7 +135,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_XX_CSHTOTS
 
-Kasaların günlük toplamları *
+Kasaların günlük toplamları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -174,3 +177,52 @@ Kasa genel toplamları *
 | `CREDIT` | float |  | Alacak * |
 
 **İndeksler:** `CARDREF` + `TOTTYPE`
+
+
+## LG_XXX_XX_KSDISTDETLINES
+
+Kasa işlemlerinin muhasebe dağıtım detayları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `CARDREF` | int |  | KSCARD LOGICALREF * |
+| `CASHTRANSREF` | int |  | KSLINES LOGICALREF * |
+| `LINENR` | smallint |  | Satır Numarası * |
+| `CSDISTTEMPLINE` | smallint |  | Kasa hesabı (0: Karşı hesap; 1: Kasa) * |
+| `ACCREF` | int |  | Muhasebe hesabı referansı * |
+| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `PROJECTREF` | int |  | Proje referansı * |
+| `DISTRATE` | float |  | Dağıtım Oranı * |
+| `DATE_` | datetime |  | Tarih * |
+| `TRCODE` | smallint |  | Hareket türü (11,12 :Cari hesap,; 21: 22: Banka; 31: 39: Fatura,; 61: 64 : Çek/Senet,; 71: 74 Kasa) * |
+| `BRANCH` | smallint |  | İşyeri * |
+| `DEPARTMENT` | smallint |  | Bölüm * |
+| `AMOUNT` | float |  | Tutar * |
+| `REPORTRATE` | float |  | RD Kuru * |
+| `REPORTNET` | float |  | RD Tutarı * |
+| `TRRATE` | float |  | İşlem dövizi kuru * |
+| `TRNET` | float |  | İşlem dövizi tutarı * |
+| `TRCURR` | smallint |  | İD Türü * |
+| `SIGN` | smallint |  | Borç/Alacak İşareti * |
+| `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) * |
+| `WFSTATUS` | int |  | Kullanımda Değil * |
+| `DISTTEMPLNTYP` | smallint |  | Kasa muhasebe dağıtım satır tipi (1: Kasa; 2: Hareket; 3: KDV) * |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `CARDREF` | [`LG_XXX_KSCARD`](#lg_xxx_kscard) |  |
+| `CASHTRANSREF` | [`LG_XXX_XX_KSLINES`](#lg_xxx_xx_kslines) |  |
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) |  |
+
+**İndeksler:** `CASHTRANSREF`; `CENTERREF` + `DATE_` + `SIGN`; `PROJECTREF` + `DATE_` + `SIGN`

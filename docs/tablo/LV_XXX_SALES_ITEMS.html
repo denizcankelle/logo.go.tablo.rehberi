@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_SALES_ITEMS tablosu: Malzeme hareketi satırları; bağlı malzeme, irsaliye, fatura ve cari alanlarıyla birlikte | Logo GO</title>
+<meta name="description" content="Logo GO LV_XXX_SALES_ITEMS tablosu: Malzeme hareketi satırları; bağlı malzeme, irsaliye, fatura ve cari alanlarıyla birlikte. 250 alanın Türkçe açıklaması ve tipi: PERIOD, CLASS_ACTIVE, CLASS_ACTIVE_ADI, CLASS_CARDTYPE, CLASS_CARDTYPE_TIPI, CLASS_CODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_SALES_ITEMS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_SALES_ITEMS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_SALES_ITEMS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m24">LV Görünümleri</a></nav>
+<h1><code>LV_XXX_SALES_ITEMS</code> tablosu</h1>
+<p>Malzeme hareketi satırları; bağlı malzeme, irsaliye, fatura ve cari alanlarıyla birlikte ‡. Logo GO veritabanında, LV Görünümleri modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LV_001_SALES_ITEMS</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PERIOD</code></td><td>Dönem numarası ‡</td><td>int</td></tr>
+<tr><td><code>CLASS_ACTIVE</code></td><td>Malzeme sınıfı: Malzeme Kartı Durumu (0: Aktif, 1: Pasif) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLASS_ACTIVE_ADI</code></td><td>Malzeme sınıfı: Malzeme Kartı Durumu (metin karşılığı) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>CLASS_CARDTYPE</code></td><td>Malzeme sınıfı: Malzeme Kartı Türü (1: (TM) Ticari Mal; 2: (KK) Karma Koli; 3: (DM) Depozitolu Mal; 4: (SK) Sabit Kıymet; 10: (HM) Hammadde; 11: (YM) Yarı Mamul; 12: (MM) Mamul; 13: (TK) Tüketim Malı; 20: (MS) Malzeme Sınıfı (Genel); 21: (MT) Malzeme Sınıfı (Tablolu)) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLASS_CARDTYPE_TIPI</code></td><td>Malzeme sınıfı: Malzeme Kartı Türü (metin karşılığı) ‡</td><td>varchar (49)</td></tr>
+<tr><td><code>CLASS_CODE</code></td><td>Malzeme sınıfı: Malzeme Kartı Kodu ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>CLASS_NAME</code></td><td>Malzeme sınıfı: Malzeme Kartı Açıklaması ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>CLASS_STGRPCODE</code></td><td>Malzeme sınıfı: Malzeme Grup Kodu ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>CLASS_PRODUCERCODE</code></td><td>Malzeme sınıfı: Üretici Kodu ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>CLASS_SPECODE</code></td><td>Malzeme sınıfı: Özel Kod ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLASS_CYPHCODE</code></td><td>Malzeme sınıfı: Yetki Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_ACTIVE</code></td><td>Malzeme: Malzeme Kartı Durumu (0: Aktif, 1: Pasif) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_ACTIVE_ADI</code></td><td>Malzeme: Malzeme Kartı Durumu (metin karşılığı) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>ITEMS_CARDTYPE</code></td><td>Malzeme: Malzeme Kartı Türü (1: (TM) Ticari Mal; 2: (KK) Karma Koli; 3: (DM) Depozitolu Mal; 4: (SK) Sabit Kıymet; 10: (HM) Hammadde; 11: (YM) Yarı Mamul; 12: (MM) Mamul; 13: (TK) Tüketim Malı; 20: (MS) Malzeme Sınıfı (Genel); 21: (MT) Malzeme Sınıfı (Tablolu)) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_CARDTYPE_TIPI</code></td><td>Malzeme: Malzeme Kartı Türü (metin karşılığı) ‡</td><td>varchar (49)</td></tr>
+<tr><td><code>ITEMS_CODE</code></td><td>Malzeme: Malzeme Kartı Kodu ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>ITEMS_NAME</code></td><td>Malzeme: Malzeme Kartı Açıklaması ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITEMS_STGRPCODE</code></td><td>Malzeme: Malzeme Grup Kodu ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>ITEMS_PRODUCERCODE</code></td><td>Malzeme: Üretici Kodu ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>ITEMS_SPECODE</code></td><td>Malzeme: Özel Kod ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_CYPHCODE</code></td><td>Malzeme: Yetki Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_TRACKTYPE</code></td><td>Malzeme: İzleme Yöntemi (0: İzleme Yapılmayacak, 1- Lot Numarasına Göre, 2- Seri Numarasına Göre) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_IZLEME_TURU</code></td><td>Malzeme: izleme türü adı ‡</td><td>varchar (41)</td></tr>
+<tr><td><code>UNITSETF_CODE</code></td><td>Birim seti: Birim seti kodu ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>UNITSETF_NAME</code></td><td>Birim seti: Birim seti açıklaması ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>UNITSETF_SPECODE</code></td><td>Birim seti: Özel Kod ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETF_CYPHCODE</code></td><td>Birim seti: Yetki Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_CODE</code></td><td>Birim: Birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_NAME</code></td><td>Birim: Birim açıklaması ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_2_KATSAYI</code></td><td>2. birimin çevrim katsayısı ‡</td><td>float</td></tr>
+<tr><td><code>UNITSETL_2_CODE</code></td><td>2. birim: Birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_2_NAME</code></td><td>2. birim: Birim açıklaması ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_3_KATSAYI</code></td><td>3. birimin çevrim katsayısı ‡</td><td>float</td></tr>
+<tr><td><code>UNITSETL_3_CODE</code></td><td>3. birim: Birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_3_NAME</code></td><td>3. birim: Birim açıklaması ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_LINENR</code></td><td>Malzeme birimi: Satır Numarası ‡</td><td>smallint</td></tr>
+<tr><td><code>ITMUNITA_BARCODE</code></td><td>Malzeme birimi: Barkod ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>ITMUNITA_WIDTH</code></td><td>Malzeme birimi: Genişlik ‡</td><td>float</td></tr>
+<tr><td><code>WIDTH_CODE</code></td><td>En ölçüsünün birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_LENGTH</code></td><td>Malzeme birimi: Uzunluk ‡</td><td>float</td></tr>
+<tr><td><code>LENGTH_CODE</code></td><td>Boy ölçüsünün birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_HEIGHT</code></td><td>Malzeme birimi: Yükseklik ‡</td><td>float</td></tr>
+<tr><td><code>HEIGHT_CODE</code></td><td>Yükseklik ölçüsünün birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_AREA</code></td><td>Malzeme birimi: Alan ‡</td><td>float</td></tr>
+<tr><td><code>AREA_CODE</code></td><td>Alan ölçüsünün birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_VOLUME_</code></td><td>Malzeme birimi: Hacim ‡</td><td>float</td></tr>
+<tr><td><code>VOLUME_CODE</code></td><td>Hacim ölçüsünün birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_GROSSVOLUME</code></td><td>Malzeme birimi: Brüt Hacim ‡</td><td>float</td></tr>
+<tr><td><code>GROSSVOLUME_CODE</code></td><td>Brüt hacim ölçüsünün birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_WEIGHT</code></td><td>Malzeme birimi: Ağırlık ‡</td><td>float</td></tr>
+<tr><td><code>WEIGHT_CODE</code></td><td>Ağırlık ölçüsünün birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_GROSSWEIGHT</code></td><td>Malzeme birimi: Brüt Ağırlık ‡</td><td>float</td></tr>
+<tr><td><code>GROSSWEIGHT_CODE</code></td><td>Brüt ağırlık ölçüsünün birim kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_CONVFACT1</code></td><td>Malzeme birimi: Çevrim Katsayısı ‡</td><td>float</td></tr>
+<tr><td><code>ITMUNITA_CONVFACT2</code></td><td>Malzeme birimi: Çevrim Katsayısı ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_LOGICALREF</code></td><td>Hareket: Kayıt numarası ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_LINETYPE</code></td><td>Hareket: Satır türü (0: Malzeme; 1: Promosyon; 2: İndirim; 3: Masraf; 4: Hizmet; 5: Depozit; 6: Karma koli; 7: Karma koli satırı; 8: Sabit kıymet; 9: Ek Malzeme; 10: Malzeme sınıfı; 11: Fason) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_SATIR_TURU</code></td><td>Hareket: satır türü adı ‡</td><td>varchar (39)</td></tr>
+<tr><td><code>STLINE_PREVLINEREF</code></td><td>Hareket: Üst Malzeme Sınıfı Satır Referansı ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_PREVLINENO</code></td><td>Hareket: Üst Malzeme Sınıfı Satır Numarası ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_TRCODE</code></td><td>Hareket: Bağlı fişin türü (kodlar STFICHE tablosundaki TRCODE ile aynıdır) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_DATE_</code></td><td>Hareket: Fiş Tarihi ‡</td><td>datetime</td></tr>
+<tr><td><code>STLINE_YEAR</code></td><td>Hareket tarihinden yıl ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_QUARTER</code></td><td>Hareket tarihinden çeyrek ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_HALF</code></td><td>Hareket tarihinden yarıyıl ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_MONTH</code></td><td>Hareket tarihinden ay ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_WEEK</code></td><td>Hareket tarihinden hafta ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_DAY</code></td><td>Hareket tarihinden gün ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_FTIME</code></td><td>Hareket: Fiş Zamanı ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_GLOBTRANS</code></td><td>Hareket: (İndirim, Masraf, Promosyon satırları için) Fiş geneline uygulanan (1: Genel, 0 - Detay) (1: Evet, 0 - Hayır) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_SOURCEINDEX</code></td><td>Hareket: Kaynak Ambar Numarası ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_SOURCECOSTGRP</code></td><td>Hareket: Kaynak Ambar Maliyet Grubu ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_DESTINDEX</code></td><td>Hareket: Hedef Ambar Numarası ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_DESTCOSTGRP</code></td><td>Hareket: Hedef Ambar Maliyet Grubu ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_IOCODE</code></td><td>Hareket: Girdi/Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_IOCODE_TURU</code></td><td>Hareket: Girdi/Çıktı kodu (metin karşılığı) ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>STLINE_STFICHEREF</code></td><td>Hareket: Malzeme Fiş Türü ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_STFICHELNNO</code></td><td>Hareket: Malzeme Fişi Satır Numarası ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_INVOICEREF</code></td><td>Hareket: Fatura referansı ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_INVOICELNNO</code></td><td>Hareket: Fatura Satır Numarası ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_CLIENTREF</code></td><td>Hareket: Cari Hesap Referansı ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_ORDTRANSREF</code></td><td>Hareket: Sipariş fiş satırı log. referansı ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_ORDFICHEREF</code></td><td>Hareket: Sipariş fişi referansı ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_SPECODE</code></td><td>Hareket: Özel Kod ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>STLINE_DELVRYCODE</code></td><td>Hareket: Teslimat Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>STLINE_INPUT_AMOUNT</code></td><td>Hareket: Miktar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_AMOUNT</code></td><td>Hareket: Miktar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_PRICE</code></td><td>Hareket: Birim fiyat (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_PRICE</code></td><td>Hareket: Birim fiyat (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_TOTAL</code></td><td>Hareket: Toplam (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_TOTAL</code></td><td>Hareket: Toplam (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_PRCURR</code></td><td>Hareket: Fiyatlandırma dövizi türü ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_INPUT_PRPRICE</code></td><td>Hareket: Fiyat (Fiyatlandırma dövizi) (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_PRPRICE</code></td><td>Hareket: Fiyat (Fiyatlandırma dövizi) (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_TRCURR</code></td><td>Hareket: İD Türü ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_TRRATE</code></td><td>Hareket: İşlem dövizi kuru ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_REPORTRATE</code></td><td>Hareket: RD Kuru ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTCOST</code></td><td>Hareket: Satıra Dağıtılan Maliyet (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTCOST</code></td><td>Hareket: Satıra Dağıtılan Maliyet (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTDISC</code></td><td>Hareket: Satıra Dağıtılan İndirim (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTDISC</code></td><td>Hareket: Satıra Dağıtılan İndirim (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTEXP</code></td><td>Hareket: Satıra Dağıtılan Masraf (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTEXP</code></td><td>Hareket: Satıra Dağıtılan Masraf (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTPROM</code></td><td>Hareket: Satıra Dağıtılan Promosyon (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTPROM</code></td><td>Hareket: Satıra Dağıtılan Promosyon (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_DISCPER</code></td><td>Hareket: İndirim yüzdesi ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_LINEEXP</code></td><td>Hareket: Satır Açıklaması ‡</td><td>varchar (251)</td></tr>
+<tr><td><code>STLINE_UOMREF</code></td><td>Hareket: Birim referansı ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_USREF</code></td><td>Hareket: Birim Seti Referansı ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_UINFO1</code></td><td>Hareket: Çevrim Katsayısı ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_UINFO2</code></td><td>Hareket: Çevrim Katsayısı ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_VATINC</code></td><td>Hareket: KDV Dahil/Hariç (0: Hariç, 1: Dahil) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_VAT</code></td><td>Hareket: KDV ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_VATAMNT</code></td><td>Hareket: Net KDV Tutarı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_VATAMNT</code></td><td>Hareket: Net KDV Tutarı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_VATMATRAH</code></td><td>Hareket: KDV matrahı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_VATMATRAH</code></td><td>Hareket: KDV matrahı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_BILLED</code></td><td>Hareket: Faturalanmış ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_BILLED_TIPI</code></td><td>Hareket: Faturalanmış (metin karşılığı) ‡</td><td>varchar (49)</td></tr>
+<tr><td><code>STLINE_INPUT_OUTCOST</code></td><td>Hareket: Çıkış fişi maliyeti (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_OUTCOST</code></td><td>Hareket: Çıkış fişi maliyeti (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_CANCELLED</code></td><td>Hareket: İptal Edilmiş (1: Evet, 0: Hayır) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_INPUT_LINENET</code></td><td>Hareket: Net Satır Toplamı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_LINENET</code></td><td>Hareket: Net Satır Toplamı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFPRCOST</code></td><td>Hareket: Fiyat Farkı Maliyeti (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFPRCOST</code></td><td>Hareket: Fiyat Farkı Maliyeti (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFREPPRICE</code></td><td>Hareket: Toplam fiyat farkı (RD) (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFREPPRICE</code></td><td>Hareket: Toplam fiyat farkı (RD) (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFPRCRCOST</code></td><td>Hareket: Fiyat farkıyla oluşan RD maliyeti (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFPRCRCOST</code></td><td>Hareket: Fiyat farkıyla oluşan RD maliyeti (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_GRPCODE</code></td><td>Malzeme fişi: Grup Kodu (1: Satınalma; 2: Satış; 3: Malzeme Yönetimi) ‡</td><td>smallint</td></tr>
+<tr><td><code>STFICHE_GRPCODE_TIPI</code></td><td>Malzeme fişi: Grup Kodu (metin karşılığı) ‡</td><td>varchar (46)</td></tr>
+<tr><td><code>STFICHE_TRCODE</code></td><td>Malzeme fişi: Fiş türü (1: Mal alım irsaliyesi, 2: Per. sat. iade irs., 3: Topt.sat. iade irs., 4: Kons. çıkış iade irs., 5: Konsinye giriş irs., 6: Alım iade irs., 7: Perakende satış irs., 8: Toptan satış irs., 9: Konsinye çıkış irs., 10: Konsinye giriş iade irs., 11: Fire fişi, 12: Sarf fişi, 13: üretimden giriş fişi, 14: Devir fişi, 25: Ambar fişi, 26: Müstahsil irs., 50: Sayım Fazlası Fişi, 51: Sayım Eksiği Fişi) ‡</td><td>smallint</td></tr>
+<tr><td><code>STFICHE_TRCODE_ADI</code></td><td>Malzeme fişi: Fiş türü (metin karşılığı) ‡</td><td>varchar (59)</td></tr>
+<tr><td><code>STFICHE_IOCODE</code></td><td>Malzeme fişi: Girdi/Çıktı kodu (TRCODE=1,2,3,4,5,13,14,15,16,17,18,19,26,30,31,32,33,34,50; IOCODE=1; TRCODE=25; IOCODE=2; TRCODE=6,7,8,9,10,11,12,20,21,22,23,24,35,36,37,38,39,51; IOCODE=3; 1: Girdi; 2: Ambar; 3: Çıktı) ‡</td><td>smallint</td></tr>
+<tr><td><code>STFICHE_FICHENO</code></td><td>Malzeme fişi: Fiş Numarası ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>STFICHE_DATE_</code></td><td>Malzeme fişi: Fiş Tarihi ‡</td><td>datetime</td></tr>
+<tr><td><code>STFICHE_FTIME</code></td><td>Malzeme fişi: Fiş Zamanı ‡</td><td>int</td></tr>
+<tr><td><code>STFICHE_DOCODE</code></td><td>Malzeme fişi: Belge Numarası ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>STFICHE_INVNO</code></td><td>Malzeme fişi: Fatura Numarası ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>STFICHE_SPECODE</code></td><td>Malzeme fişi: Özel Kod ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>STFICHE_CYPHCODE</code></td><td>Malzeme fişi: Yetki Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>STFICHE_INVOICEREF</code></td><td>Malzeme fişi: Fatura Referansı ‡</td><td>int</td></tr>
+<tr><td><code>FSTFICHE_CLIENTREF</code></td><td>Malzeme fişi: Cari Hesap Referansı ‡</td><td>int</td></tr>
+<tr><td><code>STFICHE_RECVREF</code></td><td>Malzeme fişi: Müşteri Cari Hesap Referansı ‡</td><td>int</td></tr>
+<tr><td><code>STFICHE_INPUT_ADDDISCOUNTS</code></td><td>Malzeme fişi: Ek İndirimler (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_ADDDISCOUNTS</code></td><td>Malzeme fişi: Ek İndirimler (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_TOTALDISCOUNTS</code></td><td>Malzeme fişi: Toplam İndirimler (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_TOTALDISCOUNTS</code></td><td>Malzeme fişi: Toplam İndirimler (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_TOTALDISCOUNTED</code></td><td>Malzeme fişi: İndirimler Satır Toplamı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_TOTALDISCOUNTED</code></td><td>Malzeme fişi: İndirimler Satır Toplamı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_ADDEXPENSES</code></td><td>Malzeme fişi: Ek Masraflar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_ADDEXPENSES</code></td><td>Malzeme fişi: Ek Masraflar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_TOTALEXPENSES</code></td><td>Malzeme fişi: Toplam Masraflar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_TOTALEXPENSES</code></td><td>Malzeme fişi: Toplam Masraflar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_TOTALDEPOZITO</code></td><td>Malzeme fişi: Toplam Depozito (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_TOTALDEPOZITO</code></td><td>Malzeme fişi: Toplam Depozito (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_TOTALPROMOTIONS</code></td><td>Malzeme fişi: Toplam Promosyonlar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_TOTALPROMOTIONS</code></td><td>Malzeme fişi: Toplam Promosyonlar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_TOTALVAT</code></td><td>Malzeme fişi: Toplam KDV (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_TOTALVAT</code></td><td>Malzeme fişi: Toplam KDV (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_GROSSTOTAL</code></td><td>Malzeme fişi: Toplam (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_GROSSTOTAL</code></td><td>Malzeme fişi: Toplam (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_NETTOTAL</code></td><td>Malzeme fişi: Net Toplam (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_NETTOTAL</code></td><td>Malzeme fişi: Net Toplam (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_REPORTRATE</code></td><td>Malzeme fişi: RD Kuru ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_REPORTNET</code></td><td>Malzeme fişi: RD Tutarı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_REPORTNET</code></td><td>Malzeme fişi: RD Tutarı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_TRCURR</code></td><td>Malzeme fişi: İD Türü ‡</td><td>smallint</td></tr>
+<tr><td><code>STFICHE_TRRATE</code></td><td>Malzeme fişi: İD Kuru ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_INPUT_TRNET</code></td><td>Malzeme fişi: İD Net Tutar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_OUTPUT_TRNET</code></td><td>Malzeme fişi: İD Net Tutar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>STFICHE_BILLED</code></td><td>Malzeme fişi: Faturalanmış ‡</td><td>smallint</td></tr>
+<tr><td><code>STFICHE_BILLED_TIPI</code></td><td>Malzeme fişi: Faturalanmış (metin karşılığı) ‡</td><td>varchar (36)</td></tr>
+<tr><td><code>STFICHE_PRODSTAT</code></td><td>Malzeme fişi: Durumu (0: Güncel, 1: Planlanan) ‡</td><td>smallint</td></tr>
+<tr><td><code>STFICHE_PRODSTAT_AÇIKLAMA</code></td><td>Malzeme fişi: Durumu (metin karşılığı) ‡</td><td>varchar (34)</td></tr>
+<tr><td><code>STFICHE_CANCELLED</code></td><td>Malzeme fişi: İptal Edilmiş ‡</td><td>smallint</td></tr>
+<tr><td><code>STFICHE_CANCELLED_AÇIKLAMA</code></td><td>Malzeme fişi: İptal Edilmiş (metin karşılığı) ‡</td><td>varchar (43)</td></tr>
+<tr><td><code>INVOICE_GRPCODE</code></td><td>Fatura: Grup Kodu (1: Alış Faturası; 2: Satış Faturası) ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_GRPCODE_AÇIKLAMA</code></td><td>Fatura: Grup Kodu (metin karşılığı) ‡</td><td>varchar (44)</td></tr>
+<tr><td><code>INVOICE_TRCODE</code></td><td>Fatura: Fatura türü (1: Mal alım faturası, 2: Perakende satış iade faturası, 3: Toptan satış iade faturası, 4: Alınan hizmet faturası, 5: Alınan proforma fatura, 6: alım iade faturası, 7: Perakende satış faturası, 8: Toptan satış faturası, 9: Verilen hizmet faturası, 10: Verilen proforma fatura, 13: Alınan Fiyat farkı faturası, 14: Verilen fiyat farkı faturası, 26: Müstahsil makbuzu) ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_TRCODE_ADI</code></td><td>Fatura: Fatura türü (metin karşılığı) ‡</td><td>varchar (54)</td></tr>
+<tr><td><code>INVOICE_FICHENO</code></td><td>Fatura: Fatura Numarası ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>INVOICE_DATE_</code></td><td>Fatura: Tarih ‡</td><td>datetime</td></tr>
+<tr><td><code>INVOICE_TIME_</code></td><td>Fatura: Zaman ‡</td><td>int</td></tr>
+<tr><td><code>INVOICE_DOCODE</code></td><td>Fatura: Belge Numarası ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>INVOICE_SPECODE</code></td><td>Fatura: Özel Kod ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>INVOICE_CYPHCODE</code></td><td>Fatura: Yetki Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>INVOICE_CLIENTREF</code></td><td>Fatura: Cari Hesap referansı ‡</td><td>int</td></tr>
+<tr><td><code>INVOICE_RECVREF</code></td><td>Fatura: Borçlu Cari Hesabın (Teslimat) Referansı ‡</td><td>int</td></tr>
+<tr><td><code>INVOICE_INPUT_ADDDISCOUNTS</code></td><td>Fatura: Satıra Uygulanan Ek İndirimler (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_ADDDISCOUNTS</code></td><td>Fatura: Satıra Uygulanan Ek İndirimler (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALDISCOUNTS</code></td><td>Fatura: Toplam İndirimler (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALDISCOUNTS</code></td><td>Fatura: Toplam İndirimler (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALDISCOUNTED</code></td><td>Fatura: İndirimler Satır Toplamı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALDISCOUNTED</code></td><td>Fatura: İndirimler Satır Toplamı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_ADDEXPENSES</code></td><td>Fatura: Satıra Uygulanan Ek Masraflar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_ADDEXPENSES</code></td><td>Fatura: Satıra Uygulanan Ek Masraflar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALEXPENSES</code></td><td>Fatura: Toplam Masraflar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALEXPENSES</code></td><td>Fatura: Toplam Masraflar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALDEPOZITO</code></td><td>Fatura: Toplam Depozito (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALDEPOZITO</code></td><td>Fatura: Toplam Depozito (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALPROMOTIONS</code></td><td>Fatura: Toplam Promosyonlar (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALPROMOTIONS</code></td><td>Fatura: Toplam Promosyonlar (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALVAT</code></td><td>Fatura: Toplam KDV (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALVAT</code></td><td>Fatura: Toplam KDV (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_GROSSTOTAL</code></td><td>Fatura: Toplam (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_GROSSTOTAL</code></td><td>Fatura: Toplam (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_NETTOTAL</code></td><td>Fatura: Net Toplam (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_NETTOTAL</code></td><td>Fatura: Net Toplam (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_REPORTRATE</code></td><td>Fatura: RD Kuru ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_REPORTNET</code></td><td>Fatura: RD Tutarı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_REPORTNET</code></td><td>Fatura: RD Tutarı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_TRCURR</code></td><td>Fatura: İD Türü ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_TRRATE</code></td><td>Fatura: İşlem dövizi kuru ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TRNET</code></td><td>Fatura: İşlem dövizi tutarı (girişlerde) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TRNET</code></td><td>Fatura: İşlem dövizi tutarı (çıkışlarda) ‡</td><td>float</td></tr>
+<tr><td><code>SHIPINFO_CODE</code></td><td>Sevkiyat adresi: Kod ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SHIPINFO_NAME</code></td><td>Sevkiyat adresi: Açıklama ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>SHIPINFO_SPECODE</code></td><td>Sevkiyat adresi: Özel Kod ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>SHIPINFO_CYPHCODE</code></td><td>Sevkiyat adresi: Yetki Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CAPIWHOUSE_NR</code></td><td>Ambar: Numara ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIWHOUSE_NAME</code></td><td>Ambar: Ad/açıklama ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>CAPIDIV_NR</code></td><td>İşyeri: Numara ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIDIV_NAME</code></td><td>İşyeri: Ad/açıklama ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>CAPIDEPT_NR</code></td><td>Bölüm: Numara ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIDEPT_NAME</code></td><td>Bölüm: Ad/açıklama ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>CLCARD_CODE</code></td><td>Cari hesap: Cari Hesap Kodu ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CLCARD_DEFINITION_</code></td><td>Cari hesap: Cari Hesap Ünvanı ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>CLCARD_SPECODE</code></td><td>Cari hesap: Özel Kod ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLCARD_TAXOFFICE</code></td><td>Cari hesap: Vergi dairesi ‡</td><td>varchar (31)</td></tr>
+<tr><td><code>CLCARD_TAXNR</code></td><td>Cari hesap: Vergi numarası ‡</td><td>varchar (16)</td></tr>
+<tr><td><code>CLCARD_CYPHCODE</code></td><td>Cari hesap: Yetki Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLCARD_INCHARGE</code></td><td>Cari hesap: İlgili ‡</td><td>varchar (41)</td></tr>
+<tr><td><code>CLCARD_ACTIVE</code></td><td>Cari hesap: Durum (0: Kullanımda, 1: Kullanım dışı) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLCARD_ACTIVE_ADI</code></td><td>Cari hesap: Durum (metin karşılığı) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>CLCARD_CITY</code></td><td>Cari hesap: Şehir Açıklaması ‡</td><td>varchar (21)</td></tr>
+<tr><td><code>CLCARD_TRADINGGRP</code></td><td>Cari hesap: Ticari İşlem Grubu ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CLCARD_CARDTYPE</code></td><td>Cari hesap: Kart tipi (1: Alıcı, 2: Satıcı, 3: Alıcı+Satıcı) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLCARD_CARDTYPE_ADI</code></td><td>Cari hesap: Kart tipi (metin karşılığı) ‡</td><td>varchar (40)</td></tr>
+<tr><td><code>PAYPLANS_CODE</code></td><td>Ödeme planı: Ödeme planı kodu ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>PAYPLANS_DEFINITION_</code></td><td>Ödeme planı: Ödeme planı açıklaması ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>PAYPLANS_SPECODE</code></td><td>Ödeme planı: Özel Kod ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>PAYPLANS_CYPHCODE</code></td><td>Ödeme planı: Yetki Kodu ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>PROJECT_CODE</code></td><td>Proje: Proje kodu ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>PROJECT_NAME</code></td><td>Proje: Proje açıklaması ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>EMCENTER_CODE</code></td><td>Masraf merkezi: Genel gider kodu ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>EMCENTER_DEFINITION_</code></td><td>Masraf merkezi: Genel gider açıklaması ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>SLSMAN_CODE</code></td><td>Satış elemanı: Satış Temsilcisi Kodu ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SLSMAN_DEFINITION_</code></td><td>Satış elemanı: Satış Temsilcisi Açıklaması ‡</td><td>varchar (51)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/25-lv-gorunumleri.md#lv_xxx_sales_items">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

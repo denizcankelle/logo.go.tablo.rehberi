@@ -4,9 +4,9 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | Faturaların başlık bilgileri | 103 |
+| [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | Faturaların başlık bilgileri | 104 |
 | [`LG_XXX_XX_INVOICEINTEL`](#lg_xxx_xx_invoiceintel) | Fatura ek bilgileri * | 15 |
-| [`LG_XXX_XX_PRODUCER`](#lg_xxx_xx_producer) | Müstahsil makbuzu ek bilgileri * | 35 |
+| [`LG_XXX_XX_PRODUCER`](#lg_xxx_xx_producer) | Müstahsil makbuzu ek bilgileri ‡ | 35 |
 | [`LG_XXX_PRODUCERPARAMS`](#lg_xxx_producerparams) | Müstahsil makbuzu kesinti parametreleri * | 18 |
 | [`LG_XXX_XX_OKCINFO`](#lg_xxx_xx_okcinfo) | Ödeme kaydedici cihaz (ÖKC) fiş bilgileri * | 11 |
 | [`LG_XXX_XX_INSTALCARD`](#lg_xxx_xx_instalcard) | Taksit kartları * | 34 |
@@ -23,7 +23,7 @@ Faturaların başlık bilgileri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `GRPCODE` | smallint |  | Grup Kodu (1: Alış Faturası; 2: Satış Faturası) * |
+| `GRPCODE` | smallint |  | Grup Kodu (1: Alış Faturası; 2: Satış Faturası) |
 | `TRCODE` | smallint |  | Fatura türü (1: Mal alım faturası, 2: Perakende satış iade faturası, 3: Toptan satış iade faturası, 4: Alınan hizmet faturası, 5: Alınan proforma fatura, 6: alım iade faturası, 7: Perakende satış faturası, 8: Toptan satış faturası, 9: Verilen hizmet faturası, 10: Verilen proforma fatura, 13: Alınan Fiyat farkı faturası, 14: Verilen fiyat farkı faturası, 26: Müstahsil makbuzu) |
 | `FICHENO` | varchar | 17 | Fatura Numarası |
 | `DATE_` | datetime |  | Tarih |
@@ -40,42 +40,42 @@ Faturaların başlık bilgileri
 | `PAIDINCASH` | smallint |  | Ödenmiş * |
 | `FROMKASA` | smallint |  | Kasadan Fatura * |
 | `ENTEGSET` | smallint |  | İndirim, masraf ve promosyonların dağıtım bilgisi * |
-| `VAT` | float |  | KDV * |
-| `ADDDISCOUNTS` | float |  | Satıra Uygulanan Ek İndirimler * |
-| `TOTALDISCOUNTS` | float |  | Toplam İndirimler * |
-| `TOTALDISCOUNTED` | float |  | İndirimler Satır Toplamı * |
+| `VAT` | float |  | KDV ‡ |
+| `ADDDISCOUNTS` | float |  | Satıra Uygulanan Ek İndirimler |
+| `TOTALDISCOUNTS` | float |  | Toplam İndirimler |
+| `TOTALDISCOUNTED` | float |  | İndirimler Satır Toplamı |
 | `ADDEXPENSES` | float |  | Satıra Uygulanan Ek Masraflar * |
-| `TOTALEXPENSES` | float |  | Toplam Masraflar * |
+| `TOTALEXPENSES` | float |  | Toplam Masraflar |
 | `DISTEXPENSE` | float |  | Malzemelere Dağıtılacak Maliyet * |
 | `TOTALDEPOZITO` | float |  | Toplam Depozito * |
 | `TOTALPROMOTIONS` | float |  | Toplam Promosyonlar * |
 | `VATINCGROSS` | float |  | KDV Dahil Tutar * |
-| `TOTALVAT` | float |  | Toplam KDV * |
-| `GROSSTOTAL` | float |  | Toplam * |
-| `NETTOTAL` | float |  | Net Toplam * |
+| `TOTALVAT` | float |  | Toplam KDV |
+| `GROSSTOTAL` | float |  | Toplam |
+| `NETTOTAL` | float |  | Net Toplam |
 | `GENEXP1` | varchar | 51 | Fiş Genel Açıklaması |
-| `GENEXP2` | varchar | 51 | Fiş Genel Açıklaması * |
-| `GENEXP3` | varchar | 51 | Fiş Genel Açıklaması * |
-| `GENEXP4` | varchar | 51 | Fiş Genel Açıklaması * |
-| `GENEXP5` | varchar | 51 | Fiş genel açıklaması * |
+| `GENEXP2` | varchar | 51 | Fiş Genel Açıklaması |
+| `GENEXP3` | varchar | 51 | Fiş Genel Açıklaması |
+| `GENEXP4` | varchar | 51 | Fiş Genel Açıklaması |
+| `GENEXP5` | varchar | 51 | Fiş genel açıklaması |
 | `INTERESTAPP` | float |  | Vade Farkı * |
-| `TRCURR` | smallint |  | İD Türü * |
-| `TRRATE` | float |  | İşlem dövizi kuru * |
-| `TRNET` | float |  | İşlem dövizi tutarı * |
-| `REPORTRATE` | float |  | RD Kuru * |
-| `REPORTNET` | float |  | RD Tutarı * |
+| `TRCURR` | smallint |  | İD Türü |
+| `TRRATE` | float |  | İşlem dövizi kuru |
+| `TRNET` | float |  | İşlem dövizi tutarı |
+| `REPORTRATE` | float |  | RD Kuru |
+| `REPORTNET` | float |  | RD Tutarı |
 | `ONLYONEPAYLINE` | smallint |  | Tek satırlı ödeme planı * |
 | `KASTRANSREF` | int |  | Kasa hareketi referansı * |
-| `PAYDEFREF` | int |  | Ödeme Planı Referansı * |
+| `PAYDEFREF` | int |  | Ödeme Planı Referansı |
 | `PRINTCNT` | smallint |  | Basılmış Toplam Hesap * |
 | `GVATINC` | smallint |  | KDV (0: Dahil, 1: Hariç) * |
-| `BRANCH` | smallint |  | İşyeri * |
-| `DEPARTMENT` | smallint |  | Bölüm * |
-| `ACCFICHEREF` | int |  | Genel Muhasebe Fişi Referansı * |
+| `BRANCH` | smallint |  | İşyeri |
+| `DEPARTMENT` | smallint |  | Bölüm |
+| `ACCFICHEREF` | int |  | Genel Muhasebe Fişi Referansı ‡ |
 | `ADDEXPACCREF` | int |  | Ek Masraflar Genel Muhasebe Hesabı Referansı * |
 | `ADDEXPCENTREF` | int |  | Ek Masraflar Masraf Merkezi Referansı * |
 | `DECPRDIFF` | smallint |  | Fiyat farkı (t: azalan, f: artan) * |
-| `SALESMANREF` | int |  | Satış Temsilcisi Referansı * |
+| `SALESMANREF` | int |  | Satış Temsilcisi Referansı |
 | `CANCELLEDACC` | smallint |  | Muhasebeleştirme iptal(0: Hayır 1: Evet) * |
 | `SHPTYPCOD` | varchar | 13 | Teslimat Şekli * |
 | `SHPAGNCOD` | varchar | 13 | Taşıyıcı Kodu * |
@@ -85,7 +85,7 @@ Faturaların başlık bilgileri
 | `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) * |
 | `FACTORYNR` | smallint |  | Fabrika Numarası * |
-| `TIME_` | int |  | Zaman * |
+| `TIME_` | int |  | Zaman |
 | `SOURCECOSTGRP` | smallint |  | Ambar maliyet grubu * |
 | `WFSTATUS` | int |  | Kullanımda Değil * |
 | `SHIPINFOREF` | int |  | Teslimat Bilgisi referansı * |
@@ -104,13 +104,14 @@ Faturaların başlık bilgileri
 | `FRGTYPCOD` | varchar | 13 | Taşıma türü kodu * |
 | `EXIMFCTYPE` | smallint |  | İthalat / İhracat Fiş Türü * |
 | `FROMORDWITHPAY` | smallint |  | Ödemeli / Ödemesiz Sipariş? * |
-| `PROJECTREF` | int |  | Proje Referansı * |
+| `PROJECTREF` | int |  | Proje Referansı |
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı * |
-| `STATUS` | smallint |  | Durumu * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği; e-belgede ETTN olarak kullanılır * |
-| `EINVOICE` | smallint |  | e-Belge türü (0: kağıt, 1: e-Fatura, 2: e-Arşiv) * |
+| `STATUS` | smallint |  | Durumu |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği; e-belgede ETTN olarak kullanılır ‡ |
+| `EINVOICE` | smallint |  | e-Belge türü (0: kağıt, 1: e-Fatura, 2: e-Arşiv) † |
 | `PROFILEID` | smallint |  | e-Fatura senaryosu (1: temel, 2: ticari) * |
 | `ESTATUS` | smallint |  | e-Fatura durumu † |
+| `GENEXP6` | varchar | 51 | Fiş genel açıklaması |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`
 
@@ -165,7 +166,7 @@ Fatura ek bilgileri *
 
 ## LG_XXX_XX_PRODUCER
 
-Müstahsil makbuzu ek bilgileri *
+Müstahsil makbuzu ek bilgileri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_BNFLINE tablosu: Banka hareketleri | Logo GO</title>
-<meta name="description" content="Logo GO LG_XXX_XX_BNFLINE tablosu: Banka hareketleri. 73 alanın Türkçe açıklaması ve tipi: LOGICALREF, BANKREF, BNACCREF, CLIENTREF, ACCOUNTREF, CENTERREF.">
+<meta name="description" content="Logo GO LG_XXX_XX_BNFLINE tablosu: Banka hareketleri. 74 alanın Türkçe açıklaması ve tipi: LOGICALREF, BANKREF, BNACCREF, CLIENTREF, ACCOUNTREF, CENTERREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_BNFLINE.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -21,7 +21,7 @@
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
 <tr><td><code>BANKREF</code></td><td>Banka Referansı</td><td>int</td></tr>
 <tr><td><code>BNACCREF</code></td><td>Banka Hesabı Referansı</td><td>int</td></tr>
-<tr><td><code>CLIENTREF</code></td><td>Cari Hesap referansı *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Cari Hesap referansı ‡</td><td>int</td></tr>
 <tr><td><code>ACCOUNTREF</code></td><td>Genel Muhasebe Hesabı referansı *</td><td>int</td></tr>
 <tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı *</td><td>int</td></tr>
 <tr><td><code>BNACCOUNTREF</code></td><td>Banka Genel Muhasebe Hesabı Referansı</td><td>int</td></tr>
@@ -34,7 +34,7 @@
 <tr><td><code>BRANCH</code></td><td>İşyeri *</td><td>smallint</td></tr>
 <tr><td><code>SIGN</code></td><td>Borç/Alacak İşareti</td><td>smallint</td></tr>
 <tr><td><code>TRCODE</code></td><td>İşlem türü (1: banka İşlem 2: virman işlemi 3: gelen hava. 4: gönd.hava. 5: açılış işlemi)</td><td>smallint</td></tr>
-<tr><td><code>MODULENR</code></td><td>Modül Numarası (6: Çek/Senet; 7: Banka; 10: Kasa) *</td><td>smallint</td></tr>
+<tr><td><code>MODULENR</code></td><td>Modül Numarası (6: Çek/Senet; 7: Banka; 10: Kasa) ‡</td><td>smallint</td></tr>
 <tr><td><code>LINENR</code></td><td>Satır Numarası *</td><td>smallint</td></tr>
 <tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
 <tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
@@ -47,7 +47,7 @@
 <tr><td><code>TRRATE</code></td><td>İşlem dövizi kuru</td><td>float</td></tr>
 <tr><td><code>TRNET</code></td><td>İşlem dövizi tutarı</td><td>float</td></tr>
 <tr><td><code>REPORTRATE</code></td><td>RD Kuru *</td><td>float</td></tr>
-<tr><td><code>REPORTNET</code></td><td>RD Tutarı *</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RD Tutarı ‡</td><td>float</td></tr>
 <tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı *</td><td>int</td></tr>
 <tr><td><code>ACCFICHEREF</code></td><td>Genel Muhasebe Fişi Referansı *</td><td>int</td></tr>
 <tr><td><code>PRINTCNT</code></td><td>Basılmış Toplam Hesap *</td><td>smallint</td></tr>
@@ -91,6 +91,7 @@
 <tr><td><code>TRANGRPNO</code></td><td>Hareket grup numarası (öndeğer) *</td><td>varchar (10)</td></tr>
 <tr><td><code>BANKREFNR</code></td><td>Banka Referans Numarası *</td><td>varchar (25)</td></tr>
 <tr><td><code>CUSTOMDOCNR</code></td><td>Gümrük belge numarası *</td><td>varchar (17)</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td>Muhasebe satırı referansı</td><td>int</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
 <h2>Bağlandığı tablolar</h2>
@@ -115,12 +116,12 @@
 <tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></p>
+<p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LV_XXX_XX_BACC_TRX.html"><code>LV_XXX_XX_BACC_TRX</code></a></p>
 <h2>İndeksler</h2>
 <p>TRCODE + TRANNO + LINENR; DATE_ + TRCODE + TRANNO; BNACCREF + DATE_ + MODULENR + TRCODE; MODULENR + SOURCEFREF; BANKREF + DATE_ + MODULENR + TRCODE; ACCFICHEREF; SOURCEFREF + LINENR; BNTRACKINGNO + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/10-banka.md#lg_xxx_xx_bnfline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

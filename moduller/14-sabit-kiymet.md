@@ -4,8 +4,8 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | Sabit kıymet kayıtları * | 85 |
-| [`LG_XXX_FAYEAR`](#lg_xxx_fayear) | Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri * | 50 |
+| [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | Sabit kıymet kayıtları ‡ | 85 |
+| [`LG_XXX_FAYEAR`](#lg_xxx_fayear) | Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri ‡ | 50 |
 | [`LG_XXX_FAYEARSTOP`](#lg_xxx_fayearstop) | Amortismanın durdurulduğu dönemler * | 8 |
 | [`LG_XXX_FATRANS`](#lg_xxx_fatrans) | Sabit kıymet zimmet hareketleri * | 41 |
 | [`LG_XXX_FAEXPENSE`](#lg_xxx_faexpense) | Sabit kıymete bağlanan giderler * | 12 |
@@ -15,7 +15,7 @@
 
 ## LG_XXX_FAREGIST
 
-Sabit kıymet kayıtları *
+Sabit kıymet kayıtları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -120,7 +120,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_FAYEAR
 
-Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri *
+Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri ‡
 
 **Alanlar**
 

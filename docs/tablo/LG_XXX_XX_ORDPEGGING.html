@@ -12,9 +12,9 @@
 </head>
 <body>
 <main>
-<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş ve Talep</a></nav>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş, Talep ve Teklif</a></nav>
 <h1><code>LG_XXX_XX_ORDPEGGING</code> tablosu</h1>
-<p>Satınalma siparişi karşılama bağlantıları *. Logo GO veritabanında, Sipariş ve Talep modülünde yer alır.</p>
+<p>Satınalma siparişi karşılama bağlantıları. Logo GO veritabanında, Sipariş, Talep ve Teklif modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_ORDPEGGING</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -22,14 +22,14 @@
 <tr><td><code>PURORDLNREF</code></td><td>Verilen sipariş satır referansı *</td><td>int</td></tr>
 <tr><td><code>PURORDFREF</code></td><td>Verilen sipariş fiş referansı *</td><td>int</td></tr>
 <tr><td><code>PARENTTYPE</code></td><td>Talep/Kaynak Türü (0=Manüel 1=MPS 2=MRP 4=Satış Siparişleri) *</td><td>smallint</td></tr>
-<tr><td><code>PARENTREF</code></td><td>Alınan sipariş referansı *</td><td>int</td></tr>
+<tr><td><code>PARENTREF</code></td><td>Alınan sipariş referansı</td><td>int</td></tr>
 <tr><td><code>ITEMALTER</code></td><td>Alternatif Malzeme Kullanımı *</td><td>smallint</td></tr>
 <tr><td><code>ITEMREF</code></td><td>Alternatif Malzeme Referansı *</td><td>int</td></tr>
 <tr><td><code>UNITREF</code></td><td>Alternatif Birim Referansı *</td><td>int</td></tr>
 <tr><td><code>MAINITEMREF</code></td><td>Malzeme referansı *</td><td>int</td></tr>
 <tr><td><code>MAINUNITREF</code></td><td>Birim referansı *</td><td>int</td></tr>
 <tr><td><code>MEETAMNT</code></td><td>Alternatif İlişkili Miktar *</td><td>float</td></tr>
-<tr><td><code>MAINMEETAMNT</code></td><td>İlişkili Miktar *</td><td>float</td></tr>
+<tr><td><code>MAINMEETAMNT</code></td><td>İlişkili Miktar</td><td>float</td></tr>
 <tr><td><code>SUPPLIERREF</code></td><td>Verilen sipariş cari hesap referansı *</td><td>int</td></tr>
 <tr><td><code>CUSTREF</code></td><td>Alınan sipariş cari hesap referansı *</td><td>int</td></tr>
 <tr><td><code>LINETYPE</code></td><td>Satır Tipi *</td><td>smallint</td></tr>
@@ -46,7 +46,7 @@
 <p>PARENTTYPE + PARENTREF; PURORDLNREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/05-siparis-ve-talep.md#lg_xxx_xx_ordpegging">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

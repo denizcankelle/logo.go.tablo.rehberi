@@ -1,23 +1,36 @@
-# Doküman, Ek Alan ve Rapor Tasarımı Modülü
+# Doküman, Geçmiş ve Rapor Tasarımı Modülü
 
-[← Ana sayfa](../README.md) · 10 tablo
+[← Ana sayfa](../README.md) · 23 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_PERDOC`](#lg_xxx_xx_perdoc) | Dönem dokümanları (ör. malzeme resmi) * | 6 |
-| [`LG_XXX_XX_FOLDER`](#lg_xxx_xx_folder) | Fiş ve kayıtlara bağlı doküman katalogları * | 3 |
-| [`LG_XXX_FIRMDOC`](#lg_xxx_firmdoc) | Firma dokümanları * | 6 |
-| [`LG_XXX_LOGREP`](#lg_xxx_logrep) | İzleme (log) kayıtları * | 7 |
-| [`LG_XXX_DEFNFLDSCARDV`](#lg_xxx_defnfldscardv) | Kartların tanımlı (ek) alan değerleri * | 108 |
-| [`LG_XXX_XX_DEFNFLDSTRANV`](#lg_xxx_xx_defnfldstranv) | Fişlerin tanımlı (ek) alan değerleri * | 108 |
+| [`LG_XXX_XX_PERDOC`](#lg_xxx_xx_perdoc) | Dönem dokümanları (ör. malzeme resmi) ‡ | 6 |
+| [`LG_XXX_XX_FOLDER`](#lg_xxx_xx_folder) | Fiş ve kayıtlara bağlı doküman katalogları ‡ | 3 |
+| [`LG_XXX_FIRMDOC`](#lg_xxx_firmdoc) | Firma dokümanları ‡ | 6 |
+| [`LG_XXX_LOGREP`](#lg_xxx_logrep) | İzleme (log) kayıtları ‡ | 7 |
+| [`LG_XXX_DEFNFLDSCARDV`](#lg_xxx_defnfldscardv) | Kartların tanımlı (ek) alan değerleri ‡ | 108 |
+| [`LG_XXX_XX_DEFNFLDSTRANV`](#lg_xxx_xx_defnfldstranv) | Fişlerin tanımlı (ek) alan değerleri | 108 |
 | [`L_DEFNFLDSD`](#l_defnfldsd) | Tanımlı (ek) alan tanımları * | 13 |
 | [`L_MANDFLDS`](#l_mandflds) | Zorunlu alan tanımları * | 112 |
 | [`L_RPFILTS`](#l_rpfilts) | Rapor filtreleri * | 23 |
 | [`L_RPLAYS`](#l_rplays) | Rapor tasarımları * | 23 |
+| [`LOGRPFLT`](#logrpflt) | Logo rapor filtreleri * | 23 |
+| [`LOGRPLAYS`](#logrplays) | Logo rapor tasarımları * | 23 |
+| [`L_TABLELAYS`](#l_tablelays) | Tablo tasarımları * | 23 |
+| [`LG_FIRMDOC`](#lg_firmdoc) | Firmalar için ortak dokümanlar * | 6 |
+| [`LG_XXX_XX_DOCPRINT`](#lg_xxx_xx_docprint) | Belge yazdırma kayıtları * | 18 |
+| [`LG_XXX_PRINTLIMITS`](#lg_xxx_printlimits) | Yazdırma sınırları * | 4 |
+| [`LG_XXX_XX_LABELS`](#lg_xxx_xx_labels) | Kayıt etiketleri * | 17 |
+| [`LG_XXX_XX_DATAEXCHHISTORY`](#lg_xxx_xx_dataexchhistory) | Veri alışverişi geçmişi * | 18 |
+| [`LG_HISTORY`](#lg_history) | Kayıt değişiklik geçmişi (ortak) | 12 |
+| [`LG_XXX_HISTORY`](#lg_xxx_history) | Kayıt değişiklik geçmişi (firma bazında) | 12 |
+| [`LG_XXX_XX_HISTORY`](#lg_xxx_xx_history) | Kayıt değişiklik geçmişi (dönem bazında) | 12 |
+| [`LG_XXX_RECKEEPING`](#lg_xxx_reckeeping) | Kayıt saklama gereksinimleri (firma bazında) * | 31 |
+| [`LG_XXX_XX_RECKEEPING`](#lg_xxx_xx_reckeeping) | Kayıt saklama gereksinimleri (dönem bazında) * | 31 |
 
 ## LG_XXX_XX_PERDOC
 
-Dönem dokümanları (ör. malzeme resmi) *
+Dönem dokümanları (ör. malzeme resmi) ‡
 
 **Alanlar**
 
@@ -35,7 +48,7 @@ Dönem dokümanları (ör. malzeme resmi) *
 
 ## LG_XXX_XX_FOLDER
 
-Fiş ve kayıtlara bağlı doküman katalogları *
+Fiş ve kayıtlara bağlı doküman katalogları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -52,7 +65,7 @@ Fiş ve kayıtlara bağlı doküman katalogları *
 
 ## LG_XXX_FIRMDOC
 
-Firma dokümanları *
+Firma dokümanları ‡
 
 **Alanlar**
 
@@ -70,7 +83,7 @@ Firma dokümanları *
 
 ## LG_XXX_LOGREP
 
-İzleme (log) kayıtları *
+İzleme (log) kayıtları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -91,7 +104,7 @@ Firma dokümanları *
 
 ## LG_XXX_DEFNFLDSCARDV
 
-Kartların tanımlı (ek) alan değerleri *
+Kartların tanımlı (ek) alan değerleri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -100,24 +113,24 @@ Kartların tanımlı (ek) alan değerleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `MODULENR` | smallint |  | Modül Numarası (4: Fatura; 5: Cari Hesap; 6: Malzeme) * |
-| `LEVEL_` | smallint |  | Seviye (0: Ana Kayıt; 1: Satır) * |
-| `PARENTREF` | int |  | Modül Numarası referansı * |
+| `MODULENR` | smallint |  | Modül Numarası (4: Fatura; 5: Cari Hesap; 6: Malzeme) ‡ |
+| `LEVEL_` | smallint |  | Seviye (0: Ana Kayıt; 1: Satır) ‡ |
+| `PARENTREF` | int |  | Modül Numarası referansı ‡ |
 | `OWNERREF` | int |  | Malzeme Hareketleri referansı * |
-| `TEXTFLDS1` | varchar | 51 | Kullanıcı tanımlı alan 1 (text) * |
-| `TEXTFLDS2` | varchar | 51 | Kullanıcı tanımlı alan 2 (text) * |
-| `TEXTFLDS3` | varchar | 51 | Kullanıcı tanımlı alan 3 (text) * |
-| `TEXTFLDS4` | varchar | 51 | Kullanıcı tanımlı alan 4 (text) * |
+| `TEXTFLDS1` | varchar | 51 | Kullanıcı tanımlı alan 1 (text) ‡ |
+| `TEXTFLDS2` | varchar | 51 | Kullanıcı tanımlı alan 2 (text) ‡ |
+| `TEXTFLDS3` | varchar | 51 | Kullanıcı tanımlı alan 3 (text) ‡ |
+| `TEXTFLDS4` | varchar | 51 | Kullanıcı tanımlı alan 4 (text) ‡ |
 | `TEXTFLDS5` | varchar | 51 | Kullanıcı tanımlı alan 5 (text) * |
-| `TEXTFLDS6` | varchar | 51 | Kullanıcı tanımlı alan 6 (text) * |
-| `TEXTFLDS7` | varchar | 51 | Kullanıcı tanımlı alan 7 (text) * |
-| `TEXTFLDS8` | varchar | 51 | Kullanıcı tanımlı alan 8 (text) * |
-| `TEXTFLDS9` | varchar | 51 | Kullanıcı tanımlı alan 9 (text) * |
-| `TEXTFLDS10` | varchar | 51 | Kullanıcı tanımlı alan 10 (text) * |
-| `TEXTFLDS11` | varchar | 51 | Kullanıcı tanımlı alan 11 (text) * |
-| `TEXTFLDS12` | varchar | 51 | Kullanıcı tanımlı alan 12 (text) * |
-| `TEXTFLDS13` | varchar | 51 | Kullanıcı tanımlı alan 13 (text) * |
-| `TEXTFLDS14` | varchar | 51 | Kullanıcı tanımlı alan 14 (text) * |
+| `TEXTFLDS6` | varchar | 51 | Kullanıcı tanımlı alan 6 (text) ‡ |
+| `TEXTFLDS7` | varchar | 51 | Kullanıcı tanımlı alan 7 (text) ‡ |
+| `TEXTFLDS8` | varchar | 51 | Kullanıcı tanımlı alan 8 (text) ‡ |
+| `TEXTFLDS9` | varchar | 51 | Kullanıcı tanımlı alan 9 (text) ‡ |
+| `TEXTFLDS10` | varchar | 51 | Kullanıcı tanımlı alan 10 (text) ‡ |
+| `TEXTFLDS11` | varchar | 51 | Kullanıcı tanımlı alan 11 (text) ‡ |
+| `TEXTFLDS12` | varchar | 51 | Kullanıcı tanımlı alan 12 (text) ‡ |
+| `TEXTFLDS13` | varchar | 51 | Kullanıcı tanımlı alan 13 (text) ‡ |
+| `TEXTFLDS14` | varchar | 51 | Kullanıcı tanımlı alan 14 (text) ‡ |
 | `TEXTFLDS15` | varchar | 51 | Kullanıcı tanımlı alan 15 (text) * |
 | `TEXTFLDS16` | varchar | 51 | Kullanıcı tanımlı alan 16 (text) * |
 | `TEXTFLDS17` | varchar | 51 | Kullanıcı tanımlı alan 17 (text) * |
@@ -153,7 +166,7 @@ Sistem alanları: `RECSTATUS`, `SITEID`, `ORGLOGICREF`
 
 ## LG_XXX_XX_DEFNFLDSTRANV
 
-Fişlerin tanımlı (ek) alan değerleri *
+Fişlerin tanımlı (ek) alan değerleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -162,10 +175,10 @@ Fişlerin tanımlı (ek) alan değerleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `MODULENR` | smallint |  | Modül Numarası (4: Fatura; 5: Cari Hesap; 6: Malzeme) * |
-| `LEVEL_` | smallint |  | Seviye * |
-| `PARENTREF` | int |  | Modül Numarası referansı * |
-| `OWNERREF` | int |  | Malzeme Hareketi referansı * |
+| `MODULENR` | smallint |  | Modül Numarası (4: Fatura; 5: Cari Hesap; 6: Malzeme) |
+| `LEVEL_` | smallint |  | Seviye ‡ |
+| `PARENTREF` | int |  | Modül Numarası referansı |
+| `OWNERREF` | int |  | Malzeme Hareketi referansı ‡ |
 | `TEXTFLDS1` … `TEXTFLDS50` | varchar | 51 | Kullanıcı tanımlı alan (text) (50 alan) * |
 | `NUMFLDS1` … `NUMFLDS50` | float |  | Kullanıcı tanımlı alan (numerik) (50 alan) * |
 
@@ -301,3 +314,373 @@ Rapor tasarımları *
 | `LDATA` | image |  | İkili veri içeriği * |
 
 **İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## LOGRPFLT
+
+Logo rapor filtreleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `DATATYPE` | smallint |  | Veri türü * |
+| `OWNERID` | int |  | Sahibi * |
+| `INSTANCE` | int |  | Örnek * |
+| `DEFAULTFLG` | smallint |  | Öndeğer * |
+| `TEMPNAME` | varchar |  | Tasarım/filtre adı * |
+| `EXPLANATION` | varchar |  | Açıklama * |
+| `DATASIZE` | int |  | Veri boyutu * |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Oluşturan kullanıcı * |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Oluşturulma tarihi * |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Oluşturulma saati * |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Oluşturulma dakikası * |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Oluşturulma saniyesi * |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERDEFAULT` | smallint |  | Kullanıcı öndeğeri * |
+| `USERNR` | int |  | Kullanıcı numarası * |
+| `AUTHCODE` | varchar |  | Yetki kodu * |
+| `WEBDEFFLG` | smallint |  | Web öndeğeri * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## LOGRPLAYS
+
+Logo rapor tasarımları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `DATATYPE` | smallint |  | Veri türü * |
+| `OWNERID` | int |  | Sahibi * |
+| `INSTANCE` | int |  | Örnek * |
+| `DEFAULTFLG` | smallint |  | Öndeğer * |
+| `TEMPNAME` | varchar |  | Tasarım/filtre adı * |
+| `EXPLANATION` | varchar |  | Açıklama * |
+| `DATASIZE` | int |  | Veri boyutu * |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Oluşturan kullanıcı * |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Oluşturulma tarihi * |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Oluşturulma saati * |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Oluşturulma dakikası * |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Oluşturulma saniyesi * |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERDEFAULT` | smallint |  | Kullanıcı öndeğeri * |
+| `USERNR` | int |  | Kullanıcı numarası * |
+| `AUTHCODE` | varchar |  | Yetki kodu * |
+| `WEBDEFFLG` | smallint |  | Web öndeğeri * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## L_TABLELAYS
+
+Tablo tasarımları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `DATATYPE` | smallint |  | Veri türü * |
+| `OWNERID` | int |  | Sahibi * |
+| `INSTANCE` | int |  | Örnek * |
+| `DEFAULTFLG` | smallint |  | Öndeğer * |
+| `TEMPNAME` | varchar |  | Tasarım/filtre adı * |
+| `EXPLANATION` | varchar |  | Açıklama * |
+| `DATASIZE` | int |  | Veri boyutu * |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Oluşturan kullanıcı * |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Oluşturulma tarihi * |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Oluşturulma saati * |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Oluşturulma dakikası * |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Oluşturulma saniyesi * |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERDEFAULT` | smallint |  | Kullanıcı öndeğeri * |
+| `USERNR` | int |  | Kullanıcı numarası * |
+| `AUTHCODE` | varchar |  | Yetki kodu * |
+| `WEBDEFFLG` | smallint |  | Web öndeğeri * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## LG_FIRMDOC
+
+Firmalar için ortak dokümanlar *
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LREF` | int |  | Kayıt referansı * |
+| `INFOTYP` | smallint |  | Bilgi türü * |
+| `INFOREF` | int |  | Bilgi kaydı referansı * |
+| `DOCTYP` | int |  | Doküman türü * |
+| `DOCNR` | int |  | Doküman numarası * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `LREF`; `INFOTYP` + `INFOREF` + `DOCTYP` + `DOCNR`
+
+
+## LG_XXX_XX_DOCPRINT
+
+Belge yazdırma kayıtları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `DOCTYPE` | smallint |  | Belge türü * |
+| `DOCREF` | int |  | Belge referansı * |
+| `STATUS` | smallint |  | Durum * |
+| `TERMCODE` | varchar |  | Terminal kodu * |
+| `DESIGNTITLE` | varchar |  | Tasarım başlığı * |
+| `PRINTERCODE` | varchar |  | Yazıcı kodu * |
+| `PRINTCNT` | smallint |  | Yazdırma sayısı * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İndeksler:** `DOCTYPE` + `DOCREF`; `TERMCODE`
+
+
+## LG_XXX_PRINTLIMITS
+
+Yazdırma sınırları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `FORMID` | int |  | Form kimliği * |
+| `PRNLIMIT` | smallint |  | Yazdırma sınırı * |
+| `TYP` | smallint |  | Tür * |
+
+
+## LG_XXX_XX_LABELS
+
+Kayıt etiketleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LABELNAME` | varchar |  | Etiket adı * |
+| `LABELDEF` | varchar |  | Etiket açıklaması * |
+| `LINENR` | smallint |  | Satır numarası * |
+| `RECORDTYPE` | smallint |  | Kayıt türü * |
+| `RECORDREF` | int |  | Kayıt referansı * |
+| `USERTYPE` | smallint |  | Kullanıcı türü * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+
+## LG_XXX_XX_DATAEXCHHISTORY
+
+Veri alışverişi geçmişi *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `DOCTYPE` | smallint |  | Belge türü * |
+| `DOCREF` | int |  | Belge referansı * |
+| `LOGOID` | varchar |  | Logo ID * |
+| `SAVETYPE` | smallint |  | Kaydetme türü * |
+| `OPTYPE` | smallint |  | 0: Ekleme 1: Güncelleme 2: Silme * |
+| `TRANSID` | varchar |  | Özel ID * |
+| `TRANSTYPE` | smallint |  | Hareket türü * |
+| `CREATEDDATE` | datetime |  | Oluşturulma Tarihi * |
+| `CREATEDTIME` | int |  | Oluşturulma Zamanı * |
+| `DESCRIPTION` | varchar |  | Açıklama * |
+| `AUTOPACKREF` | int |  | Otomatik paket referansı * |
+| `DOCMODDATE` | datetime |  | Doküman değiştirilme tarihi * |
+| `DOCMODHOUR` | smallint |  | Doküman değiştirilme saati * |
+| `DOCMODMIN` | smallint |  | Doküman değiştirilme dakikası * |
+| `DOCMODSEC` | smallint |  | Doküman değiştirilme saniyesi * |
+| `RECVPACKID` | varchar |  | Alınan paket kimliği * |
+| `DOCDATE` | datetime |  | Belge tarihi * |
+
+**İndeksler:** `DOCTYPE` + `DOCREF`; `TRANSTYPE` + `DOCREF`
+
+
+## LG_HISTORY
+
+Kayıt değişiklik geçmişi (ortak)
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TABLEID` | int |  | Tablo kimliği * |
+| `DATAREF` | int |  | Kaydın referansı * |
+| `MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERNAME` | varchar |  | Kullanıcı adı * |
+| `MODIFTXT` | varchar |  | Değişiklik içeriği † |
+| `DATAGUID` | varchar |  | Kaydın GUID değeri * |
+| `STATUS` | smallint |  | Durum * |
+
+**İndeksler:** `TABLEID` + `DATAREF` + `LOGICALREF`; `MODIFIEDDATE` + `MODIFIEDHOUR` + `MODIFIEDMIN` + `MODIFIEDSEC`; `DATAGUID`
+
+
+## LG_XXX_HISTORY
+
+Kayıt değişiklik geçmişi (firma bazında)
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TABLEID` | int |  | Tablo kimliği * |
+| `DATAREF` | int |  | Kaydın referansı * |
+| `MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERNAME` | varchar |  | Kullanıcı adı * |
+| `MODIFTXT` | varchar |  | Değişiklik içeriği † |
+| `DATAGUID` | varchar |  | Kaydın GUID değeri * |
+| `STATUS` | smallint |  | Durum * |
+
+**İndeksler:** `TABLEID` + `DATAREF` + `LOGICALREF`; `MODIFIEDDATE` + `MODIFIEDHOUR` + `MODIFIEDMIN` + `MODIFIEDSEC`; `DATAGUID`
+
+
+## LG_XXX_XX_HISTORY
+
+Kayıt değişiklik geçmişi (dönem bazında)
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TABLEID` | int |  | Tablo kimliği * |
+| `DATAREF` | int |  | Kaydın referansı * |
+| `MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERNAME` | varchar |  | Kullanıcı adı * |
+| `MODIFTXT` | varchar |  | Değişiklik içeriği † |
+| `DATAGUID` | varchar |  | Kaydın GUID değeri * |
+| `STATUS` | smallint |  | Durum * |
+
+**İndeksler:** `TABLEID` + `DATAREF` + `LOGICALREF`; `MODIFIEDDATE` + `MODIFIEDHOUR` + `MODIFIEDMIN` + `MODIFIEDSEC`; `DATAGUID`
+
+
+## LG_XXX_RECKEEPING
+
+Kayıt saklama gereksinimleri (firma bazında) *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `BEGDATE` | datetime |  | Başlangıç tarihi * |
+| `ENDDATE` | datetime |  | Bitiş Tarihi * |
+| `PURCHCREXML` | smallint |  | Satınalma kaydı: XML oluştur * |
+| `PURCHCREEXCEL` | smallint |  | Satınalma kaydı: Excel oluştur * |
+| `PURCHCREXPRL` | smallint |  | Satınalma kaydı: XPRL oluştur * |
+| `SALESCREXML` | smallint |  | Satış kaydı: XML oluştur * |
+| `SALESCREEXCEL` | smallint |  | Satış kaydı: Excel oluştur * |
+| `SALESCREXPRL` | smallint |  | Satış kaydı: XPRL oluştur * |
+| `IMPORTCREXML` | smallint |  | İthalat kaydı: XML oluştur * |
+| `IMPORTCREEXCEL` | smallint |  | İthalat kaydı: Excel oluştur * |
+| `IMPORTCREXPRL` | smallint |  | İthalat kaydı: XPRL oluştur * |
+| `EXPORTCREXML` | smallint |  | İhracat kaydı: XML oluştur * |
+| `EXPORTCREEXCEL` | smallint |  | İhracat kaydı: Excel oluştur * |
+| `EXPORTCREXPRL` | smallint |  | İhracat kaydı: XPRL oluştur * |
+| `PRODUCECREXML` | smallint |  | Üretim kaydı: XML oluştur * |
+| `PRODUCECREEXCEL` | smallint |  | Üretim kaydı: Excel oluştur * |
+| `PRODUCECREXPRL` | smallint |  | Üretim kaydı: XPRL oluştur * |
+| `STOCKCREXML` | smallint |  | Stok kaydı: XML oluştur * |
+| `STOCKCREEXCEL` | smallint |  | Stok kaydı: Excel oluştur * |
+| `STOCKCREXPRL` | smallint |  | Stok kaydı: XPRL oluştur * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+
+## LG_XXX_XX_RECKEEPING
+
+Kayıt saklama gereksinimleri (dönem bazında) *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `BEGDATE` | datetime |  | Başlangıç tarihi * |
+| `ENDDATE` | datetime |  | Bitiş Tarihi * |
+| `PURCHCREXML` | smallint |  | Satınalma kaydı: XML oluştur * |
+| `PURCHCREEXCEL` | smallint |  | Satınalma kaydı: Excel oluştur * |
+| `PURCHCREXPRL` | smallint |  | Satınalma kaydı: XPRL oluştur * |
+| `SALESCREXML` | smallint |  | Satış kaydı: XML oluştur * |
+| `SALESCREEXCEL` | smallint |  | Satış kaydı: Excel oluştur * |
+| `SALESCREXPRL` | smallint |  | Satış kaydı: XPRL oluştur * |
+| `IMPORTCREXML` | smallint |  | İthalat kaydı: XML oluştur * |
+| `IMPORTCREEXCEL` | smallint |  | İthalat kaydı: Excel oluştur * |
+| `IMPORTCREXPRL` | smallint |  | İthalat kaydı: XPRL oluştur * |
+| `EXPORTCREXML` | smallint |  | İhracat kaydı: XML oluştur * |
+| `EXPORTCREEXCEL` | smallint |  | İhracat kaydı: Excel oluştur * |
+| `EXPORTCREXPRL` | smallint |  | İhracat kaydı: XPRL oluştur * |
+| `PRODUCECREXML` | smallint |  | Üretim kaydı: XML oluştur * |
+| `PRODUCECREEXCEL` | smallint |  | Üretim kaydı: Excel oluştur * |
+| `PRODUCECREXPRL` | smallint |  | Üretim kaydı: XPRL oluştur * |
+| `STOCKCREXML` | smallint |  | Stok kaydı: XML oluştur * |
+| `STOCKCREEXCEL` | smallint |  | Stok kaydı: Excel oluştur * |
+| `STOCKCREXPRL` | smallint |  | Stok kaydı: XPRL oluştur * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`

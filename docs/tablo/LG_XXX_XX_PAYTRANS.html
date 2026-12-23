@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_PAYTRANS tablosu: Ödeme/tahsilat hareketleri ve borç kapama bilgileri | Logo GO</title>
-<meta name="description" content="Logo GO LG_XXX_XX_PAYTRANS tablosu: Ödeme/tahsilat hareketleri ve borç kapama bilgileri. 55 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, DATE_, MODULENR, SIGN, FICHEREF.">
+<meta name="description" content="Logo GO LG_XXX_XX_PAYTRANS tablosu: Ödeme/tahsilat hareketleri ve borç kapama bilgileri. 57 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, DATE_, MODULENR, SIGN, FICHEREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_PAYTRANS.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -18,7 +18,7 @@
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_PAYTRANS</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
-<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
 <tr><td><code>CARDREF</code></td><td>Cari Hesap Kartı referansı</td><td>int</td></tr>
 <tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
 <tr><td><code>MODULENR</code></td><td>Kart modül numarası (4: fatura 5: cari hesap 6: çek/senet 7: banka 10: kasa hareketi 61-62: çek/senet - cari hesap hareketi)</td><td>smallint</td></tr>
@@ -30,8 +30,8 @@
 <tr><td><code>PAID</code></td><td>Ödenen tutar</td><td>float</td></tr>
 <tr><td><code>EARLYINTRATE</code></td><td>Erken ödeme faizi *</td><td>float</td></tr>
 <tr><td><code>LATELYINTRATE</code></td><td>Geç Ödeme *</td><td>float</td></tr>
-<tr><td><code>CROSSREF</code></td><td>Kapanmış İşlem referansı *</td><td>int</td></tr>
-<tr><td><code>PAIDINCASH</code></td><td>Ödenmiş *</td><td>smallint</td></tr>
+<tr><td><code>CROSSREF</code></td><td>Kapanmış İşlem referansı</td><td>int</td></tr>
+<tr><td><code>PAIDINCASH</code></td><td>Ödenmiş</td><td>smallint</td></tr>
 <tr><td><code>CANCELLED</code></td><td>İptal Edilmiş</td><td>smallint</td></tr>
 <tr><td><code>PROCDATE</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
 <tr><td><code>TRCURR</code></td><td>İD Türü</td><td>smallint</td></tr>
@@ -55,7 +55,7 @@
 <tr><td><code>BANKPAYDATE</code></td><td>Geri Ödeme Tarihi (Banka) *</td><td>datetime</td></tr>
 <tr><td><code>POSCOMSN</code></td><td>Hizmet *</td><td>float</td></tr>
 <tr><td><code>POINTCOMSN</code></td><td>Komisyon *</td><td>float</td></tr>
-<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı</td><td>int</td></tr>
 <tr><td><code>PAYMENTTYPE</code></td><td>Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı) *</td><td>smallint</td></tr>
 <tr><td><code>CASHACCREF</code></td><td>Kasa referansı *</td><td>int</td></tr>
 <tr><td><code>TRNET</code></td><td>Malzeme Fişleri Referansı *</td><td>float</td></tr>
@@ -73,6 +73,8 @@
 <tr><td><code>INSTALTYPE</code></td><td>Taksit Türü (1: Taksit Ödemesi; 2: Tahsilat) *</td><td>smallint</td></tr>
 <tr><td><code>INSTALREF</code></td><td>Taksit referansı *</td><td>int</td></tr>
 <tr><td><code>MAININSTALREF</code></td><td>Taksit referansı *</td><td>int</td></tr>
+<tr><td><code>APPROVENUM</code></td><td>POS onay numarası †</td><td>-</td></tr>
+<tr><td><code>DEVIRPROCDATE</code></td><td>Devir işlemine ait tarih †</td><td>datetime</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
 <h2>Bağlandığı tablolar</h2>
@@ -99,7 +101,7 @@
 <p>CARDREF + TRCURR + DATE_ + SIGN + MODULENR + FICHEREF; MODULENR + FICHEREF + SIGN; DATE_</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/11-odeme.md#lg_xxx_xx_paytrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

@@ -21,7 +21,7 @@
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
 <tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı (ITEMS)</td><td>int</td></tr>
 <tr><td><code>LINENR</code></td><td>Satır Numarası</td><td>smallint</td></tr>
-<tr><td><code>UNITLINEREF</code></td><td>Birim referansı(UNITSETL) *</td><td>int</td></tr>
+<tr><td><code>UNITLINEREF</code></td><td>Birim referansı(UNITSETL)</td><td>int</td></tr>
 <tr><td><code>BARCODE</code></td><td>Barkod *</td><td>varchar (25)</td></tr>
 <tr><td><code>MTRLCLAS</code></td><td>Malzeme Yönetimi Kullanım Yeri *</td><td>smallint</td></tr>
 <tr><td><code>PURCHCLAS</code></td><td>Satınalma Kullanım Yeri *</td><td>smallint</td></tr>
@@ -42,7 +42,7 @@
 <tr><td><code>VOLUMEREF</code></td><td>Birim hacim referansı *</td><td>int</td></tr>
 <tr><td><code>WEIGHTREF</code></td><td>Ağırlık birim referansı *</td><td>int</td></tr>
 <tr><td><code>GROSSVOLUME</code></td><td>Brüt Hacim *</td><td>float</td></tr>
-<tr><td><code>GROSSWEIGHT</code></td><td>Brüt Ağırlık *</td><td>float</td></tr>
+<tr><td><code>GROSSWEIGHT</code></td><td>Brüt Ağırlık</td><td>float</td></tr>
 <tr><td><code>GROSSVOLREF</code></td><td>Brüt Hacim Birim referansı *</td><td>int</td></tr>
 <tr><td><code>GROSSWGHTREF</code></td><td>Brüt Ağırlık Birim referansı *</td><td>int</td></tr>
 <tr><td><code>CONVFACT1</code></td><td>Çevrim Katsayısı</td><td>float</td></tr>
@@ -67,7 +67,7 @@
 <p>ITEMREF + LINENR + LOGICALREF; BARCODE + LOGICALREF; UNITLINEREF + ITEMREF; UNITLINEREF + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/02-birim-ve-varyant.md#lg_xxx_itmunita">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

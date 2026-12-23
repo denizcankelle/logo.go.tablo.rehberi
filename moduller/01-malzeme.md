@@ -1,29 +1,33 @@
 # Malzeme Yönetimi Modülü
 
-[← Ana sayfa](../README.md) · 20 tablo
+[← Ana sayfa](../README.md) · 24 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`LG_XXX_ITEMS`](#lg_xxx_items) | Malzeme (stok) kartları | 232 |
 | [`LG_XXX_XX_STFICHE`](#lg_xxx_xx_stfiche) | Malzeme fişleri ve irsaliyelerin başlık bilgileri | 176 |
 | [`LG_XXX_XX_STLINE`](#lg_xxx_xx_stline) | Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları | 322 |
-| [`LG_XXX_XX_STINVTOT`](#lg_xxx_xx_stinvtot) | Malzemelerin günlük ambar toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_STINVTOT görünümünden okunuyor) | 40 |
-| [`LG_XXX_XX_STINVENS`](#lg_xxx_xx_stinvens) | Malzemelerin aylık alış/satış toplamları * | 11 |
+| [`LG_XXX_XX_STINVTOT`](#lg_xxx_xx_stinvtot) | Malzemelerin günlük ambar toplamları (yeni sürümlerde yerini LV_XXX_XX_STINVTOT görünümü aldı, bu tabloya artık yazılmıyor) | 40 |
+| [`LG_XXX_XX_STINVENS`](#lg_xxx_xx_stinvens) | Malzemelerin aylık alış/satış toplamları (yeni sürümlerde yerini LV_XXX_XX_STINVENS görünümü aldı, bu tabloya artık yazılmıyor) | 11 |
 | [`LG_XXX_XX_GNTOTST`](#lg_xxx_xx_gntotst) | Malzemelerin ambar bazında genel toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_GNTOTST görünümünden okunuyor) | 42 |
 | [`LG_XXX_XX_SERILOTN`](#lg_xxx_xx_serilotn) | Seri ve lot numarası tanımları | 21 |
 | [`LG_XXX_XX_SLTRANS`](#lg_xxx_xx_sltrans) | Seri/lot ve stok yeri hareketleri | 58 |
 | [`LG_XXX_INVDEF`](#lg_xxx_invdef) | Malzemenin ambar bazındaki parametreleri (asgari, azami, güvenlik stoku) | 14 |
-| [`LG_XXX_LOCATION`](#lg_xxx_location) | Ambar içindeki stok yeri tanımları * | 22 |
-| [`LG_XXX_ITEMSUBS`](#lg_xxx_itemsubs) | Alternatif (ikame) malzemeler * | 14 |
-| [`LG_XXX_ITMCLSAS`](#lg_xxx_itmclsas) | Malzeme ve malzeme sınıfı bağlantıları * | 7 |
-| [`LG_XXX_STCOMPLN`](#lg_xxx_stcompln) | Karma koli satırları * | 11 |
-| [`LG_XXX_CHARCODE`](#lg_xxx_charcode) | Malzeme özellik kodları * | 22 |
-| [`LG_XXX_CHARVAL`](#lg_xxx_charval) | Malzeme özelliklerinin alabileceği değerler * | 5 |
-| [`LG_XXX_CHARASGN`](#lg_xxx_charasgn) | Malzemeye atanan özellikler * | 7 |
-| [`LG_XXX_SELCHVAL`](#lg_xxx_selchval) | Malzemeye atanan özellik değerleri * | 3 |
-| [`LG_XXX_MARK`](#lg_xxx_mark) | Marka tanımları * | 18 |
+| [`LG_XXX_LOCATION`](#lg_xxx_location) | Ambar içindeki stok yeri tanımları ‡ | 22 |
+| [`LG_XXX_ITEMSUBS`](#lg_xxx_itemsubs) | Alternatif (ikame) malzemeler ‡ | 14 |
+| [`LG_XXX_ITMCLSAS`](#lg_xxx_itmclsas) | Malzeme ve malzeme sınıfı bağlantıları | 7 |
+| [`LG_XXX_STCOMPLN`](#lg_xxx_stcompln) | Karma koli satırları ‡ | 11 |
+| [`LG_XXX_CHARCODE`](#lg_xxx_charcode) | Malzeme özellik kodları ‡ | 22 |
+| [`LG_XXX_CHARVAL`](#lg_xxx_charval) | Malzeme özelliklerinin alabileceği değerler ‡ | 5 |
+| [`LG_XXX_CHARASGN`](#lg_xxx_charasgn) | Malzemeye atanan özellikler ‡ | 7 |
+| [`LG_XXX_SELCHVAL`](#lg_xxx_selchval) | Malzemeye atanan özellik değerleri ‡ | 3 |
+| [`LG_XXX_MARK`](#lg_xxx_mark) | Marka tanımları | 18 |
 | [`LG_XXX_MARKET`](#lg_xxx_market) | Malzemenin market bilgileri (terazi, reyon, KDV departmanı) * | 10 |
 | [`LG_XXX_WHLIST`](#lg_xxx_whlist) | Ambar listeleri * | 42 |
+| [`LG_XXX_CHARSET`](#lg_xxx_charset) | Özellik setleri * | 20 |
+| [`LG_XXX_CHARSETASGN`](#lg_xxx_charsetasgn) | Özellik setindeki özellikler * | 7 |
+| [`LG_XXX_ITEMCATEGORY`](#lg_xxx_itemcategory) | Malzeme kategorileri * | 23 |
+| [`LG_XXX_ITEMCATEGORYLINE`](#lg_xxx_itemcategoryline) | Kategoriye bağlı malzemeler * | 4 |
 
 ## LG_XXX_ITEMS
 
@@ -41,16 +45,16 @@ Malzeme (stok) kartları
 | `CODE` | varchar | 25 | Malzeme Kartı Kodu |
 | `NAME` | varchar | 51 | Malzeme Kartı Açıklaması |
 | `STGRPCODE` | varchar | 17 | Malzeme Grup Kodu |
-| `PRODUCERCODE` | varchar | 25 | Üretici Kodu * |
+| `PRODUCERCODE` | varchar | 25 | Üretici Kodu ‡ |
 | `SPECODE` | varchar | 11 | Özel Kod |
-| `CYPHCODE` | varchar | 11 | Yetki Kodu * |
-| `CLASSTYPE` | smallint |  | Sınıf türü (0: Malzeme, 20: Malzeme sınıfı) * |
+| `CYPHCODE` | varchar | 11 | Yetki Kodu ‡ |
+| `CLASSTYPE` | smallint |  | Sınıf türü (0: Malzeme, 20: Malzeme sınıfı) |
 | `PURCHBRWS` | smallint |  | Satın alma kullanım (0: Hayır, 1: Evet) * |
 | `SALESBRWS` | smallint |  | Satış kullanım (0: Hayır, 1: Evet) * |
 | `MTRLBRWS` | smallint |  | Malzeme yönetimi kullanım (0: Hayır, 1: Evet) * |
 | `VAT` | float |  | KDV |
 | `PAYMENTREF` | int |  | Ödeme Planı Referansı PAYPLANS * |
-| `TRACKTYPE` | smallint |  | İzleme Yöntemi (0: İzleme Yapılmayacak, 1- Lot Numarasına Göre, 2- Seri Numarasına Göre) * |
+| `TRACKTYPE` | smallint |  | İzleme Yöntemi (0: İzleme Yapılmayacak, 1- Lot Numarasına Göre, 2- Seri Numarasına Göre) ‡ |
 | `LOCTRACKING` | smallint |  | Stok Yeri Takibi (1: Evet, 0: Hayır) * |
 | `TOOL` | smallint |  | Araç (1: Evet, 0: Hayır) * |
 | `AUTOINCSL` | smallint |  | Otomatik Lot/Seri Numarası Artırımı (1: Evet, 0: Hayır) * |
@@ -85,7 +89,7 @@ Malzeme (stok) kartları
 | `REVDEPRFLAG2` | smallint |  | Değerleme amortismanı (VUK) (0: Hayır, 1: Evet) * |
 | `PARTDEP2` | smallint |  | Kıst amortisman (VUK) (0: Hayır, 1: Evet) * |
 | `APPROVED` | smallint |  | Onay bilgisi (0: Onaysız, 1: Onaylı) * |
-| `UNITSETREF` | int |  | Birim Seti Kayıt Referansı * |
+| `UNITSETREF` | int |  | Birim Seti Kayıt Referansı |
 | `QCCSETREF` | int |  | Kalite Kontrol Kriter Seti Referansı * |
 | `DISTAMOUNT` | float |  | Tablolu Malzeme Sınıfı Dağıtım Miktarı * |
 | `UNIVID` | varchar | 25 | Kayıt kodu (yabancı dil) * |
@@ -97,7 +101,7 @@ Malzeme (stok) kartları
 | `CANUSEINTRNS` | smallint |  | Hareketlerde Kullanılabilir (1: Evet 0: Hayır) * |
 | `ISONR` | varchar | 11 | Malzeme ISO Numarası * |
 | `GROUPNR` | varchar | 9 | Intrastat Numarası * |
-| `PRODCOUNTRY` | varchar | 13 | Üretildiği Ülke * |
+| `PRODCOUNTRY` | varchar | 13 | Üretildiği Ülke ‡ |
 | `ADDTAXREF` | int |  | Ek Vergi Referansı * |
 | `QPRODAMNT` | float |  | Hızlı Üretim Miktarı * |
 | `QPRODUOM` | int |  | Hızlı Üretim Birimi * |
@@ -112,7 +116,7 @@ Malzeme (stok) kartları
 | `GTIPCODE` | varchar | 25 | GTIP Kodu * |
 | `EXPCTGNO` | varchar | 25 | İhracat Kategori Numarası * |
 | `B2CCODE` | varchar | 25 | E-Mağaza Kodu * |
-| `MARKREF` | int |  | İşaretle * |
+| `MARKREF` | int |  | İşaretle |
 | `IMAGE2INC` | smallint |  | İkinci resim var mı (0: Hayır, 1: Evet) * |
 | `AVRWHDURATION` | float |  | Stokta Kalma Süresi * |
 | `EXTCARDFLAGS` | int |  | Firma İlişkisi * |
@@ -157,7 +161,7 @@ Malzeme (stok) kartları
 | `EXIMTAX1` … `EXIMTAX5` | float |  | İthalat/ihracat vergisi (5 alan) * |
 | `PRODUCTLEVEL` | smallint |  | Ürün seviyesi * |
 | `APPSPEVATMATRAH` | smallint |  | Özel matrah uygula (0: Hayır, 1: Evet) * |
-| `NAME3` | varchar |  | Malzeme açıklaması 3 * |
+| `NAME3` | varchar |  | Malzeme açıklaması 3 ‡ |
 | `FACOSTKEYS` | smallint |  | Maliyet anahtarları * |
 | `KKLINESDISABLE` | smallint |  | KK satırları devre dışı (0: Hayır, 1: Evet) * |
 | `APPROVE` | smallint |  | Onay (0: Onaysız, 1: Onaylı) * |
@@ -174,7 +178,7 @@ Malzeme (stok) kartları
 | `DEMANDMEETSORTFLD1` … `DEMANDMEETSORTFLD5` | varchar |  | Talep karşılama sıralama alanı (5 alan) * |
 | `DEDUCTCODE` | varchar |  | Tevkifat kodu * |
 | `PROJECTREF` | int |  | Proje referansı - PROJECT * |
-| `NAME4` | varchar |  | Malzeme açıklaması 4 * |
+| `NAME4` | varchar |  | Malzeme açıklaması 4 |
 | `QPRODSUBAMNT` | float |  | Alt üretim miktarı * |
 | `QPRODSUBUOM` | int |  | Alt üretim birimi * |
 | `QPRODSUBSRCINDEX` | smallint |  | Alt üretim kaynak indeksi * |
@@ -231,7 +235,7 @@ Malzeme (stok) kartları
 | `DRAFTOFFERBRWS` | smallint |  | Taslak teklif kullanımı (0: Hayır, 1: Evet) * |
 | `PRODCLREF` | int |  | Ürün sınıfı referansı * |
 | `TIBBICIHAZ` | smallint |  | Tıbbi cihaz (0: Hayır, 1: Evet) * |
-| `GTIN_UNO` | varchar |  | GTIN/UNO numarası (Global Ticari Tanımlama) * |
+| `GTIN_UNO` | varchar |  | GTIN/UNO numarası (Global Ticari Tanımlama) ‡ |
 | `BUFFER` | smallint |  | Tampon süre/miktar * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -809,6 +813,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 | `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) |  |
 | `FAPLACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `FAPLCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `DREF` | [`LG_XXX_DISTTEMP`](02-birim-ve-varyant.md#lg_xxx_disttemp) |  |
 | `PLNSTTRANSREF` | [`LG_XXX_XX_STLINE`](#lg_xxx_xx_stline) |  |
 | `CONDITIONREF` | [`LG_XXX_ASCOND`](06-satis-ve-fiyat.md#lg_xxx_ascond) |  |
 | `PROMCLASITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
@@ -832,7 +837,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
 ## LG_XXX_XX_STINVTOT
 
-Malzemelerin günlük ambar toplamları (GO 3 ve GO Wings sorgularında LV_XXX_XX_STINVTOT görünümünden okunuyor)
+Malzemelerin günlük ambar toplamları (yeni sürümlerde yerini LV_XXX_XX_STINVTOT görünümü aldı, bu tabloya artık yazılmıyor)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -843,7 +848,7 @@ Malzemelerin günlük ambar toplamları (GO 3 ve GO Wings sorgularında LV_XXX_X
 | `LOGICALREF` | int |  | Kayıt numarası * |
 | `STOCKREF` | int |  | Malzeme Kartı Referansı |
 | `INVENNO` | smallint |  | Ambar Numarası ( -1 tüm ambarlar) |
-| `DATE_` | datetime |  | Tarih (Kümülatif Toplam) * |
+| `DATE_` | datetime |  | Tarih (Kümülatif Toplam) |
 | `PLNPRODIN` | float |  | Planlama (üretimden girişler) * |
 | `PLNPRODOUT` | float |  | Planlama Sarflar/Fireler * |
 | `PLNOTHERIN` | float |  | Planlama (diğer girişler) * |
@@ -892,7 +897,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`
 
 ## LG_XXX_XX_STINVENS
 
-Malzemelerin aylık alış/satış toplamları *
+Malzemelerin aylık alış/satış toplamları (yeni sürümlerde yerini LV_XXX_XX_STINVENS görünümü aldı, bu tabloya artık yazılmıyor)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -909,7 +914,7 @@ Malzemelerin aylık alış/satış toplamları *
 | `SALES_CURRAMNT` | float |  | Satış Tutarı (RD) * |
 | `PURCHASES_AMOUNT` | float |  | Alımlar Miktarı * |
 | `PURCHASES_CASHAMNT` | float |  | Alımlar Tutarı * |
-| `PURCHASES_CURRAMNT` | float |  | Satış Tutarı (RD) * |
+| `PURCHASES_CURRAMNT` | float |  | Alımlar Tutarı (RD) * |
 | `YEAR_` | smallint |  | Yıl * |
 
 **İlişkiler**
@@ -991,7 +996,7 @@ Seri ve lot numarası tanımları
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `SLTYPE` | smallint |  | Lot / Seri Türü (1: Seri; 2: Lot) * |
 | `CODE` | varchar | 25 | Lot / Seri Kodu |
-| `NAME` | varchar | 51 | Lot / Seri Açıklaması * |
+| `NAME` | varchar | 51 | Lot / Seri Açıklaması ‡ |
 | `STATE` | smallint |  | Durumu * |
 | `WFSTATUS` | int |  | Kullanımda Değil * |
 | `ORGLOGOID` | varchar | 25 | Veri Merkezi * |
@@ -1017,28 +1022,28 @@ Seri/lot ve stok yeri hareketleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOGICALREF` | int |  | Kayıt numarası ‡ |
 | `STFICHEREF` | int |  | Malzeme Fişi referansı |
 | `STTRANSREF` | int |  | Malzeme Hareketi referansı |
-| `INTRANSREF` | int |  | Giriş Malzeme Hareket referansı * |
+| `INTRANSREF` | int |  | Giriş Malzeme Hareket referansı ‡ |
 | `INSLTRANSREF` | int |  | Giriş Lot / Seri / Stok Yeri Hareket referansı * |
 | `INSLAMOUNT` | float |  | Miktar (Giriş hareket birimi) * |
 | `LINENR` | smallint |  | Satır Numarası * |
-| `ITEMREF` | int |  | Malzeme Kartı Referansı * |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı ‡ |
 | `DATE_` | datetime |  | Tarih * |
-| `IOCODE` | smallint |  | Girdi / Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı) * |
+| `IOCODE` | smallint |  | Girdi / Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı) ‡ |
 | `INVENNO` | smallint |  | Ambar Numarası |
-| `FICHETYPE` | smallint |  | Bağlı fiş türü * |
+| `FICHETYPE` | smallint |  | Bağlı fiş türü ‡ |
 | `SLTYPE` | smallint |  | Lot / Seri Türü (1: Lot; 2: Seri) * |
 | `SLREF` | int |  | Lot / Seri Kayıt referansı |
 | `LOCREF` | int |  | Stok Yeri Kaydı referansı * |
 | `MAINAMOUNT` | float |  | Miktar (ana birim) * |
-| `UOMREF` | int |  | Birim referansı * |
+| `UOMREF` | int |  | Birim referansı ‡ |
 | `AMOUNT` | float |  | Miktar (satır birimi) * |
-| `REMAMOUNT` | float |  | Ana birim kalan miktar * |
-| `REMLNUNITAMNT` | float |  | Satır birimi kalan miktar * |
-| `UINFO1` | float |  | Çevrim Katsayısı * |
-| `UINFO2` | float |  | Çevrim Katsayısı * |
+| `REMAMOUNT` | float |  | Ana birim kalan miktar ‡ |
+| `REMLNUNITAMNT` | float |  | Satır birimi kalan miktar ‡ |
+| `UINFO1` | float |  | Çevrim Katsayısı ‡ |
+| `UINFO2` | float |  | Çevrim Katsayısı ‡ |
 | `UINFO3` … `UINFO8` | float |  | Boyut Katsayısı (6 alan) * |
 | `EXPDATE` | datetime |  | Son Kul.T. * |
 | `RATESCORE` | smallint |  | Not * |
@@ -1097,8 +1102,8 @@ Malzemenin ambar bazındaki parametreleri (asgari, azami, güvenlik stoku)
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `INVENNO` | smallint |  | Ambar Numarası * |
-| `ITEMREF` | int |  | Malzeme Kartı Referansı * |
+| `INVENNO` | smallint |  | Ambar Numarası |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `MINLEVEL` | float |  | Asgari Stok Seviyesi |
 | `MAXLEVEL` | float |  | Azami Stok Seviyesi |
 | `SAFELEVEL` | float |  | Güvenlik stok seviyesi |
@@ -1121,7 +1126,7 @@ Malzemenin ambar bazındaki parametreleri (asgari, azami, güvenlik stoku)
 
 ## LG_XXX_LOCATION
 
-Ambar içindeki stok yeri tanımları *
+Ambar içindeki stok yeri tanımları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1166,7 +1171,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_ITEMSUBS
 
-Alternatif (ikame) malzemeler *
+Alternatif (ikame) malzemeler ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1193,7 +1198,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_ITMCLSAS
 
-Malzeme ve malzeme sınıfı bağlantıları *
+Malzeme ve malzeme sınıfı bağlantıları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1202,9 +1207,9 @@ Malzeme ve malzeme sınıfı bağlantıları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `PARENTREF` | int |  | Üst malzeme sınıfı referansı * |
-| `CHILDREF` | int |  | Alt Malzeme / Malzeme Sınıfı Kart Referansı * |
-| `UPLEVEL` | smallint |  | Atama (Bağlantı) Seviyesi * |
+| `PARENTREF` | int |  | Üst malzeme sınıfı referansı |
+| `CHILDREF` | int |  | Alt Malzeme / Malzeme Sınıfı Kart Referansı |
+| `UPLEVEL` | smallint |  | Atama (Bağlantı) Seviyesi |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -1220,7 +1225,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_STCOMPLN
 
-Karma koli satırları *
+Karma koli satırları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1253,7 +1258,7 @@ Karma koli satırları *
 
 ## LG_XXX_CHARCODE
 
-Malzeme özellik kodları *
+Malzeme özellik kodları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1278,7 +1283,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_CHARVAL
 
-Malzeme özelliklerinin alabileceği değerler *
+Malzeme özelliklerinin alabileceği değerler ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1297,7 +1302,7 @@ Malzeme özelliklerinin alabileceği değerler *
 
 ## LG_XXX_CHARASGN
 
-Malzemeye atanan özellikler *
+Malzemeye atanan özellikler ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1326,7 +1331,7 @@ Malzemeye atanan özellikler *
 
 ## LG_XXX_SELCHVAL
 
-Malzemeye atanan özellik değerleri *
+Malzemeye atanan özellik değerleri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1350,7 +1355,7 @@ Malzemeye atanan özellik değerleri *
 
 ## LG_XXX_MARK
 
-Marka tanımları *
+Marka tanımları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -1358,9 +1363,9 @@ Marka tanımları *
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
-| `CODE` | varchar | 25 | Marka Kodu * |
-| `DESCR` | varchar | 51 | Marka Tanımı * |
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CODE` | varchar | 25 | Marka Kodu |
+| `DESCR` | varchar | 51 | Marka Tanımı ‡ |
 | `SPECODE` | varchar | 11 | Marka Özel Kodu * |
 | `CYPHCODE` | varchar | 11 | Marka Yetki Kodu * |
 
@@ -1416,3 +1421,90 @@ Ambar listeleri *
 | `WHLIST9` … `WHLIST40` | varchar |  | Listedeki ambar * (32 alan) * |
 
 **İndeksler:** `TYP`
+
+
+## LG_XXX_CHARSET
+
+Özellik setleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `CODE` | varchar |  | Kod * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `SPECODE` | varchar |  | Özel Kod * |
+| `CYPHCODE` | varchar |  | Yetki Kodu * |
+| `TEXTINC` | smallint |  | Ayrıntılı açıklama var * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İndeksler:** `CODE`; `NAME`
+
+
+## LG_XXX_CHARSETASGN
+
+Özellik setindeki özellikler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `CHARSETREF` | int |  | Özellik seti referansı * |
+| `CHARCODEREF` | int |  | Özellik Kodu Referansı * |
+| `LINENR` | smallint |  | Satır numarası * |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İndeksler:** `CHARSETREF` + `CHARCODEREF`; `CHARCODEREF` + `CHARSETREF`
+
+
+## LG_XXX_ITEMCATEGORY
+
+Malzeme kategorileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `CODE` | varchar |  | Kod * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `SPECODE` | varchar |  | Özel Kod * |
+| `CYPHCODE` | varchar |  | Yetki Kodu * |
+| `WEBUSAGE` | smallint |  | Web kullanımı * |
+| `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) * |
+| `TEXTINC` | smallint |  | Ayrıntılı açıklama var * |
+| `IMAGEINC` | smallint |  | Resim var * |
+| `WFSTATUS` | int |  | İş akışı durumu * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İndeksler:** `CODE`; `NAME`
+
+
+## LG_XXX_ITEMCATEGORYLINE
+
+Kategoriye bağlı malzemeler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `ITEMCATEGORYREF` | int |  | Malzeme kategorisi referansı * |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı * |
+| `LINENO_` | smallint |  | Satır numarası * |
+
+**İndeksler:** `ITEMCATEGORYREF` + `LINENO_`; `ITEMREF` + `ITEMCATEGORYREF`
