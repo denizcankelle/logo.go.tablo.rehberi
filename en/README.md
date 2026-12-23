@@ -74,7 +74,7 @@ Details: [differences between GO and Tiger](guide/differences-from-tiger.md)
 
 Other guides: [Logo Tiger](https://github.com/denizcankelle/tiger.tablo.rehberi), [Netsis](https://github.com/denizcankelle/netsis.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
 
-Search several programs at once and compare tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/)
+Search several programs at once and compare tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
 ## Reading notes
 
