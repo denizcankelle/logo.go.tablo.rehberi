@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_PRCLIST tablosu: Alış ve satış fiyatları | Logo GO</title>
-<meta name="description" content="Logo GO LG_XXX_PRCLIST tablosu: Alış ve satış fiyatları. 31 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, CLIENTCODE, CLSPECODE, PAYPLANREF, PRICE.">
+<meta name="description" content="Logo GO LG_XXX_PRCLIST tablosu: Alış ve satış fiyatları. 35 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, CLIENTCODE, CLSPECODE, PAYPLANREF, PRICE.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_PRCLIST.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -20,26 +20,26 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
 <tr><td><code>CARDREF</code></td><td>Kart Referansı</td><td>int</td></tr>
-<tr><td><code>CLIENTCODE</code></td><td>Cari Hesap Kodu *</td><td>varchar (17)</td></tr>
-<tr><td><code>CLSPECODE</code></td><td>Cari Hesap Özel Kodu *</td><td>varchar</td></tr>
-<tr><td><code>PAYPLANREF</code></td><td>Ödeme Planı Referansı *</td><td>int</td></tr>
+<tr><td><code>CLIENTCODE</code></td><td>Cari Hesap Kodu</td><td>varchar (17)</td></tr>
+<tr><td><code>CLSPECODE</code></td><td>Cari Hesap Özel Kodu</td><td>varchar</td></tr>
+<tr><td><code>PAYPLANREF</code></td><td>Ödeme Planı Referansı</td><td>int</td></tr>
 <tr><td><code>PRICE</code></td><td>Birim fiyat</td><td>float</td></tr>
-<tr><td><code>UOMREF</code></td><td>Birim referansı *</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
 <tr><td><code>INCVAT</code></td><td>KDV (0: Hariç, 1: Dahil) *</td><td>smallint</td></tr>
-<tr><td><code>CURRENCY</code></td><td>Döviz Türü *</td><td>smallint</td></tr>
-<tr><td><code>PRIORITY</code></td><td>Öncelik *</td><td>smallint</td></tr>
+<tr><td><code>CURRENCY</code></td><td>Döviz Türü</td><td>smallint</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>smallint</td></tr>
 <tr><td><code>PTYPE</code></td><td>Fiyat türü (1: Satınalma fiyatı; 2: Satış fiyatı)</td><td>smallint</td></tr>
 <tr><td><code>MTRLTYPE</code></td><td>Malzeme Türü *</td><td>smallint</td></tr>
 <tr><td><code>LEADTIME</code></td><td>Temin süresi *</td><td>int</td></tr>
-<tr><td><code>BEGDATE</code></td><td>Başlangıç tarihi *</td><td>datetime</td></tr>
-<tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi *</td><td>datetime</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi</td><td>datetime</td></tr>
 <tr><td><code>CONDITION</code></td><td>Koşul *</td><td>varchar (81)</td></tr>
 <tr><td><code>SHIPTYP</code></td><td>Teslimat Şekli *</td><td>varchar (5)</td></tr>
 <tr><td><code>SPECIALIZED</code></td><td>Kullanımda Değil *</td><td>smallint</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
-<tr><td><code>UNITCONVERT</code></td><td>Birim çevrimi yapılacak *</td><td>smallint</td></tr>
+<tr><td><code>UNITCONVERT</code></td><td>Birim çevrimi yapılacak</td><td>smallint</td></tr>
 <tr><td><code>EXTACCESSFLAGS</code></td><td>1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir *</td><td>int</td></tr>
-<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu</td><td>varchar (11)</td></tr>
 <tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi *</td><td>varchar (25)</td></tr>
 <tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu *</td><td>varchar (17)</td></tr>
 <tr><td><code>BEGTIME</code></td><td>Başlangıç Zamanı *</td><td>int</td></tr>
@@ -49,6 +49,10 @@
 <tr><td><code>GRPCODE</code></td><td>Grup Kodu</td><td>varchar (17)</td></tr>
 <tr><td><code>ORDERNR</code></td><td>Sıralama *</td><td>smallint</td></tr>
 <tr><td><code>GENIUSPAYTYPE</code></td><td>POS ödeme türü *</td><td>varchar (3)</td></tr>
+<tr><td><code>PRCALTERLMT1</code></td><td>Fiyat değiştirme sınırı 1 (bir GO sorgusunda en yüksek indirim oranı olarak okunuyor) †</td><td>-</td></tr>
+<tr><td><code>CLSPECODE2</code></td><td>Cari hesap özel kodu 2</td><td>varchar</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri numarası</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Kullanım durumu (0: kullanımda, 1: kullanım dışı)</td><td>smallint</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
 <h2>Bağlandığı tablolar</h2>
@@ -62,7 +66,7 @@
 <p>PTYPE + LOGICALREF + CLIENTCODE; PTYPE + CARDREF + LOGICALREF + MTRLTYPE; PTYPE + CARDREF + BEGDATE + ENDDATE + LOGICALREF; UOMREF + LOGICALREF; CARDREF + MTRLTYPE + PTYPE + LOGICALREF + SPECIALIZED; SITEID + ORGLOGICREF + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/06-satis-ve-fiyat.md#lg_xxx_prclist">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

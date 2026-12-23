@@ -1,23 +1,46 @@
 # Sistem ve Yönetim Modülü
 
-[← Ana sayfa](../README.md) · 14 tablo
+[← Ana sayfa](../README.md) · 37 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`L_CAPIFIRM`](#l_capifirm) | Firmalar | 232 |
-| [`L_CAPIPERIOD`](#l_capiperiod) | Mali dönemler * | 12 |
+| [`L_CAPIPERIOD`](#l_capiperiod) | Mali dönemler | 12 |
 | [`L_CAPIDIV`](#l_capidiv) | İşyerleri | 122 |
-| [`L_CAPIDEPT`](#l_capidept) | Bölümler * | 9 |
-| [`L_CAPIFACTORY`](#l_capifactory) | Fabrikalar * | 9 |
+| [`L_CAPIDEPT`](#l_capidept) | Bölümler ‡ | 9 |
+| [`L_CAPIFACTORY`](#l_capifactory) | Fabrikalar ‡ | 9 |
 | [`L_CAPIWHOUSE`](#l_capiwhouse) | Ambarlar | 34 |
-| [`L_CAPIUSER`](#l_capiuser) | Kullanıcılar * | 175 |
+| [`L_CAPIUSER`](#l_capiuser) | Kullanıcılar | 175 |
 | [`L_CAPIGROUP`](#l_capigroup) | Kullanıcı grupları * | 4 |
 | [`L_CAPIROLE`](#l_capirole) | Kullanıcı rolleri * | 4 |
 | [`L_CAPIRIGHT`](#l_capiright) | Kullanıcı/grup yetkileri * | 6 |
 | [`L_FIRMPARAMS`](#l_firmparams) | Firma parametreleri * | 6 |
-| [`LG_XXX_XX_TRANSAC`](#lg_xxx_xx_transac) | Dönem onay bilgileri * | 26 |
-| [`L_GOUSERS`](#l_gousers) | Programa bağlı aktif kullanıcılar * | 9 |
-| [`L_NET`](#l_net) | Ağ kilit bilgileri * | 3 |
+| [`LG_XXX_XX_TRANSAC`](#lg_xxx_xx_transac) | Dönem onay bilgileri ‡ | 26 |
+| [`L_GOUSERS`](#l_gousers) | Programa bağlı aktif kullanıcılar ‡ | 9 |
+| [`L_NET`](#l_net) | Ağ kilit bilgileri ‡ | 3 |
+| [`L_CAPIDRIGHT`](#l_capidright) | Veri erişim yetkileri * | 6 |
+| [`L_CAPIROLEOBJ`](#l_capiroleobj) | Rollere bağlı nesneler * | 6 |
+| [`L_CAPIROLETASK`](#l_capiroletask) | Rollere bağlı görevler * | 3 |
+| [`L_CAPITERMINAL`](#l_capiterminal) | Terminaller * | 22 |
+| [`L_CAPISITE`](#l_capisite) | Veri merkezi (site) ve lisans bilgileri * | 7 |
+| [`L_CAPIVERS`](#l_capivers) | Veritabanı sürümleri * | 6 |
+| [`L_CAPIDEF`](#l_capidef) | Sistem tanım kayıtları (iç kullanım) ‡ | 5 |
+| [`L_CAPIDMCONN`](#l_capidmconn) | Doküman yönetimi bağlantıları * | 12 |
+| [`L_CAPIWEBCONN`](#l_capiwebconn) | Web bağlantıları * | 4 |
+| [`L_WEBPAGE`](#l_webpage) | Web sayfası ayarları * | 27 |
+| [`LG_XXX_APPPARAM`](#lg_xxx_appparam) | Kullanıcı arayüz parametreleri * | 18 |
+| [`LG_XXX_GENMODP`](#lg_xxx_genmodp) | Genel modül parametreleri * | 7 |
+| [`LG_NTLCK`](#lg_ntlck) | Kayıt kilitleri * | 5 |
+| [`LG_NET_XXX`](#lg_net_xxx) | Firma bazında ağ kilit bilgileri * | 3 |
+| [`L_LOG`](#l_log) | Sistem logları * | 8 |
+| [`L_USERSDEF`](#l_usersdef) | Kullanıcı öndeğerleri * | 8 |
+| [`L_MESSAGES`](#l_messages) | Kullanıcı mesajları * | 19 |
+| [`L_MESSAGEATT`](#l_messageatt) | Mesaj ekleri * | 6 |
+| [`L_SMS`](#l_sms) | SMS görevleri * | 33 |
+| [`L_SMSUSER`](#l_smsuser) | SMS kullanıcıları * | 6 |
+| [`LG_XXX_MBLINFOUSER`](#lg_xxx_mblinfouser) | Mobil bilgilendirme kullanıcıları * | 10 |
+| [`LG_XXX_MBLINFOGROUP`](#lg_xxx_mblinfogroup) | Mobil bilgilendirme grupları * | 7 |
+| [`LG_XXX_MBLINFUSRGRPLN`](#lg_xxx_mblinfusrgrpln) | Mobil bilgilendirme kullanıcı/grup bağlantıları * | 5 |
 
 ## L_CAPIFIRM
 
@@ -30,8 +53,8 @@ Firmalar
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `NR` | smallint |  | Numara * |
-| `NAME` | varchar |  | Ad/açıklama * |
+| `NR` | smallint |  | Numara † |
+| `NAME` | varchar |  | Ad/açıklama |
 | `TITLE` | varchar |  | Unvan/başlık |
 | `STREET` | varchar |  | Cadde * |
 | `ROAD` | varchar |  | Sokak * |
@@ -64,7 +87,7 @@ Firmalar
 | `COUNTOFLEG` | smallint |  | Yasal kayıt sayısı * |
 | `CTABLE` | varchar |  | Tablo adı * |
 | `WORKDAYFLGS1` … `WORKDAYFLGS7` | smallint |  | Çalışma günü işareti * (7 alan) * |
-| `LOCALCTYP` | smallint |  | Yerel para birimi * |
+| `LOCALCTYP` | smallint |  | Yerel para birimi ‡ |
 | `FIRMREPCURR` | smallint |  | Firma raporlama dövizi * |
 | `SEPEXCHTABLE` | smallint |  | Ayrı döviz kuru tablosu kullan * |
 | `VATROUNDMTD` | smallint |  | KDV yuvarlama yöntemi * |
@@ -262,7 +285,7 @@ Sistem alanları: `SITEID`
 
 ## L_CAPIPERIOD
 
-Mali dönemler *
+Mali dönemler
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -270,12 +293,12 @@ Mali dönemler *
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
-| `NR` | smallint |  | Numara * |
-| `FIRMNR` | smallint |  | Firma Numarası * |
-| `BEGDATE` | datetime |  | Başlangıç tarihi * |
-| `ENDDATE` | datetime |  | Bitiş Tarihi * |
-| `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) * |
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `NR` | smallint |  | Numara † |
+| `FIRMNR` | smallint |  | Firma Numarası |
+| `BEGDATE` | datetime |  | Başlangıç tarihi |
+| `ENDDATE` | datetime |  | Bitiş Tarihi ‡ |
+| `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) ‡ |
 | `KEY1` | smallint |  | Anahtar 1 * |
 | `KEY2` | smallint |  | Anahtar 2 * |
 | `KEY3` | smallint |  | Anahtar 3 * |
@@ -298,8 +321,8 @@ Mali dönemler *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
 | `FIRMNR` | smallint |  | Firma Numarası |
-| `NR` | smallint |  | Numara * |
-| `NAME` | varchar |  | Ad/açıklama * |
+| `NR` | smallint |  | Numara † |
+| `NAME` | varchar |  | Ad/açıklama |
 | `STREET` | varchar |  | Cadde * |
 | `ROAD` | varchar |  | Sokak * |
 | `DOORNR` | varchar |  | Kapı numarası * |
@@ -425,7 +448,7 @@ Sistem alanları: `SITEID`
 
 ## L_CAPIDEPT
 
-Bölümler *
+Bölümler ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -434,9 +457,9 @@ Bölümler *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `FIRMNR` | smallint |  | Firma Numarası * |
-| `NR` | smallint |  | Numara * |
-| `NAME` | varchar |  | Ad/açıklama * |
+| `FIRMNR` | smallint |  | Firma Numarası ‡ |
+| `NR` | smallint |  | Numara ‡ |
+| `NAME` | varchar |  | Ad/açıklama ‡ |
 | `USEREXT` | int |  | Kullanıcı ek bilgisi * |
 | `MODDATE` | datetime |  | Değiştirilme tarihi * |
 | `MODTIME` | int |  | Değiştirilme saati * |
@@ -448,7 +471,7 @@ Bölümler *
 
 ## L_CAPIFACTORY
 
-Fabrikalar *
+Fabrikalar ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -484,9 +507,9 @@ Ambarlar
 | `FIRMNR` | smallint |  | Firma Numarası |
 | `NR` | smallint |  | Numara † |
 | `NAME` | varchar |  | Ad/açıklama |
-| `DIVISNR` | smallint |  | İşyeri numarası * |
+| `DIVISNR` | smallint |  | İşyeri numarası † |
 | `FACTNR` | smallint |  | Fabrika numarası * |
-| `COSTGRP` | smallint |  | Maliyet grubu * |
+| `COSTGRP` | smallint |  | Maliyet grubu ‡ |
 | `USEREXT` | int |  | Kullanıcı ek bilgisi * |
 | `MODDATE` | datetime |  | Değiştirilme tarihi * |
 | `MODTIME` | int |  | Değiştirilme saati * |
@@ -521,7 +544,7 @@ Sistem alanları: `SITEID`
 
 ## L_CAPIUSER
 
-Kullanıcılar *
+Kullanıcılar
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -530,8 +553,8 @@ Kullanıcılar *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `NR` | smallint |  | Numara * |
-| `NAME` | varchar |  | Ad/açıklama * |
+| `NR` | smallint |  | Numara † |
+| `NAME` | varchar |  | Ad/açıklama |
 | `KEY_` | varchar |  | Anahtar * |
 | `GROUPS1` … `GROUPS100` | smallint |  | Üye olunan kullanıcı grubu * (100 alan) * |
 | `FIRMNR` | smallint |  | Firma Numarası * |
@@ -679,7 +702,7 @@ Firma parametreleri *
 
 ## LG_XXX_XX_TRANSAC
 
-Dönem onay bilgileri *
+Dönem onay bilgileri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -698,7 +721,7 @@ Dönem onay bilgileri *
 
 ## L_GOUSERS
 
-Programa bağlı aktif kullanıcılar *
+Programa bağlı aktif kullanıcılar ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -721,7 +744,7 @@ Programa bağlı aktif kullanıcılar *
 
 ## L_NET
 
-Ağ kilit bilgileri *
+Ağ kilit bilgileri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -734,3 +757,524 @@ Ağ kilit bilgileri *
 | `COUNTER` | int |  | Sayaç * |
 
 **İndeksler:** `LOCKSTR`
+
+
+## L_CAPIDRIGHT
+
+Veri erişim yetkileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TYP` | smallint |  | Tür * |
+| `OWNER` | smallint |  | Sahibi * |
+| `ID` | smallint |  | Kimlik * |
+| `ITEM` | smallint |  | Öğe * |
+| `ACSKEY` | varchar |  | Erişim anahtarı * |
+
+**İndeksler:** `TYP` + `OWNER` + `ID` + `ITEM`
+
+
+## L_CAPIROLEOBJ
+
+Rollere bağlı nesneler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `ROLENR` | smallint |  | Rol numarası * |
+| `OBJTYP` | smallint |  | Nesne türü * |
+| `APPID` | smallint |  | Uygulama kimliği * |
+| `MDLID` | smallint |  | Modül kimliği * |
+| `OBJID` | int |  | Nesne kimliği * |
+
+**İndeksler:** `ROLENR` + `OBJID`
+
+
+## L_CAPIROLETASK
+
+Rollere bağlı görevler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `ROLENR` | smallint |  | Rol numarası * |
+| `TASKID` | int |  | Görev kimliği * |
+
+**İndeksler:** `ROLENR` + `TASKID`
+
+
+## L_CAPITERMINAL
+
+Terminaller *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `CODE` | varchar |  | Kod * |
+| `TATTRIB` | int |  | Terminal özniteliği * |
+| `USERNR` | smallint |  | Kullanıcı numarası * |
+| `PRNNR1` | smallint |  | Yazıcı numarası 1 * |
+| `PRNNR2` | smallint |  | Yazıcı numarası 2 * |
+| `PRNFILES1` … `PRNFILES5` | varchar |  | Yazıcı dosyası * (5 alan) * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `USEREXT` | int |  | Kullanıcı ek bilgisi * |
+| `TASKCODE` | smallint |  | Görev kodu * |
+| `GATEWAYADDR` | varchar |  | Ağ geçidi adresi * |
+| `KEY_` | varchar |  | Anahtar * |
+| `PROGID` | smallint |  | Program kimliği * |
+| `SERIAL` | int |  | Seri numarası * |
+| `LICENCESTR` | varchar |  | Lisans bilgisi * |
+| `TERMINFO` | varchar |  | Terminal bilgisi * |
+| `TERMTYPE` | smallint |  | Terminal türü * |
+
+**İndeksler:** `NR`; `CODE`
+
+
+## L_CAPISITE
+
+Veri merkezi (site) ve lisans bilgileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `CURFLG` | smallint |  | Geçerli kayıt * |
+| `PROGID` | smallint |  | Program kimliği * |
+| `SERIAL` | int |  | Seri numarası * |
+| `LICENCESTR` | varchar |  | Lisans bilgisi * |
+
+Sistem alanları: `SITEID`
+
+**İndeksler:** `SITEID`; `NAME`
+
+
+## L_CAPIVERS
+
+Veritabanı sürümleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `MAJDBVERS` | smallint |  | Veritabanı ana sürümü * |
+| `MINDBVERS` | smallint |  | Veritabanı alt sürümü * |
+| `RELDBVERS` | smallint |  | Veritabanı yayın sürümü * |
+
+**İndeksler:** `FIRMNR` + `NR`
+
+
+## L_CAPIDEF
+
+Sistem tanım kayıtları (iç kullanım) ‡
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LREF` | int |  | Fiziksel adres * |
+| `TYP` | smallint |  | İç kullanım * |
+| `OWNER` | smallint |  | İç kullanım * |
+| `ID` | smallint |  | İç kullanım * |
+| `LDATA` | image |  | İç kullanım * |
+
+**İndeksler:** `TYP` + `OWNER` + `ID`; `LREF`
+
+
+## L_CAPIDMCONN
+
+Doküman yönetimi bağlantıları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `CONNTYPE` | smallint |  | Bağlantı türü * |
+| `USERNAME` | varchar |  | Kullanıcı adı * |
+| `PASSWORD` | varchar |  | Parola * |
+| `ROOTDIR` | varchar |  | Kök klasör * |
+| `WORKSPACE` | varchar |  | Çalışma alanı * |
+| `SAVEROOTDIR` | varchar |  | Kayıt kök klasörü * |
+| `BASEURL` | varchar |  | Temel adres (URL) * |
+| `PORT` | varchar |  | Port * |
+| `WEBLINK` | varchar |  | Web bağlantısı * |
+| `TYPEOFUSE` | smallint |  | Kullanım türü * |
+
+**İndeksler:** `NR`
+
+
+## L_CAPIWEBCONN
+
+Web bağlantıları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `USERNAME` | varchar |  | Kullanıcı adı * |
+| `PASSWORD` | varchar |  | Parola * |
+
+**İndeksler:** `NR`
+
+
+## L_WEBPAGE
+
+Web sayfası ayarları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `STATUS` | smallint |  | Durum * |
+| `FINTABUSAGE` | smallint |  | Mali tablo kullanımı * |
+| `COMMUSAGE` | smallint |  | İletişim sayfası kullanımı * |
+| `REFUSAGE` | smallint |  | Referans sayfası kullanımı * |
+| `ITEMUSAGE` | smallint |  | Malzeme sayfası kullanımı * |
+| `ANNUSAGE` | smallint |  | Duyuru sayfası kullanımı * |
+| `CAMPUSAGE` | smallint |  | Kampanya sayfası kullanımı * |
+| `IMAGEINC` | smallint |  | Resim var * |
+| `WFSTATUS` | int |  | İş akışı durumu * |
+| `SUBDOMAINNAME` | varchar |  | Alt alan adı * |
+| `FIRMINFO` | varchar |  | Firma bilgisi * |
+| `TAXNR` | varchar |  | Vergi numarası * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+
+## LG_XXX_APPPARAM
+
+Kullanıcı arayüz parametreleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `USERNR` | smallint |  | Kullanıcı numarası * |
+| `TOPTENTYPE` | smallint |  | İlk 10 listesi türü * |
+| `TOPTENINTERVAL` | float |  | İlk 10 listesi aralığı * |
+| `ITEMTREEVIEW` | smallint |  | Malzeme ağaç görünümü * |
+| `CLTREEVIEW` | smallint |  | Cari hesap ağaç görünümü * |
+| `BDGTTREEVIEW` | smallint |  | Bütçe ağaç görünümü * |
+| `PAYDATETYPE` | smallint |  | Ödeme tarihi türü * |
+| `ITMCHARVIEW` | smallint |  | Malzeme özellik görünümü * |
+| `VARCHARVIEW` | smallint |  | Varyant özellik görünümü * |
+| `ITMLIVEAPPLY` | smallint |  | Malzeme filtresini anında uygula * |
+| `VARLIVEAPPLY` | smallint |  | Varyant filtresini anında uygula * |
+| `SRVTREEVIEW` | smallint |  | Hizmet ağaç görünümü * |
+| `BTTMSPRDTGRPH` | smallint |  | Alt grafik: satış ürünleri * |
+| `BTTMPPRDTGRPH` | smallint |  | Alt grafik: satınalma ürünleri * |
+| `BTTMCLGRPH` | smallint |  | Alt grafik: cari hesap * |
+| `BTTMCUSTGRPH` | smallint |  | Alt grafik: müşteri * |
+| `GNRLSALESGRPH` | smallint |  | Genel satış grafiği * |
+
+**İndeksler:** `USERNR`
+
+
+## LG_XXX_GENMODP
+
+Genel modül parametreleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `MODULENR` | smallint |  | Modül numarası * |
+| `LEVEL_` | smallint |  | Seviye * |
+| `PARENTREF` | int |  | Üst kayıt referansı * |
+| `OWNERREF` | int |  | Bağlı olduğu kayıt referansı * |
+| `INDEX_` | int |  | Sıra * |
+| `IVALUE` | int |  | Tamsayı değer * |
+
+**İndeksler:** `MODULENR` + `LEVEL_` + `PARENTREF` + `OWNERREF` + `INDEX_`
+
+
+## LG_NTLCK
+
+Kayıt kilitleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOCKSTR` | varchar |  | Kilit bilgisi * |
+| `COUNTER` | int |  | Kontrol Sayısı * |
+| `SESSIONCODE` | varchar |  | Oturum kodu * |
+| `PROGRAMNAME` | varchar |  | Program adı * |
+
+**İndeksler:** `LOCKSTR`; `LOCKSTR`; `LOCKSTR`; `LOCKSTR`; `LOCKSTR`; `LOCKSTR`; `LOCKSTR`
+
+
+## LG_NET_XXX
+
+Firma bazında ağ kilit bilgileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOCKSTR` | varchar |  | İç kullanım * |
+| `COUNTER` | int |  | İç kullanım * |
+
+**İndeksler:** `LOCKSTR`
+
+
+## L_LOG
+
+Sistem logları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOGTYPE` | smallint |  | Log türü * |
+| `LINENR` | int |  | Satır numarası * |
+| `LINETYPE` | smallint |  | Satır Tipi * |
+| `LINEEXP` | varchar |  | Satır Açıklaması * |
+| `MSGNUM1` | int |  | Mesaj Numarası 1 * |
+| `MSGNUM2` | int |  | Mesaj Numarası 2 * |
+| `SESSIONCODE` | varchar |  | Oturum kodu * |
+
+**İndeksler:** `LOGTYPE` + `SESSIONCODE` + `LINENR`
+
+
+## L_USERSDEF
+
+Kullanıcı öndeğerleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `USERNR` | smallint |  | Kullanıcı numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `DIVNR` | smallint |  | İşyeri numarası * |
+| `DEPTNR` | smallint |  | Bölüm numarası * |
+| `FACTNR` | smallint |  | Fabrika numarası * |
+| `WHNR` | smallint |  | Ambar numarası * |
+| `LINENR` | smallint |  | Satır numarası * |
+
+
+## L_MESSAGES
+
+Kullanıcı mesajları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `PRIORITY` | smallint |  | Öncelik * |
+| `READFLAG` | smallint |  | Okundu işareti * |
+| `SENDEDCOPY` | smallint |  | Gönderilen kopya * |
+| `DATE_` | datetime |  | Tarih * |
+| `FROMUSERNR` | smallint |  | Gönderen kullanıcı numarası * |
+| `FROMUSER` | varchar |  | Gönderen kullanıcı * |
+| `TOUSERNR` | smallint |  | Alıcı kullanıcı numarası * |
+| `TOUSER` | varchar |  | Alıcı kullanıcı * |
+| `SUBJECT` | varchar |  | Konu * |
+| `TIME_` | int |  | Zaman * |
+| `LDATA` | image |  | İkili veri içeriği * |
+| `RELATEDNO` | varchar |  | İlgili kayıt numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `RELATEDTYP` | smallint |  | İlgili kayıt türü * |
+| `CARDTYPE` | smallint |  | Kart Türü * |
+| `RELATEDREF` | int |  | İlgili kayıt referansı * |
+| `OPERATIONMSG` | varchar |  | İşlem mesajı * |
+| `OPERATIONTYP` | smallint |  | İşlem türü * |
+
+**İndeksler:** `FROMUSERNR`; `TOUSERNR`; `DATE_` + `TIME_` + `PRIORITY`
+
+
+## L_MESSAGEATT
+
+Mesaj ekleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `MESSAGEREF` | int |  | Mesaj referansı * |
+| `ATTIDX` | smallint |  | Ek sırası * |
+| `FILENAME` | varchar |  | Dosya adı * |
+| `FILESIZE` | float |  | Dosya boyutu * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `MESSAGEREF`
+
+
+## L_SMS
+
+SMS görevleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `CODE` | varchar |  | Kod * |
+| `BEGDATE` | datetime |  | Başlangıç tarihi * |
+| `BEGTIME` | int |  | Başlangıç saati * |
+| `STATUS` | smallint |  | Durum * |
+| `USERNR` | smallint |  | Kullanıcı numarası * |
+| `DEFINITION_` | varchar |  | Açıklama * |
+| `REPEATTYPE` | smallint |  | Tekrar türü * |
+| `REPDATE` | datetime |  | Tekrar tarihi * |
+| `REPTIME` | int |  | Tekrar saati * |
+| `REPMONTH` | smallint |  | Tekrar ayı * |
+| `REPDAY36` | smallint |  | Tekrar günü 36 * |
+| `CARDTYPE` | smallint |  | Kart Türü * |
+| `MISSEDSMSCOUNT` | smallint |  | Gönderilemeyen SMS sayısı * |
+| `SMSSERVICE` | smallint |  | SMS servisi * |
+| `SENDEDSMSCOUNT` | smallint |  | Gönderilen SMS sayısı * |
+| `SMSFIRMS` | varchar |  | SMS firmaları * |
+| `SUPPLIERCODE` | varchar |  | Tedarikçi kodu * |
+| `SMSUSERS` | varchar |  | SMS kullanıcıları * |
+| `SMSLOCK` | smallint |  | SMS kilidi * |
+| `ISSMS` | smallint |  | SMS gönder * |
+| `LASTSMSDAY` | datetime |  | Son SMS tarihi * |
+| `GRPCODE` | varchar |  | Grup Kodu * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İndeksler:** `BEGDATE` + `BEGTIME`
+
+
+## L_SMSUSER
+
+SMS kullanıcıları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `SURNAME` | varchar |  | Soyadı * |
+| `TELONE` | varchar |  | Telefon 1 * |
+| `ACTIVESTATUS` | smallint |  | Etkinlik durumu * |
+| `SUPPLIERCONFIRMED` | smallint |  | Sağlayıcı onayladı * |
+
+
+## LG_XXX_MBLINFOUSER
+
+Mobil bilgilendirme kullanıcıları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `USERTYPE` | smallint |  | Kullanıcı türü * |
+| `CARDREF` | int |  | Kart Referansı * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `SURNAME` | varchar |  | Soyadı * |
+| `PHONENUMBER` | varchar |  | Telefon numarası * |
+| `SPECODE` | varchar |  | Özel Kod * |
+| `CYPHCODE` | varchar |  | Yetki Kodu * |
+| `MBLTYPE` | int |  | Mobil tür * |
+| `TCKNO` | varchar |  | T.C. kimlik numarası * |
+
+
+## LG_XXX_MBLINFOGROUP
+
+Mobil bilgilendirme grupları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `CODE` | varchar |  | Kod * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `SPECODE` | varchar |  | Özel Kod * |
+| `CYPHCODE` | varchar |  | Yetki Kodu * |
+| `GROUPID` | varchar |  | Grup kimliği * |
+| `MBLTYPE` | int |  | Mobil tür * |
+
+**İndeksler:** `CODE` + `MBLTYPE`
+
+
+## LG_XXX_MBLINFUSRGRPLN
+
+Mobil bilgilendirme kullanıcı/grup bağlantıları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `MBLINFUSERREF` | int |  | Mobil bilgilendirme kullanıcısı referansı * |
+| `MBLINFGROUPREF` | int |  | Mobil bilgilendirme grubu referansı * |
+| `LINENR` | smallint |  | Satır numarası * |
+| `MBLTYPE` | smallint |  | Mobil tür * |

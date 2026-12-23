@@ -34,9 +34,44 @@
 | [`LG_XXX_XX_BNFLINE`](../moduller/10-banka.md#lg_xxx_xx_bnfline) | Banka hareketleri | `BNACCREF`, `DATE_`, `TRCODE`, `SIGN`, `AMOUNT` |
 | [`LG_XXX_XX_PAYTRANS`](../moduller/11-odeme.md#lg_xxx_xx_paytrans) | Ödeme/tahsilat ve borç kapama | `CARDREF`, `DATE_`, `TOTAL`, `PAID` |
 | [`LG_XXX_EMUHACC`](../moduller/13-muhasebe.md#lg_xxx_emuhacc) | Muhasebe hesap planı | `CODE`, `DEFINITION_` |
-| [`LG_XXX_XX_EMFLINE`](../moduller/13-muhasebe.md#lg_xxx_xx_emfline) | Muhasebe fişi satırları * | `ACCOUNTREF`, `ACCFICHEREF`, `DATE_`, `DEBIT`, `CREDIT` |
+| [`LG_XXX_XX_EMFLINE`](../moduller/13-muhasebe.md#lg_xxx_xx_emfline) | Muhasebe fişi satırları | `ACCOUNTREF`, `ACCFICHEREF`, `DATE_`, `DEBIT`, `CREDIT` |
 
-Sonunda `*` olan tablolar GO kaynağında görülmedi, Tiger rehberinden alındı.
+Sonunda `*` olan tablolar GO kaynağında görülmedi, Tiger rehberinden alındı. `‡` olanlar yalnızca GO ve Tiger için ortak yazılmış sorgularda görüldü.
+
+## Yardımcı tablolar
+
+| Tablo | İçerik | Öne çıkan alanlar |
+|---|---|---|
+| [`LG_SLSMAN`](../moduller/06-satis-ve-fiyat.md#lg_slsman) | Satış elemanları (firmalar ortak) | `FIRMNR`, `CODE`, `DEFINITION_` |
+| [`LG_XXX_SLSCLREL`](../moduller/06-satis-ve-fiyat.md#lg_xxx_slsclrel) | Satış elemanı ve cari bağlantıları | `SALESMANREF`, `CLIENTREF` |
+| [`LG_XXX_INVDEF`](../moduller/01-malzeme.md#lg_xxx_invdef) | Malzemenin ambar bazında stok seviyeleri | `ITEMREF`, `INVENNO`, `MINLEVEL`, `SAFELEVEL`, `MAXLEVEL` |
+| [`LG_XXX_PRCLIST`](../moduller/06-satis-ve-fiyat.md#lg_xxx_prclist) | Alış ve satış fiyatları | `CARDREF`, `PTYPE`, `PRICE`, `BEGDATE`, `ENDDATE` |
+| [`LG_XXX_SHIPINFO`](../moduller/03-cari.md#lg_xxx_shipinfo) | Sevkiyat adresleri | `CLIENTREF`, `CODE`, `ADDR1`, `CITY` |
+| [`LG_XXX_PROJECT`](../moduller/19-proje.md#lg_xxx_project) | Projeler | `CODE`, `NAME` |
+| [`LG_XXX_VARIANT`](../moduller/02-birim-ve-varyant.md#lg_xxx_variant) | Malzeme varyantları ‡ | `ITEMREF`, `CODE`, `NAME` |
+| [`LG_XXX_SUPPASGN`](../moduller/24-tedarikci-degerlendirme.md#lg_xxx_suppasgn) | Malzemenin tedarikçileri ‡ | `ITEMREF`, `CLIENTREF`, `PRIORITY` |
+| [`LG_XXX_XX_EINVOICEDET`](../moduller/17-e-belge.md#lg_xxx_xx_einvoicedet) | e-Fatura ayrıntıları * | `INVOICEREF` |
+| [`LG_XXX_XX_EARCHIVEDET`](../moduller/17-e-belge.md#lg_xxx_xx_earchivedet) | e-Arşiv ayrıntıları | `INVOICEREF` |
+| [`LG_XXX_XX_APPROVAL`](../moduller/20-is-akisi.md#lg_xxx_xx_approval) | Onay kayıtları * | `LOGICALREF` |
+| [`LG_XXX_XX_HISTORY`](../moduller/22-dokuman-ve-rapor.md#lg_xxx_xx_history) | Kayıt değişiklik geçmişi (dönem bazında) | `DATAREF`, `TABLEID`, `MODIFTXT` |
+| [`L_CAPIPERIOD`](../moduller/23-sistem.md#l_capiperiod) | Firma dönemleri | `FIRMNR`, `NR`, `BEGDATE`, `ENDDATE` |
+| [`L_CAPIUSER`](../moduller/23-sistem.md#l_capiuser) | Kullanıcılar | `NR`, `NAME` |
+| [`L_DAILYEXCHANGES`](../moduller/21-genel-tanimlar.md#l_dailyexchanges) | Günlük döviz kurları ‡ | `DATE_`, `CRTYPE`, `RATES1` |
+
+## Toplam görünümleri
+
+| Görünüm | Ne için | Öne çıkan alanlar |
+|---|---|---|
+| [`LV_XXX_XX_GNTOTST`](../moduller/25-lv-gorunumleri.md#lv_xxx_xx_gntotst) | Güncel ambar stoku | `STOCKREF`, `INVENNO`, `ONHAND` |
+| [`LV_XXX_XX_STINVTOT`](../moduller/25-lv-gorunumleri.md#lv_xxx_xx_stinvtot) | Tarih bazında ambar stoku | `STOCKREF`, `INVENNO`, `DATE_`, `ONHAND` |
+| [`LV_XXX_XX_VRNTINVTOT`](../moduller/25-lv-gorunumleri.md#lv_xxx_xx_vrntinvtot) | Tarih bazında varyant stoku | `VARIANTREF`, `INVENNO`, `ONHAND` |
+| [`LV_XXX_XX_GNTOTCL`](../moduller/25-lv-gorunumleri.md#lv_xxx_xx_gntotcl) | Cari bakiyesi | `CARDREF`, `TOTTYP`, `DEBIT`, `CREDIT` |
+| [`LV_XXX_XX_CLTOTFIL`](../moduller/25-lv-gorunumleri.md#lv_xxx_xx_cltotfil) | Aylık cari toplamları | `CARDREF`, `MONTH_`, `DEBIT`, `CREDIT` |
+| [`LV_XXX_XX_EMUHTOT`](../moduller/25-lv-gorunumleri.md#lv_xxx_xx_emuhtot) | Mizan | `ACCOUNTREF`, `TOTTYPE`, `MONTH_`, `DEBIT`, `CREDIT` |
+| [`LV_XXX_XX_STINVENS`](../moduller/25-lv-gorunumleri.md#lv_xxx_xx_stinvens) | Aylık alış ve satış toplamları | `STOCKREF`, `MONTH_`, `SALES_AMOUNT`, `PURCHASES_AMOUNT` |
+| [`LV_XXX_XX_SRVTOT`](../moduller/25-lv-gorunumleri.md#lv_xxx_xx_srvtot) | Aylık hizmet toplamları | `CARDREF`, `MONTH_`, `TOTALS_AMOUNT` |
+
+Bütün görünümler: [LV görünümleri](../moduller/25-lv-gorunumleri.md)
 
 ## Fatura türleri (`INVOICE.TRCODE`)
 
@@ -124,6 +159,10 @@ Sonunda `*` olan tablolar GO kaynağında görülmedi, Tiger rehberinden alınd�
 ## Fiyat kartı (`PRCLIST`)
 
 `PTYPE`: 1 alış fiyatı, 2 satış fiyatı.
+
+## Muhasebe fişi türleri (`EMFICHE.TRCODE`)
+
+`TRCODE`: 1 açılış, 2 tahsil, 3 tediye, 4 mahsup, 5 özel, 6 kur farkı, 7 kapanış. GO 3 kılavuzu bunlara enflasyon muhasebesi ve UFRS düzeltme fişlerini ekler.
 
 ## Borç ve alacak
 

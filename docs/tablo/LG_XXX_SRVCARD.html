@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_SRVCARD tablosu: Alınan ve verilen hizmet kartları | Logo GO</title>
-<meta name="description" content="Logo GO LG_XXX_SRVCARD tablosu: Alınan ve verilen hizmet kartları. 14 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
+<meta name="description" content="Logo GO LG_XXX_SRVCARD tablosu: Alınan ve verilen hizmet kartları. 20 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_SRVCARD.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -23,7 +23,7 @@
 <tr><td><code>CARDTYPE</code></td><td>Kart tipi (1: Alınan hizmet kartları, 2: Verilen hizmet kartları) *</td><td>smallint</td></tr>
 <tr><td><code>CODE</code></td><td>Hizmet Kartı Kodu</td><td>varchar (17)</td></tr>
 <tr><td><code>DEFINITION_</code></td><td>Hizmet Kartı Açıklaması</td><td>varchar (51)</td></tr>
-<tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar (11)</td></tr>
 <tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
 <tr><td><code>VAT</code></td><td>KDV *</td><td>float</td></tr>
 <tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı *</td><td>int</td></tr>
@@ -32,6 +32,12 @@
 <tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
 <tr><td><code>RETURNVAT</code></td><td>Satışlar KDV Oranı *</td><td>float</td></tr>
 <tr><td><code>IMPORTEXPNS</code></td><td>İthalat Giderleri *</td><td>smallint</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Özel kod 2</td><td>varchar</td></tr>
+<tr><td><code>SPECODE3</code></td><td>Özel kod 3</td><td>varchar</td></tr>
+<tr><td><code>SPECODE4</code></td><td>Özel kod 4</td><td>varchar</td></tr>
+<tr><td><code>SPECODE5</code></td><td>Özel kod 5</td><td>varchar</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA (ürün sınıflandırma) kodu †</td><td>varchar</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Tevkifat uygulanabilir (0: hayır, 1: evet) ‡</td><td>smallint</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
 <h2>Bağlandığı tablolar</h2>
@@ -40,12 +46,12 @@
 <tr><td><code>PAYMENTREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a>, <a href="LG_XXX_SRVUNITA.html"><code>LG_XXX_SRVUNITA</code></a>, <a href="LG_XXX_XX_SRVTOT.html"><code>LG_XXX_XX_SRVTOT</code></a>, <a href="LG_XXX_XX_SRVNUMS.html"><code>LG_XXX_XX_SRVNUMS</code></a>, <a href="LG_XXX_CRDACREF.html"><code>LG_XXX_CRDACREF</code></a></p>
+<p><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a>, <a href="LG_XXX_SRVUNITA.html"><code>LG_XXX_SRVUNITA</code></a>, <a href="LG_XXX_XX_SRVTOT.html"><code>LG_XXX_XX_SRVTOT</code></a>, <a href="LG_XXX_XX_SRVNUMS.html"><code>LG_XXX_XX_SRVNUMS</code></a>, <a href="LG_XXX_CRDACREF.html"><code>LG_XXX_CRDACREF</code></a>, <a href="LV_XXX_XX_SRVNUMS.html"><code>LV_XXX_XX_SRVNUMS</code></a>, <a href="LV_XXX_XX_SRVTOT.html"><code>LV_XXX_XX_SRVTOT</code></a></p>
 <h2>İndeksler</h2>
 <p>CARDTYPE + CODE; CARDTYPE + DEFINITION_ + LOGICALREF; CARDTYPE + ACTIVE + CODE; CARDTYPE + ACTIVE + DEFINITION_ + LOGICALREF; UNITSETREF + LOGICALREF + SITEID + ORGLOGICREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/07-hizmet.md#lg_xxx_srvcard">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

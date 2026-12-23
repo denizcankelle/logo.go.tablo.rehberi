@@ -7,8 +7,8 @@
 | [`LG_XXX_BNCARD`](#lg_xxx_bncard) | Banka kartları | 37 |
 | [`LG_XXX_BANKACC`](#lg_xxx_bankacc) | Banka hesapları | 36 |
 | [`LG_XXX_XX_BNFICHE`](#lg_xxx_xx_bnfiche) | Banka fişlerinin başlık bilgileri | 45 |
-| [`LG_XXX_XX_BNFLINE`](#lg_xxx_xx_bnfline) | Banka hareketleri | 86 |
-| [`LG_XXX_XX_BNTOTFIL`](#lg_xxx_xx_bntotfil) | Banka hesaplarının aylık toplamları * | 7 |
+| [`LG_XXX_XX_BNFLINE`](#lg_xxx_xx_bnfline) | Banka hareketleri | 87 |
+| [`LG_XXX_XX_BNTOTFIL`](#lg_xxx_xx_bntotfil) | Banka hesaplarının aylık toplamları ‡ | 7 |
 | [`LG_XXX_XX_GNTOTBN`](#lg_xxx_xx_gntotbn) | Banka hesabı genel toplamları * | 7 |
 | [`LG_XXX_BNCREDITCARD`](#lg_xxx_bncreditcard) | Banka kredi kartları (kredi tanımları) * | 55 |
 | [`LG_XXX_BNCREPAYTR`](#lg_xxx_bncrepaytr) | Banka kredisi geri ödeme hareketleri | 45 |
@@ -26,7 +26,7 @@ Banka kartları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `ACTIVE` | smallint |  | Durum (0: Kullanımda, 1: Kullanım dışı) * |
+| `ACTIVE` | smallint |  | Durum (0: Kullanımda, 1: Kullanım dışı) ‡ |
 | `CODE` | varchar | 12 | Banka Kodu |
 | `DEFINITION_` | varchar | 51 | Banka Adı |
 | `BRANCH` | varchar | 21 | Banka Şubesi * |
@@ -71,7 +71,7 @@ Banka hesapları
 | `DEFINITION_` | varchar | 51 | Banka Hesabı Adı |
 | `SPECODE` | varchar | 11 | Özel Kod * |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu * |
-| `BANKREF` | int |  | Banka Referansı * |
+| `BANKREF` | int |  | Banka Referansı |
 | `CHECKMARGIN` | float |  | Çek Kredi Marjı * |
 | `NOTEMARGIN` | float |  | Senet kredi marjı * |
 | `CHECKLIMIT` | float |  | Çek Kredi Limiti * |
@@ -83,8 +83,8 @@ Banka hesapları
 | `FONPER` | float |  | Fon Oranı * |
 | `CURRENCY` | smallint |  | Hesap Para Birimi * |
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı * |
-| `ACTIVE` | smallint |  | Durum (0: Kullanımda, 1: Kullanım dışı) * |
-| `ACCOUNTNO` | varchar | 17 | Genel Muhasebe Hesabı Numarası * |
+| `ACTIVE` | smallint |  | Durum (0: Kullanımda, 1: Kullanım dışı) ‡ |
+| `ACCOUNTNO` | varchar | 17 | Genel Muhasebe Hesabı Numarası ‡ |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) * |
 | `WFSTATUS` | int |  | Kullanımda Değil * |
 | `KKUSAGE` | smallint |  | Kredi Kartı Hareketleri * |
@@ -168,7 +168,7 @@ Banka hareketleri
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `BANKREF` | int |  | Banka Referansı |
 | `BNACCREF` | int |  | Banka Hesabı Referansı |
-| `CLIENTREF` | int |  | Cari Hesap referansı * |
+| `CLIENTREF` | int |  | Cari Hesap referansı ‡ |
 | `ACCOUNTREF` | int |  | Genel Muhasebe Hesabı referansı * |
 | `CENTERREF` | int |  | Masraf Merkezi referansı * |
 | `BNACCOUNTREF` | int |  | Banka Genel Muhasebe Hesabı Referansı |
@@ -181,7 +181,7 @@ Banka hareketleri
 | `BRANCH` | smallint |  | İşyeri * |
 | `SIGN` | smallint |  | Borç/Alacak İşareti |
 | `TRCODE` | smallint |  | İşlem türü (1: banka İşlem 2: virman işlemi 3: gelen hava. 4: gönd.hava. 5: açılış işlemi) |
-| `MODULENR` | smallint |  | Modül Numarası (6: Çek/Senet; 7: Banka; 10: Kasa) * |
+| `MODULENR` | smallint |  | Modül Numarası (6: Çek/Senet; 7: Banka; 10: Kasa) ‡ |
 | `LINENR` | smallint |  | Satır Numarası * |
 | `SPECODE` | varchar | 11 | Özel Kod * |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu * |
@@ -194,7 +194,7 @@ Banka hareketleri
 | `TRRATE` | float |  | İşlem dövizi kuru |
 | `TRNET` | float |  | İşlem dövizi tutarı |
 | `REPORTRATE` | float |  | RD Kuru * |
-| `REPORTNET` | float |  | RD Tutarı * |
+| `REPORTNET` | float |  | RD Tutarı ‡ |
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı * |
 | `ACCFICHEREF` | int |  | Genel Muhasebe Fişi Referansı * |
 | `PRINTCNT` | smallint |  | Basılmış Toplam Hesap * |
@@ -238,6 +238,7 @@ Banka hareketleri
 | `TRANGRPNO` | varchar | 10 | Hareket grup numarası (öndeğer) * |
 | `BANKREFNR` | varchar | 25 | Banka Referans Numarası * |
 | `CUSTOMDOCNR` | varchar | 17 | Gümrük belge numarası * |
+| `EMFLINEREF` | int |  | Muhasebe satırı referansı |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -269,7 +270,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_XX_BNTOTFIL
 
-Banka hesaplarının aylık toplamları *
+Banka hesaplarının aylık toplamları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 

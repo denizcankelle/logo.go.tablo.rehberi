@@ -1,6 +1,6 @@
 # e-Belge Modülü
 
-[← Ana sayfa](../README.md) · 10 tablo
+[← Ana sayfa](../README.md) · 24 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -11,9 +11,23 @@
 | [`LG_XXX_XX_RESPONSEHISTORY`](#lg_xxx_xx_responsehistory) | e-Belge yanıt geçmişi * | 9 |
 | [`LG_XXX_EBOOKINFO`](#lg_xxx_ebookinfo) | e-Defter dönem bilgileri * | 67 |
 | [`LG_XXX_EBOOKPARAMS`](#lg_xxx_ebookparams) | e-Defter parametreleri * | 51 |
-| [`LG_XXX_XX_EBOOKDETAILDOC`](#lg_xxx_xx_ebookdetaildoc) | e-Defter belge detayları * | 12 |
+| [`LG_XXX_XX_EBOOKDETAILDOC`](#lg_xxx_xx_ebookdetaildoc) | e-Defter belge detayları | 12 |
 | [`LG_XXX_XX_GIBACCFICHE`](#lg_xxx_xx_gibaccfiche) | GİB defter beyan fişleri * | 27 |
 | [`LG_XXX_XX_GIBACCFICHELN`](#lg_xxx_xx_gibaccficheln) | GİB defter beyan fişi satırları * | 40 |
+| [`LG_XXX_XX_EINVOICELOG`](#lg_xxx_xx_einvoicelog) | e-Fatura eşleştirme kayıtları * | 23 |
+| [`LG_XXX_XX_LDXRECDELREQ`](#lg_xxx_xx_ldxrecdelreq) | LDX kayıt silme istekleri * | 14 |
+| [`LG_XXX_XX_SPECTEMPLATES`](#lg_xxx_xx_spectemplates) | Özel e-belge tasarım şablonları * | 7 |
+| [`L_DRIVERS`](#l_drivers) | Şoförler * | 6 |
+| [`L_GIBDOCTYPE`](#l_gibdoctype) | GİB belge türleri * | 8 |
+| [`L_GIBLINETYPE`](#l_giblinetype) | GİB satır türleri * | 4 |
+| [`L_GIBRECTYPE`](#l_gibrectype) | GİB kayıt türleri * | 6 |
+| [`L_GIBSUBRECTYPE`](#l_gibsubrectype) | GİB kayıt alt türleri * | 9 |
+| [`L_GIBDOCLINETYPEREL`](#l_gibdoclinetyperel) | GİB belge ve satır türü eşleşmeleri * | 4 |
+| [`L_GIBLINERECTYPEREL`](#l_giblinerectyperel) | GİB satır ve kayıt türü eşleşmeleri * | 3 |
+| [`L_GIBLNSBRCTYPREL`](#l_giblnsbrctyprel) | GİB satır ve kayıt alt türü eşleşmeleri * | 3 |
+| [`L_GIBFAREGTYPE`](#l_gibfaregtype) | GİB sabit kıymet türleri * | 7 |
+| [`L_GIBOTHERPARAMS`](#l_gibotherparams) | GİB diğer parametreleri * | 5 |
+| [`L_GIBMMPARAM`](#l_gibmmparam) | GİB entegrasyon anahtarları * | 3 |
 
 ## LG_XXX_XX_EINVOICEDET
 
@@ -128,9 +142,9 @@ e-Arşiv fatura detayları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `INVOICEREF` | int |  | Fatura Referansı * |
+| `INVOICEREF` | int |  | Fatura Referansı ‡ |
 | `INSTALLMENTNUMBER` | varchar |  | Taksit sayısı * |
-| `EARCHIVESTATUS` | smallint |  | e-Arşiv durumu * |
+| `EARCHIVESTATUS` | smallint |  | e-Arşiv durumu ‡ |
 | `SENDMOD` | smallint |  | Gönderim şekli * |
 | `INTSALESADDR` | varchar |  | İnternet satış adresi * |
 | `INTPAYMENTDESC` | varchar |  | İnternet satışı ödeme açıklaması * |
@@ -393,7 +407,7 @@ e-Defter parametreleri *
 
 ## LG_XXX_XX_EBOOKDETAILDOC
 
-e-Defter belge detayları *
+e-Defter belge detayları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -402,7 +416,7 @@ e-Defter belge detayları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
-| `EMFICHEREF` | int |  | Muhasebe fişi referansı * |
+| `EMFICHEREF` | int |  | Muhasebe fişi referansı † |
 | `DOCUMENTTYPE` | smallint |  | Belge türü * |
 | `EXPLAIN` | varchar |  | Açıklama * |
 | `DOCUMENTNR` | varchar |  | Belge numarası * |
@@ -410,7 +424,7 @@ e-Defter belge detayları *
 | `PAYTYPE` | varchar |  | Ödeme türü * |
 | `UNDOCUMENTED` | smallint |  | Belgesiz * |
 | `NOPAYMENT` | smallint |  | Ödemesiz * |
-| `EMFLINEREF` | int |  | Muhasebe satırı referansı * |
+| `EMFLINEREF` | int |  | Muhasebe satırı referansı † |
 | `MODULENR` | smallint |  | Modül numarası * |
 | `SOURCEFREF` | int |  | Tanımlanmış modülde fiş referansı * |
 
@@ -506,3 +520,271 @@ GİB defter beyan fişi satırları *
 | `GIBFAREGSALESREF` | int |  | GİB sabit kıymet satışı referansı * |
 | `PERIODICITY` | smallint |  | Dönemsellik * |
 | `PARENTPERCTYGIBID` | varchar |  | Üst dönemsellik kaydının GİB kimliği * |
+
+
+## LG_XXX_XX_EINVOICELOG
+
+e-Fatura eşleştirme kayıtları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `INVFCNO` | varchar |  | Fatura numarası * |
+| `INVFCDATE` | datetime |  | Fatura tarihi * |
+| `STFCNO` | varchar |  | İrsaliye numarası * |
+| `STFCDATE` | datetime |  | İrsaliye tarihi * |
+| `STFCNOIN` | varchar |  | Gelen irsaliye numarası * |
+| `STFCREF` | int |  | Malzeme Fişleri Referansı * |
+| `ITEMCODE` | varchar |  | Malzeme kodu * |
+| `UOMCODE` | varchar |  | Birim kodu * |
+| `AMOUNT` | float |  | Miktar/tutar * |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı * |
+| `UOMREF` | int |  | Birim referansı * |
+| `ERRORTYP` | smallint |  | Hata türü * |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İndeksler:** `INVFCNO`; `ITEMCODE`
+
+
+## LG_XXX_XX_LDXRECDELREQ
+
+LDX kayıt silme istekleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `DOCTYPE` | smallint |  | Belge türü * |
+| `DOCREF` | int |  | Belge referansı * |
+| `DOCTRCODE` | smallint |  | Belge hareket türü * |
+| `DOCNUMBER` | varchar |  | Belge numarası * |
+| `DOCDATE` | datetime |  | Belge tarihi * |
+| `DOCAUXCODE` | varchar |  | Belge özel kodu * |
+| `DOCDESC` | varchar |  | Belge açıklaması * |
+| `ARPLID` | varchar |  | Cari hesap kimliği * |
+| `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı * |
+| `PARAM1` | int |  | Parametre 1 * |
+| `PARAM2` | varchar |  | Parametre 2 * |
+| `PARAM3` | int |  | Parametre 3 * |
+| `PARAM4` | varchar |  | Parametre 4 * |
+
+
+## LG_XXX_XX_SPECTEMPLATES
+
+Özel e-belge tasarım şablonları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `HEADERREF` | int |  | Başlık referansı * |
+| `DOCTYPE` | smallint |  | Belge türü * |
+| `EDOCTYPE` | smallint |  | e-Belge türü * |
+| `SPECCODE` | varchar |  | Özel Kod * |
+| `TEMPLATENAME` | varchar |  | Şablon adı * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `HEADERREF` + `DOCTYPE` + `EDOCTYPE` + `SPECCODE`
+
+
+## L_DRIVERS
+
+Şoförler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TCNO` | varchar |  | T.C. kimlik numarası * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `SURNAME` | varchar |  | Soyadı * |
+| `PLATENUM` | varchar |  | Plaka * |
+| `CHASSISNUM` | varchar |  | Dorse/şasi numarası * |
+
+**İndeksler:** `NAME`
+
+
+## L_GIBDOCTYPE
+
+GİB belge türleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBCODE` | varchar |  | GİB kodu * |
+| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `SIMPLEMETHOD` | smallint |  | Basit usul için geçerli * |
+| `IDACCOUNT` | smallint |  | İşletme hesabı için geçerli * |
+| `SELFEMP` | smallint |  | Serbest meslek için geçerli * |
+| `FCTYPE` | smallint |  | Fiş türü * |
+| `SERIALREQUIRED` | smallint |  | Seri zorunlu * |
+
+
+## L_GIBLINETYPE
+
+GİB satır türleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBCODE` | varchar |  | GİB kodu * |
+| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `FCTYPE` | smallint |  | Fiş türü * |
+
+
+## L_GIBRECTYPE
+
+GİB kayıt türleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBCODE` | varchar |  | GİB kodu * |
+| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `FCTYPE` | smallint |  | Fiş türü * |
+| `SUBRECUSETYPE` | smallint |  | Alt kayıt türü kullanımı * |
+| `CONSTSUBRECTYPREF` | int |  | Sabit alt kayıt türü referansı * |
+
+
+## L_GIBSUBRECTYPE
+
+GİB kayıt alt türleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBCODE` | varchar |  | GİB kodu * |
+| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `FCTYPE` | smallint |  | Fiş türü * |
+| `RECGIBCODE` | varchar |  | Kayıt türünün GİB kodu * |
+| `GIBID` | varchar |  | GİB kimliği * |
+| `GIBCLIENTID` | varchar |  | GİB istemci kimliği * |
+| `GIBRECTYPREF` | int |  | GİB kayıt türü referansı * |
+| `GIBUPDATE` | smallint |  | GİB güncelleme bilgisi * |
+
+
+## L_GIBDOCLINETYPEREL
+
+GİB belge ve satır türü eşleşmeleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBBOOKTYPE` | smallint |  | GİB defter türü * |
+| `GIBDOCTYPREF` | int |  | GİB belge türü referansı * |
+| `GIBLINETYPREF` | int |  | GİB satır türü referansı * |
+
+
+## L_GIBLINERECTYPEREL
+
+GİB satır ve kayıt türü eşleşmeleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBDOCLINETYPREF` | int |  | GİB belge/satır türü referansı * |
+| `GIBRECTYPREF` | int |  | GİB kayıt türü referansı * |
+
+
+## L_GIBLNSBRCTYPREL
+
+GİB satır ve kayıt alt türü eşleşmeleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBLINERECTYPRELREF` | int |  | GİB satır/kayıt türü eşleşmesi referansı * |
+| `GIBSUBRECTYPREF` | int |  | GİB kayıt alt türü referansı * |
+
+
+## L_GIBFAREGTYPE
+
+GİB sabit kıymet türleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBCODE` | varchar |  | GİB kodu * |
+| `NOTIFNO` | varchar |  | Tebliğ numarası * |
+| `ITEMNO` | varchar |  | Madde numarası * |
+| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `RATE` | float |  | Oran * |
+| `YEAR_` | smallint |  | Yıl * |
+
+
+## L_GIBOTHERPARAMS
+
+GİB diğer parametreleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBCODE` | varchar |  | GİB kodu * |
+| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `FCTYPE` | smallint |  | Fiş türü * |
+| `RATE` | float |  | Oran * |
+
+
+## L_GIBMMPARAM
+
+GİB entegrasyon anahtarları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `GIBMMAPIKEY` | varchar |  | GİB API anahtarı * |
+| `GIBMMAPISECRET` | varchar |  | GİB API gizli anahtarı * |

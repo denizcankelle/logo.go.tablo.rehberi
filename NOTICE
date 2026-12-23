@@ -10,6 +10,10 @@ Bu çalışma aşağıdaki açık kaynak projelerden derlenen ve değiştirilen 
 - canberkdoger/logo-tiger-araclar (https://github.com/canberkdoger/logo-tiger-araclar), Tiger rehberi üzerinden
   Copyright (c) 2025 Canberk Doger, MIT License, metni: lisanslar/MIT-logo-tiger-araclar.txt
 
+- wolcy97/logo-erp-rehberi (https://github.com/wolcy97/logo-erp-rehberi)
+  Apache License 2.0, metni: lisanslar/Apache-2.0.txt
+  Alınan: LV_ görünümlerinin sütun adları ve tipleri. Açıklamalar yeniden yazıldı.
+
 Değişiklikler: tablolar Logo GO kapsamına göre seçildi ve modüllere yeniden ayrıldı,
 GO kaynaklarında görülmeyen tablo ve alanlar işaretlendi, GO 3'te görülen yeni alanlar
 ve raporlar eklendi, bazı tip ve açıklamalar düzeltildi.

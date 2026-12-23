@@ -1,23 +1,24 @@
 # Fiyat, Satış Tanımları ve Kampanya Modülü
 
-[← Ana sayfa](../README.md) · 14 tablo
+[← Ana sayfa](../README.md) · 15 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_PRCLIST`](#lg_xxx_prclist) | Alış ve satış fiyatları | 44 |
+| [`LG_XXX_PRCLIST`](#lg_xxx_prclist) | Alış ve satış fiyatları | 48 |
 | [`LG_XXX_PRCLSTDIV`](#lg_xxx_prclstdiv) | Fiyatların geçerli olduğu işyerleri * | 3 |
-| [`LG_XXX_PRCARDS`](#lg_xxx_prcards) | Alış/satış promosyon kartları * | 167 |
-| [`LG_XXX_DECARDS`](#lg_xxx_decards) | İndirim ve masraf kartları * | 27 |
-| [`LG_XXX_ASCOND`](#lg_xxx_ascond) | Alış/satış koşulları * | 16 |
-| [`LG_XXX_CAMPAIGN`](#lg_xxx_campaign) | Kampanya kartları * | 66 |
+| [`LG_XXX_PRCARDS`](#lg_xxx_prcards) | Alış/satış promosyon kartları ‡ | 167 |
+| [`LG_XXX_DECARDS`](#lg_xxx_decards) | İndirim ve masraf kartları | 28 |
+| [`LG_XXX_ASCOND`](#lg_xxx_ascond) | Alış/satış koşulları ‡ | 16 |
+| [`LG_XXX_CAMPAIGN`](#lg_xxx_campaign) | Kampanya kartları ‡ | 66 |
 | [`LG_XXX_CMPGNLINE`](#lg_xxx_cmpgnline) | Kampanya satırları * | 17 |
-| [`LG_XXX_SLSMAN`](#lg_xxx_slsman) | Satış elemanları (firma bazında) * | 26 |
-| [`LG_SLSMAN`](#lg_slsman) | Satış elemanları (firmalar için ortak) * | 28 |
-| [`LG_XXX_SLSCLREL`](#lg_xxx_slsclrel) | Satış elemanı ve cari hesap bağlantıları * | 10 |
+| [`LG_XXX_SLSMAN`](#lg_xxx_slsman) | Satış elemanları (firma bazında) ‡ | 26 |
+| [`LG_SLSMAN`](#lg_slsman) | Satış elemanları (firmalar için ortak) | 28 |
+| [`LG_XXX_SLSCLREL`](#lg_xxx_slsclrel) | Satış elemanı ve cari hesap bağlantıları | 10 |
 | [`LG_SLSCLREL`](#lg_slsclrel) | Satış elemanı ve müşteri/tedarikçi bağlantıları * | 6 |
-| [`LG_XXX_TARGETS`](#lg_xxx_targets) | Satış elemanı hedefleri * | 27 |
+| [`LG_XXX_TARGETS`](#lg_xxx_targets) | Satış elemanı hedefleri ‡ | 27 |
 | [`LG_XXX_MARKETPLACE`](#lg_xxx_marketplace) | Pazaryeri tanımları * | 3 |
-| [`L_TRADGRP`](#l_tradgrp) | Ticari işlem grupları * | 3 |
+| [`L_TRADGRP`](#l_tradgrp) | Ticari işlem grupları ‡ | 3 |
+| [`LG_XXX_TRADGRPAYPLANCON`](#lg_xxx_tradgrpayplancon) | Ticari işlem grubu ve ödeme planı bağlantıları * | 4 |
 
 ## LG_XXX_PRCLIST
 
@@ -31,26 +32,26 @@ Alış ve satış fiyatları
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CARDREF` | int |  | Kart Referansı |
-| `CLIENTCODE` | varchar | 17 | Cari Hesap Kodu * |
-| `CLSPECODE` | varchar |  | Cari Hesap Özel Kodu * |
-| `PAYPLANREF` | int |  | Ödeme Planı Referansı * |
+| `CLIENTCODE` | varchar | 17 | Cari Hesap Kodu |
+| `CLSPECODE` | varchar |  | Cari Hesap Özel Kodu |
+| `PAYPLANREF` | int |  | Ödeme Planı Referansı |
 | `PRICE` | float |  | Birim fiyat |
-| `UOMREF` | int |  | Birim referansı * |
+| `UOMREF` | int |  | Birim referansı |
 | `INCVAT` | smallint |  | KDV (0: Hariç, 1: Dahil) * |
-| `CURRENCY` | smallint |  | Döviz Türü * |
-| `PRIORITY` | smallint |  | Öncelik * |
+| `CURRENCY` | smallint |  | Döviz Türü |
+| `PRIORITY` | smallint |  | Öncelik |
 | `PTYPE` | smallint |  | Fiyat türü (1: Satınalma fiyatı; 2: Satış fiyatı) |
 | `MTRLTYPE` | smallint |  | Malzeme Türü * |
 | `LEADTIME` | int |  | Temin süresi * |
-| `BEGDATE` | datetime |  | Başlangıç tarihi * |
-| `ENDDATE` | datetime |  | Bitiş Tarihi * |
+| `BEGDATE` | datetime |  | Başlangıç tarihi |
+| `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `CONDITION` | varchar | 81 | Koşul * |
 | `SHIPTYP` | varchar | 5 | Teslimat Şekli * |
 | `SPECIALIZED` | smallint |  | Kullanımda Değil * |
 | `WFSTATUS` | int |  | Kullanımda Değil * |
-| `UNITCONVERT` | smallint |  | Birim çevrimi yapılacak * |
+| `UNITCONVERT` | smallint |  | Birim çevrimi yapılacak |
 | `EXTACCESSFLAGS` | int |  | 1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir * |
-| `CYPHCODE` | varchar | 11 | Yetki Kodu * |
+| `CYPHCODE` | varchar | 11 | Yetki Kodu |
 | `ORGLOGOID` | varchar | 25 | Veri Merkezi * |
 | `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu * |
 | `BEGTIME` | int |  | Başlangıç Zamanı * |
@@ -60,6 +61,10 @@ Alış ve satış fiyatları
 | `GRPCODE` | varchar | 17 | Grup Kodu |
 | `ORDERNR` | smallint |  | Sıralama * |
 | `GENIUSPAYTYPE` | varchar | 3 | POS ödeme türü * |
+| `PRCALTERLMT1` | - |  | Fiyat değiştirme sınırı 1 (bir GO sorgusunda en yüksek indirim oranı olarak okunuyor) † |
+| `CLSPECODE2` | varchar |  | Cari hesap özel kodu 2 |
+| `BRANCH` | smallint |  | İşyeri numarası |
+| `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -94,7 +99,7 @@ Fiyatların geçerli olduğu işyerleri *
 
 ## LG_XXX_PRCARDS
 
-Alış/satış promosyon kartları *
+Alış/satış promosyon kartları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -300,7 +305,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_DECARDS
 
-İndirim ve masraf kartları *
+İndirim ve masraf kartları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -308,11 +313,11 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
-| `CARDTYPE` | smallint |  | İndirim / Masraf Kart Türü (1: Alış indirim; 2: Satış indirim; 3: Alış masraf; 4: Satış masraf) * |
-| `CODE` | varchar | 17 | İndirim / Masraf Kart Kodu * |
-| `DEFINITION_` | varchar | 51 | Açıklama * |
-| `SPECODE` | varchar | 11 | Özel Kod * |
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CARDTYPE` | smallint |  | İndirim / Masraf Kart Türü (1: Alış indirim; 2: Satış indirim; 3: Alış masraf; 4: Satış masraf) |
+| `CODE` | varchar | 17 | İndirim / Masraf Kart Kodu |
+| `DEFINITION_` | varchar | 51 | Açıklama |
+| `SPECODE` | varchar | 11 | Özel Kod |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu * |
 | `FORMULA` | varchar | 251 | Formül * |
 | `RNDVAL` | float |  | Yuvarlama tabanı * |
@@ -322,6 +327,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `LPRODSTAT` | smallint |  | Üretim durumu * |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı * |
 | `WFSTATUS` | int |  | Kullanımda Değil * |
+| `GLOBALCODE` | varchar |  | Uluslararası (global) kod † |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -330,7 +336,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_ASCOND
 
-Alış/satış koşulları *
+Alış/satış koşulları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -370,7 +376,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_CAMPAIGN
 
-Kampanya kartları *
+Kampanya kartları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -456,7 +462,7 @@ Kampanya satırları *
 | `UOMREF` | int |  | Birim referansı * |
 | `PROMISCLASS` | smallint |  | Malzeme Sınıfı * |
 | `LINEEXP` | varchar | 31 | Satır Açıklaması * |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF * |
+| `ACCOUNTREF` | int |  | Muhasebe hesabı referansı * |
 | `CENTERREF` | int |  | EMCENTER LOGICALREF * |
 | `VARIANTREF` | int |  | Varyant referansı * |
 | `PAYDEFREF` | int |  | Ödeme Planı Referansı * |
@@ -476,7 +482,7 @@ Kampanya satırları *
 
 ## LG_XXX_SLSMAN
 
-Satış elemanları (firma bazında) *
+Satış elemanları (firma bazında) ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -505,7 +511,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_SLSMAN
 
-Satış elemanları (firmalar için ortak) *
+Satış elemanları (firmalar için ortak)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -513,9 +519,9 @@ Satış elemanları (firmalar için ortak) *
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
-| `CODE` | varchar | 25 | Satış Temsilcisi Kodu * |
-| `DEFINITION_` | varchar | 51 | Satış Temsilcisi Açıklaması * |
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CODE` | varchar | 25 | Satış Temsilcisi Kodu |
+| `DEFINITION_` | varchar | 51 | Satış Temsilcisi Açıklaması |
 | `CARDTYPE` | smallint |  | Kart Türü * |
 | `SPECODE` | varchar | 11 | Özel Kod * |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu * |
@@ -524,7 +530,7 @@ Satış elemanları (firmalar için ortak) *
 | `USERID` | smallint |  | Kullanıcı ID * |
 | `DEPTID` | smallint |  | Bölüm ID * |
 | `DIVISID` | smallint |  | İşyeri ID * |
-| `FIRMNR` | smallint |  | Firma Numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası |
 | `TYP` | smallint |  | Satıcı türü * |
 | `TELNUMBER` | varchar |  | Telefon numarası * |
 | `EMAILADDR` | varchar |  | E-Posta Adresi * |
@@ -536,7 +542,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_SLSCLREL
 
-Satış elemanı ve cari hesap bağlantıları *
+Satış elemanı ve cari hesap bağlantıları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -544,10 +550,10 @@ Satış elemanı ve cari hesap bağlantıları *
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOGICALREF` | int |  | Kayıt numarası * |
-| `SALESMANREF` | int |  | Satış Temsilcisi Referansı * |
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `SALESMANREF` | int |  | Satış Temsilcisi Referansı |
 | `LINENO_` | smallint |  | Satır Numarası * |
-| `CLIENTREF` | int |  | Cari Hesap referansı * |
+| `CLIENTREF` | int |  | Cari Hesap referansı |
 | `BEGDATE` | datetime |  | Ziyaret başlangıç tarihi * |
 | `VISITDAY` | smallint |  | Ziyaret günü * |
 | `VISITPERIOD` | varchar | 51 | Ziyaret periyodu * |
@@ -592,7 +598,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_TARGETS
 
-Satış elemanı hedefleri *
+Satış elemanı hedefleri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -645,7 +651,7 @@ Pazaryeri tanımları *
 
 ## L_TRADGRP
 
-Ticari işlem grupları *
+Ticari işlem grupları ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -658,3 +664,19 @@ Ticari işlem grupları *
 | `GDEF` | varchar |  | Ticari işlem grubu açıklaması * |
 
 **İndeksler:** `GCODE`
+
+
+## LG_XXX_TRADGRPAYPLANCON
+
+Ticari işlem grubu ve ödeme planı bağlantıları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LINENR` | smallint |  | Satır numarası * |
+| `TRDGRPREF` | int |  | Ticari işlem grubu referansı * |
+| `PAYPLANREF` | int |  | Ödeme Planı Referansı * |

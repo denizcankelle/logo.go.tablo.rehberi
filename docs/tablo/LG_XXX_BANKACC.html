@@ -24,7 +24,7 @@
 <tr><td><code>DEFINITION_</code></td><td>Banka Hesabı Adı</td><td>varchar (51)</td></tr>
 <tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
 <tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
-<tr><td><code>BANKREF</code></td><td>Banka Referansı *</td><td>int</td></tr>
+<tr><td><code>BANKREF</code></td><td>Banka Referansı</td><td>int</td></tr>
 <tr><td><code>CHECKMARGIN</code></td><td>Çek Kredi Marjı *</td><td>float</td></tr>
 <tr><td><code>NOTEMARGIN</code></td><td>Senet kredi marjı *</td><td>float</td></tr>
 <tr><td><code>CHECKLIMIT</code></td><td>Çek Kredi Limiti *</td><td>float</td></tr>
@@ -36,8 +36,8 @@
 <tr><td><code>FONPER</code></td><td>Fon Oranı *</td><td>float</td></tr>
 <tr><td><code>CURRENCY</code></td><td>Hesap Para Birimi *</td><td>smallint</td></tr>
 <tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı *</td><td>int</td></tr>
-<tr><td><code>ACTIVE</code></td><td>Durum (0: Kullanımda, 1: Kullanım dışı) *</td><td>smallint</td></tr>
-<tr><td><code>ACCOUNTNO</code></td><td>Genel Muhasebe Hesabı Numarası *</td><td>varchar (17)</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Durum (0: Kullanımda, 1: Kullanım dışı) ‡</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTNO</code></td><td>Genel Muhasebe Hesabı Numarası ‡</td><td>varchar (17)</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır) *</td><td>smallint</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
 <tr><td><code>KKUSAGE</code></td><td>Kredi Kartı Hareketleri *</td><td>smallint</td></tr>
@@ -53,7 +53,7 @@
 <p>BANKREF + CARDTYPE + CODE; CARDTYPE + CODE; BANKREF + ACTIVE + CARDTYPE + CODE; CARDTYPE + CODE + ACCOUNTNO + ACTIVE + LOGICALREF; ACCOUNTNO + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/10-banka.md#lg_xxx_bankacc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
-<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
 <p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>

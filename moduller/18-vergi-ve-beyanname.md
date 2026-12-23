@@ -1,6 +1,6 @@
 # Vergi ve Beyanname Modülü
 
-[← Ana sayfa](../README.md) · 9 tablo
+[← Ana sayfa](../README.md) · 10 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -12,7 +12,8 @@
 | [`LG_XXX_TAXDECLHDR`](#lg_xxx_taxdeclhdr) | Beyanname başlıkları * | 104 |
 | [`LG_XXX_TAXDECLLINE`](#lg_xxx_taxdeclline) | Beyanname satırları * | 176 |
 | [`LG_XXX_TAXDECLLINEACC`](#lg_xxx_taxdecllineacc) | Beyanname satırlarına bağlı hesaplar * | 6 |
-| [`L_TAXOFFICE`](#l_taxoffice) | Vergi daireleri * | 9 |
+| [`L_TAXOFFICE`](#l_taxoffice) | Vergi daireleri ‡ | 9 |
+| [`LG_XXX_RETTAXPEGG`](#lg_xxx_rettaxpegg) | KDV iadesi alış/satış eşleşmeleri * | 34 |
 
 ## LG_XXX_ADDTAX
 
@@ -432,7 +433,7 @@ Beyanname satırlarına bağlı hesaplar *
 
 ## L_TAXOFFICE
 
-Vergi daireleri *
+Vergi daireleri ‡
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -450,3 +451,49 @@ Vergi daireleri *
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 **İndeksler:** `CNTRNR` + `CODE`; `NAME`
+
+
+## LG_XXX_RETTAXPEGG
+
+KDV iadesi alış/satış eşleşmeleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TAXDECLREF` | int |  | Beyanname referansı * |
+| `LINENR` | smallint |  | Satır numarası * |
+| `RETTYPE` | smallint |  | İade türü * |
+| `PINVREF` | int |  | Alış faturası referansı * |
+| `PLINEREF` | int |  | Alış satırı referansı * |
+| `SINVREF` | int |  | Satış faturası referansı * |
+| `SLINEREF` | int |  | Satış satırı referansı * |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı * |
+| `AMOUNT` | float |  | Miktar/tutar * |
+| `TOTAL` | float |  | Toplam * |
+| `TOTALVAT` | float |  | Toplam KDV * |
+| `PINVDATE` | datetime |  | Alış faturası tarihi * |
+| `PINVDOCODE` | varchar |  | Alış faturası belge numarası * |
+| `PINVFICHENO` | varchar |  | Alış faturası fiş numarası * |
+| `PPERIODNR` | int |  | Alış dönem numarası * |
+| `SPERIODNR` | int |  | Satış dönem numarası * |
+| `EXPORTVATAMNT` | float |  | İhracat KDV tutarı * |
+| `CUSTDOCNO` | varchar |  | GGB Formu Numarası * |
+| `RETTRANSCODE` | varchar |  | İade işlem kodu * |
+| `UOMREF` | int |  | Birim referansı * |
+| `CLIENTREF` | int |  | Cari hesap referansı * |
+| `PEXIMFCTYPE` | smallint |  | Alış dış ticaret fişi türü * |
+| `SEXIMFCTYPE` | smallint |  | Satış dış ticaret fişi türü * |
+| `PLINETYPE` | smallint |  | Alış satırı türü * |
+| `UPLOADTYPE` | varchar |  | Yüklenim türü * |
+| `DOCDISPER` | int |  | Belge indirim dönemi * |
+| `DOCUPLPER` | int |  | Belge yüklenim dönemi * |
+| `SMAINAMNT` | float |  | Satış ana birim miktarı * |
+| `PAMOUNT` | float |  | Alış miktarı * |
+| `VREGNUMBER` | varchar |  | Araç tescil numarası * |
+| `VIDENNUMBER` | varchar |  | Araç şasi numarası * |
+| `TOTALBASEDSLP` | float |  | Dayanak fiş toplamı * |
+| `TOTALVATBASEDSLP` | float |  | Dayanak fiş KDV toplamı * |

@@ -12,6 +12,6 @@ Rehberdeki tablo ve alan adlarını kendi GO sürümünüzle karşılaştırabil
 python dogrulama/karsilastir.py sema.csv
 ```
 
-Araç; eksik ve fazla alanları, farklı tip ve uzunlukları, sizde bulunduğu doğrulanan `*` işaretli tabloları `fark-raporu.md` dosyasına yazar. `LV_` ile başlayan görünümler de okunur ve aynı adlı tabloyla karşılaştırılır. Araç, açıklamaların doğruluğunu göstermez.
+Araç; eksik ve fazla alanları, farklı tip ve uzunlukları, sizde bulunduğu doğrulanan `*` ve `‡` işaretli tabloları `fark-raporu.md` dosyasına yazar. `LV_` ile başlayan görünümler de okunur ve rehberdeki görünümlerle karşılaştırılır. Araç, açıklamaların doğruluğunu göstermez.
 
 > Sorgu kayıt içeriği okumaz ama firmanıza özel tablo veya alan adları varsa çıktıda görünür. CSV'yi herkese açık paylaşmadan önce gözden geçirin.
