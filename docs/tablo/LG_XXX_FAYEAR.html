@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_FAYEAR tablosu: Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_FAYEAR tablosu: Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri. 50 alanın Türkçe açıklaması ve tipi: LREF, TABLETY, FREGREF, YEAR_, DRATE, REVRATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_FAYEAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_FAYEAR", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_FAYEAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m13">Sabit Kıymet</a></nav>
+<h1><code>LG_XXX_FAYEAR</code> tablosu</h1>
+<p>Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri *. Logo GO veritabanında, Sabit Kıymet modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_FAYEAR</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LREF</code></td><td>Sabit Kıymet Yıllık Kaydı referansı *</td><td>int</td></tr>
+<tr><td><code>TABLETY</code></td><td>Tablo türü (0: Yerel, 1: Dövizli) *</td><td>smallint</td></tr>
+<tr><td><code>FREGREF</code></td><td>Sabit Kıymet Kaydı referansı *</td><td>int</td></tr>
+<tr><td><code>YEAR_</code></td><td>Yıl *</td><td>smallint</td></tr>
+<tr><td><code>DRATE</code></td><td>Amortisman Oranı *</td><td>float</td></tr>
+<tr><td><code>REVRATE</code></td><td>Yeniden değerleme oranı *</td><td>float</td></tr>
+<tr><td><code>DTYPE</code></td><td>Amortisman türü (1: Normal, 2: Azalan Bakiyeler) *</td><td>smallint</td></tr>
+<tr><td><code>QUANOUT</code></td><td>İndirilen Miktar *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_COSTOP</code></td><td>Yerel para birimi başlangıç num. *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_EXPUSUAL</code></td><td>Değerlemeye Tabi Giderler (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_EXPOUTREV</code></td><td>Değerleme Harici Giderler (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_CUMEXPOR</code></td><td>Değerleme Harici Giderler (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_AMOUNTOUT</code></td><td>İndirilen Değer (Yerel Para Birimi İçin) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_AMOUNTOUTR</code></td><td>Değerleme Harici İndirilen Tutar (Yerel Para Birimi İçin) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_BOOKVALOP</code></td><td>Değerleme Öncesi Sabit Kıymet Değeri (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_ACCDEPROP</code></td><td>Değerleme Öncesi Birikmiş Amortisman (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_ACCDPOUT</code></td><td>Birikmiş Amortismandan Düşülecek Tutar (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_BOOKVALRV</code></td><td>Değerleme Sonrası Sabit Kıymet Değeri (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_ACCDEPRRV</code></td><td>Değerleme Sonrası Birikmiş Amortisman (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_DEPRANN</code></td><td>Yıllık Amortisman Tutarı (Yerel Para Birimi) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_ACCDEPREOY</code></td><td>Yıl Sonu Birikmiş Amortisman (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS_ACCDEPRCST</code></td><td>Maliyetlendirme İçin Birikmiş Amortisman (Yerel Para Birimi için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_COSTOP</code></td><td>Raporlama dövizi başlangıç num. *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_EXPUSUAL</code></td><td>Değerlemeye Tabi Giderler (RD için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_EXPOUTREV</code></td><td>Değerleme Harici Giderler (RD için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_CUMEXPOR</code></td><td>Değerleme Harici Giderler (Raporlama Dövizi için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_AMOUNTOUT</code></td><td>İndirilen Değer (RD İçin) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_AMOUNTOUTR</code></td><td>Değerleme Harici İndirilen Tutar (RD İçin) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_BOOKVALOP</code></td><td>Değerleme Öncesi Sabit Kıymet Değeri (RD için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_ACCDEPROP</code></td><td>Değerleme Öncesi Birikmiş Amortisman (Raporlama Dövizi için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_ACCDPOUT</code></td><td>Birikmiş Amortismandan Düşülecek Tutar (Raporlama Dövizi için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_BOOKVALRV</code></td><td>Değerleme Sonrası Sabit Kıymet Değeri (RD için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_ACCDEPRRV</code></td><td>Değerleme Sonrası Birikmiş Amortisman (Raporlama Dövizi için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_DEPRANN</code></td><td>Yıllık Amortisman Tutarı (RD) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_ACCDEPREOY</code></td><td>Yıl Sonu Birikmiş Amortisman (RD için) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS_ACCDEPRCST</code></td><td>Maliyetlendirme İçin Birikmiş Amortisman (Raporlama Dövizi için) *</td><td>float</td></tr>
+<tr><td><code>VATPOSTED</code></td><td>Muhasebeleşmiş KDV *</td><td>float</td></tr>
+<tr><td><code>DACCFLAG</code></td><td>Amortisman Muhasebe İşareti *</td><td>smallint</td></tr>
+<tr><td><code>RACCFLAG</code></td><td>Değerleme Muhasebeleştirme İşareti *</td><td>smallint</td></tr>
+<tr><td><code>VACCFLAG</code></td><td>KDV muhasebeleştirme işareti *</td><td>smallint</td></tr>
+<tr><td><code>CALCMON</code></td><td>Hesaplanan Dönem Sonu *</td><td>smallint</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>Genel Muhasebe Fişleri Referansı *</td><td>int</td></tr>
+<tr><td><code>LOCFIGS2_PERDREVAL</code></td><td>Periyodik aktif değerleme *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS2_PERDACCDEPRRV</code></td><td>Periyodik birikmiş amortisman değerlemesi *</td><td>float</td></tr>
+<tr><td><code>LOCFIGS2_PERDDEPR</code></td><td>Periyodik amortisman *</td><td>float</td></tr>
+<tr><td><code>CURFIGS2_PERDREVAL</code></td><td>Periyodik aktif değerleme (RD) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS2_PERDACCDEPRRV</code></td><td>Periyodik birikmiş amortisman değerlemesi (RD) *</td><td>float</td></tr>
+<tr><td><code>CURFIGS2_PERDDEPR</code></td><td>Periyodik amortisman (RD) *</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi *</td><td>float</td></tr>
+<tr><td><code>CLOSED</code></td><td>Amortisman Tablosu Kapama *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FREGREF</code></td><td><a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td></td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>TABLETY + FREGREF + YEAR_</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/14-sabit-kiymet.md#lg_xxx_fayear">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

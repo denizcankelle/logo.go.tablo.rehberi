@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L_CURRENCYLIST tablosu: Döviz türleri | Logo GO</title>
+<meta name="description" content="Logo GO L_CURRENCYLIST tablosu: Döviz türleri. 17 alanın Türkçe açıklaması ve tipi: LOGICALREF, FIRMNR, CURTYPE, CURCODE, CURNAME, COEF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_CURRENCYLIST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "L_CURRENCYLIST", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_CURRENCYLIST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m20">Genel Tanımlar</a></nav>
+<h1><code>L_CURRENCYLIST</code> tablosu</h1>
+<p>Döviz türleri. Logo GO veritabanında, Genel Tanımlar modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>FIRMNR</code></td><td>Firma Numarası</td><td>smallint</td></tr>
+<tr><td><code>CURTYPE</code></td><td>Döviz türü numarası †</td><td>smallint</td></tr>
+<tr><td><code>CURCODE</code></td><td>Döviz kodu †</td><td>varchar</td></tr>
+<tr><td><code>CURNAME</code></td><td>Döviz adı *</td><td>varchar</td></tr>
+<tr><td><code>COEF</code></td><td>Katsayı *</td><td>smallint</td></tr>
+<tr><td><code>SUBDIGITS</code></td><td>Küsurat hane sayısı *</td><td>smallint</td></tr>
+<tr><td><code>SUBNAME</code></td><td>Küsurat adı *</td><td>varchar</td></tr>
+<tr><td><code>DIVFLAG</code></td><td>Bölerek çevir *</td><td>smallint</td></tr>
+<tr><td><code>EMUCURR</code></td><td>Euro bölgesi para birimi *</td><td>smallint</td></tr>
+<tr><td><code>EURORATE</code></td><td>Euro kuru *</td><td>float</td></tr>
+<tr><td><code>SUBLIMIT</code></td><td>Küsurat sınırı *</td><td>smallint</td></tr>
+<tr><td><code>CURSYMBOL</code></td><td>Döviz simgesi *</td><td>varchar</td></tr>
+<tr><td><code>ROUNDMTD</code></td><td>Yuvarlama yöntemi *</td><td>smallint</td></tr>
+<tr><td><code>TRIEXCH</code></td><td>Çapraz (üçlü) kur *</td><td>smallint</td></tr>
+<tr><td><code>CURINUSE</code></td><td>Döviz kullanımda *</td><td>smallint</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global kimlik *</td><td>varchar</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>FIRMNR + CURTYPE; FIRMNR + CURCODE; GLOBALID</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/21-genel-tanimlar.md#l_currencylist">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

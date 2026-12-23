@@ -1,0 +1,17 @@
+-- En çok satan malzemeler
+-- Faturalanmış perakende (7) ve toptan (8) satışlardan iadeler (2, 3) düşülür. Miktar ana birim cinsindendir.
+DECLARE @BAS DATE = '20260101', @BIT DATE = '20270101';
+
+SELECT TOP 50 i.CODE AS MALZEME_KODU, i.NAME AS MALZEME_ADI,
+       SUM(CASE WHEN s.TRCODE IN (7, 8) THEN 1 ELSE -1 END
+           * s.AMOUNT * COALESCE(s.UINFO2 / NULLIF(s.UINFO1, 0), 1)) AS NET_MIKTAR,
+       SUM(CASE WHEN s.TRCODE IN (7, 8) THEN s.LINENET ELSE -s.LINENET END) AS NET_TUTAR
+FROM LG_001_01_STLINE s
+JOIN LG_001_ITEMS i ON i.LOGICALREF = s.STOCKREF
+WHERE s.TRCODE IN (2, 3, 7, 8)
+  AND s.LINETYPE = 0
+  AND s.CANCELLED = 0
+  AND s.BILLED = 1
+  AND s.DATE_ >= @BAS AND s.DATE_ < @BIT
+GROUP BY i.CODE, i.NAME
+ORDER BY NET_TUTAR DESC;

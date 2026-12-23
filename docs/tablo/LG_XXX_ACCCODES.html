@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ACCCODES tablosu: Muhasebe entegrasyonu bağlantı kodları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_ACCCODES tablosu: Muhasebe entegrasyonu bağlantı kodları. 12 alanın Türkçe açıklaması ve tipi: LOGICALREF, MODNR, GRPFILTER, VATRATE, ACCOUNTREF, CENTERREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_ACCCODES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ACCCODES", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_ACCCODES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m12">Genel Muhasebe</a></nav>
+<h1><code>LG_XXX_ACCCODES</code> tablosu</h1>
+<p>Muhasebe entegrasyonu bağlantı kodları *. Logo GO veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_ACCCODES</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>MODNR</code></td><td>Modül Numarası *</td><td>smallint</td></tr>
+<tr><td><code>GRPFILTER</code></td><td>Grup filtresi *</td><td>image</td></tr>
+<tr><td><code>VATRATE</code></td><td>KDV oranı *</td><td>float</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Genel Muhasebe Hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Satır Açıklaması *</td><td>varchar (31)</td></tr>
+<tr><td><code>CALCFORMULA</code></td><td>Hesaplanan Formül *</td><td>varchar (64)</td></tr>
+<tr><td><code>INDEXCODE</code></td><td>İndeks Kodu *</td><td>varchar (25)</td></tr>
+<tr><td><code>PREVALUE</code></td><td>Öndeğer olarak kullanılacak *</td><td>smallint</td></tr>
+<tr><td><code>PRDIFF</code></td><td>Fiyatlar *</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>MODNR + LOGICALREF; INDEXCODE + LOGICALREF + MODNR; MODNR + LOGICALREF + PREVALUE</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/13-muhasebe.md#lg_xxx_acccodes">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

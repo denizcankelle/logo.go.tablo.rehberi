@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DEMANDFICHE tablosu: Talep fişleri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_DEMANDFICHE tablosu: Talep fişleri. 24 alanın Türkçe açıklaması ve tipi: LOGICALREF, FICHENO, DATE_, TIME_, DOCODE, STATUS.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDFICHE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DEMANDFICHE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDFICHE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş ve Talep</a></nav>
+<h1><code>LG_XXX_XX_DEMANDFICHE</code> tablosu</h1>
+<p>Talep fişleri *. Logo GO veritabanında, Sipariş ve Talep modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_DEMANDFICHE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>FICHENO</code></td><td>Fiş Numarası *</td><td>varchar (17)</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih *</td><td>datetime</td></tr>
+<tr><td><code>TIME_</code></td><td>Zaman *</td><td>int</td></tr>
+<tr><td><code>DOCODE</code></td><td>Belge Numarası *</td><td>varchar (9)</td></tr>
+<tr><td><code>STATUS</code></td><td>Durumu *</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Kaynak Ambar Numarası *</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Şube *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Bölüm *</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Fabrika Numarası *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>DEMANDTYPE</code></td><td>Talep Türü *</td><td>smallint</td></tr>
+<tr><td><code>DEMANDREF</code></td><td>MRPHEAD referansı *</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Basılmış Toplam Hesap *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Ayrıntılı Açıklama İçerir *</td><td>smallint</td></tr>
+<tr><td><code>USERNO</code></td><td>Kullanıcı numarası *</td><td>smallint</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>İş Akış Kartı Referansı *</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
+<tr><td><code>PERREF</code></td><td>Çalışan referansı *</td><td>int</td></tr>
+<tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Yazdırma tarihi *</td><td>datetime</td></tr>
+<tr><td><code>NOTIFYCRDREF</code></td><td>Bildirim yapılacak cari hesap referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>WFLOWCRDREF</code></td><td><a href="LG_XXX_WFTASK.html"><code>LG_XXX_WFTASK</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_DEMANDPEGGING.html"><code>LG_XXX_XX_DEMANDPEGGING</code></a></p>
+<h2>İndeksler</h2>
+<p>DEMANDTYPE + FICHENO; DEMANDTYPE + DATE_ + TIME_</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/05-siparis-ve-talep.md#lg_xxx_xx_demandfiche">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

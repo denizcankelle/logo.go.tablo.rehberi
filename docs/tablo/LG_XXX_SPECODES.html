@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_SPECODES tablosu: Özel kodlar ve yetki kodları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_SPECODES tablosu: Özel kodlar ve yetki kodları. 8 alanın Türkçe açıklaması ve tipi: LOGICALREF, CODETYPE, SPECODETYPE, SPECODE, DEFINITION_, COLOR.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_SPECODES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_SPECODES", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_SPECODES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m20">Genel Tanımlar</a></nav>
+<h1><code>LG_XXX_SPECODES</code> tablosu</h1>
+<p>Özel kodlar ve yetki kodları. Logo GO veritabanında, Genel Tanımlar modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_SPECODES</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>CODETYPE</code></td><td>Kod tipi (1: Özel kod, 2: Yetki kodu, 4: Satış Hedefi Stok Kodu, 5: Satıcı Pozisyon Kodu)</td><td>smallint</td></tr>
+<tr><td><code>SPECODETYPE</code></td><td>Özel Kod Türleri (1:Stok kartı,; 2:Stok fişi,; 3:Stok fişi satırı,; 4:Alınan hizmet kartları,; 5:Verilen hizmet kartları,; 6:Alış indirim kart; 7:Alış masraf kartları; 8:Satış indirim kartları,; 9:Satış masraf kartları,; 10:Alış promosyon kartları,; 11:Satış prom. Kartları; 14:Alınan siparişler; 15:Verilen siparişler,; 16:Alınan sip.fiş satırları,; 17:Verilen sip.fiş satırları; 18:Alım irsaliyeleri,; 19:Satış irsaliyeleri; 20:Alım irsaliye satırları,; 21:Satış irsaliye satırları; 22:Alım faturaları,; 23:Satış faturaları)</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar (17)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Açıklama</td><td>varchar (41)</td></tr>
+<tr><td><code>COLOR</code></td><td>Renk *</td><td>smallint</td></tr>
+<tr><td><code>WINCOLOR</code></td><td>Pencere rengi *</td><td>int</td></tr>
+<tr><td><code>SPETYP1</code></td><td>Kod, kartın 1. özel kod alanı için tanımlı (0: hayır, 1: evet) †</td><td>-</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>İndeksler</h2>
+<p>CODETYPE + SPECODE + SPECODETYPE + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/21-genel-tanimlar.md#lg_xxx_specodes">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

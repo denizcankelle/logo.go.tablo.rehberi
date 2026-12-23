@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_INVDEF tablosu: Malzemenin ambar bazındaki parametreleri (asgari, azami, güvenlik stoku) | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_INVDEF tablosu: Malzemenin ambar bazındaki parametreleri (asgari, azami, güvenlik stoku). 14 alanın Türkçe açıklaması ve tipi: LOGICALREF, INVENNO, ITEMREF, MINLEVEL, MAXLEVEL, SAFELEVEL.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_INVDEF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_INVDEF", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_INVDEF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m0">Malzeme Yönetimi</a></nav>
+<h1><code>LG_XXX_INVDEF</code> tablosu</h1>
+<p>Malzemenin ambar bazındaki parametreleri (asgari, azami, güvenlik stoku). Logo GO veritabanında, Malzeme Yönetimi modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_INVDEF</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>INVENNO</code></td><td>Ambar Numarası *</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı *</td><td>int</td></tr>
+<tr><td><code>MINLEVEL</code></td><td>Asgari Stok Seviyesi</td><td>float</td></tr>
+<tr><td><code>MAXLEVEL</code></td><td>Azami Stok Seviyesi</td><td>float</td></tr>
+<tr><td><code>SAFELEVEL</code></td><td>Güvenlik stok seviyesi</td><td>float</td></tr>
+<tr><td><code>LOCATIONREF</code></td><td>Öndeğer Stok Yeri referansı *</td><td>int</td></tr>
+<tr><td><code>PERCLOSEDATE</code></td><td>Periyot kapanış tarihi *</td><td>datetime</td></tr>
+<tr><td><code>ABCCODE</code></td><td>ABC Kodu *</td><td>smallint</td></tr>
+<tr><td><code>MINLEVELCTRL</code></td><td>Minimum stok seviyesi kontrolü (0: Yapılmayacak, 1: Kullanıcı uyarılacak, 2: İşlem durdurulacak) *</td><td>smallint</td></tr>
+<tr><td><code>MAXLEVELCTRL</code></td><td>Maximum stok seviyesi kontrolü (0: Yapılmayacak, 1: Kullanıcı uyarılacak, 2: İşlem durdurulacak) *</td><td>smallint</td></tr>
+<tr><td><code>SAFELEVELCTRL</code></td><td>Güvenlik stok seviyesi kontrolü (0: Yapılmayacak, 1: Kullanıcı uyarılacak, 2: İşlem durdurulacak) *</td><td>smallint</td></tr>
+<tr><td><code>NEGLEVELCTRL</code></td><td>Negatif stok seviyesi kontrolü (0: Yapılmayacak, 1: Kullanıcı uyarılacak, 2: İşlem durdurulacak) *</td><td>smallint</td></tr>
+<tr><td><code>IOCTRL</code></td><td>Giriş / Çıkış Kontrolü *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>LOCATIONREF</code></td><td><a href="LG_XXX_LOCATION.html"><code>LG_XXX_LOCATION</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_invdef">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

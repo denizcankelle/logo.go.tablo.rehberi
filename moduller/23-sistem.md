@@ -1,0 +1,736 @@
+# Sistem ve Yönetim Modülü
+
+[← Ana sayfa](../README.md) · 14 tablo
+
+| Tablo | Açıklama | Alan |
+|---|---|---|
+| [`L_CAPIFIRM`](#l_capifirm) | Firmalar | 232 |
+| [`L_CAPIPERIOD`](#l_capiperiod) | Mali dönemler * | 12 |
+| [`L_CAPIDIV`](#l_capidiv) | İşyerleri | 122 |
+| [`L_CAPIDEPT`](#l_capidept) | Bölümler * | 9 |
+| [`L_CAPIFACTORY`](#l_capifactory) | Fabrikalar * | 9 |
+| [`L_CAPIWHOUSE`](#l_capiwhouse) | Ambarlar | 34 |
+| [`L_CAPIUSER`](#l_capiuser) | Kullanıcılar * | 175 |
+| [`L_CAPIGROUP`](#l_capigroup) | Kullanıcı grupları * | 4 |
+| [`L_CAPIROLE`](#l_capirole) | Kullanıcı rolleri * | 4 |
+| [`L_CAPIRIGHT`](#l_capiright) | Kullanıcı/grup yetkileri * | 6 |
+| [`L_FIRMPARAMS`](#l_firmparams) | Firma parametreleri * | 6 |
+| [`LG_XXX_XX_TRANSAC`](#lg_xxx_xx_transac) | Dönem onay bilgileri * | 26 |
+| [`L_GOUSERS`](#l_gousers) | Programa bağlı aktif kullanıcılar * | 9 |
+| [`L_NET`](#l_net) | Ağ kilit bilgileri * | 3 |
+
+## L_CAPIFIRM
+
+Firmalar
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `TITLE` | varchar |  | Unvan/başlık |
+| `STREET` | varchar |  | Cadde * |
+| `ROAD` | varchar |  | Sokak * |
+| `DOORNR` | varchar |  | Kapı numarası * |
+| `DISTRICT` | varchar |  | Semt Açıklaması * |
+| `CITY` | varchar |  | Şehir * |
+| `COUNTRY` | varchar |  | Ülke * |
+| `ZIPCODE` | varchar |  | Posta kodu * |
+| `PHONE1` | varchar |  | Telefon 1 * |
+| `PHONE2` | varchar |  | Telefon 2 * |
+| `FAX` | varchar |  | Faks * |
+| `TAXOFF` | varchar |  | Vergi dairesi * |
+| `TAXNR` | varchar |  | Vergi numarası * |
+| `SECURNR` | varchar |  | Sosyal güvenlik numarası * |
+| `DIRECT` | varchar |  | Klasör yolu * |
+| `CPANAME` | varchar |  | Mali müşavir adı * |
+| `CPASTREET` | varchar |  | Mali müşavir cadde * |
+| `CPAROAD` | varchar |  | Mali müşavir sokak * |
+| `CPADOORNR` | varchar |  | Mali müşavir kapı numarası * |
+| `CPADISTRICT` | varchar |  | Mali müşavir semt * |
+| `CPACITY` | varchar |  | Mali müşavir şehir * |
+| `CPAPHONE` | varchar |  | Mali müşavir telefon * |
+| `CPATAXOFF` | varchar |  | Mali müşavir vergi dairesi * |
+| `CPATAXNR` | varchar |  | Mali müşavir vergi numarası * |
+| `CPACHAMBNR` | varchar |  | Mali müşavir oda sicil numarası * |
+| `BEGMON` | smallint |  | Başlangıç ayı * |
+| `BEGDAY` | smallint |  | Başlangıç günü * |
+| `USEREXT` | int |  | Kullanıcı ek bilgisi * |
+| `PERNR` | smallint |  | Dönem numarası * |
+| `COUNTOFLEG` | smallint |  | Yasal kayıt sayısı * |
+| `CTABLE` | varchar |  | Tablo adı * |
+| `WORKDAYFLGS1` … `WORKDAYFLGS7` | smallint |  | Çalışma günü işareti * (7 alan) * |
+| `LOCALCTYP` | smallint |  | Yerel para birimi * |
+| `FIRMREPCURR` | smallint |  | Firma raporlama dövizi * |
+| `SEPEXCHTABLE` | smallint |  | Ayrı döviz kuru tablosu kullan * |
+| `VATROUNDMTD` | smallint |  | KDV yuvarlama yöntemi * |
+| `FIRMEUVATNUMBER` | varchar |  | AB KDV numarası * |
+| `MAJVERSNR` | smallint |  | Ana sürüm numarası * |
+| `MINVERSNR` | smallint |  | Alt sürüm numarası * |
+| `RELVERSNR` | smallint |  | Yayın sürüm numarası * |
+| `ORGCHART` | int |  | Organizasyon şeması referansı * |
+| `LOCALCALDR` | smallint |  | Yerel takvim * |
+| `FIRMLANG` | smallint |  | Firma dili * |
+| `TAXOFFCODE` | varchar |  | Vergi dairesi kodu * |
+| `CNTRYCODE` | varchar |  | Ülke Kodu * |
+| `LONGPERIODS` | smallint |  | Uzun dönem kullan * |
+| `LOGOID` | varchar |  | Logo ID * |
+| `EMAILADDR` | varchar |  | E-Posta Adresi * |
+| `WEBADDR` | varchar |  | WEB adresi * |
+| `MODDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODTIME` | int |  | Değiştirilme saati * |
+| `TRADEREGISNO` | varchar |  | Ticaret sicil numarası * |
+| `EMPLOYERNAME` | varchar |  | İşveren adı * |
+| `EMPLOYERSURNAME` | varchar |  | İşveren soyadı * |
+| `EMPLOYERIDTCNO` | varchar |  | İşveren T.C. kimlik no * |
+| `EMPLOYEREMAIL` | varchar |  | İşveren e-postası * |
+| `FIRMYTLSTATUS` | smallint |  | Firma YTL dönüşüm durumu * |
+| `YTLSOURCEFIRM` | smallint |  | YTL dönüşümü kaynak firması * |
+| `ZUSATZNO` | varchar |  | Vergi ek numarası (Almanya) * |
+| `TAXOFFSTATECD` | varchar |  | Vergi dairesi eyalet/il kodu * |
+| `TAXOFFSTATENM` | varchar |  | Vergi dairesi eyalet/il adı * |
+| `STATECODE` | varchar |  | Eyalet Kodu * |
+| `STATENAME` | varchar |  | Eyalet İsmi * |
+| `CPAOCCUPATION` | varchar |  | Mali müşavir mesleği * |
+| `CPAEXTENSION` | varchar |  | Mali müşavir dahili numara * |
+| `CPAEMAIL` | varchar |  | Mali müşavir e-posta * |
+| `CPASURNAME` | varchar |  | Mali müşavir soyadı * |
+| `CPAIDTCNO` | varchar |  | Mali müşavir T.C. kimlik no * |
+| `ACCOFFICECODE` | varchar |  | Muhasebe birimi kodu * |
+| `ADVANCEDPRODUCT` | smallint |  | Gelişmiş ürün * |
+| `BAGKURNR` | varchar |  | Bağ-Kur numarası * |
+| `USERNAME` | varchar |  | Kullanıcı adı * |
+| `DBNAME` | varchar |  | Veritabanı adı * |
+| `PASSWORD` | varchar |  | Parola * |
+| `ACTAREA` | smallint |  | Faaliyet alanı * |
+| `SECTOR` | smallint |  | Sektör * |
+| `SRCCRITERIA` | varchar |  | Arama ölçütü * |
+| `CONSCODEREF` | int |  | Konsolosluk kodu referansı * |
+| `TCELLAPPID` | varchar |  | Turkcell uygulama kimliği * |
+| `TCELLAPPPW` | varchar |  | Turkcell uygulama parolası * |
+| `DNCNSTLEN` | smallint |  | Sabit belge numarası uzunluğu * |
+| `USESERVERDATE` | smallint |  | Sunucu tarihini kullan * |
+| `USECHANGELOG` | smallint |  | Değişiklik logu kullan * |
+| `MOBUSERNAME` | varchar |  | Mobil kullanıcı adı * |
+| `MOBPASSWORD` | varchar |  | Mobil parola * |
+| `MOBFIRMALIAS` | varchar |  | Mobil firma kısa adı * |
+| `ACCEPTEINV` | smallint |  | e-Fatura mükellefi * |
+| `EINVOICEID` | varchar |  | e-Fatura seri kodu * |
+| `PROFILEID` | varchar |  | e-Belge senaryosu (profil) * |
+| `USECOMMONPARAM` | smallint |  | Ortak parametre kullan * |
+| `PASSIVE` | smallint |  | Kullanım dışı * |
+| `USERCODE` | varchar |  | Kullanıcı kodu * |
+| `PAROLE` | varchar |  | Parola * |
+| `PASSWORDTAXDECL` | varchar |  | Beyanname şifresi * |
+| `FIRMEMAILADDR` | varchar |  | Firma e-posta adresi * |
+| `FIRMTYPE` | smallint |  | Firma türü * |
+| `NACECODE` | varchar |  | NACE kodu * |
+| `CPACOUNTRY` | varchar |  | Mali müşavir ülke * |
+| `CPAZIPCODE` | varchar |  | Mali müşavir posta kodu * |
+| `CPAFAXNR` | varchar |  | Mali müşavir faks * |
+| `CPACNTRYCODE` | varchar |  | Mali müşavir ülke kodu * |
+| `USEEBOOK` | smallint |  | e-Defter kullanıyor * |
+| `CONTRACTDESC` | varchar |  | Sözleşme açıklaması * |
+| `CONTRACTTYPE` | varchar |  | Sözleşme türü * |
+| `CONTRACTDATE` | datetime |  | Sözleşme tarihi * |
+| `CONTRACTNUMBER` | varchar |  | Sözleşme numarası * |
+| `HASHVERS` | varchar |  | Özet (hash) sürümü * |
+| `TIMESTAMPUSER` | varchar |  | Zaman damgası kullanıcısı * |
+| `TIMESTAMPPASS` | varchar |  | Zaman damgası parolası * |
+| `TIMESTAMPSERVER` | varchar |  | Zaman damgası sunucusu * |
+| `USEPROXY` | smallint |  | Proxy kullan * |
+| `PTIMESTAMPUSER` | varchar |  | Proxy kullanıcısı * |
+| `PTIMESTAMPPASS` | varchar |  | Proxy parolası * |
+| `PTIMESTAMPHOST` | varchar |  | Proxy sunucusu * |
+| `PTIMESTAMPPORT` | int |  | Proxy portu * |
+| `TIMESTAMPPORT` | int |  | Zaman damgası portu * |
+| `TIMESTAMPAPPPTH` | varchar |  | Zaman damgası uygulama yolu * |
+| `JGSERVERURL` | varchar |  | J-Guar sunucu adresi * |
+| `JGUSERNAME` | varchar |  | J-Guar kullanıcı adı * |
+| `JGPASSWORD` | varchar |  | J-Guar parolası * |
+| `JGCOMPANYNR` | int |  | J-Guar firma numarası * |
+| `JGPERIODNR` | int |  | J-Guar dönem numarası * |
+| `JGHRFIRMCODE` | varchar |  | J-Guar insan kaynakları firma kodu * |
+| `DEDUCTLIMIT` | float |  | Tevkifat limiti * |
+| `POSTLABELCODE` | varchar |  | Posta kutusu etiketi (PK) * |
+| `SENDERLABELCODE` | varchar |  | Gönderici birim etiketi (GB) * |
+| `EINVCONTTYPE` | smallint |  | e-Fatura sözleşme türü * |
+| `EBOOKCONTTYPE` | smallint |  | e-Defter sözleşme türü * |
+| `MERSISNO` | varchar |  | MERSİS numarası * |
+| `OFFICALTITLE` | varchar |  | Resmi unvan * |
+| `USEEARCHIVE` | smallint |  | e-Arşiv kullanıyor * |
+| `INTSALESADDR` | varchar |  | İnternet satış adresi * |
+| `FAXUSERNAME` | varchar |  | Faks kullanıcı adı * |
+| `FAXUSERKEY` | varchar |  | Faks kullanıcı anahtarı * |
+| `FAXEMAILADDR` | varchar |  | Faks e-posta adresi * |
+| `EBOOKSTARTDATE` | datetime |  | e-Defter başlangıç tarihi * |
+| `EBOOKCURRTYPE` | smallint |  | e-Defter döviz türü * |
+| `EARCENTSEND` | smallint |  | e-Arşivi entegratörle gönder * |
+| `EARCENTUSER` | varchar |  | e-Arşiv entegratör kullanıcısı * |
+| `EARCENTPASS` | varchar |  | e-Arşiv entegratör parolası * |
+| `EARCENTDEFADDR` | varchar |  | e-Arşiv entegratör adresi * |
+| `CPATITLE` | smallint |  | Mali müşavir unvanı * |
+| `ISEBOOKKEPTBYFIRM` | smallint |  | e-Defter firma tarafından tutuluyor * |
+| `ISYMMCONTRACTMADE` | smallint |  | YMM sözleşmesi yapıldı * |
+| `YMMNAME` | varchar |  | YMM adı * |
+| `YMMSURNAME` | varchar |  | YMM soyadı * |
+| `YMMCONTDESC` | varchar |  | YMM sözleşme açıklaması * |
+| `YMMCONTTYPE` | varchar |  | YMM sözleşme türü * |
+| `YMMCONTDATE` | datetime |  | YMM sözleşme tarihi * |
+| `YMMCONTNUMBER` | varchar |  | YMM sözleşme numarası * |
+| `LASTCONTROLNO` | int |  | Son kontrol numarası * |
+| `LASTJOURNALNO` | int |  | Son yevmiye numarası * |
+| `LASTGLOBLINENO` | int |  | Son müteselsil satır numarası * |
+| `BACKUPEBOOKS` | smallint |  | e-Defterleri yedekle * |
+| `EINVCUSTOM` | smallint |  | Gümrük e-Faturası kullanımı * |
+| `YMMPHONE` | varchar |  | YMM telefon * |
+| `YMMFAXNR` | varchar |  | YMM faks * |
+| `YMMEMAIL` | varchar |  | YMM e-posta * |
+| `EINVOICETYPSGK` | smallint |  | e-Fatura türü (SGK) * |
+| `TAXPAYERCODE` | varchar |  | Mükellef kodu * |
+| `TAXPAYERNAME` | varchar |  | Mükellef adı * |
+| `YMMCHAMBNR` | varchar |  | YMM oda sicil numarası * |
+| `YMMTCNO` | varchar |  | YMM T.C. kimlik no * |
+| `YMMTAXNR` | varchar |  | YMM vergi numarası * |
+| `USEEDESPATCH` | smallint |  | e-İrsaliye kullanıyor * |
+| `POSTLABELCODEDESP` | varchar |  | e-İrsaliye posta kutusu etiketi * |
+| `SENDERLABELCODEDESP` | varchar |  | e-İrsaliye gönderici birim etiketi * |
+| `SHAALGORITHM` | smallint |  | SHA algoritması * |
+| `USEEPRODUCERREC` | smallint |  | e-Müstahsil makbuzu kullanıyor * |
+| `USEETRADESMANINV` | smallint |  | e-Esnaf/serbest meslek belgesi kullanıyor * |
+| `CPAUSERNAME` | varchar |  | Mali müşavir kullanıcı adı * |
+| `CPAKDSPASSWORD` | varchar |  | Mali müşavir KDS parolası * |
+| `GETCPAFROMDIV` | smallint |  | Mali müşaviri işyerinden al * |
+| `LIQUIDATIONTYP` | smallint |  | Tasfiye türü * |
+| `LIQUIDATINGDATE` | datetime |  | Tasfiye tarihi * |
+| `LIQUIDATEDFIRM` | smallint |  | Tasfiye halindeki firma * |
+| `USEPAPERINV` | smallint |  | Kağıt fatura kullanıyor * |
+| `CPATCKN` | smallint |  | Mali müşavir T.C. kimlik no * |
+| `SHPAGNCOD` | varchar |  | Taşıyıcı Kodu * |
+| `USERCODE2` | varchar |  | Kullanıcı kodu 2 * |
+| `PAROLE2` | varchar |  | Parola 2 * |
+| `PASSWORDTAXDECL2` | varchar |  | Beyanname şifresi 2 * |
+| `EMUTENTSEND` | smallint |  | e-Mutabakatı entegratörle gönder * |
+| `EMUTENTUSER` | varchar |  | e-Mutabakat entegratör kullanıcısı * |
+| `EMUTENTPASS` | varchar |  | e-Mutabakat entegratör parolası * |
+| `EMUTENTDEFADDR` | varchar |  | e-Mutabakat entegratör adresi * |
+| `GETWHREXCHCUR` | smallint |  | Döviz kurunun alınacağı yer * |
+| `EXCHCURRTYPE` | smallint |  | Alınacak kur türü * |
+| `ISCCCLIENT` | smallint |  | Çağrı merkezi/bulut müşterisi * |
+| `WEBNAVISVCURL` | varchar |  | Web Navigator servis adresi * |
+| `ETURMOBTOKEN` | varchar |  | e-TÜRMOB erişim belirteci * |
+| `MMGIBBOOKINTEG` | smallint |  | Mali müşavir GİB defter entegrasyonu * |
+| `MMGIBBOOKTYPE` | smallint |  | Mali müşavir GİB defter türü * |
+| `MMGIBCLIENTID` | varchar |  | Mali müşavir GİB istemci kimliği * |
+| `PAYERUSERNAME` | varchar |  | Ödeyici sistem kullanıcı adı * |
+| `MMGIBWORKTYPE` | smallint |  | Mali müşavir GİB çalışma şekli * |
+| `PAYERWHNR` | smallint |  | Ödeyici ambar numarası * |
+| `PAYERPASSWORD` | varchar |  | Ödeyici sistem parolası * |
+| `UETDSUSERNAME` | varchar |  | U-ETDS kullanıcı adı * |
+| `UETDSUSER` | smallint |  | U-ETDS kullanımı * |
+| `UETDSDEFADDR` | varchar |  | U-ETDS adresi * |
+| `UETDSPASS` | varchar |  | U-ETDS parolası * |
+| `FLOWADDR` | varchar |  | Flow adresi * |
+| `ESVCENTAPIKEY` | varchar |  | e-Servis entegratör API anahtarı * |
+| `EMAILSERVERPORT` | int |  | E-posta sunucu portu * |
+| `EMAILPASS` | varchar |  | E-posta parolası * |
+| `EMAILUSERNAME` | varchar |  | E-posta kullanıcı adı * |
+| `USEFIRMEMAIL` | smallint |  | Firma e-postasını kullan * |
+| `SSLTYPE` | smallint |  | SSL türü * |
+| `USETLS` | smallint |  | TLS kullan * |
+| `CARGOPASSWORD` | varchar |  | Kargo parolası * |
+| `CARGOUSERNAME` | varchar |  | Kargo kullanıcı adı * |
+| `USEOFFICIALFIRMTITLE` | smallint |  | Resmi firma unvanını kullan * |
+| `EMAILADDRSMTP` | varchar |  | SMTP e-posta adresi * |
+| `EMAILSERVERADDR` | varchar |  | E-posta sunucu adresi * |
+| `ORDCOMMITMENT` | smallint |  | Sipariş taahhüdü kullan * |
+| `B2BUSERNAME2` | varchar |  | B2B kullanıcı adı * |
+| `B2BPASSWORD1` | varchar |  | B2B parolası * |
+| `B2BPASSWORD2` | varchar |  | B2B parolası * |
+| `B2BADDRESS1` | varchar |  | B2B adresi * |
+| `B2BADDRESS2` | varchar |  | B2B adresi * |
+| `B2BUSERNAME1` | varchar |  | B2B kullanıcı adı * |
+
+Sistem alanları: `SITEID`
+
+**İndeksler:** `NR`; `NAME`
+
+
+## L_CAPIPERIOD
+
+Mali dönemler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `BEGDATE` | datetime |  | Başlangıç tarihi * |
+| `ENDDATE` | datetime |  | Bitiş Tarihi * |
+| `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) * |
+| `KEY1` | smallint |  | Anahtar 1 * |
+| `KEY2` | smallint |  | Anahtar 2 * |
+| `KEY3` | smallint |  | Anahtar 3 * |
+| `KEY4` | smallint |  | Anahtar 4 * |
+| `PERLOCALCTYPE` | smallint |  | Dönem yerel para birimi * |
+| `PERREPCURR` | smallint |  | Dönem raporlama dövizi * |
+
+**İndeksler:** `FIRMNR` + `NR`
+
+
+## L_CAPIDIV
+
+İşyerleri
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası |
+| `NR` | smallint |  | Numara * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `STREET` | varchar |  | Cadde * |
+| `ROAD` | varchar |  | Sokak * |
+| `DOORNR` | varchar |  | Kapı numarası * |
+| `DISTRICT` | varchar |  | Semt Açıklaması * |
+| `CITY` | varchar |  | Şehir * |
+| `COUNTRY` | varchar |  | Ülke * |
+| `ZIPCODE` | varchar |  | Posta kodu * |
+| `PHONE` | varchar |  | Telefon * |
+| `FAX` | varchar |  | Faks * |
+| `TAXOFF` | varchar |  | Vergi dairesi * |
+| `TAXNR` | varchar |  | Vergi numarası * |
+| `SECURNR` | varchar |  | Sosyal güvenlik numarası * |
+| `USEREXT` | int |  | Kullanıcı ek bilgisi * |
+| `TAXOFFCODE` | varchar |  | Vergi dairesi kodu * |
+| `CNTRYCODE` | varchar |  | Ülke Kodu * |
+| `MODDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODTIME` | int |  | Değiştirilme saati * |
+| `ISKURNR` | varchar |  | İŞKUR numarası * |
+| `FOUNDDATE` | datetime |  | Kuruluş tarihi * |
+| `ISKURDEPT` | varchar |  | İŞKUR şubesi * |
+| `INDSECTOR` | varchar |  | İş kolu * |
+| `LOGOID` | varchar |  | Logo ID * |
+| `SGKUSERNAME` | varchar |  | SGK kullanıcı adı * |
+| `SGKUSERCODE` | varchar |  | SGK kullanıcı kodu * |
+| `SGKSYSPASS` | varchar |  | SGK sistem şifresi * |
+| `DIVPASSWORD` | varchar |  | İşyeri şifresi * |
+| `ISKURTCKNO` | varchar |  | İŞKUR kullanıcısı T.C. kimlik no * |
+| `ISKURPASS` | varchar |  | İŞKUR parolası * |
+| `CSGBWORKCODE` | varchar |  | ÇSGB iş kolu kodu * |
+| `CSGBFILENO` | varchar |  | ÇSGB dosya numarası * |
+| `PASSIVE` | smallint |  | Kullanım dışı * |
+| `USEEINV` | smallint |  | e-Fatura kullanıyor * |
+| `POSTLABELCODE` | varchar |  | Posta kutusu etiketi (PK) * |
+| `SENDERLABELCODE` | varchar |  | Gönderici birim etiketi (GB) * |
+| `WEBADD` | varchar |  | Web adresi * |
+| `EMAILADDR` | varchar |  | E-Posta Adresi * |
+| `FIRMTYPE` | smallint |  | Firma türü * |
+| `NACECODE` | varchar |  | NACE kodu * |
+| `USEEBOOK` | smallint |  | e-Defter kullanıyor * |
+| `TRADEREGISNO` | varchar |  | Ticaret sicil numarası * |
+| `MERSISNO` | varchar |  | MERSİS numarası * |
+| `TITLE` | varchar |  | Unvan/başlık * |
+| `EBOOKFILENO` | smallint |  | e-Defter dosya numarası * |
+| `USEEARCHIVE` | smallint |  | e-Arşiv kullanıyor * |
+| `INTSALESADDR` | varchar |  | İnternet satış adresi * |
+| `EBOOKSTARTDATE` | datetime |  | e-Defter başlangıç tarihi * |
+| `EBOOKDIVNAME` | varchar |  | e-Defter şube adı * |
+| `EBOOKFIRMNAME` | varchar |  | e-Defter firma adı * |
+| `EBOOKFIRMTITLE` | varchar |  | e-Defter firma unvanı * |
+| `EBOOKCURRTYPE` | smallint |  | e-Defter döviz türü * |
+| `EARCENTSEND` | smallint |  | e-Arşivi entegratörle gönder * |
+| `EARCENTUSER` | varchar |  | e-Arşiv entegratör kullanıcısı * |
+| `EARCENTPASS` | varchar |  | e-Arşiv entegratör parolası * |
+| `EARCENTDEFADDR` | varchar |  | e-Arşiv entegratör adresi * |
+| `LASTCONTROLNO` | int |  | Son kontrol numarası * |
+| `LASTJOURNALNO` | int |  | Son yevmiye numarası * |
+| `LASTGLOBLINENO` | int |  | Son müteselsil satır numarası * |
+| `BACKUPEBOOKS` | smallint |  | e-Defterleri yedekle * |
+| `EINVCUSTOM` | smallint |  | Gümrük e-Faturası kullanımı * |
+| `EINVOICETYPSGK` | smallint |  | e-Fatura türü (SGK) * |
+| `TAXPAYERCODE` | varchar |  | Mükellef kodu * |
+| `TAXPAYERNAME` | varchar |  | Mükellef adı * |
+| `CPATITLE` | smallint |  | Mali müşavir unvanı * |
+| `CPAIDTCNO` | varchar |  | Mali müşavir T.C. kimlik no * |
+| `CPANAME` | varchar |  | Mali müşavir adı * |
+| `CPASURNAME` | varchar |  | Mali müşavir soyadı * |
+| `CPASTREET` | varchar |  | Mali müşavir cadde * |
+| `CPAROAD` | varchar |  | Mali müşavir sokak * |
+| `CPADOORNR` | varchar |  | Mali müşavir kapı numarası * |
+| `CPADISTRICT` | varchar |  | Mali müşavir semt * |
+| `CPACITY` | varchar |  | Mali müşavir şehir * |
+| `CPAPHONE` | varchar |  | Mali müşavir telefon * |
+| `CPATAXOFF` | varchar |  | Mali müşavir vergi dairesi * |
+| `CPATAXNR` | varchar |  | Mali müşavir vergi numarası * |
+| `CPACHAMBNR` | varchar |  | Mali müşavir oda sicil numarası * |
+| `CPAEMAIL` | varchar |  | Mali müşavir e-posta * |
+| `CPAUSERCODE` | varchar |  | Mali müşavir kullanıcı kodu * |
+| `CPAPAROLE` | varchar |  | Mali müşavir parolası * |
+| `CPAPASSWORDTAXDECL` | varchar |  | Mali müşavir beyanname şifresi * |
+| `CPACNTRYCODE` | varchar |  | Mali müşavir ülke kodu * |
+| `CPACOUNTRY` | varchar |  | Mali müşavir ülke * |
+| `CPAZIPCODE` | varchar |  | Mali müşavir posta kodu * |
+| `CPAFAXNR` | varchar |  | Mali müşavir faks * |
+| `CPACONTRACTDESC` | varchar |  | Mali müşavir sözleşme açıklaması * |
+| `CPACONTRACTTYPE` | varchar |  | Mali müşavir sözleşme türü * |
+| `CPACONTRACTDATE` | datetime |  | Mali müşavir sözleşme tarihi * |
+| `CPACONTRACTNUMBER` | varchar |  | Mali müşavir sözleşme numarası * |
+| `CPAISEBOOKKEPTBYFIRM` | smallint |  | e-Defter firma tarafından tutuluyor (mali müşavir) * |
+| `CPAISYMMCONTRACTMADE` | smallint |  | YMM sözleşmesi yapıldı (mali müşavir) * |
+| `CPAYMMNAME` | varchar |  | YMM adı * |
+| `CPAYMMCONTDESC` | varchar |  | YMM sözleşme açıklaması * |
+| `CPAYMMCONTTYPE` | varchar |  | YMM sözleşme türü * |
+| `CPAYMMPHONE` | varchar |  | YMM telefon * |
+| `CPAYMMEMAIL` | varchar |  | YMM e-posta * |
+| `CPAYMMSURNAME` | varchar |  | YMM soyadı * |
+| `CPAYMMCONTDATE` | datetime |  | YMM sözleşme tarihi * |
+| `CPAYMMCONTNUMBER` | varchar |  | YMM sözleşme numarası * |
+| `CPAYMMFAXNR` | varchar |  | YMM faks * |
+| `USEEDESPATCH` | smallint |  | e-İrsaliye kullanıyor * |
+| `POSTLABELCODEDESP` | varchar |  | e-İrsaliye posta kutusu etiketi * |
+| `SENDERLABELCODEDESP` | varchar |  | e-İrsaliye gönderici birim etiketi * |
+| `USEEPRODUCERREC` | smallint |  | e-Müstahsil makbuzu kullanıyor * |
+| `USEETRADESMANINV` | smallint |  | e-Esnaf/serbest meslek belgesi kullanıyor * |
+| `EARCHIVETYPE` | smallint |  | e-Arşiv türü * |
+| `USEPAPERINV` | smallint |  | Kağıt fatura kullanıyor * |
+| `TRADEREGCODE` | smallint |  | Ticaret sicil kodu * |
+| `LOCATIONTYPE` | smallint |  | Yerleşim türü * |
+| `LOCBRANCHCODE` | varchar |  | Yerel şube kodu * |
+| `LOCBRANCHADDRESSNR` | varchar |  | Yerel şube adres numarası * |
+| `PROPERTYSTATUS` | smallint |  | Mülkiyet durumu * |
+| `ISCCCLIENT` | smallint |  | Çağrı merkezi/bulut müşterisi * |
+| `EBOOKFIRMOFFTITLE` | varchar |  | e-Defter resmi firma unvanı * |
+| `USEOFFICIALFIRMTITLE` | smallint |  | Resmi firma unvanını kullan * |
+| `EMPLOYERIDTCNO` | varchar |  | İşveren T.C. kimlik no * |
+| `EMPLOYEREMAIL` | varchar |  | İşveren e-postası * |
+| `EMPLOYERNAME` | varchar |  | İşveren adı * |
+| `EMPLOYERSURNAME` | varchar |  | İşveren soyadı * |
+
+Sistem alanları: `SITEID`
+
+**İndeksler:** `FIRMNR` + `NR`; `FIRMNR` + `NAME`
+
+
+## L_CAPIDEPT
+
+Bölümler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `NR` | smallint |  | Numara * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `USEREXT` | int |  | Kullanıcı ek bilgisi * |
+| `MODDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODTIME` | int |  | Değiştirilme saati * |
+| `PASSIVE` | smallint |  | Kullanım dışı * |
+| `NETFLAG` | varchar |  | Ağ işareti * |
+
+**İndeksler:** `FIRMNR` + `NR`; `FIRMNR` + `NAME`
+
+
+## L_CAPIFACTORY
+
+Fabrikalar *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `NR` | smallint |  | Numara * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `DIVISNR` | smallint |  | İşyeri numarası * |
+| `USEREXT` | int |  | Kullanıcı ek bilgisi * |
+| `MODDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODTIME` | int |  | Değiştirilme saati * |
+
+Sistem alanları: `SITEID`
+
+**İndeksler:** `FIRMNR` + `NR`; `FIRMNR` + `NAME`
+
+
+## L_CAPIWHOUSE
+
+Ambarlar
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `FIRMNR` | smallint |  | Firma Numarası |
+| `NR` | smallint |  | Numara † |
+| `NAME` | varchar |  | Ad/açıklama |
+| `DIVISNR` | smallint |  | İşyeri numarası * |
+| `FACTNR` | smallint |  | Fabrika numarası * |
+| `COSTGRP` | smallint |  | Maliyet grubu * |
+| `USEREXT` | int |  | Kullanıcı ek bilgisi * |
+| `MODDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODTIME` | int |  | Değiştirilme saati * |
+| `VIRTUALINVEN` | smallint |  | Sanal ambar * |
+| `LONGITUDE` | varchar |  | Boylam * |
+| `LATITUTE` | varchar |  | Enlem * |
+| `ADDR1` | varchar |  | Adres İlk Satır * |
+| `ADDR2` | varchar |  | Adres İkinci Satır * |
+| `TOWNCODE` | varchar |  | İlçe kodu * |
+| `TOWN` | varchar |  | İlçe açıklaması * |
+| `DISTRICTCODE` | varchar |  | Semt Kodu * |
+| `DISTRICT` | varchar |  | Semt Açıklaması * |
+| `CITYCODE` | varchar |  | Şehir kodu * |
+| `CITY` | varchar |  | Şehir * |
+| `COUNTRYCODE` | varchar |  | Ülke Kodu * |
+| `COUNTRY` | varchar |  | Ülke * |
+| `TELCODES1` | varchar |  | Telefon alan kodu 1 * |
+| `TELCODES2` | varchar |  | Telefon alan kodu 2 * |
+| `TELNRS1` | varchar |  | Telefon Numarası 1 * |
+| `TELNRS2` | varchar |  | Telefon Numarası 2 * |
+| `TELEXTNUMS1` | varchar |  | Dahili telefon 1 * |
+| `TELEXTNUMS2` | varchar |  | Dahili telefon 2 * |
+| `EMAILADDR` | varchar |  | E-Posta Adresi * |
+| `SHPAGNCOD` | varchar |  | Taşıyıcı Kodu * |
+| `AREACODE` | smallint |  | Alan kodu * |
+| `POSTCODE` | varchar |  | Posta kodu * |
+
+Sistem alanları: `SITEID`
+
+**İndeksler:** `COSTGRP` + `VIRTUALINVEN` + `FIRMNR` + `NR`; `FIRMNR` + `NAME`; `VIRTUALINVEN` + `NR`
+
+
+## L_CAPIUSER
+
+Kullanıcılar *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `KEY_` | varchar |  | Anahtar * |
+| `GROUPS1` … `GROUPS100` | smallint |  | Üye olunan kullanıcı grubu * (100 alan) * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `LANG` | smallint |  | Dil * |
+| `OPTIONS` | smallint |  | Seçenekler * |
+| `BLOCKED` | smallint |  | Bloke durumu * |
+| `LOGFLAG` | smallint |  | Log tutma işareti * |
+| `INTFRES` | varchar |  | Arayüz kaynağı * |
+| `EMAILA` | varchar |  | E-posta adresi * |
+| `DEFROLE` | smallint |  | Öndeğer rol * |
+| `ROLES1` … `ROLES5` | smallint |  | Rol * (5 alan) * |
+| `USEREXT` | int |  | Kullanıcı ek bilgisi * |
+| `UNIFLOG` | smallint |  | Tek oturum işareti * |
+| `DMCONN` | smallint |  | Doküman yönetimi bağlantısı * |
+| `WEBCONN` | smallint |  | Web bağlantısı * |
+| `EXTROLES1` … `EXTROLES5` | smallint |  | Ek rol * (5 alan) * |
+| `SELLER` | smallint |  | Satış elemanı kullanıcısı * |
+| `SPECODE` | varchar |  | Özel Kod * |
+| `CYPHCODE` | varchar |  | Yetki Kodu * |
+| `DIVNR` | smallint |  | İşyeri numarası * |
+| `DEPTNR` | smallint |  | Bölüm numarası * |
+| `WHNR` | smallint |  | Ambar numarası * |
+| `KEYCDATE` | datetime |  | Parola değişiklik tarihi * |
+| `DISABLED` | smallint |  | Devre dışı * |
+| `PRCLIMITGRP` | smallint |  | Fiyat limit grubu * |
+| `BUDGETADMIN` | smallint |  | Bütçe yöneticisi * |
+| `PREVKEY1` | varchar |  | Önceki anahtar 1 * |
+| `PREVKEY2` | varchar |  | Önceki anahtar 2 * |
+| `FOCUSADMIN` | smallint |  | Focus yöneticisi * |
+| `BLOCKEDTHEME` | smallint |  | Tema değişikliği engelli * |
+| `FACTNR` | smallint |  | Fabrika numarası * |
+| `ACTIVEDIRECTORYUSER` | smallint |  | Active Directory kullanıcısı * |
+| `ADUSERCANNOTMODIFY` | smallint |  | Active Directory kullanıcısı değiştirilemez * |
+| `SINGLESIGNON` | smallint |  | Tek oturum açma * |
+| `WORKSPACE` | smallint |  | Çalışma alanı * |
+| `LOCALCALDR` | smallint |  | Yerel takvim * |
+| `FORCERELOGIN` | smallint |  | Yeniden girişi zorla * |
+| `FAILEDLOGINS` | smallint |  | Hatalı giriş sayısı * |
+| `PHONENO` | varchar |  | Telefon numarası * |
+| `LOGINBLCKCNT` | smallint |  | Giriş engelleme sayısı * |
+| `USERNAME` | varchar |  | Kullanıcı adı * |
+| `USERSURNAME` | varchar |  | Kullanıcı soyadı * |
+| `MOBILSECURITYCODE` | varchar |  | Mobil güvenlik kodu * |
+| `FORCERELOGINMSG` | varchar |  | Yeniden giriş zorlama mesajı * |
+| `DONTSHOWLOGOBIPAGE` | smallint |  | Logo BI sayfasını gösterme * |
+| `ONLYOBJECT` | smallint |  | Yalnızca nesne yetkisi * |
+| `OBJECTFULLRIGHT` | smallint |  | Nesnede tam yetki * |
+| `FAXUSERNAME` | varchar |  | Faks kullanıcı adı * |
+| `FAXUSERKEY` | varchar |  | Faks kullanıcı anahtarı * |
+| `FAXUSEREMAIL` | varchar |  | Faks kullanıcısı e-postası * |
+| `KEY_MD5` | varchar |  | Anahtar özeti (MD5) * |
+| `ACCESSTYPE` | smallint |  | Erişim türü * |
+| `USERTYPE` | smallint |  | Kullanıcı türü * |
+| `KVKKUSER` | smallint |  | KVKK kullanıcısı * |
+| `USRPROJECTCODE` | varchar |  | Kullanıcı proje kodu * |
+| `SELLERADMIN` | smallint |  | Satış yöneticisi * |
+| `IDMTRANSFERRED` | smallint |  | IDM'e aktarıldı * |
+| `USEIDMUSER` | smallint |  | IDM kullanıcısı kullan * |
+| `IDMLOGINNAME` | varchar |  | IDM kullanıcı adı * |
+| `PAYROLLUSERNAME` | varchar |  | Bordro kullanıcı adı * |
+| `PAYROLLUSERKEY` | varchar |  | Bordro kullanıcı anahtarı * |
+| `IDMUSERID` | varchar |  | IDM kullanıcı kimliği * |
+| `FLOWUSERNAME` | varchar |  | Flow kullanıcı adı * |
+| `LIMITADMIN` | smallint |  | Limit yöneticisi * |
+| `B2BUSERNAME` | varchar |  | B2B kullanıcı adı * |
+
+**İndeksler:** `NR`; `NAME`
+
+
+## L_CAPIGROUP
+
+Kullanıcı grupları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `SUPERFLG` | smallint |  | Yönetici grubu * |
+
+**İndeksler:** `NR`; `NAME`
+
+
+## L_CAPIROLE
+
+Kullanıcı rolleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `NR` | smallint |  | Numara * |
+| `NAME` | varchar |  | Ad/açıklama * |
+| `CUSTTABLE` | varchar |  | Özel yetki tablosu * |
+
+**İndeksler:** `NR`; `NAME`
+
+
+## L_CAPIRIGHT
+
+Kullanıcı/grup yetkileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `TYP` | smallint |  | Tür * |
+| `OWNER` | smallint |  | Sahibi * |
+| `ID` | smallint |  | Kimlik * |
+| `ITEM` | smallint |  | Öğe * |
+| `RIGHTS` | image |  | Yetkiler * |
+
+**İndeksler:** `TYP` + `OWNER` + `ID` + `ITEM`
+
+
+## L_FIRMPARAMS
+
+Firma parametreleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `FIRMNR` | smallint |  | Firma Numarası * |
+| `MODULENR` | smallint |  | Modül numarası * |
+| `GROUPNR` | smallint |  | Grup numarası * |
+| `CODE` | varchar |  | Kod * |
+| `VALUE` | varchar |  | Değer * |
+
+**İndeksler:** `FIRMNR` + `CODE`
+
+
+## LG_XXX_XX_TRANSAC
+
+Dönem onay bilgileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `APPRDATES1` … `APPRDATES20` | int |  | Onay Tarihi (20 alan) * |
+| `LASTJNDATE` | datetime |  | Son Yevmiye Tarihi * |
+| `LASTJNUMBER` | int |  | Son Yevmiye No * |
+| `PERIODNR` | smallint |  | Periyot numarası * |
+| `PERIODBEGDATE` | datetime |  | Periyot başlama tarihi * |
+| `PERIODENDDATE` | datetime |  | Periyot kapanış tarihi * |
+
+
+## L_GOUSERS
+
+Programa bağlı aktif kullanıcılar *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `USRNR` | smallint |  | Kullanıcı No * |
+| `TERMNR` | smallint |  | Terminal No * |
+| `LLOGINDATE` | datetime |  | Programa giriş tarihi * |
+| `LLOGINTIME` | int |  | Programa giriş saati * |
+| `LLOGOUTDATE` | datetime |  | Programdan çıkış tarihi * |
+| `LLOGOUTTIME` | int |  | Programdan çıkış saati * |
+| `ABNTERMS` | int |  | İç kullanım * |
+| `TDEFERRORS` | int |  | İç kullanım * |
+
+**İndeksler:** `USRNR` + `TERMNR` + `LOGICALREF`; `TERMNR` + `USRNR` + `LOGICALREF`
+
+
+## L_NET
+
+Ağ kilit bilgileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası * |
+| `LOCKSTR` | varchar |  | Lock açıklaması * |
+| `COUNTER` | int |  | Sayaç * |
+
+**İndeksler:** `LOCKSTR`

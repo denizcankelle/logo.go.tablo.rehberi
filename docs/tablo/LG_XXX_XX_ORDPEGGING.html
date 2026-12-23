@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_ORDPEGGING tablosu: Satınalma siparişi karşılama bağlantıları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_ORDPEGGING tablosu: Satınalma siparişi karşılama bağlantıları. 22 alanın Türkçe açıklaması ve tipi: LOGICALREF, PURORDLNREF, PURORDFREF, PARENTTYPE, PARENTREF, ITEMALTER.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_ORDPEGGING.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_ORDPEGGING", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_ORDPEGGING.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş ve Talep</a></nav>
+<h1><code>LG_XXX_XX_ORDPEGGING</code> tablosu</h1>
+<p>Satınalma siparişi karşılama bağlantıları *. Logo GO veritabanında, Sipariş ve Talep modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_ORDPEGGING</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>PURORDLNREF</code></td><td>Verilen sipariş satır referansı *</td><td>int</td></tr>
+<tr><td><code>PURORDFREF</code></td><td>Verilen sipariş fiş referansı *</td><td>int</td></tr>
+<tr><td><code>PARENTTYPE</code></td><td>Talep/Kaynak Türü (0=Manüel 1=MPS 2=MRP 4=Satış Siparişleri) *</td><td>smallint</td></tr>
+<tr><td><code>PARENTREF</code></td><td>Alınan sipariş referansı *</td><td>int</td></tr>
+<tr><td><code>ITEMALTER</code></td><td>Alternatif Malzeme Kullanımı *</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Alternatif Malzeme Referansı *</td><td>int</td></tr>
+<tr><td><code>UNITREF</code></td><td>Alternatif Birim Referansı *</td><td>int</td></tr>
+<tr><td><code>MAINITEMREF</code></td><td>Malzeme referansı *</td><td>int</td></tr>
+<tr><td><code>MAINUNITREF</code></td><td>Birim referansı *</td><td>int</td></tr>
+<tr><td><code>MEETAMNT</code></td><td>Alternatif İlişkili Miktar *</td><td>float</td></tr>
+<tr><td><code>MAINMEETAMNT</code></td><td>İlişkili Miktar *</td><td>float</td></tr>
+<tr><td><code>SUPPLIERREF</code></td><td>Verilen sipariş cari hesap referansı *</td><td>int</td></tr>
+<tr><td><code>CUSTREF</code></td><td>Alınan sipariş cari hesap referansı *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır Tipi *</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detay Satırı *</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Talep Tespiti referansı *</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Üst Malzeme Sınıfı Satır Numarası *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Satır Numarası *</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı *</td><td>int</td></tr>
+<tr><td><code>MAINVARIANTREF</code></td><td>Ana varyant referansı *</td><td>int</td></tr>
+<tr><td><code>SALEORDFREF</code></td><td>Satış siparişi fişi referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>İndeksler</h2>
+<p>PARENTTYPE + PARENTREF; PURORDLNREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/05-siparis-ve-talep.md#lg_xxx_xx_ordpegging">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

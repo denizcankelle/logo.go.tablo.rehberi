@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_BNFICHE tablosu: Banka fişlerinin başlık bilgileri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_BNFICHE tablosu: Banka fişlerinin başlık bilgileri. 32 alanın Türkçe açıklaması ve tipi: LOGICALREF, DATE_, FICHENO, SPECODE, CYPHCODE, BRANCH.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_BNFICHE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_BNFICHE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_BNFICHE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m9">Banka ve Kredi</a></nav>
+<h1><code>LG_XXX_XX_BNFICHE</code> tablosu</h1>
+<p>Banka fişlerinin başlık bilgileri. Logo GO veritabanında, Banka ve Kredi modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_BNFICHE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>FICHENO</code></td><td>Fiş Numarası</td><td>varchar (9)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri *</td><td>smallint</td></tr>
+<tr><td><code>DEPARMENT</code></td><td>Bölüm *</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>İşlem türü (1: Banka işlem fişi, 2: Virman Fişi, 3: Gelen havaleler, 4: Gönderilen havaleler)</td><td>smallint</td></tr>
+<tr><td><code>MODULENR</code></td><td>Modül Numarası (6: Çek/Senet; 7: Banka; 10: Kasa) *</td><td>smallint</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td>Bağlı fiş referansı *</td><td>int</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>Muhasebeleştirildi *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal Edilmiş *</td><td>smallint</td></tr>
+<tr><td><code>SIGN</code></td><td>Borç/Alacak İşareti *</td><td>smallint</td></tr>
+<tr><td><code>DEBITTOT</code></td><td>Borç Toplamı</td><td>float</td></tr>
+<tr><td><code>CREDITTOT</code></td><td>Alacak Toplamı</td><td>float</td></tr>
+<tr><td><code>GENEXP1</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP2</code></td><td>Açıklama *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP3</code></td><td>Açıklama *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP4</code></td><td>Açıklama *</td><td>varchar (51)</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Basılmış Toplam Hesap *</td><td>smallint</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>Genel Muhasebe Fişi Referansı *</td><td>int</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Döviz Türü (Genel) *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır) *</td><td>smallint</td></tr>
+<tr><td><code>REPDEBIT</code></td><td>Borç (RD) *</td><td>float</td></tr>
+<tr><td><code>REPCREDIT</code></td><td>Alacak (RD) *</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Ayrıntılı Açıklama İçerir (1: Evet, 0: Hayır) *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLEDACC</code></td><td>Muhasebeleştirme İşlemi İptal Edilmiş *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>CRCARDWZD</code></td><td>Kredi kartı sihirbazıyla oluşturuldu *</td><td>smallint</td></tr>
+<tr><td><code>BNACCOUNTREF</code></td><td>Banka Hesapları Referansı *</td><td>int</td></tr>
+<tr><td><code>TRANGRPNO</code></td><td>Hareket grup numarası (fiş) *</td><td>varchar (10)</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>
+<tr><td><code>BNACCOUNTREF</code></td><td><a href="LG_XXX_BNCARD.html"><code>LG_XXX_BNCARD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></p>
+<h2>İndeksler</h2>
+<p>TRCODE + FICHENO; DATE_ + TRCODE + FICHENO; ACCFICHEREF; SITEID + ORGLOGICREF + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/10-banka.md#lg_xxx_xx_bnfiche">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

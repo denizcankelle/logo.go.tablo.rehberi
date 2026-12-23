@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_BANKACC tablosu: Banka hesapları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_BANKACC tablosu: Banka hesapları. 23 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDTYPE, CODE, DEFINITION_, SPECODE, CYPHCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_BANKACC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_BANKACC", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_BANKACC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m9">Banka ve Kredi</a></nav>
+<h1><code>LG_XXX_BANKACC</code> tablosu</h1>
+<p>Banka hesapları. Logo GO veritabanında, Banka ve Kredi modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_BANKACC</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Kart tipi (1: Ticari hesap, 2: Kredi hesabı, 3: Dövizli ticari, 4: Dövizli kredi)</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Banka Hesap Kodu</td><td>varchar (17)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Banka Hesabı Adı</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>BANKREF</code></td><td>Banka Referansı *</td><td>int</td></tr>
+<tr><td><code>CHECKMARGIN</code></td><td>Çek Kredi Marjı *</td><td>float</td></tr>
+<tr><td><code>NOTEMARGIN</code></td><td>Senet kredi marjı *</td><td>float</td></tr>
+<tr><td><code>CHECKLIMIT</code></td><td>Çek Kredi Limiti *</td><td>float</td></tr>
+<tr><td><code>NOTELIMIT</code></td><td>Senet kredi limiti *</td><td>float</td></tr>
+<tr><td><code>CUSTINTEREST</code></td><td>Cari Hesap Faizi *</td><td>float</td></tr>
+<tr><td><code>SKINTEREST</code></td><td>Senet karşılığı kredi (Aylık) *</td><td>float</td></tr>
+<tr><td><code>CKINTEREST</code></td><td>Çek karşılığı kredi (Aylık) *</td><td>float</td></tr>
+<tr><td><code>STOPAJPER</code></td><td>Stopaj oranı *</td><td>float</td></tr>
+<tr><td><code>FONPER</code></td><td>Fon Oranı *</td><td>float</td></tr>
+<tr><td><code>CURRENCY</code></td><td>Hesap Para Birimi *</td><td>smallint</td></tr>
+<tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı *</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Durum (0: Kullanımda, 1: Kullanım dışı) *</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTNO</code></td><td>Genel Muhasebe Hesabı Numarası *</td><td>varchar (17)</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>KKUSAGE</code></td><td>Kredi Kartı Hareketleri *</td><td>smallint</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BANKREF</code></td><td><a href="LG_XXX_BNCARD.html"><code>LG_XXX_BNCARD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_CSCARD.html"><code>LG_XXX_XX_CSCARD</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_BNTOTFIL.html"><code>LG_XXX_XX_BNTOTFIL</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a>, <a href="LG_XXX_PAYLINES.html"><code>LG_XXX_PAYLINES</code></a></p>
+<h2>İndeksler</h2>
+<p>BANKREF + CARDTYPE + CODE; CARDTYPE + CODE; BANKREF + ACTIVE + CARDTYPE + CODE; CARDTYPE + CODE + ACCOUNTNO + ACTIVE + LOGICALREF; ACCOUNTNO + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/10-banka.md#lg_xxx_bankacc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

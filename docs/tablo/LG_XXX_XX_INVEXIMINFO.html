@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_INVEXIMINFO tablosu: İthalat/ihracat operasyon fişleri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_INVEXIMINFO tablosu: İthalat/ihracat operasyon fişleri. 39 alanın Türkçe açıklaması ve tipi: LOGICALREF, EXIMGRPTYPE, EXIMFCTYPE, EXIMFILECODE, EXIMFILENAME, INVOICEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_INVEXIMINFO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_INVEXIMINFO", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_INVEXIMINFO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m15">İhracat</a></nav>
+<h1><code>LG_XXX_XX_INVEXIMINFO</code> tablosu</h1>
+<p>İthalat/ihracat operasyon fişleri *. Logo GO veritabanında, İhracat modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_INVEXIMINFO</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>EXIMGRPTYPE</code></td><td>1: İthalat 2: İhracat *</td><td>smallint</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>1: İthalat İşlem Fişi 2: İhracat İşlem Fişi 3: Serbest Bölgeye İhracat Fişi *</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILECODE</code></td><td>Dosya Kodu *</td><td>varchar (25)</td></tr>
+<tr><td><code>EXIMFILENAME</code></td><td>Dosya Adı *</td><td>varchar (51)</td></tr>
+<tr><td><code>INVOICEREF</code></td><td>Fatura Referansı *</td><td>int</td></tr>
+<tr><td><code>NOTIFYCLREF</code></td><td>Cari Hesap *</td><td>int</td></tr>
+<tr><td><code>CONSULTCLREF</code></td><td>Cari Hesap *</td><td>int</td></tr>
+<tr><td><code>FREIGHTCLREF</code></td><td>Cari Hesap *</td><td>int</td></tr>
+<tr><td><code>COUNTRYTYPE</code></td><td>Varış/çıkış ülke tipi (1: AB üyesi, 2: AKÇT üyesi, 3: EFTA üyesi, 4: Pan-Avrupa menşe kümülasyonu, 5: Diğer) *</td><td>smallint</td></tr>
+<tr><td><code>COUNTRYREF</code></td><td>Ülke referansı *</td><td>int</td></tr>
+<tr><td><code>FREEZONEREF</code></td><td>Serbest bölge referansı *</td><td>int</td></tr>
+<tr><td><code>PAYTYPEREF</code></td><td>Ödeme türü referansı *</td><td>int</td></tr>
+<tr><td><code>BRBANKREF</code></td><td>Aracı banka referansı *</td><td>int</td></tr>
+<tr><td><code>CUSTOMREF</code></td><td>Gümrük referansı *</td><td>int</td></tr>
+<tr><td><code>CUSTDOCNO</code></td><td>GÇB / GGB No *</td><td>varchar (25)</td></tr>
+<tr><td><code>CUSTDOCDATE</code></td><td>GGB/GÇB Tarihi *</td><td>datetime</td></tr>
+<tr><td><code>VEHICLENO</code></td><td>Araç numarası *</td><td>varchar (25)</td></tr>
+<tr><td><code>RESULTDATE</code></td><td>İntaç Tarihi *</td><td>datetime</td></tr>
+<tr><td><code>SHPTYPREF</code></td><td>Teslimat şekli referansı *</td><td>int</td></tr>
+<tr><td><code>SHPAGNREF</code></td><td>Taşıyıcı firma referansı *</td><td>int</td></tr>
+<tr><td><code>CURRCREREF</code></td><td>İhracat Kredisi referansı *</td><td>int</td></tr>
+<tr><td><code>CURRCREPAR</code></td><td>Döviz paritesi *</td><td>float</td></tr>
+<tr><td><code>TOTFREIGHT</code></td><td>Navlun *</td><td>float</td></tr>
+<tr><td><code>TOTINSURANCE</code></td><td>Sigorta *</td><td>float</td></tr>
+<tr><td><code>EXPRACCREF</code></td><td>Genel Muhasebe Hesapları *</td><td>int</td></tr>
+<tr><td><code>EXPRCNTRREF</code></td><td>Masraf Merkezi Referansı *</td><td>int</td></tr>
+<tr><td><code>REGTYPREF</code></td><td>Rejim türü referansı *</td><td>int</td></tr>
+<tr><td><code>BANKREFNR</code></td><td>Banka Referans Numarası *</td><td>varchar (25)</td></tr>
+<tr><td><code>PCKCODESREF</code></td><td>Paket kodu referansı *</td><td>int</td></tr>
+<tr><td><code>CAPEUNIT</code></td><td>Kap adedi *</td><td>float</td></tr>
+<tr><td><code>FILELINENR</code></td><td>Dosya satır numarası *</td><td>smallint</td></tr>
+<tr><td><code>EXPRAACCREF</code></td><td>Masraf yansıtma hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>EXPRACNTRREF</code></td><td>Masraf yansıtma masraf merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>RESULTDATE0</code></td><td>Sonuç tarihi *</td><td>datetime</td></tr>
+<tr><td><code>CLOSEDDATE</code></td><td>Kapanış tarihi *</td><td>datetime</td></tr>
+<tr><td><code>FILEREFNR</code></td><td>Dosya referans numarası *</td><td>varchar</td></tr>
+<tr><td><code>TRNSEXPDSTTYPE</code></td><td>Nakliye masrafı dağıtım türü *</td><td>smallint</td></tr>
+<tr><td><code>GCBETGB</code></td><td>GÇB/ETGB belge türü *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>EXIMFILECODE; EXIMFILENAME; INVOICEREF; EXIMFILECODE + EXIMFCTYPE + FILELINENR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/16-ihracat.md#lg_xxx_xx_inveximinfo">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_SRVTOT tablosu: Hizmet kartlarının aylık alış/satış toplamları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_SRVTOT tablosu: Hizmet kartlarının aylık alış/satış toplamları. 9 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, INVENNO, MONTH_, TOTALS_AMOUNT, TOTALS_CAHAMNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_SRVTOT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_SRVTOT", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_SRVTOT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m6">Hizmet</a></nav>
+<h1><code>LG_XXX_XX_SRVTOT</code> tablosu</h1>
+<p>Hizmet kartlarının aylık alış/satış toplamları *. Logo GO veritabanında, Hizmet modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_SRVTOT</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>CARDREF</code></td><td>Hizmet Kartı SRVCARD *</td><td>int</td></tr>
+<tr><td><code>INVENNO</code></td><td>Ambar Numarası *</td><td>smallint</td></tr>
+<tr><td><code>MONTH_</code></td><td>Ay *</td><td>smallint</td></tr>
+<tr><td><code>TOTALS_AMOUNT</code></td><td>Alınan / Verilen Hizmet Miktarı *</td><td>float</td></tr>
+<tr><td><code>TOTALS_CAHAMNT</code></td><td>Aylık toplam satış tutarları (tüm aylar için) *</td><td>float</td></tr>
+<tr><td><code>TOTALS_CURRAMNT</code></td><td>Toplam (RD) *</td><td>float</td></tr>
+<tr><td><code>TOTALS_CASHAMNT</code></td><td>Toplam (TRL) *</td><td>float</td></tr>
+<tr><td><code>YEAR_</code></td><td>Yıl *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>CARDREF + INVENNO + MONTH_</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/07-hizmet.md#lg_xxx_xx_srvtot">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

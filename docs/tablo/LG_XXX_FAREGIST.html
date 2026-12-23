@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_FAREGIST tablosu: Sabit kıymet kayıtları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_FAREGIST tablosu: Sabit kıymet kayıtları. 82 alanın Türkçe açıklaması ve tipi: LOGICALREF, REGCODE, BRANCH, DEPARTMENT, TRANSFER, CRDREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_FAREGIST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_FAREGIST", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_FAREGIST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m13">Sabit Kıymet</a></nav>
+<h1><code>LG_XXX_FAREGIST</code> tablosu</h1>
+<p>Sabit kıymet kayıtları *. Logo GO veritabanında, Sabit Kıymet modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_FAREGIST</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>REGCODE</code></td><td>Kayıt kodu *</td><td>varchar (17)</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Bölüm *</td><td>smallint</td></tr>
+<tr><td><code>TRANSFER</code></td><td>Devir / Yeni Kayıt (1: Aktarım İçin; 0: Satınalma için) *</td><td>smallint</td></tr>
+<tr><td><code>CRDREF</code></td><td>Kart Referansı *</td><td>int</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Hareket referansı (Malzeme fişi / İrsaliye) *</td><td>int</td></tr>
+<tr><td><code>DATEIN</code></td><td>Alım Tarihi *</td><td>datetime</td></tr>
+<tr><td><code>DATEOFDEPR</code></td><td>Amortisman Başlangıcı *</td><td>datetime</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar *</td><td>float</td></tr>
+<tr><td><code>TOTOUT</code></td><td>İndirilen Miktar *</td><td>float</td></tr>
+<tr><td><code>INVALUE</code></td><td>Giriş Maliyeti *</td><td>float</td></tr>
+<tr><td><code>VATAMOUNT</code></td><td>İndirilecek KDV *</td><td>float</td></tr>
+<tr><td><code>VATDUR</code></td><td>KDV süresi *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE</code></td><td>Amortisman Oranı *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR</code></td><td>Amortisman Periyodu *</td><td>smallint</td></tr>
+<tr><td><code>DEPRTYPE</code></td><td>Amortisman Türü *</td><td>smallint</td></tr>
+<tr><td><code>REVFLAG</code></td><td>Değerleme İşareti *</td><td>smallint</td></tr>
+<tr><td><code>REVDEPFLAG</code></td><td>Değerleme Amortisman İşareti *</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP</code></td><td>Parçalı Amortisman *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal Edilmiş *</td><td>smallint</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD Kuru *</td><td>float</td></tr>
+<tr><td><code>INVALUEX</code></td><td>Giriş Maliyeti (RD) *</td><td>float</td></tr>
+<tr><td><code>EXPTOTAL</code></td><td>Toplam masraf *</td><td>float</td></tr>
+<tr><td><code>ACCUMDEPR</code></td><td>Toplam amortisman *</td><td>float</td></tr>
+<tr><td><code>ACCUMREVAL</code></td><td>Toplam yeniden değerleme *</td><td>float</td></tr>
+<tr><td><code>EXPTOTALX</code></td><td>Toplam masraf (RD) *</td><td>float</td></tr>
+<tr><td><code>ACCUMDEPRX</code></td><td>Birikmiş Amortisman (Raporlama Dövizi) *</td><td>float</td></tr>
+<tr><td><code>ACCUMREVALX</code></td><td>Yeniden Değerleme (RD) *</td><td>float</td></tr>
+<tr><td><code>DEPRTYPE2</code></td><td>Alternatif Amortisman Türü *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE2</code></td><td>Alternatif Amortisman Oranı *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR2</code></td><td>Alternatif Amortisman Periyodu *</td><td>smallint</td></tr>
+<tr><td><code>REVALFLAG2</code></td><td>Alternatif Yeniden Değerleme İşareti *</td><td>smallint</td></tr>
+<tr><td><code>REVDEPRFLAG2</code></td><td>Alternatif Amortisman Değerleme İşareti *</td><td>smallint</td></tr>
+<tr><td><code>BEGREVAL</code></td><td>Kayıtlı sabit kıymet değerleme *</td><td>float</td></tr>
+<tr><td><code>BEGDEPR</code></td><td>Kayıtlı sabit kıymet amortismanı *</td><td>float</td></tr>
+<tr><td><code>BEGREVDEPR</code></td><td>Kayıtlı sabit kıymet değerleme amortismanı *</td><td>float</td></tr>
+<tr><td><code>BEGREVALX</code></td><td>Kayıtlı sabit kıymet değerleme (RD) *</td><td>float</td></tr>
+<tr><td><code>BEGDEPRX</code></td><td>Kayıtlı sabit kıymet amortismanı (RD) *</td><td>float</td></tr>
+<tr><td><code>BEGREVDEPRX</code></td><td>Kayıtlı sabit kıymet değerleme amortismanı (RD) *</td><td>float</td></tr>
+<tr><td><code>OPVALS_BEGREVAL</code></td><td>Kayıtlı sabit kıymet değerleme (açılışta) *</td><td>float</td></tr>
+<tr><td><code>OPVALS_BEGDEPR</code></td><td>Kayıtlı sabit kıymet amortismanı (açılışta) *</td><td>float</td></tr>
+<tr><td><code>OPVALS_BEGREVDEPR</code></td><td>Kayıtlı sabit kıymet değerleme amortismanı (açılışta) *</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGREVAL</code></td><td>Kayıtlı sabit kıymet değerleme (açılışta, RD) *</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGDEPR</code></td><td>Kayıtlı sabit kıymet amortismanı (açılışta, RD) *</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGREVDEPR</code></td><td>Kayıtlı sabit kıymet değerleme amortismanı (açılışta, RD) *</td><td>float</td></tr>
+<tr><td><code>DATEOFDEPR2</code></td><td>Amortisman Başlangıcı 2 *</td><td>int</td></tr>
+<tr><td><code>PARTDEP2</code></td><td>Parçalı Amortisman 2 *</td><td>smallint</td></tr>
+<tr><td><code>DEPRTYPE3</code></td><td>Enflasyon Muhasebesi Amortisman Türü *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE3</code></td><td>Enflasyon Muhasebesi Amortisman Oranı *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR3</code></td><td>Enflasyon Muhasebesi Amortisman Periyodu *</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP3</code></td><td>Enflasyon Muhasebesi Parçalı Amortisman *</td><td>smallint</td></tr>
+<tr><td><code>DATEOFDEPR3</code></td><td>Enflasyon Muhasebesi Amortisman Tarihi *</td><td>int</td></tr>
+<tr><td><code>OPVALSINF_BEGREVAL</code></td><td>Enflasyon Muhasebesi Amortisman Artırımı *</td><td>float</td></tr>
+<tr><td><code>OPVALSINF_BEGDEPR</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINF_BEGREVDEPR</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGREVAL</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Değerleme (Devir, RD) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGDEPR</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir, RD) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGREVDEPR</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir, RD) *</td><td>float</td></tr>
+<tr><td><code>DIFFPRICE</code></td><td>Fiyat farkı *</td><td>float</td></tr>
+<tr><td><code>DIFFREPPRICE</code></td><td>Fiyat farkı (RD) *</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi *</td><td>float</td></tr>
+<tr><td><code>INVDISCINCL</code></td><td>Yatırım İndirim Oranı *</td><td>smallint</td></tr>
+<tr><td><code>INVDISCRATE</code></td><td>Yatırım İndirim Oranı *</td><td>float</td></tr>
+<tr><td><code>ANNUALDISTVAL</code></td><td>Yıllara Yaygın Maliyet Kullanılacak *</td><td>smallint</td></tr>
+<tr><td><code>INFLBASEDVALUE</code></td><td>Enf. Düz. Esas Tutar *</td><td>float</td></tr>
+<tr><td><code>REGDEFINITION</code></td><td>Sabit Kıymet Kaydı Açıklaması *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPRTYPE4</code></td><td>Enflasyon Muhasebesi Amortisman Türü *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE4</code></td><td>Enflasyon Muhasebesi Amortisman Oranı *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR4</code></td><td>Enflasyon Muhasebesi Amortisman Periyodu *</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP4</code></td><td>Enflasyon Muhasebesi Parçalı Amortisman *</td><td>smallint</td></tr>
+<tr><td><code>DATEOFDEPR4</code></td><td>Enflasyon Muhasebesi Amortisman Tarihi *</td><td>int</td></tr>
+<tr><td><code>OPVALSINF2_BEGREVAL</code></td><td>Enflasyon Muhasebesi Amortisman Artırımı *</td><td>float</td></tr>
+<tr><td><code>OPVALSINF2_BEGDEPR</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINF2_BEGREVDEPR</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGREVAL</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Değerleme (Devir, RD) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGDEPR</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir, RD) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGREVDEPR</code></td><td>Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir, RD) *</td><td>float</td></tr>
+<tr><td><code>INFIDX2</code></td><td>Enflasyon Endeksi2 *</td><td>float</td></tr>
+<tr><td><code>ANNUALDISTVAL2</code></td><td>Yıllara Yaygın Maliyet Kullanılacak *</td><td>smallint</td></tr>
+<tr><td><code>INFLBASEDVALUE2</code></td><td>Enf. Düz. Esas Tutar *</td><td>float</td></tr>
+<tr><td><code>DATEACTIVE</code></td><td>Aktif Tarihi *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CRDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_FAYEAR.html"><code>LG_XXX_FAYEAR</code></a></p>
+<h2>İndeksler</h2>
+<p>CRDREF + DATEIN; REGCODE</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/14-sabit-kiymet.md#lg_xxx_faregist">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+Logo GO Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma aşağıdaki açık kaynak projelerden derlenen ve değiştirilen içerik barındırır:
+
+- denizcankelle/tiger.tablo.rehberi (https://github.com/denizcankelle/tiger.tablo.rehberi)
+  Copyright 2026 Denizcan Kelle, Apache License 2.0, metni: LICENSE
+- ugurozpinar/Logo (https://github.com/ugurozpinar/Logo), Tiger rehberi üzerinden
+  Apache License 2.0, metni: lisanslar/Apache-2.0.txt
+- canberkdoger/logo-tiger-araclar (https://github.com/canberkdoger/logo-tiger-araclar), Tiger rehberi üzerinden
+  Copyright (c) 2025 Canberk Doger, MIT License, metni: lisanslar/MIT-logo-tiger-araclar.txt
+
+Değişiklikler: tablolar Logo GO kapsamına göre seçildi ve modüllere yeniden ayrıldı,
+GO kaynaklarında görülmeyen tablo ve alanlar işaretlendi, GO 3'te görülen yeni alanlar
+ve raporlar eklendi, bazı tip ve açıklamalar düzeltildi.
+
+Logo, Logo GO ve Tiger ilgili sahiplerinin markalarıdır.

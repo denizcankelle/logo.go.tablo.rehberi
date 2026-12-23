@@ -1,0 +1,39 @@
+name: Açıklama düzeltme
+description: Yanlış veya eksik bir tablo ya da alan açıklamasını bildirin.
+title: "Düzeltme: "
+body:
+  - type: markdown
+    attributes:
+      value: Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın.
+  - type: input
+    id: tablo
+    attributes:
+      label: Tablo
+      placeholder: LG_XXX_XX_INVOICE
+    validations:
+      required: true
+  - type: input
+    id: alan
+    attributes:
+      label: Alan
+      description: Düzeltme tablonun kendisiyle ilgiliyse boş bırakın.
+      placeholder: TRCODE
+  - type: textarea
+    id: aciklama
+    attributes:
+      label: Doğru açıklama
+      description: Alan kod tutuyorsa kodları ve anlamlarını da yazın.
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: GO sürümü
+      placeholder: GO 3 2.88 veya GO Wings 2.98
+    validations:
+      required: true
+  - type: textarea
+    id: kaynak
+    attributes:
+      label: Nereden biliyorsunuz?
+      description: Örneğin programda denedim, resmî doküman, kendi raporum.

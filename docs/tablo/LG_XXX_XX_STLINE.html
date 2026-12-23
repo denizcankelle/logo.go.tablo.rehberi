@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_STLINE tablosu: Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_STLINE tablosu: Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları. 310 alanın Türkçe açıklaması ve tipi: LOGICALREF, STOCKREF, LINETYPE, PREVLINEREF, PREVLINENO, DETLINE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_STLINE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m0">Malzeme Yönetimi</a></nav>
+<h1><code>LG_XXX_XX_STLINE</code> tablosu</h1>
+<p>Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları. Logo GO veritabanında, Malzeme Yönetimi modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_STLINE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>STOCKREF</code></td><td>Malzeme Kartı Referansı</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır türü (0: Malzeme; 1: Promosyon; 2: İndirim; 3: Masraf; 4: Hizmet; 5: Depozit; 6: Karma koli; 7: Karma koli satırı; 8: Sabit kıymet; 9: Ek Malzeme; 10: Malzeme sınıfı; 11: Fason)</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Üst Malzeme Sınıfı Satır Referansı</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Üst Malzeme Sınıfı Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Malzeme Sınıfı Satır Ayrıntısı (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>Bağlı fişin türü (kodlar STFICHE tablosundaki TRCODE ile aynıdır)</td><td>smallint</td></tr>
+<tr><td><code>DATE_</code></td><td>Fiş Tarihi</td><td>datetime</td></tr>
+<tr><td><code>FTIME</code></td><td>Fiş Zamanı</td><td>int</td></tr>
+<tr><td><code>GLOBTRANS</code></td><td>(İndirim, Masraf, Promosyon satırları için) Fiş geneline uygulanan (1: Genel, 0 - Detay) (1: Evet, 0 - Hayır)</td><td>smallint</td></tr>
+<tr><td><code>CALCTYPE</code></td><td>(İndirim, Masraf, Promosyon satırları için) Hesaplama türü (0: Yüzde, 1 - Miktar, 2 - Formül)</td><td>smallint</td></tr>
+<tr><td><code>PRODORDERREF</code></td><td>Üretim Emri Referansı</td><td>int</td></tr>
+<tr><td><code>SOURCETYPE</code></td><td>Kaynak Tipi (0: Ambar, 1- İş İstasyonu)</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Kaynak Ambar Numarası</td><td>smallint</td></tr>
+<tr><td><code>SOURCECOSTGRP</code></td><td>Kaynak Ambar Maliyet Grubu</td><td>smallint</td></tr>
+<tr><td><code>SOURCEWSREF</code></td><td>Kaynak İş İstasyonu Referansı</td><td>int</td></tr>
+<tr><td><code>SOURCEPOLNREF</code></td><td>Kaynak İş Emri Referansı</td><td>int</td></tr>
+<tr><td><code>DESTTYPE</code></td><td>Hedef Türü (0: Ambar, 1- İş istasyonu)</td><td>smallint</td></tr>
+<tr><td><code>DESTINDEX</code></td><td>Hedef Ambar Numarası</td><td>smallint</td></tr>
+<tr><td><code>DESTCOSTGRP</code></td><td>Hedef Ambar Maliyet Grubu</td><td>smallint</td></tr>
+<tr><td><code>DESTWSREF</code></td><td>Hedef İş İstasyonu Referansı</td><td>int</td></tr>
+<tr><td><code>DESTPOLNREF</code></td><td>Hedef İş Emri Referansı</td><td>int</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Fabrika Numarası</td><td>smallint</td></tr>
+<tr><td><code>IOCODE</code></td><td>Girdi/Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı)</td><td>smallint</td></tr>
+<tr><td><code>STFICHEREF</code></td><td>Malzeme Fiş Türü</td><td>int</td></tr>
+<tr><td><code>STFICHELNNO</code></td><td>Malzeme Fişi Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>INVOICEREF</code></td><td>Fatura referansı</td><td>int</td></tr>
+<tr><td><code>INVOICELNNO</code></td><td>Fatura Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Cari Hesap Referansı</td><td>int</td></tr>
+<tr><td><code>ORDTRANSREF</code></td><td>Sipariş fiş satırı log. referansı</td><td>int</td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td>Sipariş fişi referansı</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Genel Muhasebe Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>VATACCREF</code></td><td>KDV hesabı referansı</td><td>int</td></tr>
+<tr><td><code>VATCENTERREF</code></td><td>KDV masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PRACCREF</code></td><td>Promosyon hesabı referansı</td><td>int</td></tr>
+<tr><td><code>PRCENTERREF</code></td><td>Promosyom masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PRVATACCREF</code></td><td>Promosyon KDV&#x27;si muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>PRVATCENREF</code></td><td>Promosyon KDV&#x27;si masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PROMREF</code></td><td>Promosyon kartı referansı</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Ödeme Planı Referansı</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar (17)</td></tr>
+<tr><td><code>DELVRYCODE</code></td><td>Teslimat Kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>PRICE</code></td><td>Birim fiyat</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>Toplam</td><td>float</td></tr>
+<tr><td><code>PRCURR</code></td><td>Fiyatlandırma dövizi türü</td><td>smallint</td></tr>
+<tr><td><code>PRPRICE</code></td><td>Fiyat (Fiyatlandırma dövizi)</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>İD Türü</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>İşlem dövizi kuru</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD Kuru</td><td>float</td></tr>
+<tr><td><code>DISTCOST</code></td><td>Satıra Dağıtılan Maliyet</td><td>float</td></tr>
+<tr><td><code>DISTDISC</code></td><td>Satıra Dağıtılan İndirim</td><td>float</td></tr>
+<tr><td><code>DISTEXP</code></td><td>Satıra Dağıtılan Masraf</td><td>float</td></tr>
+<tr><td><code>DISTPROM</code></td><td>Satıra Dağıtılan Promosyon</td><td>float</td></tr>
+<tr><td><code>DISCPER</code></td><td>İndirim yüzdesi</td><td>float</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Satır Açıklaması</td><td>varchar (251)</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Birim Seti Referansı</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Boyut Katsayısı (6 alan)</td><td>float</td></tr>
+<tr><td><code>PLNAMOUNT</code></td><td>Planlanan miktar</td><td>float</td></tr>
+<tr><td><code>VATINC</code></td><td>KDV Dahil/Hariç (0: Hariç, 1: Dahil)</td><td>smallint</td></tr>
+<tr><td><code>VAT</code></td><td>KDV</td><td>float</td></tr>
+<tr><td><code>VATAMNT</code></td><td>Net KDV Tutarı</td><td>float</td></tr>
+<tr><td><code>VATMATRAH</code></td><td>KDV matrahı</td><td>float</td></tr>
+<tr><td><code>BILLEDITEM</code></td><td>Faturalanacak Malzeme</td><td>int</td></tr>
+<tr><td><code>BILLED</code></td><td>Faturalanmış</td><td>smallint</td></tr>
+<tr><td><code>CPSTFLAG</code></td><td>Karma Koli Satırı</td><td>smallint</td></tr>
+<tr><td><code>RETCOSTTYPE</code></td><td>İade işlemi maliyet türü (0: Çıkış, 1: O anki, 2: Tutar)</td><td>smallint</td></tr>
+<tr><td><code>SOURCELINK</code></td><td>Kaynak Hareketleri Bağlantısı (İade)</td><td>int</td></tr>
+<tr><td><code>RETCOST</code></td><td>İade fişi için iade maliyeti</td><td>float</td></tr>
+<tr><td><code>RETCOSTCURR</code></td><td>İade fişi için dövizli iade maliyeti</td><td>float</td></tr>
+<tr><td><code>OUTCOST</code></td><td>Çıkış fişi maliyeti</td><td>float</td></tr>
+<tr><td><code>OUTCOSTCURR</code></td><td>Çıkış fişi dövizli maliyet</td><td>float</td></tr>
+<tr><td><code>RETAMOUNT</code></td><td>İade miktarı</td><td>float</td></tr>
+<tr><td><code>FAREGREF</code></td><td>Sabit Kıymet Kaydı referansı</td><td>int</td></tr>
+<tr><td><code>FAATTRIB</code></td><td>Sabit Kıymet Kaydı Bağlantı Türü</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal Edilmiş (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
+<tr><td><code>LINENET</code></td><td>Net Satır Toplamı</td><td>float</td></tr>
+<tr><td><code>DISTADDEXP</code></td><td>Satıra Dağıtılan Ek Masraf</td><td>float</td></tr>
+<tr><td><code>FADACCREF</code></td><td>Sabit Kiymet Birikmiş Amortisman Hesabı</td><td>int</td></tr>
+<tr><td><code>FADCENTERREF</code></td><td>Sabit Kiymet Birikmiş Amortisman Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>FARACCREF</code></td><td>Sabit Kıymet Değerleme Hesabı</td><td>int</td></tr>
+<tr><td><code>FARCENTERREF</code></td><td>Sabit Kıymet Amortisman Değerleme Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>DIFFPRICE</code></td><td>Fiyat farkı toplamı</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOST</code></td><td>Fiyat Farkı Maliyeti</td><td>float</td></tr>
+<tr><td><code>DECPRDIFF</code></td><td>Fiyat farkı (0: azalan, 1: artan)</td><td>smallint</td></tr>
+<tr><td><code>LPRODSTAT</code></td><td>Durumu 0: Güncel, 1: Planlanan</td><td>smallint</td></tr>
+<tr><td><code>PRDEXPTOTAL</code></td><td>Üretimden girişlere eklenmiş toplam masraf fişi</td><td>float</td></tr>
+<tr><td><code>DIFFREPPRICE</code></td><td>Toplam fiyat farkı (RD)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCRCOST</code></td><td>Fiyat farkıyla oluşan RD maliyeti</td><td>float</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Satış Temsilcisi Referansı</td><td>int</td></tr>
+<tr><td><code>FAPLACCREF</code></td><td>Sabit Kıymet Kar/Zarar Hesabı</td><td>int</td></tr>
+<tr><td><code>FAPLCENTERREF</code></td><td>Sabit Kıymet Kar/Zarar Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>OUTPUTIDCODE</code></td><td>Çıkış izleme kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>DREF</code></td><td>Dağıtım Şablonu referansı</td><td>int</td></tr>
+<tr><td><code>COSTRATE</code></td><td>Üretimden giriş fişi satır maliyeti yüzdesi</td><td>float</td></tr>
+<tr><td><code>XPRICEUPD</code></td><td>İç kullanım</td><td>smallint</td></tr>
+<tr><td><code>XPRICE</code></td><td>İç kullanım</td><td>float</td></tr>
+<tr><td><code>XREPRATE</code></td><td>İç kullanım</td><td>float</td></tr>
+<tr><td><code>DISTCOEF</code></td><td>Fiyat farkı dağıtım faktörü</td><td>float</td></tr>
+<tr><td><code>TRANSQCOK</code></td><td>Kalite kontrol işlemi uygunluğu (1: uygun 0: uygun değil)</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>POLINEREF</code></td><td>Üretim Emri Satır referansı</td><td>int</td></tr>
+<tr><td><code>PLNSTTRANSREF</code></td><td>Planlanan malzeme hareketi referansı</td><td>int</td></tr>
+<tr><td><code>NETDISCFLAG</code></td><td>Net İndirim Satırı ve Tutar İşareti (evet / hayır)</td><td>smallint</td></tr>
+<tr><td><code>NETDISCPERC</code></td><td>Net İndirim Oranı (%)</td><td>float</td></tr>
+<tr><td><code>NETDISCAMNT</code></td><td>Net İndirim Tutarı</td><td>float</td></tr>
+<tr><td><code>VATCALCDIFF</code></td><td>Alım faturasında KDV farkı</td><td>float</td></tr>
+<tr><td><code>CONDITIONREF</code></td><td>Satınalma / Satış koşulları referansı</td><td>int</td></tr>
+<tr><td><code>DISTORDERREF</code></td><td>Dağıtım Emri Referansı</td><td>int</td></tr>
+<tr><td><code>DISTORDLINEREF</code></td><td>Dağıtım Emri Satırı referansı</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Kampanya Kartı Referansı † (5 alan)</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td>Kampanya puanı referansı</td><td>int</td></tr>
+<tr><td><code>CAMPPOINT</code></td><td>Kampanya Puanı</td><td>float</td></tr>
+<tr><td><code>PROMCLASITEMREF</code></td><td>Promosyon sınıfı referansı (kampanyadan)</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td>Kampanya Satırı Referansı</td><td>int</td></tr>
+<tr><td><code>PLNSTTRANSPERNR</code></td><td>Planlanan malzeme hareketi periyot num.</td><td>int</td></tr>
+<tr><td><code>PORDCLSPLNAMNT</code></td><td>Planlanan kapanış miktarı</td><td>float</td></tr>
+<tr><td><code>VENDCOMM</code></td><td>Komisyon Oranı</td><td>float</td></tr>
+<tr><td><code>PREVIOUSOUTCOST</code></td><td>Önceki çıkış maliyeti</td><td>float</td></tr>
+<tr><td><code>COSTOFSALEACCREF</code></td><td>Satış maliyeti muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>PURCHACCREF</code></td><td>Satınalma muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>COSTOFSALECNTREF</code></td><td>Satış maliyeti masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PURCHCENTREF</code></td><td>Satınalma masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PREVOUTCOSTCURR</code></td><td>Önceki çıkış maliyeti (döviz)</td><td>float</td></tr>
+<tr><td><code>ABVATAMOUNT</code></td><td>AB KDV Tutarı</td><td>float</td></tr>
+<tr><td><code>ABVATSTATUS</code></td><td>KDV hesaplama durumu</td><td>int</td></tr>
+<tr><td><code>PRRATE</code></td><td>Fiyatlandırma dövizi kuru</td><td>float</td></tr>
+<tr><td><code>ADDTAXRATE</code></td><td>Ek Vergi Oranı</td><td>float</td></tr>
+<tr><td><code>ADDTAXCONVFACT</code></td><td>Ek Vergi Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>ADDTAXAMOUNT</code></td><td>Ek Vergi Tutarı</td><td>float</td></tr>
+<tr><td><code>ADDTAXPRCOST</code></td><td>Ek Vergi Maliyeti</td><td>float</td></tr>
+<tr><td><code>ADDTAXRETCOST</code></td><td>Ek Vergi İade Maliyeti</td><td>float</td></tr>
+<tr><td><code>ADDTAXRETCOSTCURR</code></td><td>Ek Vergi İade Maliyeti (Raporlama Dövizi)</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Brüt Birim Çevrim Katsayısı 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Brüt Birim Çevrim Katsayısı 2</td><td>float</td></tr>
+<tr><td><code>ADDTAXPRCOSTCURR</code></td><td>Ek Vergi Maliyeti (Raporlama Dövizi)</td><td>float</td></tr>
+<tr><td><code>ADDTAXACCREF</code></td><td>Ek Vergi Genel Muhasebe Hesabı Referansı</td><td>int</td></tr>
+<tr><td><code>ADDTAXCENTERREF</code></td><td>Ek Vergi Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>ADDTAXAMNTISUPD</code></td><td>Güncel Ek Vergi Tutarı</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi</td><td>float</td></tr>
+<tr><td><code>ADDTAXCOSACCREF</code></td><td>İndirilecek ÖTV Muhasebe Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>ADDTAXCOSCNTREF</code></td><td>İndirilecek ÖTV Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PREVIOUSATAXPRCOST</code></td><td>Önceki ek vergi maliyeti</td><td>float</td></tr>
+<tr><td><code>PREVATAXPRCOSTCURR</code></td><td>Önceki ek vergi maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>PRDORDTOTCOEF</code></td><td>Üretimden girişler toplamı (miktar * maliyet katsayısı)</td><td>float</td></tr>
+<tr><td><code>DEMPEGGEDAMNT</code></td><td>Talep karşılamada kullanılan miktar</td><td>float</td></tr>
+<tr><td><code>STDUNITCOST</code></td><td>Standart malzeme maliyeti</td><td>float</td></tr>
+<tr><td><code>STDRPUNITCOST</code></td><td>Standart malzeme maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>COSTDIFFACCREF</code></td><td>Ayrıntılı Açıklama İçerir</td><td>int</td></tr>
+<tr><td><code>COSTDIFFCENREF</code></td><td>Ek Vergi İndirim Tutarı</td><td>int</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Ayrıntılı Açıklama İçerir</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXDISCAMOUNT</code></td><td>Ek Vergi İndirim Tutarı</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi</td><td>varchar (25)</td></tr>
+<tr><td><code>EXIMFICHENO</code></td><td>İthalat/İhracat Dosya Nr.</td><td>varchar (31)</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>İthalat / İhracat Fiş Türü</td><td>smallint</td></tr>
+<tr><td><code>TRANSEXPLINE</code></td><td>Navlun</td><td>smallint</td></tr>
+<tr><td><code>INSEXPLINE</code></td><td>Sigorta Masrafı</td><td>smallint</td></tr>
+<tr><td><code>EXIMWHFCREF</code></td><td>İthalat / İhracat Ambar Fişi Referansı</td><td>int</td></tr>
+<tr><td><code>EXIMWHLNREF</code></td><td>İthalat / İhracat Ambar Hareketi Referansı</td><td>int</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO referansı</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>İthalat / İhracat Hareket Emri</td><td>smallint</td></tr>
+<tr><td><code>EISRVDSTTYP</code></td><td>Hizmet dağıtım türü (0: Ambarlara göre; 1: Genel)</td><td>smallint</td></tr>
+<tr><td><code>MAINSTLNREF</code></td><td>Malzeme Hareketleri referansı</td><td>int</td></tr>
+<tr><td><code>MADEOFSHRED</code></td><td>Parçalama Yoluyla Oluşmuş (0: Hayır; 1: Evet)</td><td>smallint</td></tr>
+<tr><td><code>FROMORDWITHPAY</code></td><td>Ödemeli / Ödemesiz Sipariş?</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Durumu</td><td>smallint</td></tr>
+<tr><td><code>DORESERVE</code></td><td>Rezerve edilecek / edilmeyecek</td><td>smallint</td></tr>
+<tr><td><code>POINTCAMPREFS1</code></td><td>Puan kampanyası kartı referansı 1</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS2</code></td><td>Puan kampanyası kartı referansı 2</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS3</code></td><td>Puan kampanyası kartı referansı 3</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS4</code></td><td>Puan kampanyası kartı referansı 4</td><td>int</td></tr>
+<tr><td><code>CAMPPOINTS1</code></td><td>Kampanya puanı 1</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS2</code></td><td>Kampanya puanı 2</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS3</code></td><td>Kampanya puanı 3</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS4</code></td><td>Kampanya puanı 4</td><td>float</td></tr>
+<tr><td><code>CMPGLINEREFS1</code></td><td>Kampanya satırı referansı 1</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS2</code></td><td>Kampanya satırı referansı 2</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS3</code></td><td>Kampanya satırı referansı 3</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS4</code></td><td>Kampanya satırı referansı 4</td><td>int</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td>Alış/satış fiyat kartı referansı</td><td>int</td></tr>
+<tr><td><code>PORDSYMOUTLN</code></td><td>Üretim emri yarı mamul çıktı satırı</td><td>smallint</td></tr>
+<tr><td><code>MONTH_</code></td><td>Ay</td><td>smallint</td></tr>
+<tr><td><code>YEAR_</code></td><td>Yıl</td><td>smallint</td></tr>
+<tr><td><code>EXADDTAXRATE</code></td><td>İstisna ek vergi oranı</td><td>float</td></tr>
+<tr><td><code>EXADDTAXCONVF</code></td><td>İstisna ek vergi çevrim katsayısı</td><td>float</td></tr>
+<tr><td><code>EXADDTAXAREF</code></td><td>İstisna ek vergi muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>EXADDTAXCREF</code></td><td>İstisna ek vergi masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>OTHRADDTAXAREF</code></td><td>Diğer ek vergi muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>OTHRADDTAXCREF</code></td><td>Diğer ek vergi masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>EXADDTAXAMNT</code></td><td>İstisna ek vergi tutarı</td><td>float</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Teminat riskini etkiler (0: etkilemez, 1: etkiler)</td><td>smallint</td></tr>
+<tr><td><code>ALTPROMFLAG</code></td><td>Alternatif promosyon uygulandı</td><td>smallint</td></tr>
+<tr><td><code>EIDISTFLNNR</code></td><td>Dağıtım türü (0: dosya sıra numarası, 1: genel)</td><td>smallint</td></tr>
+<tr><td><code>EXIMTYPE</code></td><td>Dış ticaret türü (0: ithalat, 1: ihracat)</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Tevkifat uygula</td><td>smallint</td></tr>
+<tr><td><code>OUTREMAMNT</code></td><td>Kalan miktar</td><td>float</td></tr>
+<tr><td><code>OUTREMCOST</code></td><td>Kalan maliyet</td><td>float</td></tr>
+<tr><td><code>OUTREMCOSTCURR</code></td><td>Kalan maliyet (RD)</td><td>float</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td>Yansıtılan KDV muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td>Yansıtılan KDV karşı muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>PARENTLNREF</code></td><td>Üst malzeme hareketi referansı</td><td>int</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Riski etkiler</td><td>smallint</td></tr>
+<tr><td><code>INEFFECTIVECOST</code></td><td>Malzeme maliyetini etkiler (0: evet, 1: hayır)</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXVATMATRAH</code></td><td>Ek vergi matrahı</td><td>float</td></tr>
+<tr><td><code>REFLACCREF</code></td><td>Yansıtma muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>REFLOTHACCREF</code></td><td>Yansıtma karşı muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>CAMPPAYDEFREF</code></td><td>Kampanya ödeme planı referansı</td><td>int</td></tr>
+<tr><td><code>FAREGBINDDATE</code></td><td>Sabit kıymetle eşleşme tarihi</td><td>datetime</td></tr>
+<tr><td><code>RELTRANSLNREF</code></td><td>Malzeme virmanı ilişkili satır referansı</td><td>int</td></tr>
+<tr><td><code>FROMTRANSFER</code></td><td>Malzeme virmanı satırından oluştu</td><td>smallint</td></tr>
+<tr><td><code>COSTDISTPRICE</code></td><td>Maliyet dağıtım tutarı toplamı</td><td>float</td></tr>
+<tr><td><code>COSTDISTREPPRICE</code></td><td>Maliyet dağıtım tutarı toplamı (RD)</td><td>float</td></tr>
+<tr><td><code>DIFFPRICEUFRS</code></td><td>Fiyat farkı toplamı (UFRS)</td><td>float</td></tr>
+<tr><td><code>DIFFREPPRICEUFRS</code></td><td>Fiyat farkı toplamı (UFRS, RD)</td><td>float</td></tr>
+<tr><td><code>OUTCOSTUFRS</code></td><td>Çıkış maliyeti (UFRS)</td><td>float</td></tr>
+<tr><td><code>OUTCOSTCURRUFRS</code></td><td>Çıkış maliyeti (UFRS, döviz)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOSTUFRS</code></td><td>Fiyat farkından doğan maliyet (UFRS)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCRCOSTUFRS</code></td><td>Fiyat farkından doğan maliyet (UFRS, RD)</td><td>float</td></tr>
+<tr><td><code>RETCOSTUFRS</code></td><td>İade maliyeti (UFRS)</td><td>float</td></tr>
+<tr><td><code>RETCOSTCURRUFRS</code></td><td>İade maliyeti (UFRS, döviz)</td><td>float</td></tr>
+<tr><td><code>OUTREMCOSTUFRS</code></td><td>Kalan maliyet (UFRS)</td><td>float</td></tr>
+<tr><td><code>OUTREMCOSTCURRUFRS</code></td><td>Kalan maliyet (UFRS, RD)</td><td>float</td></tr>
+<tr><td><code>INFIDXUFRS</code></td><td>Enflasyon endeksi (UFRS)</td><td>float</td></tr>
+<tr><td><code>ADJPRICEUFRS</code></td><td>UFRS farkı</td><td>float</td></tr>
+<tr><td><code>ADJREPPRICEUFRS</code></td><td>UFRS farkı (RD)</td><td>float</td></tr>
+<tr><td><code>ADJPRCOSTUFRS</code></td><td>UFRS farkından doğan maliyet</td><td>float</td></tr>
+<tr><td><code>ADJPRCRCOSTUFRS</code></td><td>UFRS farkından doğan maliyet (RD)</td><td>float</td></tr>
+<tr><td><code>COSTDISTPRICEUFRS</code></td><td>Maliyet dağıtım tutarı toplamı (UFRS)</td><td>float</td></tr>
+<tr><td><code>COSTDISTREPPRICEUFRS</code></td><td>Maliyet dağıtım tutarı toplamı (UFRS, RD)</td><td>float</td></tr>
+<tr><td><code>PURCHACCREFUFRS</code></td><td>Satınalma muhasebe hesabı referansı (UFRS)</td><td>int</td></tr>
+<tr><td><code>PURCHCENTREFUFRS</code></td><td>Satınalma masraf merkezi referansı (UFRS)</td><td>int</td></tr>
+<tr><td><code>COSACCREFUFRS</code></td><td>Satışların maliyeti muhasebe hesabı referansı (UFRS)</td><td>int</td></tr>
+<tr><td><code>COSCNTREFUFRS</code></td><td>Satışların maliyeti masraf merkezi referansı (UFRS)</td><td>int</td></tr>
+<tr><td><code>PROUTCOSTUFRSDIFF</code></td><td>Önceki çıkış maliyeti (UFRS)</td><td>float</td></tr>
+<tr><td><code>PROUTCOSTCRUFRSDIFF</code></td><td>Önceki çıkış maliyeti (UFRS, döviz)</td><td>float</td></tr>
+<tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Tevkifat limitinin altında</td><td>smallint</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global kimlik</td><td>varchar (51)</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Tevkifat oranının payı</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Tevkifat oranının paydası</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID)</td><td>varchar (37)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Özel kod 2</td><td>varchar (41)</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Teklif referansı †</td><td>int</td></tr>
+<tr><td><code>OFFTRANSREF</code></td><td>Teklif satırı referansı †</td><td>int</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>KDV istisna nedeni †</td><td>varchar (201)</td></tr>
+<tr><td><code>PLNDEFSERILOTNO</code></td><td>Planlanan öndeğer seri/lot numarası †</td><td>varchar (101)</td></tr>
+<tr><td><code>PLNUNRSRVAMOUNT</code></td><td>Planlanan rezerve edilmemiş miktar †</td><td>float</td></tr>
+<tr><td><code>PORDCLSPLNUNRSRVAMNT</code></td><td>Üretim emri kapamada rezerve edilmemiş planlanan miktar †</td><td>float</td></tr>
+<tr><td><code>LPRODRSRVSTAT</code></td><td>Üretim satırı rezerve durumu †</td><td>smallint</td></tr>
+<tr><td><code>FALINKTYPE</code></td><td>Sabit kıymet bağlantı türü †</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>Tevkifat kodu †</td><td>varchar (11)</td></tr>
+<tr><td><code>UPDTHISLINE</code></td><td>Satır güncelleme işareti †</td><td>smallint</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>KDV istisna kodu †</td><td>varchar (11)</td></tr>
+<tr><td><code>PORDERFICHENO</code></td><td>Üretim emri fiş numarası †</td><td>varchar (17)</td></tr>
+<tr><td><code>QPRODFCREF</code></td><td>Hızlı üretim fişi referansı †</td><td>int</td></tr>
+<tr><td><code>RELTRANSFCREF</code></td><td>İlişkili hareketin fiş referansı †</td><td>int</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Ek vergi istisna nedeni †</td><td>varchar (201)</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Ek vergi istisna kodu †</td><td>varchar (11)</td></tr>
+<tr><td><code>PRODORDERTYP</code></td><td>Üretim emri türü †</td><td>smallint</td></tr>
+<tr><td><code>SUBCONTORDERREF</code></td><td>Fason sipariş referansı †</td><td>int</td></tr>
+<tr><td><code>QPRODFCTYP</code></td><td>Hızlı üretim fişi türü †</td><td>smallint</td></tr>
+<tr><td><code>PRDORDSLPLNRESERVE</code></td><td>Üretim emri malzeme fişi planlanan rezerve bilgisi †</td><td>smallint</td></tr>
+<tr><td><code>INFDATE</code></td><td>Enflasyon düzeltmesine esas tarih †</td><td>datetime</td></tr>
+<tr><td><code>DESTSTATUS</code></td><td>Hedef durum bilgisi †</td><td>smallint</td></tr>
+<tr><td><code>REGTYPREF</code></td><td>Gümrük rejimi türü referansı †</td><td>int</td></tr>
+<tr><td><code>FAPROFITACCREF</code></td><td>Sabit kıymet satış kârı muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>FAPROFITCENTREF</code></td><td>Sabit kıymet satış kârı masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>FALOSSACCREF</code></td><td>Sabit kıymet satış zararı muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>FALOSSCENTREF</code></td><td>Sabit kıymet satış zararı masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA (ürün sınıflandırma) kodu †</td><td>varchar (25)</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTİP kodu †</td><td>varchar (25)</td></tr>
+<tr><td><code>PUBLICCOUNTRYREF</code></td><td>Ülke referansı †</td><td>int</td></tr>
+<tr><td><code>QPRODITEMTYPE</code></td><td>Hızlı üretimde malzeme türü †</td><td>smallint</td></tr>
+<tr><td><code>FUTMONTHCNT</code></td><td>Gelecek aylara dağıtılacak ay sayısı †</td><td>smallint</td></tr>
+<tr><td><code>FUTMONTHBEGDATE</code></td><td>Gelecek aylara dağıtımın başlangıç tarihi (sayı biçiminde) †</td><td>int</td></tr>
+<tr><td><code>QCTRANSFERREF</code></td><td>Kalite kontrol aktarım referansı †</td><td>int</td></tr>
+<tr><td><code>QCTRANSFERAMNT</code></td><td>Kalite kontrol aktarım miktarı †</td><td>float</td></tr>
+<tr><td><code>FUTMONTHENDDATE</code></td><td>Gelecek aylara dağıtımın bitiş tarihi †</td><td>datetime</td></tr>
+<tr><td><code>KKEGACCREF</code></td><td>KKEG (kanunen kabul edilmeyen gider) muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>KKEGCENTREF</code></td><td>KKEG masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>MNTORDERFREF</code></td><td>Bakım emri fişi referansı †</td><td>int</td></tr>
+<tr><td><code>FAKKEGAMOUNT</code></td><td>Sabit kıymet KKEG tutarı †</td><td>float</td></tr>
+<tr><td><code>MIDDLEMANEXPTYP</code></td><td>Aracı (komisyoncu) masraf türü †</td><td>smallint</td></tr>
+<tr><td><code>EXPRACCREF</code></td><td>Gider muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>EXPRCNTRREF</code></td><td>Gider masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>KKEGVATACCREF</code></td><td>KKEG KDV muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>KKEGVATCENTREF</code></td><td>KKEG KDV masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>MARKINGTAGNO</code></td><td>Künye/etiket numarası †</td><td>varchar (21)</td></tr>
+<tr><td><code>OWNER</code></td><td>Mal sahibi †</td><td>varchar (201)</td></tr>
+<tr><td><code>TCKTAXNR</code></td><td>T.C. kimlik veya vergi numarası †</td><td>varchar (16)</td></tr>
+<tr><td><code>FUTMONTHBEGDATE_</code></td><td>Gelecek aylara dağıtımın başlangıç tarihi †</td><td>datetime</td></tr>
+<tr><td><code>ADDTAXVATACCREF</code></td><td>Ek vergi KDV muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>ADDTAXVATCENREF</code></td><td>Ek vergi KDV masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>TAXFREECNTRREF</code></td><td>Tax Free masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>TAXFREEACCREF</code></td><td>Tax Free muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>FROMINTEGREF</code></td><td>Entegrasyon kaynağı kayıt referansı †</td><td>int</td></tr>
+<tr><td><code>QCTRANSFERAMNT2</code></td><td>Kalite kontrol aktarım miktarı 2 †</td><td>float</td></tr>
+<tr><td><code>QCTRANSFERREF2</code></td><td>Kalite kontrol aktarım referansı 2 †</td><td>int</td></tr>
+<tr><td><code>EISRVDSTADDTAXINC</code></td><td>Hizmet dağıtımına ek vergi dahil †</td><td>smallint</td></tr>
+<tr><td><code>CANCELLEDINVREF2</code></td><td>İptal edilen fatura referansı 2 †</td><td>int</td></tr>
+<tr><td><code>CANCELLEDINVREF1</code></td><td>İptal edilen fatura referansı 1 †</td><td>int</td></tr>
+<tr><td><code>EXPDAYS</code></td><td>Gün sayısı †</td><td>smallint</td></tr>
+<tr><td><code>FROMINTEGTYPE</code></td><td>Entegrasyon kaynağı türü †</td><td>smallint</td></tr>
+<tr><td><code>CANCELLEDINVREF4</code></td><td>İptal edilen fatura referansı 4 †</td><td>int</td></tr>
+<tr><td><code>CANCELLEDINVREF3</code></td><td>İptal edilen fatura referansı 3 †</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>LINETYPE = 0,1,5,6,7,9,10</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>STFICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+<tr><td><code>INVOICEREF</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td></td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>ORDTRANSREF</code></td><td><a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></td><td></td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>VATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>VATCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PRACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PRCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PRVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PRVATCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PROMREF</code></td><td><a href="LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a></td><td></td></tr>
+<tr><td><code>PAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>USREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>FAREGREF</code></td><td><a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td></td></tr>
+<tr><td><code>FADACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>FADCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>FARACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>FARCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>SALESMANREF</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td></td></tr>
+<tr><td><code>FAPLACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>FAPLCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PLNSTTRANSREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>CONDITIONREF</code></td><td><a href="LG_XXX_ASCOND.html"><code>LG_XXX_ASCOND</code></a></td><td></td></tr>
+<tr><td><code>PROMCLASITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS1</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS2</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS3</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS4</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS5</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td><a href="LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a></td><td></td></tr>
+<tr><td><code>FAREGREF</code></td><td><a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td>LINETYPE = 8</td></tr>
+<tr><td><code>COSTOFSALEACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PURCHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>COSTOFSALECNTREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PURCHCENTREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>ADDTAXACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a></p>
+<h2>İndeksler</h2>
+<p>DATE_ + FTIME + IOCODE + STOCKREF + SOURCEINDEX; ORDTRANSREF; STFICHEREF + STFICHELNNO; INVOICEREF + INVOICELNNO; CLIENTREF + DATE_ + FTIME; SOURCELINK; STOCKREF + CLIENTREF + DATE_ + FTIME; SALESMANREF + STOCKREF + DATE_ + FTIME; UOMREF; STFICHEREF + PREVLINEREF + PREVLINENO; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_xx_stline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

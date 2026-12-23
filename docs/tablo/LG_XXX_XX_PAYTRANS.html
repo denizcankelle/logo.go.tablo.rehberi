@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_PAYTRANS tablosu: Ödeme/tahsilat hareketleri ve borç kapama bilgileri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_PAYTRANS tablosu: Ödeme/tahsilat hareketleri ve borç kapama bilgileri. 55 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, DATE_, MODULENR, SIGN, FICHEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_PAYTRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_PAYTRANS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_PAYTRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m10">Ödeme ve Tahsilat</a></nav>
+<h1><code>LG_XXX_XX_PAYTRANS</code> tablosu</h1>
+<p>Ödeme/tahsilat hareketleri ve borç kapama bilgileri. Logo GO veritabanında, Ödeme ve Tahsilat modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_PAYTRANS</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>CARDREF</code></td><td>Cari Hesap Kartı referansı</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>MODULENR</code></td><td>Kart modül numarası (4: fatura 5: cari hesap 6: çek/senet 7: banka 10: kasa hareketi 61-62: çek/senet - cari hesap hareketi)</td><td>smallint</td></tr>
+<tr><td><code>SIGN</code></td><td>Borç/Alacak İşareti</td><td>smallint</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Fiş referansı</td><td>int</td></tr>
+<tr><td><code>FICHELINEREF</code></td><td>Fiş satırı referansı</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Tanımlanmış fiş türü</td><td>smallint</td></tr>
+<tr><td><code>TOTAL</code></td><td>Toplam</td><td>float</td></tr>
+<tr><td><code>PAID</code></td><td>Ödenen tutar</td><td>float</td></tr>
+<tr><td><code>EARLYINTRATE</code></td><td>Erken ödeme faizi *</td><td>float</td></tr>
+<tr><td><code>LATELYINTRATE</code></td><td>Geç Ödeme *</td><td>float</td></tr>
+<tr><td><code>CROSSREF</code></td><td>Kapanmış İşlem referansı *</td><td>int</td></tr>
+<tr><td><code>PAIDINCASH</code></td><td>Ödenmiş *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal Edilmiş</td><td>smallint</td></tr>
+<tr><td><code>PROCDATE</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>TRCURR</code></td><td>İD Türü</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>İşlem dövizi kuru</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD Kuru *</td><td>float</td></tr>
+<tr><td><code>MODIFIED</code></td><td>Değiştirilmiş (Evet / Hayır) *</td><td>smallint</td></tr>
+<tr><td><code>REMINDLEV</code></td><td>İhtar seviyesi *</td><td>smallint</td></tr>
+<tr><td><code>REMINDSENT</code></td><td>İhtar gönderme (evet/hayır) *</td><td>smallint</td></tr>
+<tr><td><code>CROSSCURR</code></td><td>Kapanmış İşlem Döviz Türü *</td><td>smallint</td></tr>
+<tr><td><code>CROSSTOTAL</code></td><td>Kapanmış İşlem Toplamı *</td><td>float</td></tr>
+<tr><td><code>DISCFLAG</code></td><td>İndirim Satırı (Evet / Hayır) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>CLOSINGRATE</code></td><td>Borç Takip Döviz Türü *</td><td>float</td></tr>
+<tr><td><code>DISCDUEDATE</code></td><td>Kullanımda Değil *</td><td>datetime</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Hareket durumu *</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi *</td><td>float</td></tr>
+<tr><td><code>PAYNO</code></td><td>Ödeme num. *</td><td>smallint</td></tr>
+<tr><td><code>DELAYTOTAL</code></td><td>Gecikme Tutarı *</td><td>float</td></tr>
+<tr><td><code>LASTSENDREMLEV</code></td><td>Gönderim seviyesi *</td><td>int</td></tr>
+<tr><td><code>POINTTRANS</code></td><td>Puan hareketi *</td><td>smallint</td></tr>
+<tr><td><code>BANKPAYDATE</code></td><td>Geri Ödeme Tarihi (Banka) *</td><td>datetime</td></tr>
+<tr><td><code>POSCOMSN</code></td><td>Hizmet *</td><td>float</td></tr>
+<tr><td><code>POINTCOMSN</code></td><td>Komisyon *</td><td>float</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı) *</td><td>smallint</td></tr>
+<tr><td><code>CASHACCREF</code></td><td>Kasa referansı *</td><td>int</td></tr>
+<tr><td><code>TRNET</code></td><td>Malzeme Fişleri Referansı *</td><td>float</td></tr>
+<tr><td><code>REPAYPLANREF</code></td><td>Geri Ödeme Planları Referansı *</td><td>int</td></tr>
+<tr><td><code>DUEDIFFCOMSN</code></td><td>Vade Farkı *</td><td>float</td></tr>
+<tr><td><code>CALCTYPE</code></td><td>Tutar Hesabı *</td><td>smallint</td></tr>
+<tr><td><code>NETTOTAL</code></td><td>Net Toplam *</td><td>float</td></tr>
+<tr><td><code>REPYPLNAPPLIED</code></td><td>Geri Ödeme Planı Uygulansın? *</td><td>smallint</td></tr>
+<tr><td><code>PAYTRCURR</code></td><td>Karşı Hareket Ödemesi Döviz Bilgisi *</td><td>smallint</td></tr>
+<tr><td><code>PAYTRRATE</code></td><td>Karşı Hareket Ödemesi Döviz Kuru *</td><td>float</td></tr>
+<tr><td><code>PAYTRNET</code></td><td>Karşı Hareket Ödeme Tutarı *</td><td>float</td></tr>
+<tr><td><code>BNTRCREATED</code></td><td>Kredi kartı açık tutarı için kk sihirbazı tarafından işlem gördü mü? *</td><td>smallint</td></tr>
+<tr><td><code>BNFCHREF</code></td><td>Banka Fişleri Referansı *</td><td>int</td></tr>
+<tr><td><code>BNFLNREF</code></td><td>Banka Hareket Referansı *</td><td>int</td></tr>
+<tr><td><code>INSTALTYPE</code></td><td>Taksit Türü (1: Taksit Ödemesi; 2: Tahsilat) *</td><td>smallint</td></tr>
+<tr><td><code>INSTALREF</code></td><td>Taksit referansı *</td><td>int</td></tr>
+<tr><td><code>MAININSTALREF</code></td><td>Taksit referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a></td><td>MODULENR=4 and TRCODE=INVOICE.TRCODE</td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a></td><td>MODULENR=5 AND TRCODE=CLFLINE.TRCODE</td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></td><td>MODULENR=6 AND TRCODE=CSROLL.TRCODE</td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td>MODULENR=7</td></tr>
+<tr><td><code>FICHELINEREF</code></td><td><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></td><td>MODULENR=10</td></tr>
+<tr><td><code>CROSSREF</code></td><td><a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></td><td>MODULENR=6</td></tr>
+<tr><td><code>BANKACCREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td></td></tr>
+<tr><td><code>CASHACCREF</code></td><td><a href="LG_XXX_KSCARD.html"><code>LG_XXX_KSCARD</code></a></td><td></td></tr>
+<tr><td><code>REPAYPLANREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>BNFCHREF</code></td><td><a href="LG_XXX_XX_BNFICHE.html"><code>LG_XXX_XX_BNFICHE</code></a></td><td></td></tr>
+<tr><td><code>BNFLNREF</code></td><td><a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></td><td></td></tr>
+<tr><td><code>INSTALREF</code></td><td><a href="LG_XXX_XX_INSTALCARD.html"><code>LG_XXX_XX_INSTALCARD</code></a></td><td></td></tr>
+<tr><td><code>MAININSTALREF</code></td><td><a href="LG_XXX_XX_INSTALCARD.html"><code>LG_XXX_XX_INSTALCARD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_REMINDHIST.html"><code>LG_XXX_XX_REMINDHIST</code></a></p>
+<h2>İndeksler</h2>
+<p>CARDREF + TRCURR + DATE_ + SIGN + MODULENR + FICHEREF; MODULENR + FICHEREF + SIGN; DATE_</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/11-odeme.md#lg_xxx_xx_paytrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
