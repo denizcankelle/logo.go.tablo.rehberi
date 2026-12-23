@@ -67,6 +67,7 @@ Ayrıntılar: [GO ile Tiger arasındaki farklar](go/tiger-farklari.md)
 - [Bütün tabloların listesi](https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: sık kullanılan tablolar ve kodlar](go/tablolar.md)
 - [Hazır raporlar](go/raporlar/README.md): 21 rapor; yaşlandırma, stok, ekstre, açık sipariş, mizan, satış elemanı, stok devir hızı, satınalma performansı, KDV kontrolü ve diğerleri
+- Nasıl yapılır? [Logo GO mizan sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-go-mizan.html)
 - [Tablo ilişki şeması](go/iliski-semasi.md)
 - [Sık yapılan hatalar](go/sik-yapilan-hatalar.md)
 - [GO ile Tiger arasındaki farklar](go/tiger-farklari.md)
