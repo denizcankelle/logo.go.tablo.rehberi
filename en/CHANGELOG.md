@@ -2,6 +2,10 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.4.0 (2026-12-23)
+
+- 3 new reports: inventory turnover, purchasing performance, VAT check
+
 ## 1.3.0 (2026-12-23)
 
 - New module: Payroll and Human Resources (Logo Bordro Plus). 110 tables, 15 of them with fields

@@ -22,6 +22,9 @@
 | [Satış elemanı bazında satış](16-satis-elemani-satislari.sql) | Satış elemanlarının fatura sayısı, satışı, iadesi ve net satışı |
 | [Cari hesap ekstresi](17-cari-ekstre.sql) | Tek carinin hareketleri, devreden ve yürüyen bakiyesiyle |
 | [Muhasebe hesaplarının aylık hareketi](18-aylik-hesap-hareketleri.sql) | Fiş satırlarından hesap ve ay bazında borç ve alacak |
+| [Stok devir hızı](19-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](20-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](21-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 - `001` firma, `01` dönem numarasıdır; kendinize göre değiştirin.
 - Tarihleri dosyaların başındaki `DECLARE` satırlarından değiştirin.
