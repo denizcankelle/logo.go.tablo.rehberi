@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L_DYNREP tablosu: Dinamik raporlar | Logo GO</title>
+<meta name="description" content="Logo GO L_DYNREP tablosu: Dinamik raporlar. 21 alanın Türkçe açıklaması ve tipi: LOGICALREF, REPID, MODULEID, REPORTGRPID, ACTIVE, REPORTOWNER.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_DYNREP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_DYNREP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_DYNREP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "L_DYNREP", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_DYNREP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m21">Doküman, Geçmiş ve Rapor Tasarımı</a></nav>
+<h1><code>L_DYNREP</code> tablosu</h1>
+<p>Dinamik raporlar *. Logo GO veritabanında, Doküman, Geçmiş ve Rapor Tasarımı modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>REPID</code></td><td>Rapor kimliği *</td><td>int</td></tr>
+<tr><td><code>MODULEID</code></td><td>Modül kimliği *</td><td>smallint</td></tr>
+<tr><td><code>REPORTGRPID</code></td><td>Rapor grubu kimliği *</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Kullanım durumu (0: kullanımda, 1: kullanım dışı)</td><td>smallint</td></tr>
+<tr><td><code>REPORTOWNER</code></td><td>Rapor sahibi *</td><td>smallint</td></tr>
+<tr><td><code>REPORTTYPE</code></td><td>Rapor türü *</td><td>smallint</td></tr>
+<tr><td><code>GETTFROMFILTER</code></td><td>Başlığı filtreden al *</td><td>smallint</td></tr>
+<tr><td><code>PRNTTALLPAGES</code></td><td>Başlığı bütün sayfalara yazdır *</td><td>smallint</td></tr>
+<tr><td><code>GETSHWDETFILTER</code></td><td>Detay gösterimini filtreden al *</td><td>smallint</td></tr>
+<tr><td><code>ENGINEVER</code></td><td>Rapor motoru sürümü *</td><td>int</td></tr>
+<tr><td><code>REPORTVER</code></td><td>Rapor sürümü *</td><td>varchar</td></tr>
+<tr><td><code>DONTPRNTMSTRDETNOTEX</code></td><td>Detayı olmayan ana satırı yazdırma *</td><td>smallint</td></tr>
+<tr><td><code>NAME</code></td><td>Ad/açıklama</td><td>varchar</td></tr>
+<tr><td><code>NAME_LNGLISTID</code></td><td>Rapor adı dil listesi kimliği *</td><td>int</td></tr>
+<tr><td><code>TITLE</code></td><td>Unvan/başlık</td><td>varchar</td></tr>
+<tr><td><code>TITLE_LNGLISTID</code></td><td>Rapor başlığı dil listesi kimliği *</td><td>int</td></tr>
+<tr><td><code>DBTYPE</code></td><td>Veritabanı türü *</td><td>smallint</td></tr>
+<tr><td><code>USERCANSORTGRP</code></td><td>Kullanıcı grupları sıralayabilir *</td><td>smallint</td></tr>
+<tr><td><code>FLNAMEFORNAV</code></td><td>Gezinme için dosya adı *</td><td>varchar</td></tr>
+<tr><td><code>LDATA</code></td><td>İkili veri içeriği *</td><td>image</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>REPID</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/22-dokuman-ve-rapor.md#l_dynrep">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/L_DYNREP.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

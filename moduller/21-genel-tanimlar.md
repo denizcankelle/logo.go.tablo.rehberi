@@ -1,6 +1,6 @@
 # Genel Tanımlar Modülü
 
-[← Ana sayfa](../README.md) · 16 tablo
+[← Ana sayfa](../README.md) · 19 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -20,6 +20,9 @@
 | [`L_CURRENCYPARS`](#l_currencypars) | Döviz parametreleri * | 27 |
 | [`L_PRICEINDEX`](#l_priceindex) | Fiyat endeksi değerleri * | 4 |
 | [`L_PRICEINDEXTYP`](#l_priceindextyp) | Fiyat endeksi türleri * | 3 |
+| [`LG_XXX_AVGCURRS`](#lg_xxx_avgcurrs) | Dönemlik ortalama kurlar * | 4 |
+| [`L_PAYTYPES`](#l_paytypes) | Ödeme türleri * | 4 |
+| [`L_CONSCODES`](#l_conscodes) | Konsolosluk kodları * | 7 |
 
 ## LG_XXX_SPECODES
 
@@ -538,3 +541,56 @@ Fiyat endeksi türleri *
 | `TYPNAME` | varchar |  | Tür adı * |
 
 **İndeksler:** `TYPID` + `TYPNAME`
+
+## LG_XXX_AVGCURRS
+
+Dönemlik ortalama kurlar *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CURRTYPE` | smallint |  | Döviz Türü |
+| `PERIODREF` | int |  | Periyot referansı |
+| `AVGCURRVAL` | float |  | Ortalama Döviz Değeri |
+
+**İndeksler:** `CURRTYPE` + `PERIODREF`
+
+## L_PAYTYPES
+
+Ödeme türleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CODE` | varchar |  | Kod |
+| `NAME` | varchar |  | Ad/açıklama |
+| `NAME2` | varchar |  | Açıklama 2 |
+
+**İndeksler:** `CODE`
+
+## L_CONSCODES
+
+Konsolosluk kodları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CARDTYPE` | smallint |  | Kart Türü |
+| `CODE` | varchar |  | Kod |
+| `DEFINITION_` | varchar |  | Açıklama |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İndeksler:** `CARDTYPE` + `CODE`; `CARDTYPE` + `DEFINITION_`

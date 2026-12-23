@@ -1,6 +1,6 @@
 # General Ledger
 
-[← Home](../README.md) · [Türkçe](../../moduller/13-muhasebe.md) · 21 tables
+[← Home](../README.md) · [Türkçe](../../moduller/13-muhasebe.md) · 24 tables
 
 | Table | Description |
 |---|---|
@@ -25,6 +25,9 @@
 | [`LG_XXX_REFLECT`](#lg_xxx_reflect) | Reflection definitions * |
 | [`LG_XXX_REFLECTTRANS`](#lg_xxx_reflecttrans) | Reflection transactions * |
 | [`LG_XXX_XX_REFLECTASGN`](#lg_xxx_xx_reflectasgn) | Links between reflections and G/L slips * |
+| [`LG_XXX_EMGRPASS`](#lg_xxx_emgrpass) | Links between employees and groups ‡ |
+| [`LG_XXX_EMUHACCSUBACCASGN`](#lg_xxx_emuhaccsubaccasgn) | Mapping of G/L accounts and subaccounts * |
+| [`LG_XXX_COMPANSEACC`](#lg_xxx_companseacc) | Offset account mappings * |
 
 ## LG_XXX_EMUHACC
 
@@ -619,3 +622,43 @@ Links between reflections and G/L slips *
 | `BEGDATE` | datetime |  | Start date * |
 | `ENDDATE` | datetime |  | End date * |
 | `DEPARTMENT` | smallint |  | Department * |
+
+## LG_XXX_EMGRPASS
+
+Links between employees and groups ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `EMPGRPREF` | int |  | Employee group reference |
+| `PRIORITY` | smallint |  | Priority |
+| `EMPREF` | int |  | Employee reference |
+| `DOMINSHFTGRP` | smallint |  | Shift to be used |
+
+## LG_XXX_EMUHACCSUBACCASGN
+
+Mapping of G/L accounts and subaccounts *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `ACCOUNTREF` | int |  | G/L account reference |
+| `SUBACCOUNTREF` | int |  | Subaccount reference * |
+
+## LG_XXX_COMPANSEACC
+
+Offset account mappings *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `CARDREF` | int |  | Account card reference |
+| `ACCOUNTREF` | int |  | Offset account reference |
+| `TRNTYPE` | smallint |  | Transaction type |
+| `MIRRORACC` | smallint |  | Offset account (0: No; 1: Yes) |

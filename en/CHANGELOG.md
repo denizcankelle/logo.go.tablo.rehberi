@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.3.0 (2026-12-23)
+
+- New module: Payroll and Human Resources (Logo Bordro Plus). 110 tables, 15 of them with fields
+- 35 tables shared with Tiger added to the system, report design, accounting and payment modules (marked `*` or `‡`)
+
 ## 1.2.0 (2026-12-23)
 
 - English version added: table and field descriptions, guides, 18 reports and the search page

@@ -1,6 +1,6 @@
 # Genel Muhasebe Modülü
 
-[← Ana sayfa](../README.md) · 21 tablo
+[← Ana sayfa](../README.md) · 24 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -25,6 +25,9 @@
 | [`LG_XXX_REFLECT`](#lg_xxx_reflect) | Yansıtma tanımları * | 24 |
 | [`LG_XXX_REFLECTTRANS`](#lg_xxx_reflecttrans) | Yansıtma hareketleri * | 30 |
 | [`LG_XXX_XX_REFLECTASGN`](#lg_xxx_xx_reflectasgn) | Yansıtma ve muhasebe fişi bağlantıları * | 8 |
+| [`LG_XXX_EMGRPASS`](#lg_xxx_emgrpass) | Çalışan ve grup bağlantıları ‡ | 5 |
+| [`LG_XXX_EMUHACCSUBACCASGN`](#lg_xxx_emuhaccsubaccasgn) | Muhasebe hesabı ve alt hesap eşleşmeleri * | 3 |
+| [`LG_XXX_COMPANSEACC`](#lg_xxx_companseacc) | Mahsup hesabı eşleşmeleri * | 5 |
 
 ## LG_XXX_EMUHACC
 
@@ -717,3 +720,55 @@ Yansıtma ve muhasebe fişi bağlantıları *
 | `DEPARTMENT` | smallint |  | Bölüm * |
 
 **İndeksler:** `ACCFICHEREF` + `FICHETYPE`
+
+## LG_XXX_EMGRPASS
+
+Çalışan ve grup bağlantıları ‡
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `EMPGRPREF` | int |  | Çalışan Grup referansı |
+| `PRIORITY` | smallint |  | Öncelik |
+| `EMPREF` | int |  | Çalışan referansı |
+| `DOMINSHFTGRP` | smallint |  | Kullanılacak Vardiya |
+
+**İndeksler:** `EMPGRPREF` + `PRIORITY` + `EMPREF`; `EMPREF` + `EMPGRPREF`
+
+## LG_XXX_EMUHACCSUBACCASGN
+
+Muhasebe hesabı ve alt hesap eşleşmeleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `ACCOUNTREF` | int |  | Genel Muhasebe Hesabı referansı |
+| `SUBACCOUNTREF` | int |  | Alt hesap referansı * |
+
+**İndeksler:** `ACCOUNTREF`; `ACCOUNTREF` + `SUBACCOUNTREF`
+
+## LG_XXX_COMPANSEACC
+
+Mahsup hesabı eşleşmeleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CARDREF` | int |  | Hesap Kartı referansı |
+| `ACCOUNTREF` | int |  | Karşı Hesap referansı |
+| `TRNTYPE` | smallint |  | Hareket türü |
+| `MIRRORACC` | smallint |  | Karşı hesap (0: Hayır; 1: Evet) |
+
+**İndeksler:** `CARDREF`; `ACCOUNTREF`

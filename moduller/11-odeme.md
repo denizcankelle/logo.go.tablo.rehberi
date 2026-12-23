@@ -1,6 +1,6 @@
 # Ödeme ve Tahsilat Modülü
 
-[← Ana sayfa](../README.md) · 6 tablo
+[← Ana sayfa](../README.md) · 8 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -10,6 +10,8 @@
 | [`LG_XXX_REPAYPLANS`](#lg_xxx_repayplans) | Banka geri ödeme planları * | 27 |
 | [`LG_XXX_REPAYPLANSLN`](#lg_xxx_repayplansln) | Banka geri ödeme planı satırları * | 19 |
 | [`LG_XXX_XX_EXCDIFFTRANS`](#lg_xxx_xx_excdifftrans) | Kur farkı hareketleri * | 13 |
+| [`LG_XXX_DISCPAYLINES`](#lg_xxx_discpaylines) | Ödeme planı iskonto satırları * | 9 |
+| [`LG_XXX_XX_DISCPAYTRANS`](#lg_xxx_xx_discpaytrans) | İskontolu ödeme hareketleri * | 14 |
 
 ## LG_XXX_XX_PAYTRANS
 
@@ -267,3 +269,68 @@ Kur farkı hareketleri *
 | `DEBIT` | float |  | Borç * |
 | `CREDIT` | float |  | Alacak * |
 | `CCURRENCY` | smallint |  | Döviz * |
+
+## LG_XXX_DISCPAYLINES
+
+Ödeme planı iskonto satırları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `PAYPLANREF` | int |  | Ödeme planı log. referansı |
+| `PAYLINEREF` | int |  | Ödeme satırları log. referansı |
+| `DAY_` | varchar | 8 | Gün |
+| `DISCRATE` | float |  | İndirim Oranı |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `PAYPLANREF` | [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) |  |
+| `PAYLINEREF` | [`LG_XXX_PAYLINES`](#lg_xxx_paylines) |  |
+
+**İndeksler:** `PAYLINEREF` + `DAY_`
+
+## LG_XXX_XX_DISCPAYTRANS
+
+İskontolu ödeme hareketleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `PAYTRANREF` | int |  | KSLINES LOGICALREF |
+| `CARDREF` | int |  | KSCARD LOGICALREF |
+| `TRCODE` | smallint |  | Hareket türü (11,12 :Cari hesap,; 21: 22: Banka; 31: 39: Fatura,; 61: 64 : Çek/Senet,; 71: 74 Kasa) |
+| `MODULENR` | smallint |  | Kart Modül Numarası (10: Kasa) |
+| `TSIGN` | smallint |  | Borç/Alacak İşareti |
+| `FICHEREF` | int |  | Fiş referansı |
+| `FICHELINEREF` | int |  | Fiş satırı referansı |
+| `DISCRATE` | float |  | İndirim Oranı |
+| `DISCDUEDATE` | datetime |  | Geçerlilik tarihi |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `PAYTRANREF` | [`LG_XXX_XX_KSLINES`](09-kasa.md#lg_xxx_xx_kslines) |  |
+| `CARDREF` | [`LG_XXX_KSCARD`](09-kasa.md#lg_xxx_kscard) |  |
+| `FICHEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | `MODULENR=4 and TRCODE=INVOICE.TRCODE` |
+| `FICHEREF` | [`LG_XXX_XX_CLFLINE`](03-cari.md#lg_xxx_xx_clfline) | `MODULENR=5 AND TRCODE=CLFLINE.TRCODE` |
+| `FICHEREF` | [`LG_XXX_XX_CSROLL`](08-cek-ve-senet.md#lg_xxx_xx_csroll) | `MODULENR=6 AND TRCODE=CSROLL.TRCODE` |
+| `FICHEREF` | [`LG_XXX_XX_BNFLINE`](10-banka.md#lg_xxx_xx_bnfline) | `MODULENR=7` |
+| `FICHEREF` | [`LG_XXX_XX_KSLINES`](09-kasa.md#lg_xxx_xx_kslines) | `MODULENR=10` |
+| `FICHELINEREF` | [`LG_XXX_XX_CSTRANS`](08-cek-ve-senet.md#lg_xxx_xx_cstrans) | `MODULENR=6` |

@@ -2,7 +2,7 @@
 
 # Logo GO Tables
 
-A reference to the tables of the Logo GO database, grouped by module. Logo GO is a Turkish ERP system for small and medium-sized businesses that runs on SQL Server. The guide is based on GO 3 and GO Wings; GO Plus users can also use it as a starting point. 321 tables and 10,682 fields (33 of the tables are `LV_` views) with their types, descriptions, relationships and indexes.
+A reference to the tables of the Logo GO database, grouped by module. Logo GO is a Turkish ERP system for small and medium-sized businesses that runs on SQL Server. The guide is based on GO 3 and GO Wings; GO Plus users can also use it as a starting point. 371 tables and 11,170 fields (33 of the tables are `LV_` views) with their types, descriptions, relationships and indexes. 95 more payroll tables are listed by name and purpose.
 
 > **Note:** Some of the descriptions were prepared with the help of AI. This project is not official Logo Yazılım documentation and may contain errors. Tables can change by version; check them in your own database before use.
 
@@ -15,8 +15,8 @@ There is no published open table list for GO, so a mark shows how each table and
 | Mark | Meaning | Tables |
 |---|---|---|
 | none | Seen in a query written for GO, in an application connected to a GO database, or in a GO release note | 81 |
-| `‡` | Seen in Logo queries shared by GO and Tiger. These sources are written for both programs or do not say which one they are for; they do not count as proof for GO | 71 |
-| `*` | Not seen in a GO source. Taken from the Tiger guide because GO has the module | 169 |
+| `‡` | Seen in Logo queries shared by GO and Tiger. These sources are written for both programs or do not say which one they are for; they do not count as proof for GO | 186 |
+| `*` | Not seen in a GO source. Taken from the Tiger guide because GO has the module | 199 |
 | `†` | Used only for fields: seen in GO, but the description was interpreted from the name | |
 
 Tables marked `*` or `‡` are expected to exist in GO too, but verify them in your own database before use.
@@ -45,9 +45,9 @@ Details: [differences between GO and Tiger](guide/differences-from-tiger.md)
 | [Checks and Promissory Notes](modules/08-cek-ve-senet.md) | 4 | 3 | 0 | 1 |
 | [Cash Desk](modules/09-kasa.md) | 5 | 1 | 2 | 2 |
 | [Banking and Loans](modules/10-banka.md) | 10 | 5 | 1 | 4 |
-| [Payments and Collections](modules/11-odeme.md) | 6 | 3 | 0 | 3 |
+| [Payments and Collections](modules/11-odeme.md) | 8 | 3 | 0 | 5 |
 | [Collateral](modules/12-teminat.md) | 4 | 0 | 0 | 4 |
-| [General Ledger](modules/13-muhasebe.md) | 21 | 5 | 3 | 13 |
+| [General Ledger](modules/13-muhasebe.md) | 24 | 5 | 4 | 15 |
 | [Fixed Assets](modules/14-sabit-kiymet.md) | 8 | 0 | 2 | 6 |
 | [Cost](modules/15-maliyet.md) | 5 | 0 | 1 | 4 |
 | [Exports](modules/16-ihracat.md) | 8 | 0 | 0 | 8 |
@@ -55,11 +55,12 @@ Details: [differences between GO and Tiger](guide/differences-from-tiger.md)
 | [Taxes and Tax Returns](modules/18-vergi-ve-beyanname.md) | 10 | 0 | 1 | 9 |
 | [Project](modules/19-proje.md) | 1 | 1 | 0 | 0 |
 | [Workflow, Approvals and Scheduled Tasks](modules/20-is-akisi.md) | 12 | 0 | 0 | 12 |
-| [General Definitions](modules/21-genel-tanimlar.md) | 16 | 4 | 7 | 5 |
-| [Documents, History and Report Design](modules/22-dokuman-ve-rapor.md) | 23 | 4 | 5 | 14 |
-| [System and Administration](modules/23-sistem.md) | 37 | 5 | 6 | 26 |
+| [General Definitions](modules/21-genel-tanimlar.md) | 19 | 4 | 7 | 8 |
+| [Documents, History and Report Design](modules/22-dokuman-ve-rapor.md) | 31 | 4 | 7 | 20 |
+| [System and Administration](modules/23-sistem.md) | 56 | 5 | 8 | 43 |
 | [Vendors and Vendor Evaluation](modules/24-tedarikci-degerlendirme.md) | 11 | 0 | 1 | 10 |
 | [LV Views](modules/25-lv-gorunumleri.md) | 33 | 11 | 22 | 0 |
+| [Payroll and Human Resources (Bordro Plus)](modules/26-bordro.md) | 110 | 0 | 110 | 0 |
 
 ## Other files
 
@@ -125,6 +126,7 @@ Content sources:
 
 - [denizcankelle/tiger.tablo.rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi), Apache 2.0. The basis of the tables, fields and descriptions. Its sources: [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([license text](../lisanslar/Apache-2.0.txt)) and [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([license text](../lisanslar/MIT-logo-tiger-araclar.txt))
 - [wolcy97/logo-erp-rehberi](https://github.com/wolcy97/logo-erp-rehberi), Apache 2.0 ([license text](../lisanslar/Apache-2.0.txt)): column names and types of the `LV_` views. The descriptions were written here
+- [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: used to check field names and codes in the payroll tables; no text or code was taken
 
 Sources used to check what exists in GO (no code or text was taken):
 

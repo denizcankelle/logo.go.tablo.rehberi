@@ -1,6 +1,6 @@
 # System and Administration
 
-[← Home](../README.md) · [Türkçe](../../moduller/23-sistem.md) · 37 tables
+[← Home](../README.md) · [Türkçe](../../moduller/23-sistem.md) · 56 tables
 
 | Table | Description |
 |---|---|
@@ -41,6 +41,25 @@
 | [`LG_XXX_MBLINFOUSER`](#lg_xxx_mblinfouser) | Mobile notification users * |
 | [`LG_XXX_MBLINFOGROUP`](#lg_xxx_mblinfogroup) | Mobile notification groups * |
 | [`LG_XXX_MBLINFUSRGRPLN`](#lg_xxx_mblinfusrgrpln) | Links between mobile notification users and groups * |
+| [`L_CAPIUNIT`](#l_capiunit) | Units (organization) * |
+| [`L_CAPIDO`](#l_capido) | System documents * |
+| [`L_CAPIDOC`](#l_capidoc) | System documents (additional) * |
+| [`L_CAPIEXTINFO`](#l_capiextinfo) | External system user information of the company * |
+| [`L_CAPIPROG`](#l_capiprog) | Installed programs * |
+| [`L_CAPISIGN`](#l_capisign) | System signature and version information * |
+| [`L_CAPIUPDATE`](#l_capiupdate) | Update time * |
+| [`L_CDBTMP`](#l_cdbtmp) | Temporary system records (internal use) ‡ |
+| [`L_USERWINPREF`](#l_userwinpref) | User window preferences * |
+| [`L_USERCOM`](#l_usercom) | Communication requests between users * |
+| [`L_USERBLOBTABLE`](#l_userblobtable) | Binary data of the user * |
+| [`L_BRWSSTAT`](#l_brwsstat) | List screen states * |
+| [`L_STATUSINFO`](#l_statusinfo) | Status information * |
+| [`L_ADLOGS`](#l_adlogs) | Active Directory logs * |
+| [`L_LNGEXCLS`](#l_lngexcls) | Language equivalent records * |
+| [`L_ORGDEFS`](#l_orgdefs) | Organization chart definitions * |
+| [`L_ORGDOC`](#l_orgdoc) | Organization documents * |
+| [`L_POSDEFS`](#l_posdefs) | Organization chart positions * |
+| [`LG_XXX_LNOPASGN`](#lg_xxx_lnopasgn) | Mapping of BOM lines and operations ‡ |
 
 ## L_CAPIFIRM
 
@@ -1108,3 +1127,360 @@ Links between mobile notification users and groups *
 | `MBLINFGROUPREF` | int |  | Mobile notification group reference * |
 | `LINENR` | smallint |  | Line number * |
 | `MBLTYPE` | smallint |  | Mobile type * |
+
+## L_CAPIUNIT
+
+Units (organization) *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `FIRMNR` | smallint |  | Company number |
+| `NR` | smallint |  | Number * |
+| `NAME` | varchar |  | Name/description |
+| `USEREXT` | int |  | Additional user information * |
+| `MODDATE` | datetime |  | Modification date * |
+| `MODTIME` | int |  | Modification hour * |
+| `PASSIVE` | smallint |  | Not in use * |
+| `NETFLAG` | varchar |  | Network flag * |
+
+## L_CAPIDO
+
+System documents *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LREF` | int |  | Record reference |
+| `INFOTYP` | smallint |  | Information type * |
+| `INFOREF` | int |  | Information record reference * |
+| `DOCTYP` | int |  | Kind of document * |
+| `DOCNR` | int |  | Document no. * |
+| `LDATA` | image |  | Binary data content * |
+
+## L_CAPIDOC
+
+System documents (additional) *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LREF` | int |  | Record reference |
+| `INFOTYP` | smallint |  | Information type * |
+| `INFOREF` | int |  | Information record reference * |
+| `DOCTYP` | int |  | Kind of document * |
+| `DOCNR` | int |  | Document no. * |
+| `LDATA` | image |  | Binary data content * |
+
+## L_CAPIEXTINFO
+
+External system user information of the company *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `FIRMNR` | smallint |  | Company number |
+| `TYP` | smallint |  | Type |
+| `LINENR` | smallint |  | Line number |
+| `DEFAULT_` | smallint |  | Default * |
+| `USERNAME` | varchar |  | User name |
+| `PASSWORD` | varchar |  | Password * |
+| `SUBSCRIBER` | varchar |  | Subscriber * |
+| `SENDERDEF` | varchar |  | Sender description * |
+| `COUNTRYTYPE` | smallint |  | Destination country type |
+
+## L_CAPIPROG
+
+Installed programs *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `NAME` | varchar |  | Name/description |
+| `PROGID` | smallint |  | Program ID * |
+| `SERIAL` | int |  | Serial number * |
+| `VERSION` | smallint |  | Version * |
+| `KEYCHG` | smallint |  | Password change required * |
+| `KEYPERD` | smallint |  | Password change interval * |
+| `KEYWARN` | smallint |  | Password expiry warning * |
+| `MINKEYLEN` | smallint |  | Minimum password length * |
+| `MINALPHALEN` | smallint |  | Minimum number of letters * |
+| `MINNUMLEN` | smallint |  | Minimum number of digits * |
+| `LASTKEYUSE` | smallint |  | Last key usage * |
+| `TYP` | smallint |  | Type |
+| `MAXFAILEDLOGINS` | smallint |  | Maximum number of failed logins * |
+| `FORCEUPLOWERCASE` | smallint |  | Upper/lower case required * |
+| `SUPERVISORCHK` | smallint |  | Administrator control * |
+
+## L_CAPISIGN
+
+System signature and version information *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `SIGN` | varchar |  | Debit/credit sign |
+| `VERS` | int |  | Version * |
+| `KEY1` | smallint |  | Key 1 * |
+| `KEY2` | smallint |  | Key 2 * |
+| `KEY3` | smallint |  | Key 3 * |
+| `KEY4` | smallint |  | Key 4 * |
+| `WEBACC` | varchar |  | Web access * |
+| `WEBSERVER` | varchar |  | Web server * |
+| `MTYPE` | smallint |  | Machine type * |
+| `OTHERPRGPATH` | varchar |  | Other program path * |
+| `ESLIBRARY` | smallint |  | e-Signature library * |
+| `NOTUSEHINT` | smallint |  | Do not use hints * |
+| `USESITEBTERM` | smallint |  | Use a data center per terminal * |
+| `LCONNUSER` | varchar |  | Logo Connect user * |
+| `LCONNUSERPASS` | varchar |  | Logo Connect password * |
+| `WEBLINK` | varchar |  | Web link * |
+| `EMAILSERVERADDR` | varchar |  | E-mail server address * |
+| `EMAILADDR` | varchar |  | E-mail address |
+| `EMAILUSERNAME` | varchar |  | E-mail user name * |
+| `EMAILPASS` | varchar |  | E-mail password * |
+| `EMAILSERVERPORT` | int |  | E-mail server port * |
+| `USETLS` | smallint |  | Use TLS * |
+| `SSLTYPE` | smallint |  | SSL type * |
+| `LDBBACKUPUSER` | varchar |  | Cloud backup user * |
+| `LDBBACKUPUSERPASS` | varchar |  | Cloud backup password * |
+| `LDBBACKUPDOMAIN` | varchar |  | Cloud backup domain name * |
+| `LDBBACKUPDOMAINIP` | varchar |  | Cloud backup domain IP address * |
+| `LDBBACKUPDATASETID` | varchar |  | Cloud backup dataset ID * |
+| `LDBBACKUPDATASETNAME` | varchar |  | Cloud backup dataset name * |
+| `LDBBACKUPEXECAVREG` | smallint |  | Cloud backup run record * |
+| `LDBBACKUPWEBSRVURL` | varchar |  | Cloud backup web service address * |
+| `LDBBACKUPREPORTLINK` | varchar |  | Cloud backup report link * |
+| `TIGERHR` | smallint |  | Tiger HR usage * |
+| `MAXDOPNR` | smallint |  | Maximum degree of parallelism (MAXDOP) * |
+| `LICCHECKDATE` | datetime |  | License check date * |
+| `TIGERHRABSENCE` | smallint |  | Tiger HR leave usage * |
+| `EBOOKVERS` | int |  | e-ledger (e-Defter) version * |
+| `EBEYANNAMEVERS` | int |  | e-tax return (e-Beyanname) version * |
+
+## L_CAPIUPDATE
+
+Update time *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `DATE_` | datetime |  | Date |
+| `HR` | smallint |  | Time * |
+| `MIN_` | smallint |  | Minute * |
+| `SEC` | smallint |  | Second * |
+| `MSEC` | smallint |  | Millisecond * |
+| `UPDATES` | varchar |  | Updates * |
+
+## L_CDBTMP
+
+Temporary system records (internal use) ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LREF` | int |  | Physical address |
+| `MODULE_` | int |  | Internal use |
+| `INFOTYPE` | smallint |  | Internal use |
+| `OBJID` | int |  | Internal use |
+| `INSTID` | int |  | Internal use |
+| `LDATA` | image |  | Internal use |
+
+## L_USERWINPREF
+
+User window preferences *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `USERNR` | smallint |  | User number |
+| `FORMID` | smallint |  | Form ID * |
+| `TYP` | smallint |  | Type |
+
+## L_USERCOM
+
+Communication requests between users *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `SENDERUSERNR` | smallint |  | Sending user number * |
+| `RECEIVERUSERNR` | smallint |  | Receiving user number * |
+| `COMTYPE` | smallint |  | Communication type * |
+| `STATUS` | smallint |  | Status |
+| `REQUESTDATE` | varchar |  | Request date * |
+| `STARTDATE` | varchar |  | Start date |
+| `CONFIRMDATE` | varchar |  | Approval date * |
+| `INFO` | varchar |  | Information * |
+
+## L_USERBLOBTABLE
+
+Binary data of the user *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `USERNR` | smallint |  | User number |
+| `TYP` | smallint |  | Type |
+| `LDATA` | image |  | Binary data content * |
+
+## L_BRWSSTAT
+
+List screen states *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `OWNER` | smallint |  | Owner * |
+| `BRWNR` | smallint |  | List screen number * |
+| `DOCTYPE` | smallint |  | Document type |
+| `ACTIVATED` | smallint |  | Enabled * |
+| `CURREF` | int |  | Reference of the selected record * |
+| `IDXNR` | smallint |  | Sort index number * |
+| `STATTYPE` | smallint |  | Status type * |
+
+## L_STATUSINFO
+
+Status information *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `INFOTYP` | smallint |  | Information type * |
+| `NR` | smallint |  | Number * |
+| `DESCRIPTION` | varchar |  | Description |
+| `FROMWHERE` | smallint |  | Source |
+| `LDATA` | image |  | Binary data content * |
+
+## L_ADLOGS
+
+Active Directory logs *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `ADUSER` | varchar |  | Active Directory user * |
+| `ADDATE` | varchar |  | Date * |
+| `ADTIME` | varchar |  | Time * |
+| `ADMSG` | varchar |  | Message * |
+| `ADINFO` | varchar |  | Information * |
+
+## L_LNGEXCLS
+
+Language equivalent records *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `DOCID` | int |  | Document ID * |
+| `DOCREF` | int |  | Document reference |
+| `FIELDID` | int |  | Field ID * |
+| `LANGID` | smallint |  | Language ID * |
+| `FIELDCONT` | varchar |  | Field content * |
+
+System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+## L_ORGDEFS
+
+Organization chart definitions *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `CHARTID` | int |  | Organization chart ID * |
+| `REVDATE` | datetime |  | Validity/revision date |
+| `ENDDATE` | datetime |  | End date |
+| `CODE` | varchar |  | Code |
+| `EXP` | varchar |  | Description * |
+| `GROUPING` | smallint |  | Grouping * |
+
+## L_ORGDOC
+
+Organization documents *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LREF` | int |  | Record reference |
+| `INFOTYP` | smallint |  | Information type * |
+| `INFOREF` | int |  | Information record reference * |
+| `DOCTYP` | int |  | Kind of document * |
+| `DOCNR` | int |  | Document no. * |
+| `LDATA` | image |  | Binary data content * |
+
+## L_POSDEFS
+
+Organization chart positions *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `CHARTREF` | int |  | Organization chart reference * |
+| `WORKID` | int |  | Position ID * |
+| `UPID` | int |  | Parent position ID * |
+| `BEGDATE` | datetime |  | Start date |
+| `DEPTNR` | smallint |  | Department number * |
+| `CODE` | varchar |  | Code |
+| `EXP` | varchar |  | Description * |
+| `UNITNR` | smallint |  | Unit number |
+| `ASSISTANT` | smallint |  | Assistant position * |
+| `EXPCENTER` | varchar |  | Cost center * |
+
+## LG_XXX_LNOPASGN
+
+Mapping of BOM lines and operations ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `BOMREVREF` | int |  | Product BOM revision reference |
+| `BOMLINEREF` | int |  | Product BOM line reference |
+| `ROUTINGREF` | int |  | Production routing reference |
+| `ROUTLINEREF` | int |  | Production routing line reference |
+| `ITEMREF` | int |  | Material card reference |
+| `UOMREF` | int |  | Unit reference |
+| `AMOUNT` | float |  | Quantity |
+| `WFSTATUS` | int |  | Not in use |
+
+System fields: `SITEID, ORGLOGICREF, RECSTATUS`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
