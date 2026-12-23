@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_GIBACCFICHELN table: GIB (Revenue Administration) Defter Beyan slip lines | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_GIBACCFICHELN: GIB (Revenue Administration) Defter Beyan slip lines. Descriptions and types of its 40 fields: LOGICALREF, FICHEREF, ACCREF, VATACCREF, TRCODE, VATINCLUDE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_GIBACCFICHELN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_GIBACCFICHELN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_GIBACCFICHELN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_GIBACCFICHELN", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_GIBACCFICHELN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m16">e-Documents</a></nav>
+<h1><code>LG_XXX_XX_GIBACCFICHELN</code> table</h1>
+<p>GIB (Revenue Administration) Defter Beyan slip lines *. Part of the e-Documents module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_GIBACCFICHELN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Slip reference *</td><td>int</td></tr>
+<tr><td><code>ACCREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>VATACCREF</code></td><td>VAT G/L account reference *</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type *</td><td>smallint</td></tr>
+<tr><td><code>VATINCLUDE</code></td><td>VAT included *</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>SIGN</code></td><td>Debit/credit sign *</td><td>smallint</td></tr>
+<tr><td><code>TOTAL</code></td><td>Total *</td><td>float</td></tr>
+<tr><td><code>LINENET</code></td><td>Net line total *</td><td>float</td></tr>
+<tr><td><code>VATRATE</code></td><td>VAT rate *</td><td>float</td></tr>
+<tr><td><code>VATTOTAL</code></td><td>VAT total *</td><td>float</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description *</td><td>varchar</td></tr>
+<tr><td><code>VATCALCDIFF</code></td><td>VAT difference on the purchase invoice *</td><td>float</td></tr>
+<tr><td><code>GIBLINETYPREF</code></td><td>GIB line type reference *</td><td>int</td></tr>
+<tr><td><code>GIBRECTYPREF</code></td><td>GIB record type reference *</td><td>int</td></tr>
+<tr><td><code>GIBSUBRECTYPREF</code></td><td>GIB record subtype reference *</td><td>int</td></tr>
+<tr><td><code>GIBINCMTAXREF</code></td><td>GIB income tax withholding reference *</td><td>int</td></tr>
+<tr><td><code>GIBINCMTAXRATE</code></td><td>GIB income tax withholding rate *</td><td>float</td></tr>
+<tr><td><code>GIBINCMTAXTOTAL</code></td><td>GIB income tax withholding amount *</td><td>float</td></tr>
+<tr><td><code>GIBEXPSALESREF</code></td><td>GIB export/exempt sale type reference *</td><td>int</td></tr>
+<tr><td><code>GIBPARTDEDUCTREF</code></td><td>GIB partial VAT withholding type reference *</td><td>int</td></tr>
+<tr><td><code>GIBPARTDEDUCTRATE</code></td><td>GIB partial VAT withholding rate *</td><td>float</td></tr>
+<tr><td><code>GIBPARTDEDUCTTOTAL</code></td><td>GIB partial VAT withholding amount *</td><td>float</td></tr>
+<tr><td><code>GIBOTHEROPRREF</code></td><td>GIB other transaction type reference *</td><td>int</td></tr>
+<tr><td><code>GIBPARTEXCEPTREF</code></td><td>GIB partial exemption type reference *</td><td>int</td></tr>
+<tr><td><code>GIBFULLEXCEPTREF</code></td><td>GIB full exemption type reference *</td><td>int</td></tr>
+<tr><td><code>NOVAT</code></td><td>Without VAT *</td><td>smallint</td></tr>
+<tr><td><code>GIBPAYMENTTYPREF</code></td><td>GIB payment type reference *</td><td>int</td></tr>
+<tr><td><code>GIBCUSTVATMATRAH</code></td><td>GIB special VAT base *</td><td>float</td></tr>
+<tr><td><code>GIBCUSTSTOCKTOTAL</code></td><td>GIB special base goods price *</td><td>float</td></tr>
+<tr><td><code>GIBCUSTEXTPAYMENT</code></td><td>GIB special base additional payment *</td><td>float</td></tr>
+<tr><td><code>GIBID</code></td><td>GIB ID *</td><td>varchar</td></tr>
+<tr><td><code>FAREGREF</code></td><td>Fixed asset record reference *</td><td>int</td></tr>
+<tr><td><code>GIBFAREGEXPTYPREF</code></td><td>GIB fixed asset expense type reference *</td><td>int</td></tr>
+<tr><td><code>GIBCOSTID</code></td><td>GIB cost ID *</td><td>varchar</td></tr>
+<tr><td><code>GIBSALESQUANTITY</code></td><td>GIB sales quantity *</td><td>float</td></tr>
+<tr><td><code>GIBFAREGSALESREF</code></td><td>GIB fixed asset sale reference *</td><td>int</td></tr>
+<tr><td><code>PERIODICITY</code></td><td>Periodicity *</td><td>smallint</td></tr>
+<tr><td><code>PARENTPERCTYGIBID</code></td><td>GIB ID of the parent periodicity record *</td><td>varchar</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/17-e-belge.md#lg_xxx_xx_gibaccficheln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_GIBACCFICHELN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

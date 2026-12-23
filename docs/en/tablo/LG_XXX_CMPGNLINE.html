@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_CMPGNLINE table: Campaign lines | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_CMPGNLINE: Campaign lines. Descriptions and types of its 17 fields: LOGICALREF, CAMPCARDREF, LINENR, LINETYPE, APPLYTYPE, CONDITEMCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CMPGNLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_CMPGNLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CMPGNLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_CMPGNLINE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CMPGNLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m5">Prices, Sales Definitions and Campaigns</a></nav>
+<h1><code>LG_XXX_CMPGNLINE</code> table</h1>
+<p>Campaign lines *. Part of the Prices, Sales Definitions and Campaigns module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_CMPGNLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>CAMPCARDREF</code></td><td>Campaign card reference *</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type (1: Discount; 2: Expense; 3: Promotion; 4: Points) *</td><td>smallint</td></tr>
+<tr><td><code>APPLYTYPE</code></td><td>Application type (0: To the line; 1: To the whole slip) *</td><td>smallint</td></tr>
+<tr><td><code>CONDITEMCODE</code></td><td>Condition material code *</td><td>varchar (25)</td></tr>
+<tr><td><code>CONDITION</code></td><td>Condition *</td><td>varchar (251)</td></tr>
+<tr><td><code>FORMULA</code></td><td>Formula *</td><td>varchar (251)</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference *</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Unit set reference *</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference *</td><td>int</td></tr>
+<tr><td><code>PROMISCLASS</code></td><td>Material class *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description *</td><td>varchar (31)</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>EMCENTER LOGICALREF *</td><td>int</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference *</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Payment plan reference *</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CAMPCARDREF</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>USREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></p>
+<h2>Indexes</h2>
+<p>CAMPCARDREF + LINENR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/06-satis-ve-fiyat.md#lg_xxx_cmpgnline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_CMPGNLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

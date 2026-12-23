@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CSCARD table: Check and promissory note cards | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_CSCARD: Check and promissory note cards. Descriptions and types of its 53 fields: LOGICALREF, DOC, CURRSTAT, OURBANKREF, PORTFOYNO, SERINO.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CSCARD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CSCARD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CSCARD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CSCARD", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CSCARD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m7">Checks and Promissory Notes</a></nav>
+<h1><code>LG_XXX_XX_CSCARD</code> table</h1>
+<p>Check and promissory note cards. Part of the Checks and Promissory Notes module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_CSCARD</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>DOC</code></td><td>Check/note type (1: Customer check, 2: Customer note, 3: Own check, 4: Own note payable)</td><td>smallint</td></tr>
+<tr><td><code>CURRSTAT</code></td><td>Current status (1: In portfolio, 2: Endorsed, 3: Given as collateral, 4: Sent for collection, 5: Protested and sent for collection, 6: Returned, 7: Protested, 8: Collected, 9: Own check, 10: Own note payable, 11: Bounced, 12: Uncollectible)</td><td>smallint</td></tr>
+<tr><td><code>OURBANKREF</code></td><td>Bank check *</td><td>int</td></tr>
+<tr><td><code>PORTFOYNO</code></td><td>Portfolio number</td><td>varchar (9)</td></tr>
+<tr><td><code>SERINO</code></td><td>Check number</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKNAME</code></td><td>Bank name</td><td>varchar (21)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>CITY</code></td><td>City (place of payment)</td><td>varchar (15)</td></tr>
+<tr><td><code>OWING</code></td><td>Debtor - check/note</td><td>varchar (31)</td></tr>
+<tr><td><code>KEFIL</code></td><td>Guarantor *</td><td>varchar (31)</td></tr>
+<tr><td><code>MUHABIR</code></td><td>Correspondent *</td><td>varchar (11)</td></tr>
+<tr><td><code>BRANCH</code></td><td>Branch *</td><td>smallint</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>SETDATE</code></td><td>Issue date</td><td>datetime</td></tr>
+<tr><td><code>STAMP</code></td><td>Stamp *</td><td>float</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Transaction currency amount</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate *</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RC amount *</td><td>float</td></tr>
+<tr><td><code>RISKUPDATE</code></td><td>To be deducted from risk *</td><td>smallint</td></tr>
+<tr><td><code>DEVIR</code></td><td>Carry-forward</td><td>smallint</td></tr>
+<tr><td><code>INUSE</code></td><td>In use *</td><td>smallint</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference *</td><td>int</td></tr>
+<tr><td><code>COLLREPRATE</code></td><td>RC exchange rate at collection *</td><td>float</td></tr>
+<tr><td><code>COLLTRRATE</code></td><td>Transaction currency exchange rate at collection *</td><td>float</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line) *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>BNBRANCHNO</code></td><td>Bank branch number *</td><td>varchar (17)</td></tr>
+<tr><td><code>BNACCOUNTNO</code></td><td>Bank account number *</td><td>varchar (17)</td></tr>
+<tr><td><code>DEPTADDR1</code></td><td>Debtor address 1 *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPTADDR2</code></td><td>Debtor address 2 *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPTCITY</code></td><td>Debtor - city name *</td><td>varchar (21)</td></tr>
+<tr><td><code>DEPTCITYCODE</code></td><td>Debtor - city code *</td><td>varchar (13)</td></tr>
+<tr><td><code>DEPTCOUNTRY</code></td><td>Debtor - country name *</td><td>varchar (21)</td></tr>
+<tr><td><code>DEPTCOUNTRYCODE</code></td><td>Debtor - country code *</td><td>varchar (13)</td></tr>
+<tr><td><code>DEPTPOSTCODE</code></td><td>Debtor - postal code *</td><td>varchar (11)</td></tr>
+<tr><td><code>DEPTTELNRS1</code></td><td>Debtor - phone number 1 *</td><td>varchar (16)</td></tr>
+<tr><td><code>DEPTTELNRS2</code></td><td>Debtor - phone number 2 *</td><td>varchar (16)</td></tr>
+<tr><td><code>DEPTFAXNR</code></td><td>Debtor - fax number *</td><td>varchar (16)</td></tr>
+<tr><td><code>DEPTTOWN</code></td><td>Debtor - district name *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPTTOWNCODE</code></td><td>Debtor - district code *</td><td>varchar (13)</td></tr>
+<tr><td><code>DEPTDISTRICT</code></td><td>Debtor - neighborhood name *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPTDISTRICTCODE</code></td><td>Debtor - neighborhood code *</td><td>varchar (13)</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status *</td><td>smallint</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of printed copies *</td><td>smallint</td></tr>
+<tr><td><code>NEWSERINO</code></td><td>New serial no. *</td><td>varchar (31)</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>OURBANKREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></p>
+<h2>Indexes</h2>
+<p>DOC + PORTFOYNO; DOC + DUEDATE; DOC + SERINO; DUEDATE; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/08-cek-ve-senet.md#lg_xxx_xx_cscard">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_CSCARD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

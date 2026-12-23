@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_PAYPLANS table: Payment plans | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_PAYPLANS: Payment plans. Descriptions and types of its 15 fields: LOGICALREF, CODE, DEFINITION_, SPECODE, CYPHCODE, EARLYINTEREST.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PAYPLANS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_PAYPLANS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PAYPLANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_PAYPLANS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PAYPLANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m10">Payments and Collections</a></nav>
+<h1><code>LG_XXX_PAYPLANS</code> table</h1>
+<p>Payment plans. Part of the Payments and Collections module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_PAYPLANS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Payment plan code</td><td>varchar (17)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Payment plan description</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>EARLYINTEREST</code></td><td>Early payment interest *</td><td>float</td></tr>
+<tr><td><code>LATEINTEREST</code></td><td>Late payment *</td><td>float</td></tr>
+<tr><td><code>COUNTER</code></td><td>Number of times printed *</td><td>int</td></tr>
+<tr><td><code>WRKDAYS</code></td><td>Working days *</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>0: In use, 1: Not in use *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>PPGROUPCODE</code></td><td>Payment plan group code *</td><td>varchar (11)</td></tr>
+<tr><td><code>PPGROUPREF</code></td><td>Payment plan group reference *</td><td>int</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Bank account reference *</td><td>int</td></tr>
+<tr><td><code>DEFINITION2</code></td><td>Description 2 *</td><td>varchar (51)</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PPGROUPREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>BANKACCREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a>, <a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a>, <a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_REMINDHIST.html"><code>LG_XXX_XX_REMINDHIST</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a>, <a href="LG_XXX_ASCOND.html"><code>LG_XXX_ASCOND</code></a>, <a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_PAYLINES.html"><code>LG_XXX_PAYLINES</code></a></p>
+<h2>Indexes</h2>
+<p>CODE; ACTIVE + CODE; LOGICALREF + SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/11-odeme.md#lg_xxx_payplans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_PAYPLANS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

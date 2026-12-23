@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_BANKACC table: Bank accounts | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_BANKACC: Bank accounts. Descriptions and types of its 23 fields: LOGICALREF, CARDTYPE, CODE, DEFINITION_, SPECODE, CYPHCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_BANKACC.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_BANKACC.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_BANKACC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_BANKACC", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_BANKACC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m9">Banking and Loans</a></nav>
+<h1><code>LG_XXX_BANKACC</code> table</h1>
+<p>Bank accounts. Part of the Banking and Loans module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_BANKACC</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Card type (1: Commercial account, 2: Loan account, 3: Foreign currency commercial, 4: Foreign currency loan)</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Bank account code</td><td>varchar (17)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Bank account name</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>BANKREF</code></td><td>Bank reference</td><td>int</td></tr>
+<tr><td><code>CHECKMARGIN</code></td><td>Check credit margin *</td><td>float</td></tr>
+<tr><td><code>NOTEMARGIN</code></td><td>Note credit margin *</td><td>float</td></tr>
+<tr><td><code>CHECKLIMIT</code></td><td>Check credit limit *</td><td>float</td></tr>
+<tr><td><code>NOTELIMIT</code></td><td>Note credit limit *</td><td>float</td></tr>
+<tr><td><code>CUSTINTEREST</code></td><td>Customer/vendor account interest *</td><td>float</td></tr>
+<tr><td><code>SKINTEREST</code></td><td>Loan against notes (monthly) *</td><td>float</td></tr>
+<tr><td><code>CKINTEREST</code></td><td>Loan against checks (monthly) *</td><td>float</td></tr>
+<tr><td><code>STOPAJPER</code></td><td>Withholding tax rate *</td><td>float</td></tr>
+<tr><td><code>FONPER</code></td><td>Fund rate *</td><td>float</td></tr>
+<tr><td><code>CURRENCY</code></td><td>Account currency *</td><td>smallint</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference *</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Status (0: In use, 1: Not in use) ‡</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTNO</code></td><td>G/L account number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>KKUSAGE</code></td><td>Credit card transactions *</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BANKREF</code></td><td><a href="LG_XXX_BNCARD.html"><code>LG_XXX_BNCARD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_CSCARD.html"><code>LG_XXX_XX_CSCARD</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_BNTOTFIL.html"><code>LG_XXX_XX_BNTOTFIL</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a>, <a href="LG_XXX_PAYLINES.html"><code>LG_XXX_PAYLINES</code></a></p>
+<h2>Indexes</h2>
+<p>BANKREF + CARDTYPE + CODE; CARDTYPE + CODE; BANKREF + ACTIVE + CARDTYPE + CODE; CARDTYPE + CODE + ACCOUNTNO + ACTIVE + LOGICALREF; ACCOUNTNO + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/10-banka.md#lg_xxx_bankacc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_BANKACC.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

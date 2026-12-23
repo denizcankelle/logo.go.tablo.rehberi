@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_ORFICHE table: Order slip headers | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_ORFICHE: Order slip headers. Descriptions and types of its 69 fields: LOGICALREF, TRCODE, FICHENO, DATE_, DOCODE, SPECODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ORFICHE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_ORFICHE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ORFICHE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_ORFICHE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ORFICHE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m4">Orders, Requisitions and Quotations</a></nav>
+<h1><code>LG_XXX_XX_ORFICHE</code> table</h1>
+<p>Order slip headers. Part of the Orders, Requisitions and Quotations module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_ORFICHE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Slip type (1: Sales orders received; 2: Purchase orders placed)</td><td>smallint</td></tr>
+<tr><td><code>FICHENO</code></td><td>Slip number</td><td>varchar (9)</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar (9)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+<tr><td><code>RECVREF</code></td><td>Receiving customer account reference ‡</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference *</td><td>int</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Warehouse number</td><td>smallint</td></tr>
+<tr><td><code>UPDCURR</code></td><td>Pricing currency is updated when transferred to a delivery note or invoice *</td><td>smallint</td></tr>
+<tr><td><code>ADDDISCOUNTS</code></td><td>Additional discounts</td><td>float</td></tr>
+<tr><td><code>TOTALDISCOUNTS</code></td><td>Total discounts</td><td>float</td></tr>
+<tr><td><code>TOTALDISCOUNTED</code></td><td>Line total of discounts</td><td>float</td></tr>
+<tr><td><code>ADDEXPENSES</code></td><td>Additional expenses *</td><td>float</td></tr>
+<tr><td><code>TOTALEXPENSES</code></td><td>Total expenses *</td><td>float</td></tr>
+<tr><td><code>TOTALPROMOTIONS</code></td><td>Total promotions *</td><td>float</td></tr>
+<tr><td><code>TOTALVAT</code></td><td>Total VAT</td><td>float</td></tr>
+<tr><td><code>GROSSTOTAL</code></td><td>Total</td><td>float</td></tr>
+<tr><td><code>NETTOTAL</code></td><td>Net total</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate *</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RC amount</td><td>float</td></tr>
+<tr><td><code>GENEXP1</code></td><td>Slip general description</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP2</code></td><td>Slip general description</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP3</code></td><td>Slip general description</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP4</code></td><td>Slip general description</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP5</code></td><td>Slip general description</td><td>varchar (51)</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference *</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed *</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>STATUS</code></td><td>Approval status (1: Proposal, 2: Cannot be shipped, 4: Can be shipped)</td><td>smallint</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference ‡</td><td>int</td></tr>
+<tr><td><code>SHPTYPCOD</code></td><td>Delivery method *</td><td>varchar (13)</td></tr>
+<tr><td><code>SHPAGNCOD</code></td><td>Carrier code ‡</td><td>varchar (13)</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Currency type (general) *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line) *</td><td>smallint</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group *</td><td>varchar (17)</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number *</td><td>smallint</td></tr>
+<tr><td><code>TIME_</code></td><td>Time</td><td>int</td></tr>
+<tr><td><code>SOURCECOSTGRP</code></td><td>Source warehouse cost group *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>SHIPINFOREF</code></td><td>Delivery information reference</td><td>int</td></tr>
+<tr><td><code>CUSTORDNO</code></td><td>Customer order slip number *</td><td>varchar (25)</td></tr>
+<tr><td><code>SENDCNT</code></td><td>Number sent *</td><td>smallint</td></tr>
+<tr><td><code>DLVCLIENT</code></td><td>Delivery address customer type *</td><td>smallint</td></tr>
+<tr><td><code>DOCTRACKINGNR</code></td><td>Document tracking number *</td><td>varchar (21)</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center *</td><td>varchar (25)</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation logical reference *</td><td>int</td></tr>
+<tr><td><code>OFFALTREF</code></td><td>Quotation alternative logical reference *</td><td>int</td></tr>
+<tr><td><code>TYP</code></td><td>Value (0: Order) *</td><td>smallint</td></tr>
+<tr><td><code>ALTNR</code></td><td>Not in use *</td><td>smallint</td></tr>
+<tr><td><code>ADVANCEPAYM</code></td><td>Not in use *</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Transaction currency amount *</td><td>float</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Payment type *</td><td>smallint</td></tr>
+<tr><td><code>ONLYONEPAYLINE</code></td><td>Single-line payment transaction *</td><td>smallint</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status *</td><td>smallint</td></tr>
+<tr><td><code>WITHPAYTRANS</code></td><td>With / without payment? *</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference *</td><td>int</td></tr>
+<tr><td><code>UPDTRCURR</code></td><td>Updated transaction currency *</td><td>smallint</td></tr>
+<tr><td><code>GENEXP6</code></td><td>Slip general description</td><td>varchar (51)</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>RECVREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>EXTENREF</code></td><td><a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td></td></tr>
+<tr><td><code>PAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>SALESMANREF</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td></td></tr>
+<tr><td><code>SHIPINFOREF</code></td><td><a href="LG_XXX_SHIPINFO.html"><code>LG_XXX_SHIPINFO</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td><a href="LG_XXX_WFTASK.html"><code>LG_XXX_WFTASK</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_INSTALCARD.html"><code>LG_XXX_XX_INSTALCARD</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></p>
+<h2>Indexes</h2>
+<p>TRCODE + FICHENO; TRCODE + DATE_; CLIENTREF + TRCODE + DATE_; SALESMANREF + DATE_ + TIME_; TRCODE; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/05-siparis-ve-talep.md#lg_xxx_xx_orfiche">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_ORFICHE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

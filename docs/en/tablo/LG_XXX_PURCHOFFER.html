@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_PURCHOFFER table: Purchase quotations and contracts | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_PURCHOFFER: Purchase quotations and contracts. Descriptions and types of its 135 fields: LOGICALREF, TRCODE, FICHENO, DATE_, TIME_, DOCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PURCHOFFER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_PURCHOFFER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PURCHOFFER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_PURCHOFFER", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PURCHOFFER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m4">Orders, Requisitions and Quotations</a></nav>
+<h1><code>LG_XXX_PURCHOFFER</code> table</h1>
+<p>Purchase quotations and contracts. Part of the Orders, Requisitions and Quotations module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_PURCHOFFER</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type *</td><td>smallint</td></tr>
+<tr><td><code>FICHENO</code></td><td>Slip number *</td><td>varchar</td></tr>
+<tr><td><code>DATE_</code></td><td>Date *</td><td>datetime</td></tr>
+<tr><td><code>TIME_</code></td><td>Time *</td><td>int</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number *</td><td>varchar</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference *</td><td>int</td></tr>
+<tr><td><code>RECVREF</code></td><td>Receiving customer account reference *</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference *</td><td>int</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Warehouse number *</td><td>smallint</td></tr>
+<tr><td><code>SOURCECOSTGRP</code></td><td>Source warehouse cost group *</td><td>smallint</td></tr>
+<tr><td><code>UPDCURR</code></td><td>Pricing currency is updated when transferred to a delivery note or invoice *</td><td>smallint</td></tr>
+<tr><td><code>ADDDISCOUNTS</code></td><td>Additional discounts *</td><td>float</td></tr>
+<tr><td><code>TOTALDISCOUNTS</code></td><td>Total discounts *</td><td>float</td></tr>
+<tr><td><code>TOTALDISCOUNTED</code></td><td>Line total of discounts *</td><td>float</td></tr>
+<tr><td><code>ADDEXPENSES</code></td><td>Additional expenses *</td><td>float</td></tr>
+<tr><td><code>TOTALEXPENSES</code></td><td>Total expenses *</td><td>float</td></tr>
+<tr><td><code>TOTALPROMOTIONS</code></td><td>Total promotions *</td><td>float</td></tr>
+<tr><td><code>TOTALVAT</code></td><td>Total VAT *</td><td>float</td></tr>
+<tr><td><code>GROSSTOTAL</code></td><td>Total *</td><td>float</td></tr>
+<tr><td><code>NETTOTAL</code></td><td>Net total *</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate *</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RC amount *</td><td>float</td></tr>
+<tr><td><code>GENEXP1</code></td><td>General description 1 *</td><td>varchar</td></tr>
+<tr><td><code>GENEXP2</code></td><td>General description 2 *</td><td>varchar</td></tr>
+<tr><td><code>GENEXP3</code></td><td>General description 3 *</td><td>varchar</td></tr>
+<tr><td><code>GENEXP4</code></td><td>General description 4 *</td><td>varchar</td></tr>
+<tr><td><code>GENEXP5</code></td><td>General description 5 *</td><td>varchar</td></tr>
+<tr><td><code>GENEXP6</code></td><td>General description 6 *</td><td>varchar</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference *</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Payment plan reference *</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Print count *</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department *</td><td>smallint</td></tr>
+<tr><td><code>STATUS</code></td><td>Status *</td><td>smallint</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference *</td><td>int</td></tr>
+<tr><td><code>SHPTYPCOD</code></td><td>Delivery method *</td><td>varchar</td></tr>
+<tr><td><code>SHPAGNCOD</code></td><td>Carrier code *</td><td>varchar</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Currency type (general) *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line) *</td><td>smallint</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group *</td><td>varchar</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description *</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Workflow status *</td><td>int</td></tr>
+<tr><td><code>SHIPINFOREF</code></td><td>Delivery information reference *</td><td>int</td></tr>
+<tr><td><code>CUSTORDNO</code></td><td>Customer order slip number *</td><td>varchar</td></tr>
+<tr><td><code>SENDCNT</code></td><td>Number sent *</td><td>smallint</td></tr>
+<tr><td><code>DLVCLIENT</code></td><td>Delivery address customer type *</td><td>smallint</td></tr>
+<tr><td><code>DOCTRACKINGNR</code></td><td>Document tracking number *</td><td>varchar</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled *</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Source data center record *</td><td>varchar</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference *</td><td>int</td></tr>
+<tr><td><code>OFFALTREF</code></td><td>Quotation reference *</td><td>int</td></tr>
+<tr><td><code>TYP</code></td><td>Type *</td><td>smallint</td></tr>
+<tr><td><code>ALTNR</code></td><td>Alternative number *</td><td>smallint</td></tr>
+<tr><td><code>ADVANCEPAYM</code></td><td>Advance *</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type *</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Transaction currency amount *</td><td>float</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Payment type *</td><td>smallint</td></tr>
+<tr><td><code>ONLYONEPAYLINE</code></td><td>Single-line payment plan *</td><td>smallint</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status *</td><td>smallint</td></tr>
+<tr><td><code>WITHPAYTRANS</code></td><td>With / without payment? *</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference *</td><td>int</td></tr>
+<tr><td><code>UPDTRCURR</code></td><td>Updated transaction currency *</td><td>smallint</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk (0: Does not affect, 1: Affects) *</td><td>smallint</td></tr>
+<tr><td><code>POFFERBEGDT</code></td><td>Quotation start date *</td><td>datetime</td></tr>
+<tr><td><code>POFFERENDDT</code></td><td>Quotation end date *</td><td>datetime</td></tr>
+<tr><td><code>REVISNR</code></td><td>Quotation revision no. *</td><td>varchar</td></tr>
+<tr><td><code>LASTREVISION</code></td><td>Last revision *</td><td>smallint</td></tr>
+<tr><td><code>CHECKAMOUNT</code></td><td>Quantity control *</td><td>smallint</td></tr>
+<tr><td><code>SLSOPPRREF</code></td><td>Sales opportunity reference *</td><td>int</td></tr>
+<tr><td><code>SLSACTREF</code></td><td>Sales activity reference *</td><td>int</td></tr>
+<tr><td><code>SLSCUSTREF</code></td><td>CRM customer reference *</td><td>int</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk *</td><td>smallint</td></tr>
+<tr><td><code>TOTALADDTAX</code></td><td>Additional tax total *</td><td>float</td></tr>
+<tr><td><code>TOTALEXADDTAX</code></td><td>Exempt additional tax total *</td><td>float</td></tr>
+<tr><td><code>APPROVE</code></td><td>Lock/approval status *</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Lock/approval date *</td><td>datetime</td></tr>
+<tr><td><code>CHECKPRICE</code></td><td>Price control *</td><td>smallint</td></tr>
+<tr><td><code>TRANSFERWITHPAY</code></td><td>Transfer with payment information *</td><td>smallint</td></tr>
+<tr><td><code>FCSTATUSREF</code></td><td>Slip status reference *</td><td>int</td></tr>
+<tr><td><code>CHECKTOTAL</code></td><td>Amount control *</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>CANTCREDEDUCT</code></td><td>VAT withholding cannot be applied *</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Numerator of the VAT withholding rate *</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Denominator of the VAT withholding rate *</td><td>smallint</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global identifier *</td><td>varchar</td></tr>
+<tr><td><code>DEFAULTFICHE</code></td><td>Default slip *</td><td>smallint</td></tr>
+<tr><td><code>LEASINGREF</code></td><td>Leasing record reference *</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNCODE</code></td><td>Campaign code *</td><td>varchar</td></tr>
+<tr><td><code>ADDEXPENSESVAT</code></td><td>Additional expense VAT *</td><td>float</td></tr>
+<tr><td><code>TOTALEXPENSESVAT</code></td><td>Total expense VAT *</td><td>float</td></tr>
+<tr><td><code>DEVIR</code></td><td>Carry-forward *</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date *</td><td>datetime</td></tr>
+<tr><td><code>DELIVERYCODE</code></td><td>Delivery code *</td><td>varchar</td></tr>
+<tr><td><code>EINVOICETYP</code></td><td>e-invoice (e-Fatura) type *</td><td>smallint</td></tr>
+<tr><td><code>EINVOICE</code></td><td>e-invoice (e-Fatura) flag *</td><td>smallint</td></tr>
+<tr><td><code>PUBLICBNACCREF</code></td><td>Public payment bank account reference *</td><td>int</td></tr>
+<tr><td><code>ACCEPTEINVPUBLIC</code></td><td>Public institution registered as an e-invoice (e-Fatura) user *</td><td>smallint</td></tr>
+<tr><td><code>INSTEADOFDESP</code></td><td>Serves as a delivery note *</td><td>smallint</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code *</td><td>varchar</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason *</td><td>varchar</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code *</td><td>varchar</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason *</td><td>varchar</td></tr>
+<tr><td><code>TAXFREECHX</code></td><td>Tax-free sale flag *</td><td>smallint</td></tr>
+<tr><td><code>ORGDATE</code></td><td>Original date *</td><td>datetime</td></tr>
+<tr><td><code>ACTRENTING</code></td><td>Rental *</td><td>smallint</td></tr>
+<tr><td><code>ADDDISCOUNTSVAT</code></td><td>Additional discount VAT *</td><td>float</td></tr>
+<tr><td><code>NOTIFYCRDREF</code></td><td>Reference of the customer/vendor account to notify *</td><td>int</td></tr>
+<tr><td><code>PAYERID</code></td><td>Payer institution ID *</td><td>varchar</td></tr>
+<tr><td><code>PAYERTYPE</code></td><td>Payer institution type *</td><td>smallint</td></tr>
+<tr><td><code>COMMITMENT</code></td><td>Commitment *</td><td>smallint</td></tr>
+<tr><td><code>CMBEGDATE</code></td><td>Contract start date *</td><td>datetime</td></tr>
+<tr><td><code>CMENDDATE</code></td><td>Contract end date *</td><td>datetime</td></tr>
+<tr><td><code>CMEXP</code></td><td>Contract description *</td><td>varchar</td></tr>
+<tr><td><code>CMTYPE</code></td><td>Contract type *</td><td>smallint</td></tr>
+<tr><td><code>CMAMOUNT</code></td><td>Contract quantity *</td><td>float</td></tr>
+<tr><td><code>CMTOTAL</code></td><td>Contract amount *</td><td>float</td></tr>
+<tr><td><code>CMSHIPPEDAMOUNT</code></td><td>Quantity shipped under the contract *</td><td>float</td></tr>
+<tr><td><code>CMSHIPPEDTOTAL</code></td><td>Amount shipped under the contract *</td><td>float</td></tr>
+<tr><td><code>CMPAYMENTTOTAL</code></td><td>Contract payment total *</td><td>float</td></tr>
+<tr><td><code>CMPRICE</code></td><td>Contract price *</td><td>float</td></tr>
+<tr><td><code>CMPAIDTOTAL</code></td><td>Contract amount paid *</td><td>float</td></tr>
+<tr><td><code>CMCANDEDUCT</code></td><td>VAT withholding can be applied to the contract *</td><td>smallint</td></tr>
+<tr><td><code>CMDEDUCTPART1</code></td><td>Contract VAT withholding rate (numerator/denominator) 1 *</td><td>smallint</td></tr>
+<tr><td><code>CMDEDUCTPART2</code></td><td>Contract VAT withholding rate (numerator/denominator) 2 *</td><td>smallint</td></tr>
+<tr><td><code>CMVAT</code></td><td>Contract VAT rate *</td><td>float</td></tr>
+<tr><td><code>CMDEVIRODEMEBAKIYE</code></td><td>Contract carried-forward payment balance *</td><td>float</td></tr>
+<tr><td><code>PAYERMICRO</code></td><td>Payer micro information *</td><td>smallint</td></tr>
+<tr><td><code>CONTACTREF</code></td><td>Contact person reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>TRCODE + TYP + FICHENO; TRCODE + TYP + DATE_ + TIME_; CLIENTREF + TRCODE + TYP + DATE_ + TIME_; OFFERREF + REVISNR; OFFALTREF + REVISNR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/05-siparis-ve-talep.md#lg_xxx_purchoffer">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_PURCHOFFER.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

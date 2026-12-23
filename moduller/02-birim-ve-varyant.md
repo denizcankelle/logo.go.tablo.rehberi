@@ -321,7 +321,7 @@ Varyantların ambar bazında genel toplamları *
 | `ACTPRODIN` | float |  | Gerçekleşen Üretimden Girişler * |
 | `ACTOTHERIN` | float |  | Gerçekleşen Diğer Girişler * |
 | `ACTSORDER` | float |  | Alınan Siparişler * |
-| `SHIPPED` | float |  | Sevkedilmiş verilen siparişler * |
+| `SHIPPED` | float |  | Alınan siparişlerden sevk edilen * |
 | `ACTWASTE` | float |  | Gerçekleşen Sarf / Fire * |
 | `ACTOTHEROUT` | float |  | Gerçekleşen Diğer Çıkışlar * |
 | `TRANSFERRED` | float |  | Açılış tutarı * |
@@ -412,7 +412,7 @@ Varyantların günlük ambar toplamları (yeni sürümlerde yerini LV_XXX_XX_VRN
 | `ACTPRODIN` | float |  | Gerçekleşen Üretimden Girişler * |
 | `ACTOTHERIN` | float |  | Gerçekleşen Diğer Girişler * |
 | `ACTSORDER` | float |  | Alınan Siparişler * |
-| `SHIPPED` | float |  | Sevkedilmiş verilen siparişler * |
+| `SHIPPED` | float |  | Alınan siparişlerden sevk edilen * |
 | `ACTWASTE` | float |  | Gerçekleşen Sarf / Fire * |
 | `ACTOTHEROUT` | float |  | Gerçekleşen Diğer Çıkışlar * |
 | `TRANSFERRED` | float |  | Açılış tutarı * |

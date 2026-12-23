@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_ACCDISTDETLN table: Distribution details of G/L slip lines | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_ACCDISTDETLN: Distribution details of G/L slip lines. Descriptions and types of its 27 fields: LOGICALREF, ACCFICHEREF, LINENR, ACCOUNTREF, PREVLINEREF, CENTERREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ACCDISTDETLN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_ACCDISTDETLN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ACCDISTDETLN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_ACCDISTDETLN", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ACCDISTDETLN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m12">General Ledger</a></nav>
+<h1><code>LG_XXX_XX_ACCDISTDETLN</code> table</h1>
+<p>Distribution details of G/L slip lines ‡. Part of the General Ledger module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_ACCDISTDETLN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>EMFICHE LOGICALREF *</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Project reference ‡</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>EMCENTER LOGICALREF *</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference ‡</td><td>int</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division *</td><td>smallint</td></tr>
+<tr><td><code>DISTRATE</code></td><td>Distribution rate ‡</td><td>float</td></tr>
+<tr><td><code>CREDEBNET</code></td><td>Debit/credit net amount ‡</td><td>float</td></tr>
+<tr><td><code>EMUCREDEBNET</code></td><td>Debit/credit net amount (EURO) *</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type *</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Transaction currency amount ‡</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate *</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RC amount *</td><td>float</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line) *</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>Slip type *</td><td>smallint</td></tr>
+<tr><td><code>DATE_</code></td><td>Date *</td><td>datetime</td></tr>
+<tr><td><code>TSIGN</code></td><td>Debit/credit sign *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department *</td><td>smallint</td></tr>
+<tr><td><code>STATUS</code></td><td>Status *</td><td>smallint</td></tr>
+<tr><td><code>MONTH_</code></td><td>Month *</td><td>smallint</td></tr>
+<tr><td><code>YEAR_</code></td><td>Year *</td><td>smallint</td></tr>
+<tr><td><code>DISTTEMPREF</code></td><td>Distribution template reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>PREVLINEREF; CENTERREF + DATE_ + TSIGN; PROJECTREF + DATE_ + TSIGN</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_xx_accdistdetln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_ACCDISTDETLN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

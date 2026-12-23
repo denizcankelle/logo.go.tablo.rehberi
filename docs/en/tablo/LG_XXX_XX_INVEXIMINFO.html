@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_INVEXIMINFO table: Import/export operation slips | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_INVEXIMINFO: Import/export operation slips. Descriptions and types of its 39 fields: LOGICALREF, EXIMGRPTYPE, EXIMFCTYPE, EXIMFILECODE, EXIMFILENAME, INVOICEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_INVEXIMINFO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_INVEXIMINFO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_INVEXIMINFO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_INVEXIMINFO", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_INVEXIMINFO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m15">Exports</a></nav>
+<h1><code>LG_XXX_XX_INVEXIMINFO</code> table</h1>
+<p>Import/export operation slips *. Part of the Exports module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_INVEXIMINFO</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>EXIMGRPTYPE</code></td><td>1: Import 2: Export *</td><td>smallint</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>1: Import transaction slip 2: Export transaction slip 3: Export to free zone slip *</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILECODE</code></td><td>File code *</td><td>varchar (25)</td></tr>
+<tr><td><code>EXIMFILENAME</code></td><td>File name *</td><td>varchar (51)</td></tr>
+<tr><td><code>INVOICEREF</code></td><td>Invoice reference *</td><td>int</td></tr>
+<tr><td><code>NOTIFYCLREF</code></td><td>Customer/vendor account *</td><td>int</td></tr>
+<tr><td><code>CONSULTCLREF</code></td><td>Customer/vendor account *</td><td>int</td></tr>
+<tr><td><code>FREIGHTCLREF</code></td><td>Customer/vendor account *</td><td>int</td></tr>
+<tr><td><code>COUNTRYTYPE</code></td><td>Destination/origin country type (1: EU member, 2: ECSC member, 3: EFTA member, 4: Pan-European cumulation of origin, 5: Other) *</td><td>smallint</td></tr>
+<tr><td><code>COUNTRYREF</code></td><td>Country reference *</td><td>int</td></tr>
+<tr><td><code>FREEZONEREF</code></td><td>Free zone reference *</td><td>int</td></tr>
+<tr><td><code>PAYTYPEREF</code></td><td>Payment type reference *</td><td>int</td></tr>
+<tr><td><code>BRBANKREF</code></td><td>Intermediary bank reference *</td><td>int</td></tr>
+<tr><td><code>CUSTOMREF</code></td><td>Customs office reference *</td><td>int</td></tr>
+<tr><td><code>CUSTDOCNO</code></td><td>Customs declaration no. (GÇB export / GGB import) *</td><td>varchar (25)</td></tr>
+<tr><td><code>CUSTDOCDATE</code></td><td>Customs declaration date (GGB import / GÇB export) *</td><td>datetime</td></tr>
+<tr><td><code>VEHICLENO</code></td><td>Vehicle number *</td><td>varchar (25)</td></tr>
+<tr><td><code>RESULTDATE</code></td><td>Date of actual export (intaç) *</td><td>datetime</td></tr>
+<tr><td><code>SHPTYPREF</code></td><td>Delivery method reference *</td><td>int</td></tr>
+<tr><td><code>SHPAGNREF</code></td><td>Carrier company reference *</td><td>int</td></tr>
+<tr><td><code>CURRCREREF</code></td><td>Export loan reference *</td><td>int</td></tr>
+<tr><td><code>CURRCREPAR</code></td><td>Currency parity *</td><td>float</td></tr>
+<tr><td><code>TOTFREIGHT</code></td><td>Freight *</td><td>float</td></tr>
+<tr><td><code>TOTINSURANCE</code></td><td>Insurance *</td><td>float</td></tr>
+<tr><td><code>EXPRACCREF</code></td><td>G/L accounts *</td><td>int</td></tr>
+<tr><td><code>EXPRCNTRREF</code></td><td>Cost center reference *</td><td>int</td></tr>
+<tr><td><code>REGTYPREF</code></td><td>Regime type reference *</td><td>int</td></tr>
+<tr><td><code>BANKREFNR</code></td><td>Bank reference number *</td><td>varchar (25)</td></tr>
+<tr><td><code>PCKCODESREF</code></td><td>Package code reference *</td><td>int</td></tr>
+<tr><td><code>CAPEUNIT</code></td><td>Number of packages *</td><td>float</td></tr>
+<tr><td><code>FILELINENR</code></td><td>File line number *</td><td>smallint</td></tr>
+<tr><td><code>EXPRAACCREF</code></td><td>Expense reflection account reference *</td><td>int</td></tr>
+<tr><td><code>EXPRACNTRREF</code></td><td>Expense reflection cost center reference *</td><td>int</td></tr>
+<tr><td><code>RESULTDATE0</code></td><td>Result date *</td><td>datetime</td></tr>
+<tr><td><code>CLOSEDDATE</code></td><td>Closing date *</td><td>datetime</td></tr>
+<tr><td><code>FILEREFNR</code></td><td>File reference number *</td><td>varchar</td></tr>
+<tr><td><code>TRNSEXPDSTTYPE</code></td><td>Freight expense distribution type *</td><td>smallint</td></tr>
+<tr><td><code>GCBETGB</code></td><td>GÇB/ETGB (customs export declaration / e-commerce customs declaration) document type *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>EXIMFILECODE; EXIMFILENAME; INVOICEREF; EXIMFILECODE + EXIMFCTYPE + FILELINENR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/16-ihracat.md#lg_xxx_xx_inveximinfo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_INVEXIMINFO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

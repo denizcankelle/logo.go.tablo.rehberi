@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CLFLINE table: Customer/vendor account transactions | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_CLFLINE: Customer/vendor account transactions. Descriptions and types of its 117 fields: LOGICALREF, CLIENTREF, CLACCREF, CLCENTERREF, CASHCENTERREF, CASHACCOUNTREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CLFLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CLFLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CLFLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CLFLINE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CLFLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m2">Customer/vendor account</a></nav>
+<h1><code>LG_XXX_XX_CLFLINE</code> table</h1>
+<p>Customer/vendor account transactions. Part of the Customer/vendor account module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_CLFLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+<tr><td><code>CLACCREF</code></td><td>G/L account reference of the customer/vendor account</td><td>int</td></tr>
+<tr><td><code>CLCENTERREF</code></td><td>Cost center reference of the customer/vendor account</td><td>int</td></tr>
+<tr><td><code>CASHCENTERREF</code></td><td>Cash desk cost center reference</td><td>int</td></tr>
+<tr><td><code>CASHACCOUNTREF</code></td><td>Cash desk G/L account reference</td><td>int</td></tr>
+<tr><td><code>VIRMANREF</code></td><td>Transfer line reference</td><td>int</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td>Slip reference in the specified module</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>MODULENR</code></td><td>Module number (4: Invoice, 5: Customer/vendor account, 6: Checks/notes, 7: Bank, 10: Cash desk)</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type (01: Cash collection, 02: Cash payment, 03: Debit memo, 04: Credit memo, 05: Transfer, 06: Exchange difference, 12: Special transaction, 20: Incoming bank transfers, 21: Outgoing bank transfers, 31: Purchase invoice, 32: Retail sales return invoice, 33: Wholesale return invoice, 34: Service invoice received, 35: Proforma invoice received, 36: Purchase return invoice, 37: Retail sales invoice, 38: Wholesale invoice, 39: Service invoice issued, 40: Proforma invoice issued, 41: Late charge invoice issued, 42: Late charge invoice received, 43: Price difference invoice received, 44: Price difference invoice issued, 56: Farmer receipt, 61: Check receipt, 62: Promissory note receipt, 63: Check issue to customer/vendor, 64: Promissory note issue to customer/vendor)</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Transaction type: transfer</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>TRANNO</code></td><td>Transaction number</td><td>varchar (17)</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar (33)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Transaction description</td><td>varchar (251)</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>Posted to G/L</td><td>smallint</td></tr>
+<tr><td><code>SIGN</code></td><td>Debit/credit sign (0: Debit, 1: Credit)</td><td>smallint</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Transaction currency amount</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RC amount</td><td>float</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>G/L slip reference</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>TRGFLAG</code></td><td>Trigger flag (0: Trigger is used; 1: Trigger is not used)</td><td>smallint</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
+<tr><td><code>ONLYONEPAYLINE</code></td><td>Single-line payment plan</td><td>smallint</td></tr>
+<tr><td><code>DISCFLAG</code></td><td>Discount line flag</td><td>smallint</td></tr>
+<tr><td><code>DISCRATE</code></td><td>Discount rate</td><td>float</td></tr>
+<tr><td><code>VATRATE</code></td><td>VAT rate</td><td>float</td></tr>
+<tr><td><code>CASHAMOUNT</code></td><td>Cash (discounted)</td><td>float</td></tr>
+<tr><td><code>DISCACCREF</code></td><td>Discount G/L account reference</td><td>int</td></tr>
+<tr><td><code>DISCCENREF</code></td><td>Discount cost center reference</td><td>int</td></tr>
+<tr><td><code>VATRACCREF</code></td><td>VAT G/L account reference</td><td>int</td></tr>
+<tr><td><code>VATRCENREF</code></td><td>VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>PAYMENTREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>VATAMOUNT</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>POSCOMMACCREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>POSCOMMCENREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>POINTCOMMACCREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>POINTCOMMCENREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>CHEQINFO</code></td><td>Check information</td><td>varchar (121)</td></tr>
+<tr><td><code>CREDITCNO</code></td><td>Description 2</td><td>varchar (25)</td></tr>
+<tr><td><code>CLPRJREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Slip status †</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>Foreign trade operation slip (INVEXIMINFO) reference †</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>Foreign trade transaction number †</td><td>smallint</td></tr>
+<tr><td><code>MONTH_</code></td><td>Month</td><td>smallint</td></tr>
+<tr><td><code>YEAR_</code></td><td>Year</td><td>smallint</td></tr>
+<tr><td><code>FUNDSHARERAT</code></td><td>Fund share rate †</td><td>float</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk (0: Does not affect, 1: Affects) †</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Group company transaction †</td><td>smallint</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td>Reflected VAT G/L account reference †</td><td>int</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td>Reflected VAT offset G/L account reference †</td><td>int</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk †</td><td>smallint</td></tr>
+<tr><td><code>BATCHNR</code></td><td>POS batch number (numeric) †</td><td>int</td></tr>
+<tr><td><code>APPROVENR</code></td><td>POS approval number (numeric) †</td><td>int</td></tr>
+<tr><td><code>BATCHNUM</code></td><td>POS batch number †</td><td>varchar (17)</td></tr>
+<tr><td><code>APPROVENUM</code></td><td>POS approval number †</td><td>varchar (17)</td></tr>
+<tr><td><code>EUVATSTATUS</code></td><td>EU VAT status †</td><td>int</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Logo ID the record came from †</td><td>varchar (25)</td></tr>
+<tr><td><code>EXIMTYPE</code></td><td>Foreign trade type †</td><td>smallint</td></tr>
+<tr><td><code>EIDISTFLNNR</code></td><td>Distribution file line number †</td><td>smallint</td></tr>
+<tr><td><code>EISRVDSTTYP</code></td><td>Service distribution type †</td><td>smallint</td></tr>
+<tr><td><code>EXIMDISTTYP</code></td><td>Foreign trade distribution type †</td><td>smallint</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
+<tr><td><code>BNACCREF</code></td><td>Bank G/L account reference †</td><td>int</td></tr>
+<tr><td><code>BNCENTERREF</code></td><td>Bank cost center reference †</td><td>int</td></tr>
+<tr><td><code>DEVIRPROCDATE</code></td><td>Transaction date of the carried-forward record †</td><td>datetime</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date †</td><td>datetime</td></tr>
+<tr><td><code>INSTALREF</code></td><td>Installment reference †</td><td>int</td></tr>
+<tr><td><code>DEVIR</code></td><td>Carry-forward record flag †</td><td>smallint</td></tr>
+<tr><td><code>DEVIRMODULENR</code></td><td>Module number of the carried-forward record †</td><td>int</td></tr>
+<tr><td><code>FTIME</code></td><td>Slip time (encoded number) †</td><td>int</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference †</td><td>int</td></tr>
+<tr><td><code>RETCCFCREF</code></td><td>Reference of the returned credit card slip †</td><td>int</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td>G/L line reference †</td><td>int</td></tr>
+<tr><td><code>FROMEXCHDIFF</code></td><td>Created by an exchange rate difference †</td><td>smallint</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Subject to VAT withholding †</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Numerator of the VAT withholding rate †</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Denominator of the VAT withholding rate †</td><td>smallint</td></tr>
+<tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Below the VAT withholding limit †</td><td>smallint</td></tr>
+<tr><td><code>VATDEDUCTRATE</code></td><td>VAT withholding rate †</td><td>float</td></tr>
+<tr><td><code>VATDEDUCTACCREF</code></td><td>VAT withholding G/L account reference †</td><td>int</td></tr>
+<tr><td><code>VATDEDUCTOTHACCREF</code></td><td>VAT withholding offset G/L account reference †</td><td>int</td></tr>
+<tr><td><code>VATDEDUCTCENREF</code></td><td>VAT withholding cost center reference †</td><td>int</td></tr>
+<tr><td><code>VATDEDUCTOTHCENREF</code></td><td>VAT withholding offset cost center reference †</td><td>int</td></tr>
+<tr><td><code>CANTCREDEDUCT</code></td><td>VAT withholding cannot be applied †</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID) †</td><td>varchar (37)</td></tr>
+<tr><td><code>PAIDINCASH</code></td><td>Paid in cash †</td><td>smallint</td></tr>
+<tr><td><code>BRUTAMOUNT</code></td><td>Gross amount †</td><td>float</td></tr>
+<tr><td><code>NETAMOUNT</code></td><td>Net amount †</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNTTR</code></td><td>Gross amount (transaction currency) †</td><td>float</td></tr>
+<tr><td><code>NETAMOUNTTR</code></td><td>Net amount (transaction currency) †</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNTREP</code></td><td>Gross amount (reporting currency) †</td><td>float</td></tr>
+<tr><td><code>NETAMOUNTREP</code></td><td>Net amount (reporting currency) †</td><td>float</td></tr>
+<tr><td><code>BNLNTRCURR</code></td><td>Transaction currency type of the bank line †</td><td>smallint</td></tr>
+<tr><td><code>BNLNTRRATE</code></td><td>Transaction currency exchange rate of the bank line †</td><td>float</td></tr>
+<tr><td><code>BNLNTRNET</code></td><td>Transaction currency amount of the bank line †</td><td>float</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date †</td><td>datetime</td></tr>
+<tr><td><code>INCDEDUCTAMNT</code></td><td>Withholding amount included †</td><td>smallint</td></tr>
+<tr><td><code>AFFECTCOST</code></td><td>Affects cost †</td><td>smallint</td></tr>
+<tr><td><code>FOREXIM</code></td><td>Foreign trade transaction flag †</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILECODECLF</code></td><td>Foreign trade file code †</td><td>varchar (25)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar (41)</td></tr>
+<tr><td><code>SERVREASONDEF</code></td><td>Service reason description †</td><td>varchar (251)</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, CAPIBLOCK_CREADEDDATE, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></td><td>TRCODE=3 AND MODULENR=61</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a></td><td>(TRCODE=01, 02, 03, 04, 05,06,12,14) AND MODULENR=5</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td>(TRCODE=31,32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44,56) AND MODULENR=4</td></tr>
+<tr><td><code>CLACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CLCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CASHCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CASHACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></td><td>(TRCODE = 20 , 21)  MODULENR = 7</td></tr>
+<tr><td><code>PAYMENTREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>DISCACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>DISCCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>VATRACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>VATRCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>VIRMANREF</code></td><td><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a></td><td></td></tr>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td>MODULENR=10</td></tr>
+<tr><td><code>POSCOMMACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>POINTCOMMCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>POINTCOMMACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CLPRJREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></p>
+<h2>Indexes</h2>
+<p>TRCODE + TRANNO + LINENR; DATE_ + TRCODE + TRANNO; CLIENTREF + DATE_ + MODULENR + TRCODE; MODULENR + SOURCEFREF; ACCFICHEREF; SOURCEFREF + LINENR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/03-cari.md#lg_xxx_xx_clfline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_CLFLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

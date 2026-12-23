@@ -176,7 +176,7 @@ def tablo_sayfasi(t, adlar, gelen):
         g.append(f"<h2>{L['cds']}</h2>\n<p><code>{e(t['cds'])}</code></p>")
     capa = re.sub(r"[^\w-]", "", ad.lower().replace(" ", "-"))
     g.append(f'<p><a href="{DEPO}/blob/main/{"en/modules" if DIL == "en" else "moduller"}/{t["dosya"]}#{capa}">{L["github"]}</a>, '
-             f'<a href="{DEPO}/issues/new?template=aciklama-duzeltme.yml">{L["bildir"]}</a></p>')
+             f'<a href="{DEPO}/issues/new?template={"fix-description" if DIL == "en" else "aciklama-duzeltme"}.yml">{L["bildir"]}</a></p>')
     veri = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": ayar("ad"), "item": taban(DIL)},
         {"@type": "ListItem", "position": 2, "name": L["butun"], "item": taban(DIL) + "tablolar.html"},

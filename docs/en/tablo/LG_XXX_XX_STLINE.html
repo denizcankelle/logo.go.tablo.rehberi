@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_STLINE table: Material transactions; lines of invoices, delivery notes and material slips | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_STLINE: Material transactions; lines of invoices, delivery notes and material slips. Descriptions and types of its 310 fields: LOGICALREF, STOCKREF, LINETYPE, PREVLINEREF, PREVLINENO, DETLINE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_STLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_STLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_STLINE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_STLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m0">Material Management</a></nav>
+<h1><code>LG_XXX_XX_STLINE</code> table</h1>
+<p>Material transactions; lines of invoices, delivery notes and material slips. Part of the Material Management module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_STLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>STOCKREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type (0: Material; 1: Promotion; 2: Discount; 3: Expense; 4: Service; 5: Deposit; 6: Mixed package; 7: Mixed package line; 8: Fixed asset; 9: Additional material; 10: Material class; 11: Subcontracting)</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Parent material class line reference</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Parent material class line number</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Material class line detail (1: Yes, 0: No)</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>Type of the linked slip (same codes as TRCODE in the STFICHE table)</td><td>smallint</td></tr>
+<tr><td><code>DATE_</code></td><td>Slip date</td><td>datetime</td></tr>
+<tr><td><code>FTIME</code></td><td>Slip time</td><td>int</td></tr>
+<tr><td><code>GLOBTRANS</code></td><td>(For discount, expense and promotion lines) Applied to the whole slip (1: General, 0: Detail) (1: Yes, 0: No)</td><td>smallint</td></tr>
+<tr><td><code>CALCTYPE</code></td><td>(For discount, expense and promotion lines) Calculation type (0: Percentage, 1: Quantity, 2: Formula)</td><td>smallint</td></tr>
+<tr><td><code>PRODORDERREF</code></td><td>Production order reference</td><td>int</td></tr>
+<tr><td><code>SOURCETYPE</code></td><td>Source type (0: Warehouse, 1: Workstation)</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Source warehouse number</td><td>smallint</td></tr>
+<tr><td><code>SOURCECOSTGRP</code></td><td>Source warehouse cost group</td><td>smallint</td></tr>
+<tr><td><code>SOURCEWSREF</code></td><td>Source workstation reference</td><td>int</td></tr>
+<tr><td><code>SOURCEPOLNREF</code></td><td>Source work order reference</td><td>int</td></tr>
+<tr><td><code>DESTTYPE</code></td><td>Destination type (0: Warehouse, 1: Workstation)</td><td>smallint</td></tr>
+<tr><td><code>DESTINDEX</code></td><td>Destination warehouse number</td><td>smallint</td></tr>
+<tr><td><code>DESTCOSTGRP</code></td><td>Destination warehouse cost group</td><td>smallint</td></tr>
+<tr><td><code>DESTWSREF</code></td><td>Destination workstation reference</td><td>int</td></tr>
+<tr><td><code>DESTPOLNREF</code></td><td>Destination work order reference</td><td>int</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>IOCODE</code></td><td>Input/output code (1: Input; 2: Input from warehouse; 3: Output from warehouse; 4: Output)</td><td>smallint</td></tr>
+<tr><td><code>STFICHEREF</code></td><td>Material slip reference</td><td>int</td></tr>
+<tr><td><code>STFICHELNNO</code></td><td>Material slip line number</td><td>smallint</td></tr>
+<tr><td><code>INVOICEREF</code></td><td>Invoice reference</td><td>int</td></tr>
+<tr><td><code>INVOICELNNO</code></td><td>Invoice line number</td><td>smallint</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+<tr><td><code>ORDTRANSREF</code></td><td>Order slip line logical reference</td><td>int</td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td>Order slip reference</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>VATACCREF</code></td><td>VAT account reference</td><td>int</td></tr>
+<tr><td><code>VATCENTERREF</code></td><td>VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>PRACCREF</code></td><td>Promotion account reference</td><td>int</td></tr>
+<tr><td><code>PRCENTERREF</code></td><td>Promotion cost center reference</td><td>int</td></tr>
+<tr><td><code>PRVATACCREF</code></td><td>Promotion VAT G/L account reference</td><td>int</td></tr>
+<tr><td><code>PRVATCENREF</code></td><td>Promotion VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>PROMREF</code></td><td>Promotion card reference</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (17)</td></tr>
+<tr><td><code>DELVRYCODE</code></td><td>Delivery code</td><td>varchar (11)</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>PRICE</code></td><td>Unit price</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>Total</td><td>float</td></tr>
+<tr><td><code>PRCURR</code></td><td>Pricing currency type</td><td>smallint</td></tr>
+<tr><td><code>PRPRICE</code></td><td>Price (pricing currency)</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate</td><td>float</td></tr>
+<tr><td><code>DISTCOST</code></td><td>Cost distributed to the line</td><td>float</td></tr>
+<tr><td><code>DISTDISC</code></td><td>Discount distributed to the line</td><td>float</td></tr>
+<tr><td><code>DISTEXP</code></td><td>Expense distributed to the line</td><td>float</td></tr>
+<tr><td><code>DISTPROM</code></td><td>Promotion distributed to the line</td><td>float</td></tr>
+<tr><td><code>DISCPER</code></td><td>Discount percentage</td><td>float</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description</td><td>varchar (251)</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Unit set reference</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Dimension coefficient (6 fields)</td><td>float</td></tr>
+<tr><td><code>PLNAMOUNT</code></td><td>Planned quantity</td><td>float</td></tr>
+<tr><td><code>VATINC</code></td><td>VAT included/excluded (0: Excluded, 1: Included)</td><td>smallint</td></tr>
+<tr><td><code>VAT</code></td><td>KDV</td><td>float</td></tr>
+<tr><td><code>VATAMNT</code></td><td>Net VAT amount</td><td>float</td></tr>
+<tr><td><code>VATMATRAH</code></td><td>VAT base</td><td>float</td></tr>
+<tr><td><code>BILLEDITEM</code></td><td>Material to be invoiced</td><td>int</td></tr>
+<tr><td><code>BILLED</code></td><td>Invoiced</td><td>smallint</td></tr>
+<tr><td><code>CPSTFLAG</code></td><td>Mixed package line</td><td>smallint</td></tr>
+<tr><td><code>RETCOSTTYPE</code></td><td>Return transaction cost type (0: Issue, 1: Current, 2: Amount)</td><td>smallint</td></tr>
+<tr><td><code>SOURCELINK</code></td><td>Link to source transactions (return)</td><td>int</td></tr>
+<tr><td><code>RETCOST</code></td><td>Return cost for the return slip</td><td>float</td></tr>
+<tr><td><code>RETCOSTCURR</code></td><td>Return cost for the return slip in foreign currency</td><td>float</td></tr>
+<tr><td><code>OUTCOST</code></td><td>Issue slip cost</td><td>float</td></tr>
+<tr><td><code>OUTCOSTCURR</code></td><td>Issue slip cost in foreign currency</td><td>float</td></tr>
+<tr><td><code>RETAMOUNT</code></td><td>Return quantity</td><td>float</td></tr>
+<tr><td><code>FAREGREF</code></td><td>Fixed asset record reference</td><td>int</td></tr>
+<tr><td><code>FAATTRIB</code></td><td>Fixed asset record link type</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled (1: Yes, 0: No)</td><td>smallint</td></tr>
+<tr><td><code>LINENET</code></td><td>Net line total</td><td>float</td></tr>
+<tr><td><code>DISTADDEXP</code></td><td>Additional expense distributed to the line</td><td>float</td></tr>
+<tr><td><code>FADACCREF</code></td><td>Fixed asset accumulated depreciation account</td><td>int</td></tr>
+<tr><td><code>FADCENTERREF</code></td><td>Fixed asset accumulated depreciation cost center reference</td><td>int</td></tr>
+<tr><td><code>FARACCREF</code></td><td>Fixed asset revaluation account</td><td>int</td></tr>
+<tr><td><code>FARCENTERREF</code></td><td>Fixed asset depreciation revaluation cost center reference</td><td>int</td></tr>
+<tr><td><code>DIFFPRICE</code></td><td>Price difference total</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOST</code></td><td>Price difference cost</td><td>float</td></tr>
+<tr><td><code>DECPRDIFF</code></td><td>Price difference (0: Decreasing, 1: Increasing)</td><td>smallint</td></tr>
+<tr><td><code>LPRODSTAT</code></td><td>Status (0: Actual, 1: Planned)</td><td>smallint</td></tr>
+<tr><td><code>PRDEXPTOTAL</code></td><td>Total expense slip added to receipts from production</td><td>float</td></tr>
+<tr><td><code>DIFFREPPRICE</code></td><td>Total price difference (RC)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCRCOST</code></td><td>RC cost arising from the price difference</td><td>float</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>FAPLACCREF</code></td><td>Fixed asset profit/loss account</td><td>int</td></tr>
+<tr><td><code>FAPLCENTERREF</code></td><td>Fixed asset profit/loss cost center reference</td><td>int</td></tr>
+<tr><td><code>OUTPUTIDCODE</code></td><td>Output tracking code</td><td>varchar (25)</td></tr>
+<tr><td><code>DREF</code></td><td>Distribution template reference</td><td>int</td></tr>
+<tr><td><code>COSTRATE</code></td><td>Receipt from production slip line cost percentage</td><td>float</td></tr>
+<tr><td><code>XPRICEUPD</code></td><td>Internal use</td><td>smallint</td></tr>
+<tr><td><code>XPRICE</code></td><td>Internal use</td><td>float</td></tr>
+<tr><td><code>XREPRATE</code></td><td>Internal use</td><td>float</td></tr>
+<tr><td><code>DISTCOEF</code></td><td>Price difference distribution factor</td><td>float</td></tr>
+<tr><td><code>TRANSQCOK</code></td><td>Quality control result of the transaction (1: Conforming, 0: Nonconforming)</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>POLINEREF</code></td><td>Production order line reference</td><td>int</td></tr>
+<tr><td><code>PLNSTTRANSREF</code></td><td>Planned material transaction reference</td><td>int</td></tr>
+<tr><td><code>NETDISCFLAG</code></td><td>Net discount line and amount flag (yes / no)</td><td>smallint</td></tr>
+<tr><td><code>NETDISCPERC</code></td><td>Net discount rate (%)</td><td>float</td></tr>
+<tr><td><code>NETDISCAMNT</code></td><td>Net discount amount</td><td>float</td></tr>
+<tr><td><code>VATCALCDIFF</code></td><td>VAT difference on the purchase invoice</td><td>float</td></tr>
+<tr><td><code>CONDITIONREF</code></td><td>Purchase/sales condition reference</td><td>int</td></tr>
+<tr><td><code>DISTORDERREF</code></td><td>Distribution order reference</td><td>int</td></tr>
+<tr><td><code>DISTORDLINEREF</code></td><td>Distribution order line reference</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Campaign card reference † (5 fields)</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td>Campaign points reference</td><td>int</td></tr>
+<tr><td><code>CAMPPOINT</code></td><td>Campaign points</td><td>float</td></tr>
+<tr><td><code>PROMCLASITEMREF</code></td><td>Promotion class reference (from the campaign)</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td>Campaign line reference</td><td>int</td></tr>
+<tr><td><code>PLNSTTRANSPERNR</code></td><td>Planned material transaction period no.</td><td>int</td></tr>
+<tr><td><code>PORDCLSPLNAMNT</code></td><td>Planned closing quantity</td><td>float</td></tr>
+<tr><td><code>VENDCOMM</code></td><td>Commission rate</td><td>float</td></tr>
+<tr><td><code>PREVIOUSOUTCOST</code></td><td>Previous issue cost</td><td>float</td></tr>
+<tr><td><code>COSTOFSALEACCREF</code></td><td>Cost of sales G/L account reference</td><td>int</td></tr>
+<tr><td><code>PURCHACCREF</code></td><td>Purchase G/L account reference</td><td>int</td></tr>
+<tr><td><code>COSTOFSALECNTREF</code></td><td>Cost of sales cost center reference</td><td>int</td></tr>
+<tr><td><code>PURCHCENTREF</code></td><td>Purchase cost center reference</td><td>int</td></tr>
+<tr><td><code>PREVOUTCOSTCURR</code></td><td>Previous issue cost (foreign currency)</td><td>float</td></tr>
+<tr><td><code>ABVATAMOUNT</code></td><td>EU VAT amount</td><td>float</td></tr>
+<tr><td><code>ABVATSTATUS</code></td><td>VAT calculation status</td><td>int</td></tr>
+<tr><td><code>PRRATE</code></td><td>Pricing currency exchange rate</td><td>float</td></tr>
+<tr><td><code>ADDTAXRATE</code></td><td>Additional tax rate</td><td>float</td></tr>
+<tr><td><code>ADDTAXCONVFACT</code></td><td>Additional tax conversion factor</td><td>float</td></tr>
+<tr><td><code>ADDTAXAMOUNT</code></td><td>Additional tax amount</td><td>float</td></tr>
+<tr><td><code>ADDTAXPRCOST</code></td><td>Additional tax cost</td><td>float</td></tr>
+<tr><td><code>ADDTAXRETCOST</code></td><td>Additional tax return cost</td><td>float</td></tr>
+<tr><td><code>ADDTAXRETCOSTCURR</code></td><td>Additional tax return cost (reporting currency)</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross unit conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross unit conversion factor 2</td><td>float</td></tr>
+<tr><td><code>ADDTAXPRCOSTCURR</code></td><td>Additional tax cost (reporting currency)</td><td>float</td></tr>
+<tr><td><code>ADDTAXACCREF</code></td><td>Additional tax G/L account reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXCENTERREF</code></td><td>Additional tax cost center reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXAMNTISUPD</code></td><td>Current additional tax amount</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>ADDTAXCOSACCREF</code></td><td>Deductible ÖTV (special consumption tax) G/L account reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXCOSCNTREF</code></td><td>Deductible ÖTV (special consumption tax) cost center reference</td><td>int</td></tr>
+<tr><td><code>PREVIOUSATAXPRCOST</code></td><td>Previous additional tax cost</td><td>float</td></tr>
+<tr><td><code>PREVATAXPRCOSTCURR</code></td><td>Previous additional tax cost (RC)</td><td>float</td></tr>
+<tr><td><code>PRDORDTOTCOEF</code></td><td>Total of receipts from production (quantity * cost coefficient)</td><td>float</td></tr>
+<tr><td><code>DEMPEGGEDAMNT</code></td><td>Quantity used in demand fulfillment</td><td>float</td></tr>
+<tr><td><code>STDUNITCOST</code></td><td>Standard material cost</td><td>float</td></tr>
+<tr><td><code>STDRPUNITCOST</code></td><td>Standard material cost (RC)</td><td>float</td></tr>
+<tr><td><code>COSTDIFFACCREF</code></td><td>Contains a detailed description</td><td>int</td></tr>
+<tr><td><code>COSTDIFFCENREF</code></td><td>Cost difference cost center reference</td><td>int</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXDISCAMOUNT</code></td><td>Additional tax discount amount</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center</td><td>varchar (25)</td></tr>
+<tr><td><code>EXIMFICHENO</code></td><td>Import/export file no.</td><td>varchar (31)</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>Import/export slip type</td><td>smallint</td></tr>
+<tr><td><code>TRANSEXPLINE</code></td><td>Freight</td><td>smallint</td></tr>
+<tr><td><code>INSEXPLINE</code></td><td>Insurance expense</td><td>smallint</td></tr>
+<tr><td><code>EXIMWHFCREF</code></td><td>Import/export warehouse slip reference</td><td>int</td></tr>
+<tr><td><code>EXIMWHLNREF</code></td><td>Import/export warehouse transaction reference</td><td>int</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO reference</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>Import/export transaction order</td><td>smallint</td></tr>
+<tr><td><code>EISRVDSTTYP</code></td><td>Service distribution type (0: By warehouse; 1: General)</td><td>smallint</td></tr>
+<tr><td><code>MAINSTLNREF</code></td><td>Material transaction reference</td><td>int</td></tr>
+<tr><td><code>MADEOFSHRED</code></td><td>Created by splitting (0: No; 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>FROMORDWITHPAY</code></td><td>From an order with payment?</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>DORESERVE</code></td><td>To be reserved / not reserved</td><td>smallint</td></tr>
+<tr><td><code>POINTCAMPREFS1</code></td><td>Points campaign card reference 1</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS2</code></td><td>Points campaign card reference 2</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS3</code></td><td>Points campaign card reference 3</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS4</code></td><td>Points campaign card reference 4</td><td>int</td></tr>
+<tr><td><code>CAMPPOINTS1</code></td><td>Campaign points 1</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS2</code></td><td>Campaign points 2</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS3</code></td><td>Campaign points 3</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS4</code></td><td>Campaign points 4</td><td>float</td></tr>
+<tr><td><code>CMPGLINEREFS1</code></td><td>Campaign line reference 1</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS2</code></td><td>Campaign line reference 2</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS3</code></td><td>Campaign line reference 3</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS4</code></td><td>Campaign line reference 4</td><td>int</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td>Purchase/sales price card reference</td><td>int</td></tr>
+<tr><td><code>PORDSYMOUTLN</code></td><td>Production order semi-finished output line</td><td>smallint</td></tr>
+<tr><td><code>MONTH_</code></td><td>Month</td><td>smallint</td></tr>
+<tr><td><code>YEAR_</code></td><td>Year</td><td>smallint</td></tr>
+<tr><td><code>EXADDTAXRATE</code></td><td>Exempt additional tax rate</td><td>float</td></tr>
+<tr><td><code>EXADDTAXCONVF</code></td><td>Exempt additional tax conversion factor</td><td>float</td></tr>
+<tr><td><code>EXADDTAXAREF</code></td><td>Exempt additional tax G/L account reference</td><td>int</td></tr>
+<tr><td><code>EXADDTAXCREF</code></td><td>Exempt additional tax cost center reference</td><td>int</td></tr>
+<tr><td><code>OTHRADDTAXAREF</code></td><td>Other additional tax G/L account reference</td><td>int</td></tr>
+<tr><td><code>OTHRADDTAXCREF</code></td><td>Other additional tax cost center reference</td><td>int</td></tr>
+<tr><td><code>EXADDTAXAMNT</code></td><td>Exempt additional tax amount</td><td>float</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk (0: Does not affect, 1: Affects)</td><td>smallint</td></tr>
+<tr><td><code>ALTPROMFLAG</code></td><td>Alternative promotion applied</td><td>smallint</td></tr>
+<tr><td><code>EIDISTFLNNR</code></td><td>Distribution type (0: File sequence number, 1: General)</td><td>smallint</td></tr>
+<tr><td><code>EXIMTYPE</code></td><td>Foreign trade type (0: Import, 1: Export)</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Apply VAT withholding</td><td>smallint</td></tr>
+<tr><td><code>OUTREMAMNT</code></td><td>Remaining quantity</td><td>float</td></tr>
+<tr><td><code>OUTREMCOST</code></td><td>Remaining cost</td><td>float</td></tr>
+<tr><td><code>OUTREMCOSTCURR</code></td><td>Remaining cost (RC)</td><td>float</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td>Reflected VAT G/L account reference</td><td>int</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td>Reflected VAT offset G/L account reference</td><td>int</td></tr>
+<tr><td><code>PARENTLNREF</code></td><td>Parent material transaction reference</td><td>int</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>INEFFECTIVECOST</code></td><td>Affects material cost (0: Yes, 1: No)</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXVATMATRAH</code></td><td>Additional tax base</td><td>float</td></tr>
+<tr><td><code>REFLACCREF</code></td><td>Reflection G/L account reference</td><td>int</td></tr>
+<tr><td><code>REFLOTHACCREF</code></td><td>Reflection offset G/L account reference</td><td>int</td></tr>
+<tr><td><code>CAMPPAYDEFREF</code></td><td>Campaign payment plan reference</td><td>int</td></tr>
+<tr><td><code>FAREGBINDDATE</code></td><td>Date matched with the fixed asset</td><td>datetime</td></tr>
+<tr><td><code>RELTRANSLNREF</code></td><td>Related line reference of the material transfer</td><td>int</td></tr>
+<tr><td><code>FROMTRANSFER</code></td><td>Created from a material transfer line</td><td>smallint</td></tr>
+<tr><td><code>COSTDISTPRICE</code></td><td>Cost distribution amount total</td><td>float</td></tr>
+<tr><td><code>COSTDISTREPPRICE</code></td><td>Cost distribution amount total (RC)</td><td>float</td></tr>
+<tr><td><code>DIFFPRICEUFRS</code></td><td>Price difference total (IFRS)</td><td>float</td></tr>
+<tr><td><code>DIFFREPPRICEUFRS</code></td><td>Price difference total (IFRS, RC)</td><td>float</td></tr>
+<tr><td><code>OUTCOSTUFRS</code></td><td>Issue cost (IFRS)</td><td>float</td></tr>
+<tr><td><code>OUTCOSTCURRUFRS</code></td><td>Issue cost (IFRS, foreign currency)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOSTUFRS</code></td><td>Cost arising from the price difference (IFRS)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCRCOSTUFRS</code></td><td>Cost arising from the price difference (IFRS, RC)</td><td>float</td></tr>
+<tr><td><code>RETCOSTUFRS</code></td><td>Return cost (IFRS)</td><td>float</td></tr>
+<tr><td><code>RETCOSTCURRUFRS</code></td><td>Return cost (IFRS, foreign currency)</td><td>float</td></tr>
+<tr><td><code>OUTREMCOSTUFRS</code></td><td>Remaining cost (IFRS)</td><td>float</td></tr>
+<tr><td><code>OUTREMCOSTCURRUFRS</code></td><td>Remaining cost (IFRS, RC)</td><td>float</td></tr>
+<tr><td><code>INFIDXUFRS</code></td><td>Inflation index (IFRS)</td><td>float</td></tr>
+<tr><td><code>ADJPRICEUFRS</code></td><td>IFRS difference</td><td>float</td></tr>
+<tr><td><code>ADJREPPRICEUFRS</code></td><td>IFRS difference (RC)</td><td>float</td></tr>
+<tr><td><code>ADJPRCOSTUFRS</code></td><td>Cost arising from the IFRS difference</td><td>float</td></tr>
+<tr><td><code>ADJPRCRCOSTUFRS</code></td><td>Cost arising from the IFRS difference (RC)</td><td>float</td></tr>
+<tr><td><code>COSTDISTPRICEUFRS</code></td><td>Cost distribution amount total (IFRS)</td><td>float</td></tr>
+<tr><td><code>COSTDISTREPPRICEUFRS</code></td><td>Cost distribution amount total (IFRS, RC)</td><td>float</td></tr>
+<tr><td><code>PURCHACCREFUFRS</code></td><td>Purchase G/L account reference (IFRS)</td><td>int</td></tr>
+<tr><td><code>PURCHCENTREFUFRS</code></td><td>Purchase cost center reference (IFRS)</td><td>int</td></tr>
+<tr><td><code>COSACCREFUFRS</code></td><td>Cost of sales G/L account reference (IFRS)</td><td>int</td></tr>
+<tr><td><code>COSCNTREFUFRS</code></td><td>Cost of sales cost center reference (IFRS)</td><td>int</td></tr>
+<tr><td><code>PROUTCOSTUFRSDIFF</code></td><td>Previous issue cost (IFRS)</td><td>float</td></tr>
+<tr><td><code>PROUTCOSTCRUFRSDIFF</code></td><td>Previous issue cost (IFRS, foreign currency)</td><td>float</td></tr>
+<tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Below the VAT withholding limit</td><td>smallint</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global identifier</td><td>varchar (51)</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Numerator of the VAT withholding rate</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Denominator of the VAT withholding rate</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar (37)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar (41)</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference †</td><td>int</td></tr>
+<tr><td><code>OFFTRANSREF</code></td><td>Quotation line reference †</td><td>int</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason †</td><td>varchar (201)</td></tr>
+<tr><td><code>PLNDEFSERILOTNO</code></td><td>Planned default serial/lot number †</td><td>varchar (101)</td></tr>
+<tr><td><code>PLNUNRSRVAMOUNT</code></td><td>Planned unreserved quantity †</td><td>float</td></tr>
+<tr><td><code>PORDCLSPLNUNRSRVAMNT</code></td><td>Unreserved planned quantity at production order closing †</td><td>float</td></tr>
+<tr><td><code>LPRODRSRVSTAT</code></td><td>Production line reservation status †</td><td>smallint</td></tr>
+<tr><td><code>FALINKTYPE</code></td><td>Fixed asset link type †</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code †</td><td>varchar (11)</td></tr>
+<tr><td><code>UPDTHISLINE</code></td><td>Line update flag †</td><td>smallint</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code †</td><td>varchar (11)</td></tr>
+<tr><td><code>PORDERFICHENO</code></td><td>Production order slip number †</td><td>varchar (17)</td></tr>
+<tr><td><code>QPRODFCREF</code></td><td>Quick production slip reference †</td><td>int</td></tr>
+<tr><td><code>RELTRANSFCREF</code></td><td>Slip reference of the related transaction †</td><td>int</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason †</td><td>varchar (201)</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code †</td><td>varchar (11)</td></tr>
+<tr><td><code>PRODORDERTYP</code></td><td>Production order type †</td><td>smallint</td></tr>
+<tr><td><code>SUBCONTORDERREF</code></td><td>Subcontracting order reference †</td><td>int</td></tr>
+<tr><td><code>QPRODFCTYP</code></td><td>Quick production slip type †</td><td>smallint</td></tr>
+<tr><td><code>PRDORDSLPLNRESERVE</code></td><td>Planned reservation information of the production order material slip †</td><td>smallint</td></tr>
+<tr><td><code>INFDATE</code></td><td>Base date for the inflation adjustment †</td><td>datetime</td></tr>
+<tr><td><code>DESTSTATUS</code></td><td>Destination status information †</td><td>smallint</td></tr>
+<tr><td><code>REGTYPREF</code></td><td>Customs regime type reference †</td><td>int</td></tr>
+<tr><td><code>FAPROFITACCREF</code></td><td>Fixed asset sales profit G/L account reference †</td><td>int</td></tr>
+<tr><td><code>FAPROFITCENTREF</code></td><td>Fixed asset sales profit cost center reference †</td><td>int</td></tr>
+<tr><td><code>FALOSSACCREF</code></td><td>Fixed asset sales loss G/L account reference †</td><td>int</td></tr>
+<tr><td><code>FALOSSCENTREF</code></td><td>Fixed asset sales loss cost center reference †</td><td>int</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA (product classification) code †</td><td>varchar (25)</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTIP code (Turkish customs tariff number) †</td><td>varchar (25)</td></tr>
+<tr><td><code>PUBLICCOUNTRYREF</code></td><td>Country reference †</td><td>int</td></tr>
+<tr><td><code>QPRODITEMTYPE</code></td><td>Material type in quick production †</td><td>smallint</td></tr>
+<tr><td><code>FUTMONTHCNT</code></td><td>Number of future months to distribute to †</td><td>smallint</td></tr>
+<tr><td><code>FUTMONTHBEGDATE</code></td><td>Start date of the distribution to future months (as a number) †</td><td>int</td></tr>
+<tr><td><code>QCTRANSFERREF</code></td><td>Quality control transfer reference †</td><td>int</td></tr>
+<tr><td><code>QCTRANSFERAMNT</code></td><td>Quality control transfer quantity †</td><td>float</td></tr>
+<tr><td><code>FUTMONTHENDDATE</code></td><td>End date of the distribution to future months †</td><td>datetime</td></tr>
+<tr><td><code>KKEGACCREF</code></td><td>KKEG (non-deductible expense) G/L account reference †</td><td>int</td></tr>
+<tr><td><code>KKEGCENTREF</code></td><td>KKEG (non-deductible expense) cost center reference †</td><td>int</td></tr>
+<tr><td><code>MNTORDERFREF</code></td><td>Maintenance order slip reference †</td><td>int</td></tr>
+<tr><td><code>FAKKEGAMOUNT</code></td><td>KKEG (non-deductible expense) amount of the fixed asset †</td><td>float</td></tr>
+<tr><td><code>MIDDLEMANEXPTYP</code></td><td>Intermediary (broker) expense type †</td><td>smallint</td></tr>
+<tr><td><code>EXPRACCREF</code></td><td>Expense G/L account reference †</td><td>int</td></tr>
+<tr><td><code>EXPRCNTRREF</code></td><td>Expense cost center reference †</td><td>int</td></tr>
+<tr><td><code>KKEGVATACCREF</code></td><td>KKEG (non-deductible expense) VAT G/L account reference †</td><td>int</td></tr>
+<tr><td><code>KKEGVATCENTREF</code></td><td>KKEG (non-deductible expense) VAT cost center reference †</td><td>int</td></tr>
+<tr><td><code>MARKINGTAGNO</code></td><td>Tag/label number †</td><td>varchar (21)</td></tr>
+<tr><td><code>OWNER</code></td><td>Owner of the goods †</td><td>varchar (201)</td></tr>
+<tr><td><code>TCKTAXNR</code></td><td>National ID or tax number †</td><td>varchar (16)</td></tr>
+<tr><td><code>FUTMONTHBEGDATE_</code></td><td>Start date of the distribution to future months †</td><td>datetime</td></tr>
+<tr><td><code>ADDTAXVATACCREF</code></td><td>Additional tax VAT G/L account reference †</td><td>int</td></tr>
+<tr><td><code>ADDTAXVATCENREF</code></td><td>Additional tax VAT cost center reference †</td><td>int</td></tr>
+<tr><td><code>TAXFREECNTRREF</code></td><td>Tax-free sales cost center reference †</td><td>int</td></tr>
+<tr><td><code>TAXFREEACCREF</code></td><td>Tax-free sales G/L account reference †</td><td>int</td></tr>
+<tr><td><code>FROMINTEGREF</code></td><td>Integration source record reference †</td><td>int</td></tr>
+<tr><td><code>QCTRANSFERAMNT2</code></td><td>Quality control transfer quantity 2 †</td><td>float</td></tr>
+<tr><td><code>QCTRANSFERREF2</code></td><td>Quality control transfer reference 2 †</td><td>int</td></tr>
+<tr><td><code>EISRVDSTADDTAXINC</code></td><td>Additional tax included in the service distribution †</td><td>smallint</td></tr>
+<tr><td><code>CANCELLEDINVREF2</code></td><td>Canceled invoice reference 2 †</td><td>int</td></tr>
+<tr><td><code>CANCELLEDINVREF1</code></td><td>Canceled invoice reference 1 †</td><td>int</td></tr>
+<tr><td><code>EXPDAYS</code></td><td>Number of days †</td><td>smallint</td></tr>
+<tr><td><code>FROMINTEGTYPE</code></td><td>Integration source type †</td><td>smallint</td></tr>
+<tr><td><code>CANCELLEDINVREF4</code></td><td>Canceled invoice reference 4 †</td><td>int</td></tr>
+<tr><td><code>CANCELLEDINVREF3</code></td><td>Canceled invoice reference 3 †</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>LINETYPE = 0,1,5,6,7,9,10</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>STFICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+<tr><td><code>INVOICEREF</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td></td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>ORDTRANSREF</code></td><td><a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></td><td></td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>VATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>VATCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PRACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PRCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PRVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PRVATCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PROMREF</code></td><td><a href="LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a></td><td></td></tr>
+<tr><td><code>PAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>USREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>FAREGREF</code></td><td><a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td></td></tr>
+<tr><td><code>FADACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>FADCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>FARACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>FARCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>SALESMANREF</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td></td></tr>
+<tr><td><code>FAPLACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>FAPLCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>DREF</code></td><td><a href="LG_XXX_DISTTEMP.html"><code>LG_XXX_DISTTEMP</code></a></td><td></td></tr>
+<tr><td><code>PLNSTTRANSREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>CONDITIONREF</code></td><td><a href="LG_XXX_ASCOND.html"><code>LG_XXX_ASCOND</code></a></td><td></td></tr>
+<tr><td><code>PROMCLASITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS1</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS2</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS3</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS4</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS5</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td><a href="LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a></td><td></td></tr>
+<tr><td><code>FAREGREF</code></td><td><a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td>LINETYPE = 8</td></tr>
+<tr><td><code>COSTOFSALEACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PURCHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>COSTOFSALECNTREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PURCHCENTREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>ADDTAXACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a></p>
+<h2>Indexes</h2>
+<p>DATE_ + FTIME + IOCODE + STOCKREF + SOURCEINDEX; ORDTRANSREF; STFICHEREF + STFICHELNNO; INVOICEREF + INVOICELNNO; CLIENTREF + DATE_ + FTIME; SOURCELINK; STOCKREF + CLIENTREF + DATE_ + FTIME; SALESMANREF + STOCKREF + DATE_ + FTIME; UOMREF; STFICHEREF + PREVLINEREF + PREVLINENO; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_xx_stline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_STLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L_CURRENCYPARS table: Currency parameters | Logo GO</title>
+<meta name="description" content="Logo GO table L_CURRENCYPARS: Currency parameters. Descriptions and types of its 27 fields: LOGICALREF, FIRMNR, EXCTYPHEADS1, EXCTYPHEADS2, EXCTYPHEADS3, EXCTYPHEADS4.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_CURRENCYPARS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_CURRENCYPARS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_CURRENCYPARS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "L_CURRENCYPARS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_CURRENCYPARS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m20">General Definitions</a></nav>
+<h1><code>L_CURRENCYPARS</code> table</h1>
+<p>Currency parameters *. Part of the General Definitions module in the Logo GO database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>FIRMNR</code></td><td>Company number *</td><td>smallint</td></tr>
+<tr><td><code>EXCTYPHEADS1</code></td><td>Exchange rate type title 1 *</td><td>varchar</td></tr>
+<tr><td><code>EXCTYPHEADS2</code></td><td>Exchange rate type title 2 *</td><td>varchar</td></tr>
+<tr><td><code>EXCTYPHEADS3</code></td><td>Exchange rate type title 3 *</td><td>varchar</td></tr>
+<tr><td><code>EXCTYPHEADS4</code></td><td>Exchange rate type title 4 *</td><td>varchar</td></tr>
+<tr><td><code>USEEXCTYPE</code></td><td>Exchange rate type to be used *</td><td>smallint</td></tr>
+<tr><td><code>PTOLERPERC</code></td><td>Positive tolerance percentage *</td><td>smallint</td></tr>
+<tr><td><code>NTOLERPERC</code></td><td>Negative tolerance percentage *</td><td>smallint</td></tr>
+<tr><td><code>CHKTOLER</code></td><td>Tolerance control *</td><td>smallint</td></tr>
+<tr><td><code>CHKTOLEREXC</code></td><td>Tolerance control on the exchange rate *</td><td>smallint</td></tr>
+<tr><td><code>CHKTOLERTRN</code></td><td>Tolerance control on the transaction *</td><td>smallint</td></tr>
+<tr><td><code>MONFRAC</code></td><td>Currency decimal places *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPEITM</code></td><td>Exchange rate type used for materials *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPEPRCH</code></td><td>Exchange rate type used in purchasing *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPESALE</code></td><td>Exchange rate type used in sales *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPECL</code></td><td>Exchange rate type used for customer/vendor accounts *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPECS</code></td><td>Exchange rate type used for checks/notes *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPEBN</code></td><td>Exchange rate type used for banks *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPECASH</code></td><td>Exchange rate type used for cash desks *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPEIMPORT</code></td><td>Exchange rate type used in imports *</td><td>smallint</td></tr>
+<tr><td><code>USEEXCTYPEEXPORT</code></td><td>Exchange rate type used in exports *</td><td>smallint</td></tr>
+<tr><td><code>CHSEXCCOL3</code></td><td>Selected exchange rate column 3 *</td><td>smallint</td></tr>
+<tr><td><code>CHSEXCCOL4</code></td><td>Selected exchange rate column 4 *</td><td>smallint</td></tr>
+<tr><td><code>CHSEXCCOL1</code></td><td>Selected exchange rate column 1 *</td><td>smallint</td></tr>
+<tr><td><code>CHSEXCCOL2</code></td><td>Selected exchange rate column 2 *</td><td>smallint</td></tr>
+<tr><td><code>CHKCURRTRNS</code></td><td>Foreign currency transaction control *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>FIRMNR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/21-genel-tanimlar.md#l_currencypars">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/L_CURRENCYPARS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

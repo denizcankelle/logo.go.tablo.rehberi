@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_TARGETS table: Salesperson targets | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_TARGETS: Salesperson targets. Descriptions and types of its 14 fields: LOGICALREF, CODE, DEFINITION_, TYP, BEGDATE, ENDDATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_TARGETS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_TARGETS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_TARGETS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_TARGETS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_TARGETS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m5">Prices, Sales Definitions and Campaigns</a></nav>
+<h1><code>LG_XXX_TARGETS</code> table</h1>
+<p>Salesperson targets ‡. Part of the Prices, Sales Definitions and Campaigns module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_TARGETS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Target code *</td><td>varchar (17)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Target description *</td><td>varchar (51)</td></tr>
+<tr><td><code>TYP</code></td><td>Target type *</td><td>smallint</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date *</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date *</td><td>datetime</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference *</td><td>int</td></tr>
+<tr><td><code>STCODE</code></td><td>Material code *</td><td>varchar (25)</td></tr>
+<tr><td><code>STGROUPCODE</code></td><td>Material group code *</td><td>varchar (17)</td></tr>
+<tr><td><code>TARGETSALEAMOUNT</code></td><td>Target sales quantity *</td><td>float</td></tr>
+<tr><td><code>SALEAMOUNTLIMIT</code></td><td>Sales quantity limit *</td><td>float</td></tr>
+<tr><td><code>NETSALEAMOUNT</code></td><td>Net sales quantity *</td><td>float</td></tr>
+<tr><td><code>SALEDISCOUNTLIMIT</code></td><td>Sales discount limit *</td><td>float</td></tr>
+<tr><td><code>SALEEXPENSELIMIT</code></td><td>Sales expense limit *</td><td>float</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SALESMANREF</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td></td></tr>
+<tr><td><code>STCODE</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>STGROUPCODE</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>SALESMANREF + CODE; SALESMANREF + DEFINITION_ + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/06-satis-ve-fiyat.md#lg_xxx_targets">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_TARGETS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

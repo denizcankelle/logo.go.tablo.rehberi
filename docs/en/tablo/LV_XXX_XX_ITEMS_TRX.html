@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_XX_ITEMS_TRX table: Material transactions with warehouse, customer/vendor, material and cost details | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_XX_ITEMS_TRX: Material transactions with warehouse, customer/vendor, material and cost details. Descriptions and types of its 124 fields: FIS_TURU_NO, FIS_TURU, SATIR_TURU, IPTAL, FATURALAMA_DURUMU, DURUMU.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_ITEMS_TRX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_XX_ITEMS_TRX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_ITEMS_TRX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_XX_ITEMS_TRX", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_ITEMS_TRX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_XX_ITEMS_TRX</code> table</h1>
+<p>Material transactions with warehouse, customer/vendor, material and cost details ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_ITEMS_TRX</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>FIS_TURU_NO</code></td><td>Slip type number ‡</td><td>smallint</td></tr>
+<tr><td><code>FIS_TURU</code></td><td>Slip type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>SATIR_TURU</code></td><td>Line type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>IPTAL</code></td><td>Cancellation status ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>FATURALAMA_DURUMU</code></td><td>Invoicing status ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>DURUMU</code></td><td>Status ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>GIRIS_CIKIS</code></td><td>Direction of the transaction (receipt or issue) ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>FIS_NO</code></td><td>Slip number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>BELGE_NO</code></td><td>Document number ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>FATURA_NUMARASI</code></td><td>Invoice number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>FIS_TARIHI</code></td><td>Slip date ‡</td><td>datetime</td></tr>
+<tr><td><code>FIS_OZEL_KODU</code></td><td>Slip special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>YETKI_KODU</code></td><td>Authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>URETIM_EMRI_NO</code></td><td>Production order number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>KAYNAK_TURU</code></td><td>Source type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>HEDEF_TURU</code></td><td>Destination type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>KAYNAK_ISYERI_NO</code></td><td>Source division number ‡</td><td>smallint</td></tr>
+<tr><td><code>KAYNAK_BOLUM_NO</code></td><td>Source department number ‡</td><td>smallint</td></tr>
+<tr><td><code>KAYNAK_ISYER_ADI</code></td><td>Source division name ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>KAYNAK_ISYER_NO</code></td><td>Source division number ‡</td><td>smallint</td></tr>
+<tr><td><code>KAYNAK_BOLUM_ADI</code></td><td>Source department name ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>KAYNAK_FABRIKA</code></td><td>Source factory ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>KAYNAK_AMBAR</code></td><td>Source warehouse ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>KAYNAK_AMB_MLYT_GRUBU</code></td><td>Source warehouse cost group ‡</td><td>smallint</td></tr>
+<tr><td><code>HEDEF_BOLUM_ADI</code></td><td>Destination department name ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>HEDEF_BOLUM_NO</code></td><td>Destination department number ‡</td><td>smallint</td></tr>
+<tr><td><code>HEDEF_ISYERI</code></td><td>Destination division ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>HEDEF_ISYERI_NO</code></td><td>Destination division number ‡</td><td>smallint</td></tr>
+<tr><td><code>HEDEF_FABRIKA</code></td><td>Destination factory ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>HEDEF_AMBAR</code></td><td>Destination warehouse ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>CARI_HESAP_KODU</code></td><td>Customer/vendor account code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CARI_HESAP_ADI</code></td><td>Customer/vendor account name ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>CARI_OZEL_KODU</code></td><td>Customer/vendor special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CARI_OZEL_KODU2</code></td><td>Customer/vendor special code 2 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CARI_OZEL_KODU3</code></td><td>Customer/vendor special code 3 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CARI_OZEL_KODU4</code></td><td>Customer/vendor special code 4 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CARI_OZEL_KODU5</code></td><td>Customer/vendor special code 5 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CARI_YETKI_KODU</code></td><td>Customer/vendor authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CARI_IL</code></td><td>Customer/vendor province ‡</td><td>varchar (21)</td></tr>
+<tr><td><code>MUHASEBE_KODU</code></td><td>G/L code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>MUHASEBE_ACIKLAMASI</code></td><td>G/L description ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>MASRAF_MERKEZI_KODU</code></td><td>Cost center code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>MASRAF_MERKEZI_ADI</code></td><td>Cost center name ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>PROMOSYON_KODU</code></td><td>Promotion code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>MALZEME_KODU</code></td><td>Material code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>MALZEME_ACIKLAMASI</code></td><td>Material description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>MALZEME_OZEL_KODU</code></td><td>Material special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>MALZEME_OZEL_KODU2</code></td><td>Material special code 2 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>MALZEME_OZEL_KODU3</code></td><td>Material special code 3 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>MALZEME_OZEL_KODU4</code></td><td>Material special code 4 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>MALZEME_OZEL_KODU5</code></td><td>Material special code 5 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>MALZEME_YETKI_KODU</code></td><td>Material authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>MALZEME_GRUP_KODU</code></td><td>Material group code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SATIS_ELEMANI_KODU</code></td><td>Salesperson code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SATIS_ELEMANI_ADI</code></td><td>Salesperson name ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>MIKTAR</code></td><td>Quantity ‡</td><td>float</td></tr>
+<tr><td><code>BIRIM_KODU</code></td><td>Unit code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>BIRIM_SETI_KODU</code></td><td>Unit set code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>CEVRIM_KATSAYISI1</code></td><td>Conversion factor 1 ‡</td><td>float</td></tr>
+<tr><td><code>CEVRIM_KATSAYISI2</code></td><td>Conversion factor 2 ‡</td><td>float</td></tr>
+<tr><td><code>BOYUT_KATSAYISI1</code></td><td>Dimension factor 1 ‡</td><td>float</td></tr>
+<tr><td><code>BOYUT_KATSAYISI2</code></td><td>Dimension factor 2 ‡</td><td>float</td></tr>
+<tr><td><code>BOYUT_KATSAYISI3</code></td><td>Dimension factor 3 ‡</td><td>float</td></tr>
+<tr><td><code>BOYUT_KATSAYISI4</code></td><td>Dimension factor 4 ‡</td><td>float</td></tr>
+<tr><td><code>BOYUT_KATSAYISI5</code></td><td>Dimension factor 5 ‡</td><td>float</td></tr>
+<tr><td><code>BOYUT_KATSAYISI6</code></td><td>Dimension factor 6 ‡</td><td>float</td></tr>
+<tr><td><code>PLANLANAN_MIKTAR</code></td><td>Planned quantity ‡</td><td>float</td></tr>
+<tr><td><code>ANA_BIRIM_MIKTAR</code></td><td>Main unit quantity ‡</td><td>float</td></tr>
+<tr><td><code>PROMOSYON</code></td><td>Promotion ‡</td><td>float</td></tr>
+<tr><td><code>BIRIM_FIYAT</code></td><td>Unit price ‡</td><td>float</td></tr>
+<tr><td><code>KDV</code></td><td>KDV ‡</td><td>float</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount ‡</td><td>float</td></tr>
+<tr><td><code>KDV_MATRAHI</code></td><td>VAT base ‡</td><td>float</td></tr>
+<tr><td><code>SATIR_NET_TUTARI</code></td><td>Net line amount ‡</td><td>float</td></tr>
+<tr><td><code>INDIRIM</code></td><td>Discount ‡</td><td>float</td></tr>
+<tr><td><code>MASRAF</code></td><td>Expense ‡</td><td>float</td></tr>
+<tr><td><code>RAPORLAMA_DOVIZ_KURU</code></td><td>Reporting currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>RD_BIRIM_FIYATI</code></td><td>Unit price (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RD_TUTARI</code></td><td>Amount (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RD_KDV</code></td><td>KDV (RD) ‡</td><td>float</td></tr>
+<tr><td><code>RD_NET_SATIR_TUTARI</code></td><td>Net line amount (RC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DVZ_TURU</code></td><td>Transaction currency type ‡</td><td>varchar (6)</td></tr>
+<tr><td><code>ISLEM_DOVIZ_BIRIM_FIYAT</code></td><td>Unit price (TC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZ_KDV</code></td><td>VAT (TC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DVZ_TUTAR</code></td><td>Amount (TC) ‡</td><td>float</td></tr>
+<tr><td><code>SATIR_OZEL_KODU</code></td><td>Line special code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>TESLIMAT_KODU</code></td><td>Delivery code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CIKIS_IZLEME_NUMARASI</code></td><td>Issue tracking number ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SIPARIS_FIS_NO</code></td><td>Order slip number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>SIPARIS_FIS_TARIHI</code></td><td>Order slip date ‡</td><td>datetime</td></tr>
+<tr><td><code>SATIR_ODEME_PLANI_KODU</code></td><td>Line payment plan code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>SATIR_ODEME_PLANI_ACIKLAMA</code></td><td>Line payment plan description ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>EK_VERGI_ORANI</code></td><td>Additional tax rate ‡</td><td>float</td></tr>
+<tr><td><code>EK_VERGI_TUTARI</code></td><td>Additional tax amount ‡</td><td>float</td></tr>
+<tr><td><code>HESAPLANAN_EK_VERGI</code></td><td>Calculated additional tax ‡</td><td>float</td></tr>
+<tr><td><code>EK_VERGI_MALIYETI</code></td><td>Additional tax cost ‡</td><td>float</td></tr>
+<tr><td><code>EK_VERGI_IADE_MALIYETI</code></td><td>Additional tax return cost ‡</td><td>float</td></tr>
+<tr><td><code>RD_EK_VERGI_MALIYETI</code></td><td>Additional tax cost (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RD_EK_VERGI_IADE_MALIYETI</code></td><td>Additional tax return cost (RC) ‡</td><td>float</td></tr>
+<tr><td><code>IADE_ISLEMI_MALIYET_TURU</code></td><td>Return transaction cost type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>IADE_MALIYETI</code></td><td>Return cost ‡</td><td>float</td></tr>
+<tr><td><code>DOVIZLI_IADE_MALIYETI</code></td><td>Return cost in foreign currency ‡</td><td>float</td></tr>
+<tr><td><code>CIKIS_MALIYETI</code></td><td>Issue cost ‡</td><td>float</td></tr>
+<tr><td><code>DOVIZLI_CIKIS_MALIYETI</code></td><td>Issue cost in foreign currency ‡</td><td>float</td></tr>
+<tr><td><code>IADE_MIKTARI</code></td><td>Return quantity ‡</td><td>float</td></tr>
+<tr><td><code>SEVKIYAT_HESABI_KODU</code></td><td>Shipping account code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>SEVKIYAT_HESABI_UNVANI</code></td><td>Shipping account title ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>SEVKIYAT_ADRESI_KODU</code></td><td>Shipping address code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SEVKIYAT_ADRESI_ACIKLAMASI</code></td><td>Shipping address description ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>ACIKLAMA_1</code></td><td>Description 1 ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ACIKLAMA_2</code></td><td>Description 2 ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ACIKLAMA_3</code></td><td>Description 3 ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ACIKLAMA_4</code></td><td>Description 4 ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>DOKUMAN_IZLEME_NUMARASI</code></td><td>Document tracking number ‡</td><td>varchar (21)</td></tr>
+<tr><td><code>SEVKIYAT_TURU</code></td><td>Shipment type ‡</td><td>varchar (13)</td></tr>
+<tr><td><code>SEVKIYAT_TURU_ACIKLAMASI</code></td><td>Shipping type description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>TASIYICI_KODU</code></td><td>Carrier code ‡</td><td>varchar (13)</td></tr>
+<tr><td><code>TASIYICI_ACIKLAMASI</code></td><td>Carrier description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>PAKET_KOLI_NO</code></td><td>Package number ‡</td><td>varchar (65)</td></tr>
+<tr><td><code>VARYANT_KODU</code></td><td>Variant code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>VARYANT_ADI</code></td><td>Variant name ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>TICARI_ISLEM_GRUBU</code></td><td>Trading group ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>SATIR_INDIRIMI</code></td><td>Line discount ‡</td><td>float</td></tr>
+<tr><td><code>FATURA_ALT_INDIRIMI</code></td><td>Invoice-level discount ‡</td><td>float</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_items_trx">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_XX_ITEMS_TRX.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

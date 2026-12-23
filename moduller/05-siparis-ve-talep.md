@@ -141,7 +141,7 @@ Sipariş fişi satırları
 | `VATACCREF` | int |  | KDV muhasebe hesabı referansı * |
 | `VATCENTERREF` | int |  | KDV masraf merkezi referansı * |
 | `PRACCREF` | int |  | Promosyon muhasebe hesabı referansı * |
-| `PRCENTERREF` | int |  | Promosyom masraf merkezi referansı * |
+| `PRCENTERREF` | int |  | Promosyon masraf merkezi referansı * |
 | `PRVATACCREF` | int |  | Promosyon KDV Genel Muhasebe Hesabı Numarası * |
 | `PRVATCENREF` | int |  | Promosyon KDV Masraf Merkezi referansı * |
 | `PROMREF` | int |  | Promosyon kartı referansı * |
@@ -442,7 +442,7 @@ Talep karşılama bağlantıları *
 | `PARENTTYPE` | smallint |  | Talep/Kaynak Türü (0=Manüel 1=MPS 2=MRP) * |
 | `PARENTREF` | int |  | MRPHEAD (Alt Tür = 1 ==>) * |
 | `CHILDTYPE` | smallint |  | Talep Karşılama Türü (0=Verilen sipariş; 1=Üretim emri; 2=Ambar fişi; 3=Stoktan Karşılanan) * |
-| `CHILDREF` | int |  | ALTMALZREF (0=Manual; 1=MPS; 2=MRP; 0=Manual; 1=MPS; 2=MRP; 0=Manual; 1=MPS; 2=MRP; 0=Manual; 1=MPS) * |
+| `CHILDREF` | int |  | Bağlı alt satır referansı * |
 | `ITEMALTER` | smallint |  | Alternatif Malzeme Temini * |
 | `ITEMREF` | int |  | Malzemeler referansı * |
 | `UNITREF` | int |  | Birim seti log. referansı * |
@@ -660,7 +660,7 @@ Satınalma teklif/sözleşme satırları *
 | `VATACCREF` | int |  | KDV muhasebe hesabı referansı * |
 | `VATCENTERREF` | int |  | KDV masraf merkezi referansı * |
 | `PRACCREF` | int |  | Promosyon hesabı referansı * |
-| `PRCENTERREF` | int |  | Promosyom masraf merkezi referansı * |
+| `PRCENTERREF` | int |  | Promosyon masraf merkezi referansı * |
 | `PRVATACCREF` | int |  | Promosyon KDV'si muhasebe hesabı referansı * |
 | `PRVATCENREF` | int |  | Promosyon KDV'si masraf merkezi referansı * |
 | `PROMREF` | int |  | Promosyon kartı referansı * |

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_CAMPAIGN table: Campaign cards | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_CAMPAIGN: Campaign cards. Descriptions and types of its 49 fields: LOGICALREF, ACTIVE, CARDTYPE, CODE, NAME, SPECODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CAMPAIGN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_CAMPAIGN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CAMPAIGN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_CAMPAIGN", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CAMPAIGN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m5">Prices, Sales Definitions and Campaigns</a></nav>
+<h1><code>LG_XXX_CAMPAIGN</code> table</h1>
+<p>Campaign cards ‡. Part of the Prices, Sales Definitions and Campaigns module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_CAMPAIGN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status *</td><td>smallint</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Card type (1: Purchasing; 2: Sales) *</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Code *</td><td>varchar (25)</td></tr>
+<tr><td><code>NAME</code></td><td>Description *</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Campaign start date *</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>Campaign end date *</td><td>datetime</td></tr>
+<tr><td><code>PRIORITYGRP</code></td><td>Priority group *</td><td>varchar (11)</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority *</td><td>smallint</td></tr>
+<tr><td><code>DONTFIXLINES</code></td><td>Material lines that meet the campaign conditions can be distributed *</td><td>smallint</td></tr>
+<tr><td><code>CLIENTCODE</code></td><td>Customer/vendor account code *</td><td>varchar (17)</td></tr>
+<tr><td><code>CLSPECODE</code></td><td>Customer/vendor account special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group *</td><td>varchar (17)</td></tr>
+<tr><td><code>PAYPLANCODE</code></td><td>Payment plan code *</td><td>varchar (17)</td></tr>
+<tr><td><code>PPGROUPCODE</code></td><td>Payment plan group code *</td><td>varchar (11)</td></tr>
+<tr><td><code>TOWNCODE</code></td><td>District code *</td><td>varchar (13)</td></tr>
+<tr><td><code>DISTRICTCODE</code></td><td>Neighborhood code *</td><td>varchar (13)</td></tr>
+<tr><td><code>CITYCODE</code></td><td>City code *</td><td>varchar (13)</td></tr>
+<tr><td><code>COUNTRYCODE</code></td><td>Country code *</td><td>varchar (13)</td></tr>
+<tr><td><code>VARIABLEDEFS1 … VARIABLEDEFS5</code></td><td>Variable definition (5 fields) *</td><td>varchar (251)</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Source data center record *</td><td>varchar</td></tr>
+<tr><td><code>DOCDOCODE</code></td><td>Document number of the document *</td><td>varchar</td></tr>
+<tr><td><code>DOCSPECODE</code></td><td>Document special code *</td><td>varchar</td></tr>
+<tr><td><code>DOCCYPHCODE</code></td><td>Document authorization code *</td><td>varchar</td></tr>
+<tr><td><code>CLSPECODE2</code></td><td>Customer/vendor account special code 2 *</td><td>varchar</td></tr>
+<tr><td><code>CLSPECODE3</code></td><td>Customer/vendor account special code 3 *</td><td>varchar</td></tr>
+<tr><td><code>CLSPECODE4</code></td><td>Customer/vendor account special code 4 *</td><td>varchar</td></tr>
+<tr><td><code>CLSPECODE5</code></td><td>Customer/vendor account special code 5 *</td><td>varchar</td></tr>
+<tr><td><code>CLCYPHCODE</code></td><td>Customer/vendor account authorization code *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS21</code></td><td>Variable definition 21 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS22</code></td><td>Variable definition 22 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS23</code></td><td>Variable definition 23 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS24</code></td><td>Variable definition 24 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS25</code></td><td>Variable definition 25 *</td><td>varchar</td></tr>
+<tr><td><code>CLAPPLYCOUNT</code></td><td>Number of applications per customer/vendor account *</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS31</code></td><td>Variable definition 31 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS32</code></td><td>Variable definition 32 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS33</code></td><td>Variable definition 33 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS34</code></td><td>Variable definition 34 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS35</code></td><td>Variable definition 35 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS36</code></td><td>Variable definition 36 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS37</code></td><td>Variable definition 37 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS38</code></td><td>Variable definition 38 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS39</code></td><td>Variable definition 39 *</td><td>varchar</td></tr>
+<tr><td><code>VARIABLEDEFS310</code></td><td>Variable definition 310 *</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a></p>
+<h2>Indexes</h2>
+<p>CARDTYPE + CODE; CARDTYPE + NAME; CARDTYPE + ACTIVE + CODE; CARDTYPE + ACTIVE + NAME</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/06-satis-ve-fiyat.md#lg_xxx_campaign">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_CAMPAIGN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

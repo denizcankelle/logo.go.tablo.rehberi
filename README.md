@@ -1,3 +1,5 @@
+[English](en/README.md)
+
 # Logo GO Tabloları
 
 Logo GO veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. GO 3 ve GO Wings esas alındı, GO Plus kullanıcıları da başlangıç noktası olarak yararlanabilir. 321 tablo ve 10.682 alan (tabloların 33 tanesi `LV_` görünümü); tipleri, açıklamaları, ilişkileri ve indeksleriyle burada.
@@ -127,7 +129,7 @@ GO'da bulunduğunu kontrol etmek için bakılan kaynaklar (kod veya metin alınm
 
 GO veritabanınız varsa en değerli katkı, [doğrulama aracını](dogrulama/README.md) çalıştırıp `*` işaretli tabloların sizde bulunup bulunmadığını bildirmektir. Eksik veya hatalı bir açıklama için [düzeltme formunu](https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın.
 
-Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
+Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py`, `python arac/en_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
 
 ## Lisans
 

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_FAREGIST table: Fixed asset records | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_FAREGIST: Fixed asset records. Descriptions and types of its 82 fields: LOGICALREF, REGCODE, BRANCH, DEPARTMENT, TRANSFER, CRDREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_FAREGIST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_FAREGIST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_FAREGIST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_FAREGIST", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_FAREGIST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m13">Fixed Assets</a></nav>
+<h1><code>LG_XXX_FAREGIST</code> table</h1>
+<p>Fixed asset records ‡. Part of the Fixed Assets module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_FAREGIST</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>REGCODE</code></td><td>Record code *</td><td>varchar (17)</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department *</td><td>smallint</td></tr>
+<tr><td><code>TRANSFER</code></td><td>Carry-forward / new record (1: For transfer; 0: For purchase) *</td><td>smallint</td></tr>
+<tr><td><code>CRDREF</code></td><td>Card reference *</td><td>int</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Transaction reference (material slip / delivery note) *</td><td>int</td></tr>
+<tr><td><code>DATEIN</code></td><td>Purchase date *</td><td>datetime</td></tr>
+<tr><td><code>DATEOFDEPR</code></td><td>Depreciation start *</td><td>datetime</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Quantity *</td><td>float</td></tr>
+<tr><td><code>TOTOUT</code></td><td>Deducted quantity *</td><td>float</td></tr>
+<tr><td><code>INVALUE</code></td><td>Acquisition cost *</td><td>float</td></tr>
+<tr><td><code>VATAMOUNT</code></td><td>Deductible VAT *</td><td>float</td></tr>
+<tr><td><code>VATDUR</code></td><td>VAT period *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE</code></td><td>Depreciation rate *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR</code></td><td>Depreciation duration *</td><td>smallint</td></tr>
+<tr><td><code>DEPRTYPE</code></td><td>Depreciation type *</td><td>smallint</td></tr>
+<tr><td><code>REVFLAG</code></td><td>Revaluation flag *</td><td>smallint</td></tr>
+<tr><td><code>REVDEPFLAG</code></td><td>Revaluation depreciation flag *</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP</code></td><td>Partial depreciation *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled *</td><td>smallint</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate *</td><td>float</td></tr>
+<tr><td><code>INVALUEX</code></td><td>Acquisition cost (RC) *</td><td>float</td></tr>
+<tr><td><code>EXPTOTAL</code></td><td>Total expense *</td><td>float</td></tr>
+<tr><td><code>ACCUMDEPR</code></td><td>Total depreciation *</td><td>float</td></tr>
+<tr><td><code>ACCUMREVAL</code></td><td>Total revaluation *</td><td>float</td></tr>
+<tr><td><code>EXPTOTALX</code></td><td>Total expense (RC) *</td><td>float</td></tr>
+<tr><td><code>ACCUMDEPRX</code></td><td>Accumulated depreciation (reporting currency) *</td><td>float</td></tr>
+<tr><td><code>ACCUMREVALX</code></td><td>Revaluation (RC) *</td><td>float</td></tr>
+<tr><td><code>DEPRTYPE2</code></td><td>Alternative depreciation type *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE2</code></td><td>Alternative depreciation rate *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR2</code></td><td>Alternative depreciation duration *</td><td>smallint</td></tr>
+<tr><td><code>REVALFLAG2</code></td><td>Alternative revaluation flag *</td><td>smallint</td></tr>
+<tr><td><code>REVDEPRFLAG2</code></td><td>Alternative revaluation depreciation flag *</td><td>smallint</td></tr>
+<tr><td><code>BEGREVAL</code></td><td>Registered fixed asset revaluation *</td><td>float</td></tr>
+<tr><td><code>BEGDEPR</code></td><td>Registered fixed asset depreciation *</td><td>float</td></tr>
+<tr><td><code>BEGREVDEPR</code></td><td>Registered fixed asset revaluation depreciation *</td><td>float</td></tr>
+<tr><td><code>BEGREVALX</code></td><td>Registered fixed asset revaluation (RC) *</td><td>float</td></tr>
+<tr><td><code>BEGDEPRX</code></td><td>Registered fixed asset depreciation (RC) *</td><td>float</td></tr>
+<tr><td><code>BEGREVDEPRX</code></td><td>Registered fixed asset revaluation depreciation (RC) *</td><td>float</td></tr>
+<tr><td><code>OPVALS_BEGREVAL</code></td><td>Registered fixed asset revaluation (at opening) *</td><td>float</td></tr>
+<tr><td><code>OPVALS_BEGDEPR</code></td><td>Registered fixed asset depreciation (at opening) *</td><td>float</td></tr>
+<tr><td><code>OPVALS_BEGREVDEPR</code></td><td>Registered fixed asset revaluation depreciation (at opening) *</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGREVAL</code></td><td>Registered fixed asset revaluation (at opening, RC) *</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGDEPR</code></td><td>Registered fixed asset depreciation (at opening, RC) *</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGREVDEPR</code></td><td>Registered fixed asset revaluation depreciation (at opening, RC) *</td><td>float</td></tr>
+<tr><td><code>DATEOFDEPR2</code></td><td>Depreciation start 2 *</td><td>int</td></tr>
+<tr><td><code>PARTDEP2</code></td><td>Partial depreciation 2 *</td><td>smallint</td></tr>
+<tr><td><code>DEPRTYPE3</code></td><td>Inflation accounting depreciation type *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE3</code></td><td>Inflation accounting depreciation rate *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR3</code></td><td>Inflation accounting depreciation duration *</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP3</code></td><td>Inflation accounting partial depreciation *</td><td>smallint</td></tr>
+<tr><td><code>DATEOFDEPR3</code></td><td>Inflation accounting depreciation date *</td><td>int</td></tr>
+<tr><td><code>OPVALSINF_BEGREVAL</code></td><td>Inflation accounting depreciation increase *</td><td>float</td></tr>
+<tr><td><code>OPVALSINF_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINF_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGREVAL</code></td><td>Inflation accounting fixed asset revaluation (carry-forward, RC) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward, RC) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward, RC) *</td><td>float</td></tr>
+<tr><td><code>DIFFPRICE</code></td><td>Price difference *</td><td>float</td></tr>
+<tr><td><code>DIFFREPPRICE</code></td><td>Price difference (RC) *</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index *</td><td>float</td></tr>
+<tr><td><code>INVDISCINCL</code></td><td>Investment allowance rate *</td><td>smallint</td></tr>
+<tr><td><code>INVDISCRATE</code></td><td>Investment allowance rate *</td><td>float</td></tr>
+<tr><td><code>ANNUALDISTVAL</code></td><td>Cost spread over years will be used *</td><td>smallint</td></tr>
+<tr><td><code>INFLBASEDVALUE</code></td><td>Inflation adjustment base amount *</td><td>float</td></tr>
+<tr><td><code>REGDEFINITION</code></td><td>Fixed asset record description *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPRTYPE4</code></td><td>Inflation accounting depreciation type *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE4</code></td><td>Inflation accounting depreciation rate *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR4</code></td><td>Inflation accounting depreciation duration *</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP4</code></td><td>Inflation accounting partial depreciation *</td><td>smallint</td></tr>
+<tr><td><code>DATEOFDEPR4</code></td><td>Inflation accounting depreciation date *</td><td>int</td></tr>
+<tr><td><code>OPVALSINF2_BEGREVAL</code></td><td>Inflation accounting depreciation increase *</td><td>float</td></tr>
+<tr><td><code>OPVALSINF2_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINF2_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGREVAL</code></td><td>Inflation accounting fixed asset revaluation (carry-forward, RC) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward, RC) *</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward, RC) *</td><td>float</td></tr>
+<tr><td><code>INFIDX2</code></td><td>Inflation index 2 *</td><td>float</td></tr>
+<tr><td><code>ANNUALDISTVAL2</code></td><td>Cost spread over years will be used *</td><td>smallint</td></tr>
+<tr><td><code>INFLBASEDVALUE2</code></td><td>Inflation adjustment base amount *</td><td>float</td></tr>
+<tr><td><code>DATEACTIVE</code></td><td>Capitalization date *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CRDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_FAYEAR.html"><code>LG_XXX_FAYEAR</code></a></p>
+<h2>Indexes</h2>
+<p>CRDREF + DATEIN; REGCODE</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/14-sabit-kiymet.md#lg_xxx_faregist">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_FAREGIST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

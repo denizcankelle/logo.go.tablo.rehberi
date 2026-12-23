@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_INVDEF table: Warehouse-level parameters of the material (minimum, maximum, safety stock) | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_INVDEF: Warehouse-level parameters of the material (minimum, maximum, safety stock). Descriptions and types of its 14 fields: LOGICALREF, INVENNO, ITEMREF, MINLEVEL, MAXLEVEL, SAFELEVEL.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_INVDEF.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_INVDEF.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_INVDEF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_INVDEF", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_INVDEF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m0">Material Management</a></nav>
+<h1><code>LG_XXX_INVDEF</code> table</h1>
+<p>Warehouse-level parameters of the material (minimum, maximum, safety stock). Part of the Material Management module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_INVDEF</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>INVENNO</code></td><td>Warehouse number</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>MINLEVEL</code></td><td>Minimum stock level</td><td>float</td></tr>
+<tr><td><code>MAXLEVEL</code></td><td>Maximum stock level</td><td>float</td></tr>
+<tr><td><code>SAFELEVEL</code></td><td>Safety stock level</td><td>float</td></tr>
+<tr><td><code>LOCATIONREF</code></td><td>Default storage location reference *</td><td>int</td></tr>
+<tr><td><code>PERCLOSEDATE</code></td><td>Period closing date *</td><td>datetime</td></tr>
+<tr><td><code>ABCCODE</code></td><td>ABC code *</td><td>smallint</td></tr>
+<tr><td><code>MINLEVELCTRL</code></td><td>Minimum stock level control (0: None, 1: Warn the user, 2: Stop the transaction) *</td><td>smallint</td></tr>
+<tr><td><code>MAXLEVELCTRL</code></td><td>Maximum stock level control (0: None, 1: Warn the user, 2: Stop the transaction) *</td><td>smallint</td></tr>
+<tr><td><code>SAFELEVELCTRL</code></td><td>Safety stock level control (0: None, 1: Warn the user, 2: Stop the transaction) *</td><td>smallint</td></tr>
+<tr><td><code>NEGLEVELCTRL</code></td><td>Negative stock level control (0: None, 1: Warn the user, 2: Stop the transaction) *</td><td>smallint</td></tr>
+<tr><td><code>IOCTRL</code></td><td>Receipt/issue control *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>LOCATIONREF</code></td><td><a href="LG_XXX_LOCATION.html"><code>LG_XXX_LOCATION</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_invdef">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_INVDEF.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

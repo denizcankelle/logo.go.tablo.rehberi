@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ITEMS table: Material (stock item) cards | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_ITEMS: Material (stock item) cards. Descriptions and types of its 198 fields: LOGICALREF, ACTIVE, CARDTYPE, CODE, NAME, STGRPCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_ITEMS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_ITEMS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_ITEMS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ITEMS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_ITEMS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m0">Material Management</a></nav>
+<h1><code>LG_XXX_ITEMS</code> table</h1>
+<p>Material (stock item) cards. Part of the Material Management module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_ITEMS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Material card status (0: Active, 1: Inactive)</td><td>smallint</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Material card type (1: (TM) Trade good; 2: (KK) Mixed package; 3: (DM) Deposit good; 4: (SK) Fixed asset; 10: (HM) Raw material; 11: (YM) Semi-finished good; 12: (MM) Finished good; 13: (TK) Consumable; 20: (MS) Material class (general); 21: (MT) Material class (tabular))</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Material card code</td><td>varchar (25)</td></tr>
+<tr><td><code>NAME</code></td><td>Material card description</td><td>varchar (51)</td></tr>
+<tr><td><code>STGRPCODE</code></td><td>Material group code</td><td>varchar (17)</td></tr>
+<tr><td><code>PRODUCERCODE</code></td><td>Manufacturer code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLASSTYPE</code></td><td>Class type (0: Material, 20: Material class)</td><td>smallint</td></tr>
+<tr><td><code>PURCHBRWS</code></td><td>Used in purchasing (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>SALESBRWS</code></td><td>Used in sales (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>MTRLBRWS</code></td><td>Used in material management (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>VAT</code></td><td>KDV</td><td>float</td></tr>
+<tr><td><code>PAYMENTREF</code></td><td>Payment plan reference PAYPLANS *</td><td>int</td></tr>
+<tr><td><code>TRACKTYPE</code></td><td>Tracking method (0: No tracking, 1: By lot number, 2: By serial number) ‡</td><td>smallint</td></tr>
+<tr><td><code>LOCTRACKING</code></td><td>Storage location tracking (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>TOOL</code></td><td>Tool (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>AUTOINCSL</code></td><td>Automatic lot/serial number increment (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>DIVLOTSIZE</code></td><td>Divisible lot size (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>SHELFLIFE</code></td><td>Shelf life *</td><td>float</td></tr>
+<tr><td><code>SHELFDATE</code></td><td>Expiration date unit (0: Day, 1: Week, 2: Month, 3: Year) *</td><td>smallint</td></tr>
+<tr><td><code>DOMINANTREFS1</code></td><td>General information (parent material class reference) ITEMS *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS2</code></td><td>Warehouse parameters (parent material class reference) ITEMS *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS3</code></td><td>Factory parameters (parent material class reference) ITEMS *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS4</code></td><td>Workstation parameters (parent material class reference) ITEMS *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS5</code></td><td>Units (parent material class reference) ITEMS *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS6</code></td><td>Prices (parent material class reference) ITEMS *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS7</code></td><td>Tabular material class reference *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS8</code></td><td>Customer/vendor links (parent material class reference) *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS9</code></td><td>G/L account codes (parent material class reference) *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS10</code></td><td>Quality control criteria sets (parent material class reference) *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS11</code></td><td>BOM links (parent material class reference) *</td><td>int</td></tr>
+<tr><td><code>DOMINANTREFS12</code></td><td>Reserved (not used) *</td><td>int</td></tr>
+<tr><td><code>IMAGEINC</code></td><td>Contains an image (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>DEPRTYPE</code></td><td>Depreciation type *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE</code></td><td>Depreciation rate *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR</code></td><td>Depreciation period *</td><td>smallint</td></tr>
+<tr><td><code>SALVAGEVAL</code></td><td>Scrap value *</td><td>float</td></tr>
+<tr><td><code>REVALFLAG</code></td><td>Can be revalued (IFRS) (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>REVDEPRFLAG</code></td><td>Revaluation depreciation (IFRS) (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP</code></td><td>Prorated depreciation (IFRS) (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>DEPRTYPE2</code></td><td>National depreciation type *</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE2</code></td><td>National depreciation rate *</td><td>float</td></tr>
+<tr><td><code>DEPRDUR2</code></td><td>National depreciation period *</td><td>smallint</td></tr>
+<tr><td><code>REVALFLAG2</code></td><td>Can be revalued (VUK, Turkish tax law) (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>REVDEPRFLAG2</code></td><td>Revaluation depreciation (VUK, Turkish tax law) (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP2</code></td><td>Prorated depreciation (VUK, Turkish tax law) (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>APPROVED</code></td><td>Approval status (0: Not approved, 1: Approved) *</td><td>smallint</td></tr>
+<tr><td><code>UNITSETREF</code></td><td>Unit set record reference</td><td>int</td></tr>
+<tr><td><code>QCCSETREF</code></td><td>Quality control criteria set reference *</td><td>int</td></tr>
+<tr><td><code>DISTAMOUNT</code></td><td>Tabular material class distribution quantity *</td><td>float</td></tr>
+<tr><td><code>UNIVID</code></td><td>Record code (foreign language) *</td><td>varchar (25)</td></tr>
+<tr><td><code>DISTLOTUNITS</code></td><td>Lot units can be split (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>COMBLOTUNITS</code></td><td>Lot units can be combined (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Workflow status *</td><td>int</td></tr>
+<tr><td><code>DISTPOINT</code></td><td>Distribution point *</td><td>float</td></tr>
+<tr><td><code>CAMPPOINT</code></td><td>Campaign points *</td><td>float</td></tr>
+<tr><td><code>CANUSEINTRNS</code></td><td>Can be used in transactions (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>ISONR</code></td><td>Material ISO number *</td><td>varchar (11)</td></tr>
+<tr><td><code>GROUPNR</code></td><td>Intrastat number *</td><td>varchar (9)</td></tr>
+<tr><td><code>PRODCOUNTRY</code></td><td>Country of production ‡</td><td>varchar (13)</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td>Additional tax reference *</td><td>int</td></tr>
+<tr><td><code>QPRODAMNT</code></td><td>Quick production quantity *</td><td>float</td></tr>
+<tr><td><code>QPRODUOM</code></td><td>Quick production unit *</td><td>int</td></tr>
+<tr><td><code>QPRODSRCINDEX</code></td><td>Quick production warehouse *</td><td>smallint</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>1: Accessible in e-business, 2: Accessible at points of sale *</td><td>int</td></tr>
+<tr><td><code>PACKET</code></td><td>Package material (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>SALVAGEVAL2</code></td><td>International scrap value *</td><td>float</td></tr>
+<tr><td><code>SELLVAT</code></td><td>Sales VAT rate *</td><td>float</td></tr>
+<tr><td><code>RETURNVAT</code></td><td>Return VAT rate *</td><td>float</td></tr>
+<tr><td><code>LOGOID</code></td><td>Logo ID *</td><td>varchar (25)</td></tr>
+<tr><td><code>LIDCONFIRMED</code></td><td>Logo ID approval status (0: Not approved, 1: Approved) *</td><td>smallint</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTIP code (Turkish customs tariff number) *</td><td>varchar (25)</td></tr>
+<tr><td><code>EXPCTGNO</code></td><td>Export category number *</td><td>varchar (25)</td></tr>
+<tr><td><code>B2CCODE</code></td><td>E-store code *</td><td>varchar (25)</td></tr>
+<tr><td><code>MARKREF</code></td><td>Brand reference</td><td>int</td></tr>
+<tr><td><code>IMAGE2INC</code></td><td>Has a second image (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>AVRWHDURATION</code></td><td>Time in stock *</td><td>float</td></tr>
+<tr><td><code>EXTCARDFLAGS</code></td><td>Company relation *</td><td>int</td></tr>
+<tr><td><code>MINORDAMOUNT</code></td><td>Minimum order *</td><td>float</td></tr>
+<tr><td><code>FREIGHTPLACE</code></td><td>Shipping origin *</td><td>varchar (51)</td></tr>
+<tr><td><code>FREIGHTTYPCODE1</code></td><td>Shipping type 1 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE2</code></td><td>Shipping type 2 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE3</code></td><td>Shipping type 3 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE4</code></td><td>Shipping type 4 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE5</code></td><td>Shipping type 5 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE6</code></td><td>Shipping type 6 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE7</code></td><td>Shipping type 7 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE8</code></td><td>Shipping type 8 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE9</code></td><td>Shipping type 9 *</td><td>varchar (13)</td></tr>
+<tr><td><code>FREIGHTTYPCODE10</code></td><td>Shipping type 10 *</td><td>varchar (13)</td></tr>
+<tr><td><code>STATECODE</code></td><td>State code *</td><td>varchar (13)</td></tr>
+<tr><td><code>STATENAME</code></td><td>State name *</td><td>varchar (41)</td></tr>
+<tr><td><code>EXPCATEGORY</code></td><td>Export category *</td><td>varchar (25)</td></tr>
+<tr><td><code>LOSTFACTOR</code></td><td>Scrap factor *</td><td>float</td></tr>
+<tr><td><code>TEXTINCENG</code></td><td>Has an English description (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>EANBARCODE</code></td><td>Product barcode (EAN) *</td><td>varchar (25)</td></tr>
+<tr><td><code>DEPRCLASSTYPE</code></td><td>Service cards *</td><td>varchar (31)</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card *</td><td>int</td></tr>
+<tr><td><code>SELLPRVAT</code></td><td>Retail sales VAT rate (%) *</td><td>float</td></tr>
+<tr><td><code>RETURNPRVAT</code></td><td>Retail return VAT rate (%) *</td><td>float</td></tr>
+<tr><td><code>LOWLEVELCODES1 … LOWLEVELCODES10</code></td><td>Low-level code (10 fields) *</td><td>int</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Original Logo ID *</td><td>varchar</td></tr>
+<tr><td><code>QPRODDEPART</code></td><td>Production department *</td><td>smallint</td></tr>
+<tr><td><code>CANCONFIGURE</code></td><td>Allow configuration (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>CHARSETREF</code></td><td>Characteristic set reference *</td><td>int</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Discount can be applied (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>CONSCODEREF</code></td><td>Consumption code reference *</td><td>int</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar</td></tr>
+<tr><td><code>SPECODE3</code></td><td>Special code 3</td><td>varchar</td></tr>
+<tr><td><code>SPECODE4</code></td><td>Special code 4</td><td>varchar</td></tr>
+<tr><td><code>SPECODE5</code></td><td>Special code 5</td><td>varchar</td></tr>
+<tr><td><code>EXPENSE</code></td><td>Expense card (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>ORIGIN</code></td><td>Origin *</td><td>varchar</td></tr>
+<tr><td><code>NAME2</code></td><td>Material description 2 *</td><td>varchar</td></tr>
+<tr><td><code>COMPKDVUSE</code></td><td>Use compound VAT (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>USEDINPERIODS</code></td><td>Periods used *</td><td>smallint</td></tr>
+<tr><td><code>EXIMTAX1 … EXIMTAX5</code></td><td>Import/export tax (5 fields) *</td><td>float</td></tr>
+<tr><td><code>PRODUCTLEVEL</code></td><td>Product level *</td><td>smallint</td></tr>
+<tr><td><code>APPSPEVATMATRAH</code></td><td>Apply special tax base (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>NAME3</code></td><td>Material description 3 ‡</td><td>varchar</td></tr>
+<tr><td><code>FACOSTKEYS</code></td><td>Cost keys *</td><td>smallint</td></tr>
+<tr><td><code>KKLINESDISABLE</code></td><td>Mixed package lines disabled (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>APPROVE</code></td><td>Approval (0: Not approved, 1: Approved) *</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Approval date *</td><td>datetime</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global ID *</td><td>varchar</td></tr>
+<tr><td><code>SALEDEDUCTPART1</code></td><td>Sales VAT withholding rate 1 *</td><td>smallint</td></tr>
+<tr><td><code>SALEDEDUCTPART2</code></td><td>Sales VAT withholding rate 2 *</td><td>smallint</td></tr>
+<tr><td><code>PURCDEDUCTPART1</code></td><td>Purchase VAT withholding rate 1 *</td><td>smallint</td></tr>
+<tr><td><code>PURCDEDUCTPART2</code></td><td>Purchase VAT withholding rate 2 *</td><td>smallint</td></tr>
+<tr><td><code>CATEGORYID</code></td><td>Category ID *</td><td>varchar</td></tr>
+<tr><td><code>CATEGORYNAME</code></td><td>Category name *</td><td>varchar</td></tr>
+<tr><td><code>KEYWORD1 … KEYWORD5</code></td><td>Keyword (5 fields) *</td><td>varchar</td></tr>
+<tr><td><code>GUID</code></td><td>Unique identifier (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>DEMANDMEETSORTFLD1 … DEMANDMEETSORTFLD5</code></td><td>Demand fulfillment sort field (5 fields) *</td><td>varchar</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code *</td><td>varchar</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference PROJECT *</td><td>int</td></tr>
+<tr><td><code>NAME4</code></td><td>Material description 4</td><td>varchar</td></tr>
+<tr><td><code>QPRODSUBAMNT</code></td><td>Sub-production quantity *</td><td>float</td></tr>
+<tr><td><code>QPRODSUBUOM</code></td><td>Sub-production unit *</td><td>int</td></tr>
+<tr><td><code>QPRODSUBSRCINDEX</code></td><td>Sub-production source index *</td><td>smallint</td></tr>
+<tr><td><code>QPRODSUBDEPART</code></td><td>Sub-production department *</td><td>smallint</td></tr>
+<tr><td><code>PORDAMNTTOLERANCE</code></td><td>Purchase order quantity tolerance *</td><td>float</td></tr>
+<tr><td><code>SORDAMNTTOLERANCE</code></td><td>Sales order quantity tolerance *</td><td>float</td></tr>
+<tr><td><code>MULTIADDTAX</code></td><td>Multiple additional taxes (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA code (product classification) *</td><td>varchar</td></tr>
+<tr><td><code>PUBLICCOUNTRYREF</code></td><td>Country reference *</td><td>int</td></tr>
+<tr><td><code>FAUSEFULLIFECODE</code></td><td>Useful life code (IFRS) *</td><td>varchar</td></tr>
+<tr><td><code>FAUSEFULLIFECODE2</code></td><td>Useful life code (VUK, Turkish tax law) *</td><td>varchar</td></tr>
+<tr><td><code>MOLD</code></td><td>Mold material (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>MOLDLIFETRACKTYPE</code></td><td>Mold life tracking type *</td><td>smallint</td></tr>
+<tr><td><code>MOLDUSAGELIFE</code></td><td>Mold usage life *</td><td>float</td></tr>
+<tr><td><code>MOLDFACTOR</code></td><td>Mold factor *</td><td>smallint</td></tr>
+<tr><td><code>MOLDMAINTNUMBER</code></td><td>Mold maintenance number *</td><td>int</td></tr>
+<tr><td><code>MOLDMAINTLIFETYPE</code></td><td>Mold maintenance life type *</td><td>smallint</td></tr>
+<tr><td><code>MOLDMAINTLIFE</code></td><td>Mold maintenance life *</td><td>float</td></tr>
+<tr><td><code>MOLDLIFEASRATIO</code></td><td>Mold life as a ratio (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>MOLDMAINTTYPE</code></td><td>Mold maintenance type *</td><td>smallint</td></tr>
+<tr><td><code>MOLDMAINTBEGDATE</code></td><td>Mold maintenance start date *</td><td>datetime</td></tr>
+<tr><td><code>MOLDMAINTPERIOD</code></td><td>Mold maintenance interval *</td><td>float</td></tr>
+<tr><td><code>MOLDMAINTPERUNIT</code></td><td>Mold maintenance interval unit *</td><td>smallint</td></tr>
+<tr><td><code>OBTAINTYPE</code></td><td>Supply type (0: Purchase, 1: Production) *</td><td>smallint</td></tr>
+<tr><td><code>GAINTYPE</code></td><td>Gain type *</td><td>smallint</td></tr>
+<tr><td><code>FORECASTCODE</code></td><td>Forecast code *</td><td>varchar</td></tr>
+<tr><td><code>SALESLIMITQUANTITY</code></td><td>Sales limit quantity *</td><td>float</td></tr>
+<tr><td><code>NODISCOUNT</code></td><td>Discount not applied (0: Discount applies, 1: Discount does not apply) *</td><td>smallint</td></tr>
+<tr><td><code>LEVELCONTROL</code></td><td>Level control (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>NOTIFYCRDREF</code></td><td>Notification card reference *</td><td>int</td></tr>
+<tr><td><code>UETDSTRANSPORTTYPE</code></td><td>U-ETDS (Turkish electronic transport monitoring system) transport type *</td><td>smallint</td></tr>
+<tr><td><code>UETDSLOADTYPE</code></td><td>U-ETDS load type code *</td><td>varchar</td></tr>
+<tr><td><code>UETDSLOADTYPEDEF</code></td><td>U-ETDS load type description *</td><td>varchar</td></tr>
+<tr><td><code>UETDSTRANSPORTMODE</code></td><td>U-ETDS transport mode *</td><td>smallint</td></tr>
+<tr><td><code>UETDSUNCODE</code></td><td>U-ETDS UN dangerous goods code *</td><td>varchar</td></tr>
+<tr><td><code>UETDSUNDEF</code></td><td>U-ETDS UN dangerous goods description *</td><td>varchar</td></tr>
+<tr><td><code>UETDSLOADUNIT</code></td><td>U-ETDS load unit *</td><td>varchar</td></tr>
+<tr><td><code>TSENR</code></td><td>TSE (Turkish Standards Institution) number *</td><td>varchar</td></tr>
+<tr><td><code>PAYERNAME</code></td><td>Payer name *</td><td>varchar</td></tr>
+<tr><td><code>PAYERSUBTITLE</code></td><td>Payer subtitle *</td><td>varchar</td></tr>
+<tr><td><code>PAYERBARCODE</code></td><td>Payer barcode *</td><td>varchar</td></tr>
+<tr><td><code>PAYERPURCHPRICE</code></td><td>Payer purchase price *</td><td>float</td></tr>
+<tr><td><code>PAYERSALESPRICE</code></td><td>Payer sales price *</td><td>float</td></tr>
+<tr><td><code>PAYERID</code></td><td>Payer ID *</td><td>varchar</td></tr>
+<tr><td><code>PAYERACTIVE</code></td><td>Payer active (0: Inactive, 1: Active) *</td><td>smallint</td></tr>
+<tr><td><code>PURCHDEDUCTCODE</code></td><td>Purchase VAT withholding code *</td><td>varchar</td></tr>
+<tr><td><code>EXIMREGTYPREF</code></td><td>Import/export regime type reference *</td><td>int</td></tr>
+<tr><td><code>PROFITMARGINRATE</code></td><td>Profit margin rate *</td><td>float</td></tr>
+<tr><td><code>ORDCMPRICETYPECODE</code></td><td>Order campaign price type code *</td><td>varchar</td></tr>
+<tr><td><code>PURCHDISPRATETOT</code></td><td>Total purchase discount rate *</td><td>float</td></tr>
+<tr><td><code>SALESDISPRATETOT</code></td><td>Total sales discount rate *</td><td>float</td></tr>
+<tr><td><code>ADDTAXPURCHBRWS</code></td><td>Additional tax used in purchasing (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXSALESBRWS</code></td><td>Additional tax used in sales (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>DRAFTOFFERBRWS</code></td><td>Used in draft quotations (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>PRODCLREF</code></td><td>Product class reference *</td><td>int</td></tr>
+<tr><td><code>TIBBICIHAZ</code></td><td>Medical device (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>GTIN_UNO</code></td><td>GTIN/UNO number (global trade item number) ‡</td><td>varchar</td></tr>
+<tr><td><code>BUFFER</code></td><td>Buffer time/quantity *</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PAYMENTREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS1</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS2</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS3</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS4</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS5</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS6</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS8</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS9</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS10</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>DOMINANTREFS11</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UNITSETREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>ADDTAXREF</code></td><td><a href="LG_XXX_ADDTAX.html"><code>LG_XXX_ADDTAX</code></a></td><td></td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td><a href="LG_XXX_WFTASK.html"><code>LG_XXX_WFTASK</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_STINVTOT.html"><code>LG_XXX_XX_STINVTOT</code></a>, <a href="LG_XXX_XX_STINVENS.html"><code>LG_XXX_XX_STINVENS</code></a>, <a href="LG_XXX_XX_SERILOTN.html"><code>LG_XXX_XX_SERILOTN</code></a>, <a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_INVDEF.html"><code>LG_XXX_INVDEF</code></a>, <a href="LG_XXX_ITMCLSAS.html"><code>LG_XXX_ITMCLSAS</code></a>, <a href="LG_XXX_STCOMPLN.html"><code>LG_XXX_STCOMPLN</code></a>, <a href="LG_XXX_CHARASGN.html"><code>LG_XXX_CHARASGN</code></a>, <a href="LG_XXX_ITMUNITA.html"><code>LG_XXX_ITMUNITA</code></a>, <a href="LG_XXX_DISTTEMP.html"><code>LG_XXX_DISTTEMP</code></a>, <a href="LG_XXX_DISTLINE.html"><code>LG_XXX_DISTLINE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a>, <a href="LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a>, <a href="LG_XXX_ASCOND.html"><code>LG_XXX_ASCOND</code></a>, <a href="LG_XXX_TARGETS.html"><code>LG_XXX_TARGETS</code></a>, <a href="LG_XXX_CRDACREF.html"><code>LG_XXX_CRDACREF</code></a>, <a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a>, <a href="LG_XXX_SUPPASGN.html"><code>LG_XXX_SUPPASGN</code></a>, <a href="LV_XXX_XX_STINVTOT.html"><code>LV_XXX_XX_STINVTOT</code></a>, <a href="LV_XXX_XX_GNTOTST.html"><code>LV_XXX_XX_GNTOTST</code></a>, <a href="LV_XXX_XX_STINVENS.html"><code>LV_XXX_XX_STINVENS</code></a>, <a href="LV_XXX_XX_VRNTINVTOT.html"><code>LV_XXX_XX_VRNTINVTOT</code></a>, <a href="LV_XXX_XX_VRNTINVENS.html"><code>LV_XXX_XX_VRNTINVENS</code></a>, <a href="LV_XXX_XX_GNTOTVRNT.html"><code>LV_XXX_XX_GNTOTVRNT</code></a></p>
+<h2>Indexes</h2>
+<p>CODE; NAME + LOGICALREF; PRODUCERCODE + LOGICALREF; STGRPCODE + LOGICALREF; CLASSTYPE + ACTIVE + CODE + LOGICALREF; CLASSTYPE + NAME + ACTIVE + LOGICALREF; CLASSTYPE + ACTIVE + LOGICALREF + CODE + PURCHBRWS; CLASSTYPE + ACTIVE + LOGICALREF + SALESBRWS + CODE; CLASSTYPE + ACTIVE + LOGICALREF + MTRLBRWS + CODE; UNITSETREF + LOGICALREF; CLASSTYPE + NAME + ACTIVE + LOGICALREF + PURCHBRWS; CLASSTYPE + NAME + ACTIVE + LOGICALREF + SALESBRWS; CLASSTYPE + NAME + ACTIVE + LOGICALREF + SALESBRWS + MTRLBRWS; SITEID + ORGLOGICREF + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_items">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_ITEMS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

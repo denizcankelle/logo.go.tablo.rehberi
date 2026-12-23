@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_UNITSETL table: Units in a unit set | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_UNITSETL: Units in a unit set. Descriptions and types of its 21 fields: LOGICALREF, CODE, NAME, UNITSETREF, LINENR, MAINUNIT.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_UNITSETL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_UNITSETL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_UNITSETL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_UNITSETL", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_UNITSETL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m1">Units, Barcodes and Variants</a></nav>
+<h1><code>LG_XXX_UNITSETL</code> table</h1>
+<p>Units in a unit set. Part of the Units, Barcodes and Variants module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_UNITSETL</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Unit code</td><td>varchar (11)</td></tr>
+<tr><td><code>NAME</code></td><td>Unit description</td><td>varchar (51)</td></tr>
+<tr><td><code>UNITSETREF</code></td><td>Unit set reference</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>MAINUNIT</code></td><td>Main unit (0: No, 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>CONVFACT1</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>CONVFACT2</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>WIDTH</code></td><td>Width *</td><td>float</td></tr>
+<tr><td><code>LENGTH</code></td><td>Length *</td><td>float</td></tr>
+<tr><td><code>HEIGHT</code></td><td>Height *</td><td>float</td></tr>
+<tr><td><code>AREA</code></td><td>Area *</td><td>float</td></tr>
+<tr><td><code>VOLUME_</code></td><td>Volume *</td><td>float</td></tr>
+<tr><td><code>WEIGHT</code></td><td>Weight *</td><td>float</td></tr>
+<tr><td><code>WIDTHREF</code></td><td>Width unit reference *</td><td>int</td></tr>
+<tr><td><code>LENGTHREF</code></td><td>Length unit reference *</td><td>int</td></tr>
+<tr><td><code>HEIGHTREF</code></td><td>Height unit reference *</td><td>int</td></tr>
+<tr><td><code>AREAREF</code></td><td>Area unit reference *</td><td>int</td></tr>
+<tr><td><code>VOLUMEREF</code></td><td>Unit volume reference *</td><td>int</td></tr>
+<tr><td><code>WEIGHTREF</code></td><td>Weight unit reference *</td><td>int</td></tr>
+<tr><td><code>DIVUNIT</code></td><td>Divisible (0: No, 1: Yes) *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>UNITSETREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>WIDTHREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>LENGTHREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>HEIGHTREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>AREAREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>VOLUMEREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>WEIGHTREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_LOCATION.html"><code>LG_XXX_LOCATION</code></a>, <a href="LG_XXX_STCOMPLN.html"><code>LG_XXX_STCOMPLN</code></a>, <a href="LG_XXX_ITMUNITA.html"><code>LG_XXX_ITMUNITA</code></a>, <a href="LG_XXX_DISTTEMP.html"><code>LG_XXX_DISTTEMP</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a>, <a href="LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a>, <a href="LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a>, <a href="LG_XXX_SRVUNITA.html"><code>LG_XXX_SRVUNITA</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a>, <a href="LG_XXX_ADDTAXLINE.html"><code>LG_XXX_ADDTAXLINE</code></a></p>
+<h2>Indexes</h2>
+<p>LOGICALREF + CODE; NAME + LOGICALREF; UNITSETREF + LINENR + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/02-birim-ve-varyant.md#lg_xxx_unitsetl">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_UNITSETL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

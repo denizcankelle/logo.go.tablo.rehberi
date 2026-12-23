@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CLCOLLATRLRISK table: Collateral risk totals of the customer/vendor account | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_CLCOLLATRLRISK: Collateral risk totals of the customer/vendor account. Descriptions and types of its 28 fields: LOGICALREF, CLCARDREF, RISKTYPE, RISKOVER, ORDRISKOVER, DESPRISKOVER.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CLCOLLATRLRISK.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CLCOLLATRLRISK.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CLCOLLATRLRISK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CLCOLLATRLRISK", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CLCOLLATRLRISK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m2">Customer/vendor account</a></nav>
+<h1><code>LG_XXX_XX_CLCOLLATRLRISK</code> table</h1>
+<p>Collateral risk totals of the customer/vendor account *. Part of the Customer/vendor account module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_CLCOLLATRLRISK</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>CLCARDREF</code></td><td>Customer/vendor account reference *</td><td>int</td></tr>
+<tr><td><code>RISKTYPE</code></td><td>Risk total (balance - delivery note) *</td><td>smallint</td></tr>
+<tr><td><code>RISKOVER</code></td><td>Warn when the customer&#x27;s general risk limit is exceeded *</td><td>smallint</td></tr>
+<tr><td><code>ORDRISKOVER</code></td><td>Warn when the customer&#x27;s order risk limit is exceeded *</td><td>smallint</td></tr>
+<tr><td><code>DESPRISKOVER</code></td><td>Warn when the customer&#x27;s delivery note risk limit is exceeded *</td><td>smallint</td></tr>
+<tr><td><code>USEREPRISK</code></td><td>Risk tracking (local currency or RC) *</td><td>smallint</td></tr>
+<tr><td><code>PCOLLATRLTOTAL</code></td><td>Total collateral received *</td><td>float</td></tr>
+<tr><td><code>REPPCOLLATRLTOTAL</code></td><td>Total collateral received (RC) *</td><td>float</td></tr>
+<tr><td><code>SCOLLATRLTOTAL</code></td><td>Total collateral given *</td><td>float</td></tr>
+<tr><td><code>REPSCOLLATRLTOTAL</code></td><td>Total collateral given (RC) *</td><td>float</td></tr>
+<tr><td><code>RISKTOTAL</code></td><td>Risk total *</td><td>float</td></tr>
+<tr><td><code>REPRISKTOTAL</code></td><td>RC risk total *</td><td>float</td></tr>
+<tr><td><code>DESPRISKTOTAL</code></td><td>Delivery note risk total *</td><td>float</td></tr>
+<tr><td><code>REPDESPRISKTOTAL</code></td><td>RC delivery note risk total *</td><td>float</td></tr>
+<tr><td><code>RISKLIMIT</code></td><td>Risk limit *</td><td>float</td></tr>
+<tr><td><code>REPRISKLIMIT</code></td><td>RC risk limit *</td><td>float</td></tr>
+<tr><td><code>RISKBALANCED</code></td><td>Shipped (adjusted) risk *</td><td>float</td></tr>
+<tr><td><code>REPRISKBALANCED</code></td><td>RC adjusted risk *</td><td>float</td></tr>
+<tr><td><code>ORDRISKTOTAL</code></td><td>Order risk total *</td><td>float</td></tr>
+<tr><td><code>REPORDRISKTOTAL</code></td><td>RC order risk total *</td><td>float</td></tr>
+<tr><td><code>ORDRISKTOTALSUGG</code></td><td>Order risk total (suggested) *</td><td>float</td></tr>
+<tr><td><code>REPORDRISKTOTALSUGG</code></td><td>RC order risk total (suggested) *</td><td>float</td></tr>
+<tr><td><code>RISKFACTOR</code></td><td>Risk coefficient *</td><td>float</td></tr>
+<tr><td><code>SEPARATECSRISKTOTAL</code></td><td>Track check/note risk separately *</td><td>smallint</td></tr>
+<tr><td><code>CSRISKOVER</code></td><td>Check/note risk limit exceeded *</td><td>smallint</td></tr>
+<tr><td><code>CSRISKTOTAL</code></td><td>Check/note risk total *</td><td>float</td></tr>
+<tr><td><code>REPCSRISKTOTAL</code></td><td>Check/note risk total (RC) *</td><td>float</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>CLCARDREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/03-cari.md#lg_xxx_xx_clcollatrlrisk">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_CLCOLLATRLRISK.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

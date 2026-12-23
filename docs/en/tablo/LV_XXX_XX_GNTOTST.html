@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_XX_GNTOTST table: Current material totals by warehouse (not broken down by date). The current stock is in `ONHAND`; `INVENNO = -1` is the total of all warehouses | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_XX_GNTOTST: Current material totals by warehouse (not broken down by date). The current stock is in `ONHAND`; `INVENNO = -1` is the total of all warehouses. Descriptions and types of its 43 fields: LOGICALREF, STOCKREF, INVENNO, PLNPRODIN, PLNPRODOUT, PLNOTHERIN.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_GNTOTST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_XX_GNTOTST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_GNTOTST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_XX_GNTOTST", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_GNTOTST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_XX_GNTOTST</code> table</h1>
+<p>Current material totals by warehouse (not broken down by date). The current stock is in <code>ONHAND</code>; <code>INVENNO = -1</code> is the total of all warehouses. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_GNTOTST</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record reference ‡</td><td>int</td></tr>
+<tr><td><code>STOCKREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>INVENNO</code></td><td>Warehouse number (-1: all warehouses)</td><td>int</td></tr>
+<tr><td><code>PLNPRODIN</code></td><td>Planned (receipts from production) ‡</td><td>float</td></tr>
+<tr><td><code>PLNPRODOUT</code></td><td>Planned consumption/scrap ‡</td><td>float</td></tr>
+<tr><td><code>PLNOTHERIN</code></td><td>Planned (other receipts) ‡</td><td>float</td></tr>
+<tr><td><code>PLNOTHEROUT</code></td><td>Planned (other issues) ‡</td><td>float</td></tr>
+<tr><td><code>PLNWHOUSEIN</code></td><td>Planned (receipts from warehouse) ‡</td><td>float</td></tr>
+<tr><td><code>PLNWHOUSEOUT</code></td><td>Planned (issues from warehouse) ‡</td><td>float</td></tr>
+<tr><td><code>TEMPIN</code></td><td>Consignment receipts ‡</td><td>float</td></tr>
+<tr><td><code>TEMPOUT</code></td><td>Consignment issues ‡</td><td>float</td></tr>
+<tr><td><code>RESERVED</code></td><td>Reserved quantity</td><td>float</td></tr>
+<tr><td><code>ACTPORDER</code></td><td>Purchase orders placed ‡</td><td>float</td></tr>
+<tr><td><code>RECEIVED</code></td><td>Purchase orders received ‡</td><td>float</td></tr>
+<tr><td><code>ACTPRODIN</code></td><td>Actual receipts from production ‡</td><td>float</td></tr>
+<tr><td><code>ACTOTHERIN</code></td><td>Actual other receipts ‡</td><td>float</td></tr>
+<tr><td><code>ACTSORDER</code></td><td>Sales orders received ‡</td><td>float</td></tr>
+<tr><td><code>SHIPPED</code></td><td>Sales orders shipped ‡</td><td>float</td></tr>
+<tr><td><code>ACTWASTE</code></td><td>Actual consumption/scrap ‡</td><td>float</td></tr>
+<tr><td><code>ACTOTHEROUT</code></td><td>Actual other issues ‡</td><td>float</td></tr>
+<tr><td><code>TRANSFERRED</code></td><td>Opening balance amount ‡</td><td>float</td></tr>
+<tr><td><code>AVGVALUE</code></td><td>Average value ‡</td><td>float</td></tr>
+<tr><td><code>AVGCURRVAL</code></td><td>Average value (reporting currency) ‡</td><td>float</td></tr>
+<tr><td><code>PURAMNT</code></td><td>Purchase quantity</td><td>float</td></tr>
+<tr><td><code>PURCASH</code></td><td>Purchase amount</td><td>float</td></tr>
+<tr><td><code>PURCURR</code></td><td>Purchase amount (RC) ‡</td><td>float</td></tr>
+<tr><td><code>SALAMNT</code></td><td>Sales quantity</td><td>float</td></tr>
+<tr><td><code>SALCASH</code></td><td>Sales amount</td><td>float</td></tr>
+<tr><td><code>SALCURR</code></td><td>Sales amount (RC) ‡</td><td>float</td></tr>
+<tr><td><code>LASTTRDATE</code></td><td>Last transaction date ‡</td><td>datetime</td></tr>
+<tr><td><code>ONHAND</code></td><td>On hand</td><td>float</td></tr>
+<tr><td><code>ACTWHOUSEIN</code></td><td>Actual warehouse receipts ‡</td><td>float</td></tr>
+<tr><td><code>ACTWHOUSEOUT</code></td><td>Actual warehouse issues ‡</td><td>float</td></tr>
+<tr><td><code>COUNTADD</code></td><td>Count surplus ‡</td><td>float</td></tr>
+<tr><td><code>COUNTDEC</code></td><td>Count shortage ‡</td><td>float</td></tr>
+<tr><td><code>DISTRESERVED</code></td><td>Distribution reserved quantity ‡</td><td>float</td></tr>
+<tr><td><code>ONVEHICLE</code></td><td>In distribution ‡</td><td>float</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference ‡</td><td>int</td></tr>
+<tr><td><code>PLNRSRVPRODIN</code></td><td>Planned reservation (receipt from production) ‡</td><td>float</td></tr>
+<tr><td><code>PLNRSRVPRODOUT</code></td><td>Planned reservation (issue to production) ‡</td><td>float</td></tr>
+<tr><td><code>PLNRSRVWHOUSEIN</code></td><td>Planned reservation (warehouse receipt) ‡</td><td>float</td></tr>
+<tr><td><code>PLNRSRVWHOUSEOUT</code></td><td>Planned reservation (warehouse issue) ‡</td><td>float</td></tr>
+<tr><td><code>VIRTUALINVEN</code></td><td>Virtual warehouse information ‡</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>VARIANTREF</code></td><td><a href="LG_XXX_VARIANT.html"><code>LG_XXX_VARIANT</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_gntotst">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_XX_GNTOTST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_TSKSHELN table: Scheduled task lines | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_TSKSHELN: Scheduled task lines. Descriptions and types of its 12 fields: LOGICALREF, TSLEVEL, TSPROCESSNAME, TSPROCESSID, TSPARAMS, TSWAITTIME.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_TSKSHELN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_TSKSHELN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_TSKSHELN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_TSKSHELN", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_TSKSHELN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m19">Workflow, Approvals and Scheduled Tasks</a></nav>
+<h1><code>LG_XXX_TSKSHELN</code> table</h1>
+<p>Scheduled task lines *. Part of the Workflow, Approvals and Scheduled Tasks module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_TSKSHELN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>TSLEVEL</code></td><td>Task level *</td><td>smallint</td></tr>
+<tr><td><code>TSPROCESSNAME</code></td><td>Process name *</td><td>varchar</td></tr>
+<tr><td><code>TSPROCESSID</code></td><td>Process ID *</td><td>int</td></tr>
+<tr><td><code>TSPARAMS</code></td><td>Task parameters *</td><td>varchar</td></tr>
+<tr><td><code>TSWAITTIME</code></td><td>Waiting time *</td><td>smallint</td></tr>
+<tr><td><code>TSBEGINALERT</code></td><td>Warn at the start *</td><td>smallint</td></tr>
+<tr><td><code>TSENDALERT</code></td><td>Warn at the end *</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>TASKREF</code></td><td>Task reference *</td><td>int</td></tr>
+<tr><td><code>OLDTASK</code></td><td>Previous task *</td><td>varchar</td></tr>
+<tr><td><code>APPROXTIME</code></td><td>Approximate duration *</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>TASKREF + LINENR + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/20-is-akisi.md#lg_xxx_tsksheln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_TSKSHELN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

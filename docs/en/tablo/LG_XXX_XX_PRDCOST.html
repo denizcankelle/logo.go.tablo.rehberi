@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_PRDCOST table: Cost period closing records | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_PRDCOST: Cost period closing records. Descriptions and types of its 20 fields: LOGICALREF, PRDENDDATE, PRDENDTIME, PRDCOSTTYPE, ITEMREF, LINENR.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_PRDCOST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_PRDCOST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_PRDCOST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_PRDCOST", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_PRDCOST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m14">Cost</a></nav>
+<h1><code>LG_XXX_XX_PRDCOST</code> table</h1>
+<p>Cost period closing records ‡. Part of the Cost module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_PRDCOST</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>PRDENDDATE</code></td><td>Period closing date *</td><td>datetime</td></tr>
+<tr><td><code>PRDENDTIME</code></td><td>Period closing date *</td><td>int</td></tr>
+<tr><td><code>PRDCOSTTYPE</code></td><td>Cost type *</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference *</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>INVENCOSTTYPE</code></td><td>Source type *</td><td>smallint</td></tr>
+<tr><td><code>INVENCOSTGRPNR</code></td><td>Warehouse cost group *</td><td>smallint</td></tr>
+<tr><td><code>INVENCOSTWSREF</code></td><td>Workstation reference *</td><td>int</td></tr>
+<tr><td><code>STTRANSREF</code></td><td>Material transaction reference *</td><td>int</td></tr>
+<tr><td><code>TOTAMNT</code></td><td>Total quantity *</td><td>float</td></tr>
+<tr><td><code>TOTVAL</code></td><td>Total value *</td><td>float</td></tr>
+<tr><td><code>TOTCURR</code></td><td>RC value *</td><td>float</td></tr>
+<tr><td><code>TOTDIFFVAL</code></td><td>Price difference quantity *</td><td>float</td></tr>
+<tr><td><code>TOTDIFFCURR</code></td><td>RC price difference amount *</td><td>float</td></tr>
+<tr><td><code>MAINUNITREF</code></td><td>Main unit reference *</td><td>int</td></tr>
+<tr><td><code>TOTATAXVAL</code></td><td>Additional tax total *</td><td>float</td></tr>
+<tr><td><code>TOTATAXCURR</code></td><td>Additional tax total (reporting currency) *</td><td>float</td></tr>
+<tr><td><code>TOTINF</code></td><td>Total inflation value *</td><td>float</td></tr>
+<tr><td><code>TOTDIFFINF</code></td><td>Total price difference index value *</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>STTRANSREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>MAINUNITREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/15-maliyet.md#lg_xxx_xx_prdcost">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_PRDCOST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

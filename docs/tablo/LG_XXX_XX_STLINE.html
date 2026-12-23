@@ -6,6 +6,8 @@
 <title>LG_XXX_XX_STLINE tablosu: Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları | Logo GO</title>
 <meta name="description" content="Logo GO LG_XXX_XX_STLINE tablosu: Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları. 310 alanın Türkçe açıklaması ve tipi: LOGICALREF, STOCKREF, LINETYPE, PREVLINEREF, PREVLINENO, DETLINE.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_STLINE.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_STLINE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html"}]}</script>
@@ -42,7 +44,7 @@
 <tr><td><code>DESTPOLNREF</code></td><td>Hedef İş Emri Referansı</td><td>int</td></tr>
 <tr><td><code>FACTORYNR</code></td><td>Fabrika Numarası</td><td>smallint</td></tr>
 <tr><td><code>IOCODE</code></td><td>Girdi/Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı)</td><td>smallint</td></tr>
-<tr><td><code>STFICHEREF</code></td><td>Malzeme Fiş Türü</td><td>int</td></tr>
+<tr><td><code>STFICHEREF</code></td><td>Malzeme fişi referansı</td><td>int</td></tr>
 <tr><td><code>STFICHELNNO</code></td><td>Malzeme Fişi Satır Numarası</td><td>smallint</td></tr>
 <tr><td><code>INVOICEREF</code></td><td>Fatura referansı</td><td>int</td></tr>
 <tr><td><code>INVOICELNNO</code></td><td>Fatura Satır Numarası</td><td>smallint</td></tr>
@@ -54,7 +56,7 @@
 <tr><td><code>VATACCREF</code></td><td>KDV hesabı referansı</td><td>int</td></tr>
 <tr><td><code>VATCENTERREF</code></td><td>KDV masraf merkezi referansı</td><td>int</td></tr>
 <tr><td><code>PRACCREF</code></td><td>Promosyon hesabı referansı</td><td>int</td></tr>
-<tr><td><code>PRCENTERREF</code></td><td>Promosyom masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PRCENTERREF</code></td><td>Promosyon masraf merkezi referansı</td><td>int</td></tr>
 <tr><td><code>PRVATACCREF</code></td><td>Promosyon KDV&#x27;si muhasebe hesabı referansı</td><td>int</td></tr>
 <tr><td><code>PRVATCENREF</code></td><td>Promosyon KDV&#x27;si masraf merkezi referansı</td><td>int</td></tr>
 <tr><td><code>PROMREF</code></td><td>Promosyon kartı referansı</td><td>int</td></tr>
@@ -100,8 +102,8 @@
 <tr><td><code>CANCELLED</code></td><td>İptal Edilmiş (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
 <tr><td><code>LINENET</code></td><td>Net Satır Toplamı</td><td>float</td></tr>
 <tr><td><code>DISTADDEXP</code></td><td>Satıra Dağıtılan Ek Masraf</td><td>float</td></tr>
-<tr><td><code>FADACCREF</code></td><td>Sabit Kiymet Birikmiş Amortisman Hesabı</td><td>int</td></tr>
-<tr><td><code>FADCENTERREF</code></td><td>Sabit Kiymet Birikmiş Amortisman Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>FADACCREF</code></td><td>Sabit Kıymet Birikmiş Amortisman Hesabı</td><td>int</td></tr>
+<tr><td><code>FADCENTERREF</code></td><td>Sabit Kıymet Birikmiş Amortisman Masraf Merkezi referansı</td><td>int</td></tr>
 <tr><td><code>FARACCREF</code></td><td>Sabit Kıymet Değerleme Hesabı</td><td>int</td></tr>
 <tr><td><code>FARCENTERREF</code></td><td>Sabit Kıymet Amortisman Değerleme Masraf Merkezi referansı</td><td>int</td></tr>
 <tr><td><code>DIFFPRICE</code></td><td>Fiyat farkı toplamı</td><td>float</td></tr>
@@ -171,7 +173,7 @@
 <tr><td><code>STDUNITCOST</code></td><td>Standart malzeme maliyeti</td><td>float</td></tr>
 <tr><td><code>STDRPUNITCOST</code></td><td>Standart malzeme maliyeti (RD)</td><td>float</td></tr>
 <tr><td><code>COSTDIFFACCREF</code></td><td>Ayrıntılı Açıklama İçerir</td><td>int</td></tr>
-<tr><td><code>COSTDIFFCENREF</code></td><td>Ek Vergi İndirim Tutarı</td><td>int</td></tr>
+<tr><td><code>COSTDIFFCENREF</code></td><td>Maliyet farkı masraf merkezi referansı</td><td>int</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Ayrıntılı Açıklama İçerir</td><td>smallint</td></tr>
 <tr><td><code>ADDTAXDISCAMOUNT</code></td><td>Ek Vergi İndirim Tutarı</td><td>float</td></tr>
 <tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi</td><td>varchar (25)</td></tr>
@@ -385,7 +387,7 @@
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_xx_stline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
-<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/LG_XXX_XX_STLINE.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>
 </body>

@@ -1,0 +1,18 @@
+# Changes
+
+[← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
+
+## 1.2.0 (2026-12-23)
+
+- English version added: table and field descriptions, guides, 18 reports and the search page
+
+## 1.1.0 (2026-12-23)
+
+- 88 new tables and 33 `LV_` views with their columns
+- Marks updated with new GO sources: tables seen in GO rose from 42 to 81 (11 of them are views)
+- New `‡` mark for tables and fields seen only in sources shared by GO and Tiger
+- 4 new reports: stock below level, sales by salesperson, account statement, monthly G/L account activity
+
+## 1.0.0 (2026-12-23)
+
+- First version: 23 modules, 200 tables, 14 ready-made reports

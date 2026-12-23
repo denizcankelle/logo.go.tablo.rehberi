@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L_MESSAGES table: User messages | Logo GO</title>
+<meta name="description" content="Logo GO table L_MESSAGES: User messages. Descriptions and types of its 19 fields: LOGICALREF, PRIORITY, READFLAG, SENDEDCOPY, DATE_, FROMUSERNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_MESSAGES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_MESSAGES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_MESSAGES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "L_MESSAGES", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_MESSAGES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m22">System and Administration</a></nav>
+<h1><code>L_MESSAGES</code> table</h1>
+<p>User messages *. Part of the System and Administration module in the Logo GO database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority *</td><td>smallint</td></tr>
+<tr><td><code>READFLAG</code></td><td>Read flag *</td><td>smallint</td></tr>
+<tr><td><code>SENDEDCOPY</code></td><td>Sent copy *</td><td>smallint</td></tr>
+<tr><td><code>DATE_</code></td><td>Date *</td><td>datetime</td></tr>
+<tr><td><code>FROMUSERNR</code></td><td>Sending user number *</td><td>smallint</td></tr>
+<tr><td><code>FROMUSER</code></td><td>Sending user *</td><td>varchar</td></tr>
+<tr><td><code>TOUSERNR</code></td><td>Receiving user number *</td><td>smallint</td></tr>
+<tr><td><code>TOUSER</code></td><td>Receiving user *</td><td>varchar</td></tr>
+<tr><td><code>SUBJECT</code></td><td>Subject *</td><td>varchar</td></tr>
+<tr><td><code>TIME_</code></td><td>Time *</td><td>int</td></tr>
+<tr><td><code>LDATA</code></td><td>Binary data content *</td><td>image</td></tr>
+<tr><td><code>RELATEDNO</code></td><td>Related record number *</td><td>varchar</td></tr>
+<tr><td><code>FIRMNR</code></td><td>Company number *</td><td>smallint</td></tr>
+<tr><td><code>RELATEDTYP</code></td><td>Related record type *</td><td>smallint</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Card type *</td><td>smallint</td></tr>
+<tr><td><code>RELATEDREF</code></td><td>Related record reference *</td><td>int</td></tr>
+<tr><td><code>OPERATIONMSG</code></td><td>Operation message *</td><td>varchar</td></tr>
+<tr><td><code>OPERATIONTYP</code></td><td>Transaction type *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>FROMUSERNR; TOUSERNR; DATE_ + TIME_ + PRIORITY</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/23-sistem.md#l_messages">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/L_MESSAGES.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

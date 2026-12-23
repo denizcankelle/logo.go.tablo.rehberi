@@ -1,0 +1,20 @@
+-- Stock below level
+-- Materials whose actual stock has fallen below the minimum or safety level defined for the warehouse.
+-- The levels are in the INVDEF table; a material is not listed if no level is defined for the warehouse.
+WITH STOCK AS (
+    SELECT STOCKREF, INVENNO, SUM(ONHAND) AS ACTUAL_STOCK
+    FROM LV_001_01_STINVTOT
+    WHERE INVENNO <> -1
+    GROUP BY STOCKREF, INVENNO
+)
+SELECT m.CODE AS MATERIAL_CODE, m.NAME AS MATERIAL_NAME, d.INVENNO AS WAREHOUSE_NO,
+       COALESCE(s.ACTUAL_STOCK, 0) AS ACTUAL_STOCK,
+       d.MINLEVEL AS MIN_LEVEL, d.SAFELEVEL AS SAFETY_LEVEL, d.MAXLEVEL AS MAX_LEVEL,
+       CASE WHEN COALESCE(s.ACTUAL_STOCK, 0) < d.MINLEVEL THEN 'Below minimum'
+            ELSE 'Below safety level' END AS STOCK_STATUS
+FROM LG_001_INVDEF d
+JOIN LG_001_ITEMS m ON m.LOGICALREF = d.ITEMREF
+LEFT JOIN STOCK s ON s.STOCKREF = d.ITEMREF AND s.INVENNO = d.INVENNO
+WHERE d.INVENNO <> -1
+  AND (COALESCE(s.ACTUAL_STOCK, 0) < d.MINLEVEL OR COALESCE(s.ACTUAL_STOCK, 0) < d.SAFELEVEL)
+ORDER BY m.CODE, d.INVENNO;

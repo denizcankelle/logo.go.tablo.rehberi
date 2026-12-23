@@ -1,0 +1,39 @@
+name: Fix a description (English)
+description: Report a wrong or missing table or field description.
+title: "Fix: "
+body:
+  - type: markdown
+    attributes:
+      value: Do not share real customer data, passwords or connection details.
+  - type: input
+    id: table
+    attributes:
+      label: Table
+      placeholder: LG_XXX_XX_INVOICE
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field
+      description: Leave empty if the fix is about the table itself.
+      placeholder: TRCODE
+  - type: textarea
+    id: description
+    attributes:
+      label: Correct description
+      description: If the field holds codes, list the codes and their meanings too.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: GO version
+      placeholder: GO 3 2.88 or GO Wings 2.98
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How do you know?
+      description: For example, I tried it in the program, official documentation, my own report.

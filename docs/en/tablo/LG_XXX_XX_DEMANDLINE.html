@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DEMANDLINE table: Demand slip lines | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_DEMANDLINE: Demand slip lines. Descriptions and types of its 64 fields: LOGICALREF, DEMANDFICHEREF, ITEMREF, CLIENTREF, AMOUNT, MEETAMNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DEMANDLINE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m4">Orders, Requisitions and Quotations</a></nav>
+<h1><code>LG_XXX_XX_DEMANDLINE</code> table</h1>
+<p>Demand slip lines *. Part of the Orders, Requisitions and Quotations module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_DEMANDLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>DEMANDFICHEREF</code></td><td>Demand slip reference *</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material reference *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer card reference *</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount *</td><td>float</td></tr>
+<tr><td><code>MEETAMNT</code></td><td>Shipped quantity *</td><td>float</td></tr>
+<tr><td><code>CANCAMOUNT</code></td><td>Unit set logical reference *</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit set logical reference *</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Unit set logical reference *</td><td>int</td></tr>
+<tr><td><code>UINFO1 … UINFO8</code></td><td>Conversion factor (8 fields) *</td><td>float</td></tr>
+<tr><td><code>MEETTYPE</code></td><td>Fulfillment method (0=Purchase order; 1=Production order; 2=Warehouse transfer slip) *</td><td>smallint</td></tr>
+<tr><td><code>PROCUREDATE</code></td><td>Procurement date *</td><td>datetime</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Source warehouse number *</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Branch *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department *</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number *</td><td>smallint</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Product BOM reference *</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Product BOM revision reference *</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (17)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description *</td><td>varchar (51)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Payment plan logical reference *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type *</td><td>smallint</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CPSTFLAG</code></td><td>Mixed package line *</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detail line *</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Material reference *</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Parent material class line number *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>USERNAME</code></td><td>User name *</td><td>varchar (25)</td></tr>
+<tr><td><code>FICHEDATE</code></td><td>Slip date *</td><td>datetime</td></tr>
+<tr><td><code>MRPLINEREF</code></td><td>MRPLINEREF reference *</td><td>int</td></tr>
+<tr><td><code>MRPHEADREF</code></td><td>MRPHEADREF reference *</td><td>int</td></tr>
+<tr><td><code>ALTITEMUSE</code></td><td>Use of alternative materials *</td><td>smallint</td></tr>
+<tr><td><code>MRPHEADTYPE</code></td><td>Demand/proposal planning type (1=MPS 2=MRP) *</td><td>smallint</td></tr>
+<tr><td><code>ORDPEGUSE</code></td><td>Purchase order links *</td><td>smallint</td></tr>
+<tr><td><code>ORDPEGAMOUNT</code></td><td>Purchase order link quantity *</td><td>float</td></tr>
+<tr><td><code>PRICE</code></td><td>Unit price *</td><td>float</td></tr>
+<tr><td><code>PROCURETIME</code></td><td>Procurement date *</td><td>int</td></tr>
+<tr><td><code>INVUSEPARAM</code></td><td>0: All warehouses are checked, 1: Selected warehouses are checked *</td><td>smallint</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Production order reference *</td><td>int</td></tr>
+<tr><td><code>POLINEREF</code></td><td>Production order line reference *</td><td>int</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>Work order reference *</td><td>int</td></tr>
+<tr><td><code>PLNSTFCREF</code></td><td>Material slip reference *</td><td>int</td></tr>
+<tr><td><code>PLNSTLREF</code></td><td>Material transaction reference *</td><td>int</td></tr>
+<tr><td><code>PLNFICHEPER</code></td><td>Planned slip period *</td><td>smallint</td></tr>
+<tr><td><code>REALSRCINDEX</code></td><td>Demand line source warehouse *</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference *</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+<tr><td><code>CRSACCOUNTREF</code></td><td>Offset account reference *</td><td>int</td></tr>
+<tr><td><code>CRSCENTERREF</code></td><td>Offset cost center reference *</td><td>int</td></tr>
+<tr><td><code>CRSPROJECTREF</code></td><td>Offset project reference *</td><td>int</td></tr>
+<tr><td><code>PRCURR</code></td><td>Pricing currency type *</td><td>smallint</td></tr>
+<tr><td><code>PRPRICE</code></td><td>Price (pricing currency) *</td><td>float</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference *</td><td>int</td></tr>
+<tr><td><code>MEETWITHSTOCK</code></td><td>Fulfill from stock *</td><td>smallint</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Slip type *</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>PRODORDTYP</code></td><td>Production order type *</td><td>smallint</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>BOM type *</td><td>smallint</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td>Purchase/sales price card reference *</td><td>int</td></tr>
+<tr><td><code>FRCLINEREF</code></td><td>Forecast line reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_DEMANDPEGGING.html"><code>LG_XXX_XX_DEMANDPEGGING</code></a></p>
+<h2>Indexes</h2>
+<p>DEMANDFICHEREF + LINENO_; PROCUREDATE; DEMANDFICHEREF + PREVLINEREF + PREVLINENO; FICHEDATE; BOMREVREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/05-siparis-ve-talep.md#lg_xxx_xx_demandline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_DEMANDLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

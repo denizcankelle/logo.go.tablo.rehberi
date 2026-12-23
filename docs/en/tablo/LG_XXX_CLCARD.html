@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_CLCARD table: Customer/vendor account cards | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_CLCARD: Customer/vendor account cards. Descriptions and types of its 114 fields: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CLCARD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_CLCARD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CLCARD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_CLCARD", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CLCARD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m2">Customer/vendor account</a></nav>
+<h1><code>LG_XXX_CLCARD</code> table</h1>
+<p>Customer/vendor account cards. Part of the Customer/vendor account module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_CLCARD</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Status (0: In use, 1: Not in use)</td><td>smallint</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Card type (1: Customer, 2: Vendor, 3: Customer and vendor)</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Customer/vendor account code</td><td>varchar (17)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Customer/vendor account title</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>ADDR1</code></td><td>Address line 1</td><td>varchar (51)</td></tr>
+<tr><td><code>ADDR2</code></td><td>Address line 2</td><td>varchar (51)</td></tr>
+<tr><td><code>CITY</code></td><td>City name</td><td>varchar (21)</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Country name ‡</td><td>varchar (21)</td></tr>
+<tr><td><code>POSTCODE</code></td><td>Postal code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>TELNRS1</code></td><td>Phone number 1</td><td>varchar (16)</td></tr>
+<tr><td><code>TELNRS2</code></td><td>Phone number 2</td><td>varchar (16)</td></tr>
+<tr><td><code>FAXNR</code></td><td>Fax number ‡</td><td>varchar (16)</td></tr>
+<tr><td><code>TAXNR</code></td><td>Tax number</td><td>varchar (16)</td></tr>
+<tr><td><code>TAXOFFICE</code></td><td>Tax office</td><td>varchar (16)</td></tr>
+<tr><td><code>INCHARGE</code></td><td>Contact person</td><td>varchar (21)</td></tr>
+<tr><td><code>DISCRATE</code></td><td>Discount percentage *</td><td>float</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference *</td><td>int</td></tr>
+<tr><td><code>PAYMENTREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>EMAILADDR</code></td><td>E-mail address</td><td>varchar (31)</td></tr>
+<tr><td><code>WEBADDR</code></td><td>Website address</td><td>varchar (41)</td></tr>
+<tr><td><code>WARNMETHOD</code></td><td>Reminder method *</td><td>smallint</td></tr>
+<tr><td><code>WARNEMAILADDR</code></td><td>E-mail address (reminder) *</td><td>varchar (31)</td></tr>
+<tr><td><code>WARNFAXNR</code></td><td>Fax number *</td><td>varchar (16)</td></tr>
+<tr><td><code>CLANGUAGE</code></td><td>Language *</td><td>smallint</td></tr>
+<tr><td><code>VATNR</code></td><td>VAT number *</td><td>varchar (33)</td></tr>
+<tr><td><code>BLOCKED</code></td><td>Blocked status. The source says 0: yes, 1: no; this may be reversed, please verify *</td><td>smallint</td></tr>
+<tr><td><code>BANKBRANCHS1 … BANKBRANCHS7</code></td><td>Bank branch number (7 fields) *</td><td>varchar (17)</td></tr>
+<tr><td><code>BANKACCOUNTS1 … BANKACCOUNTS7</code></td><td>Bank account number (7 fields) *</td><td>varchar (17)</td></tr>
+<tr><td><code>DELIVERYMETHOD</code></td><td>Delivery method *</td><td>varchar (13)</td></tr>
+<tr><td><code>DELIVERYFIRM</code></td><td>Carrier *</td><td>varchar (13)</td></tr>
+<tr><td><code>CCURRENCY</code></td><td>Currency type ‡</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>EDINO</code></td><td>Data transfer no.</td><td>varchar (25)</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
+<tr><td><code>PAYMENTPROC</code></td><td>Debt tracking (0: foreign currency (1: mixed)) *</td><td>smallint</td></tr>
+<tr><td><code>CRATEDIFFPROC</code></td><td>Unclear *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>PPGROUPCODE</code></td><td>Payment plan group code *</td><td>varchar (11)</td></tr>
+<tr><td><code>PPGROUPREF</code></td><td>Payment plan group reference *</td><td>int</td></tr>
+<tr><td><code>TAXOFFCODE</code></td><td>Tax office code *</td><td>varchar (17)</td></tr>
+<tr><td><code>TOWNCODE</code></td><td>District code *</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWN</code></td><td>District name</td><td>varchar (51)</td></tr>
+<tr><td><code>DISTRICTCODE</code></td><td>Neighborhood code *</td><td>varchar (13)</td></tr>
+<tr><td><code>DISTRICT</code></td><td>Neighborhood name</td><td>varchar (51)</td></tr>
+<tr><td><code>CITYCODE</code></td><td>City code *</td><td>varchar (13)</td></tr>
+<tr><td><code>COUNTRYCODE</code></td><td>Country code *</td><td>varchar (13)</td></tr>
+<tr><td><code>ORDSENDMETHOD</code></td><td>Order form sending method *</td><td>smallint</td></tr>
+<tr><td><code>ORDSENDEMAILADDR</code></td><td>Order form sending (e-mail address) *</td><td>varchar (31)</td></tr>
+<tr><td><code>ORDSENDFAXNR</code></td><td>Order form sending (fax number) *</td><td>varchar (16)</td></tr>
+<tr><td><code>DSPSENDMETHOD</code></td><td>Delivery note form sending method *</td><td>smallint</td></tr>
+<tr><td><code>DSPSENDEMAILADDR</code></td><td>Delivery note form sending (e-mail address) *</td><td>varchar (31)</td></tr>
+<tr><td><code>DSPSENDFAXNR</code></td><td>Delivery note form sending (fax number) *</td><td>varchar (16)</td></tr>
+<tr><td><code>INVSENDMETHOD</code></td><td>Invoice sending method *</td><td>smallint</td></tr>
+<tr><td><code>INVSENDEMAILADDR</code></td><td>Invoice sending (e-mail) *</td><td>varchar (31)</td></tr>
+<tr><td><code>INVSENDFAXNR</code></td><td>Invoice sending (fax) *</td><td>varchar (16)</td></tr>
+<tr><td><code>SUBSCRIBERSTAT</code></td><td>Subscriber status *</td><td>smallint</td></tr>
+<tr><td><code>SUBSCRIBEREXT</code></td><td>Additional subscriber information *</td><td>varchar (17)</td></tr>
+<tr><td><code>AUTOPAIDBANK</code></td><td>Automatic payment bank code *</td><td>varchar (25)</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Payment type *</td><td>smallint</td></tr>
+<tr><td><code>LASTSENDREMLEV</code></td><td>Reminder level *</td><td>int</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>1: Accessible in e-business, 2: Accessible at points of sale *</td><td>int</td></tr>
+<tr><td><code>ORDSENDFORMAT</code></td><td>Order form sending format *</td><td>smallint</td></tr>
+<tr><td><code>DSPSENDFORMAT</code></td><td>Delivery note form sending format *</td><td>smallint</td></tr>
+<tr><td><code>INVSENDFORMAT</code></td><td>Invoice sending format *</td><td>smallint</td></tr>
+<tr><td><code>REMSENDFORMAT</code></td><td>Reminder form sending format *</td><td>smallint</td></tr>
+<tr><td><code>STORECREDITCARDNO</code></td><td>Store credit card no. *</td><td>varchar (17)</td></tr>
+<tr><td><code>CLORDFREQ</code></td><td>Order frequency (days) *</td><td>smallint</td></tr>
+<tr><td><code>ORDDAY</code></td><td>Order days *</td><td>smallint</td></tr>
+<tr><td><code>LOGOID</code></td><td>Logo ID *</td><td>varchar (25)</td></tr>
+<tr><td><code>LIDCONFIRMED</code></td><td>Should the Logo ID be approved? (Yes / No) *</td><td>smallint</td></tr>
+<tr><td><code>EXPREGNO</code></td><td>Export association plate number *</td><td>varchar (25)</td></tr>
+<tr><td><code>EXPDOCNO</code></td><td>Export document number *</td><td>varchar (25)</td></tr>
+<tr><td><code>EXPBUSTYPREF</code></td><td>Export port permit *</td><td>int</td></tr>
+<tr><td><code>INVPRINTCNT</code></td><td>Invoice print count *</td><td>smallint</td></tr>
+<tr><td><code>PIECEORDINFLICT</code></td><td>Partial order delivery *</td><td>smallint</td></tr>
+<tr><td><code>COLLECTINVOICING</code></td><td>Collective invoicing *</td><td>smallint</td></tr>
+<tr><td><code>EBUSDATASENDTYPE</code></td><td>E-business data sending information *</td><td>smallint</td></tr>
+<tr><td><code>INISTATUSFLAGS</code></td><td>Default value for bank slips and sales invoices *</td><td>int</td></tr>
+<tr><td><code>SLSORDERSTATUS</code></td><td>Sets the status given to order transactions received from the customer/vendor through LDX. *</td><td>smallint</td></tr>
+<tr><td><code>SLSORDERPRICE</code></td><td>Sets the status given to order transactions received from the customer/vendor through LDX. *</td><td>smallint</td></tr>
+<tr><td><code>LTRSENDMETHOD</code></td><td>Letter sending method *</td><td>smallint</td></tr>
+<tr><td><code>LTRSENDEMAILADDR</code></td><td>E-mail address *</td><td>varchar (31)</td></tr>
+<tr><td><code>LTRSENDFAXNR</code></td><td>Fax number *</td><td>varchar (16)</td></tr>
+<tr><td><code>LTRSENDFORMAT</code></td><td>Letter sending format *</td><td>smallint</td></tr>
+<tr><td><code>IMAGEINC</code></td><td>Image *</td><td>smallint</td></tr>
+<tr><td><code>CELLPHONE</code></td><td>Mobile phone no.</td><td>varchar</td></tr>
+<tr><td><code>SAMEITEMCODEUSE</code></td><td>The same material codes will be used *</td><td>smallint</td></tr>
+<tr><td><code>STATECODE</code></td><td>State code *</td><td>varchar (13)</td></tr>
+<tr><td><code>STATENAME</code></td><td>State name *</td><td>varchar (41)</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference *</td><td>int</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar</td></tr>
+<tr><td><code>SPECODE3</code></td><td>Special code 3</td><td>varchar</td></tr>
+<tr><td><code>SPECODE4</code></td><td>Special code 4</td><td>varchar</td></tr>
+<tr><td><code>SPECODE5</code></td><td>Special code 5</td><td>varchar</td></tr>
+<tr><td><code>NAME</code></td><td>First name (sole proprietorship) ‡</td><td>varchar</td></tr>
+<tr><td><code>SURNAME</code></td><td>Last name (sole proprietorship) ‡</td><td>varchar</td></tr>
+<tr><td><code>TCKNO</code></td><td>Turkish national ID number</td><td>varchar</td></tr>
+<tr><td><code>ISPERSCOMP</code></td><td>Sole proprietorship (0: No, 1: Yes; if yes, TCKNO is used instead of the tax number) *</td><td>smallint</td></tr>
+<tr><td><code>ACCEPTEINV</code></td><td>Registered e-invoice (e-Fatura) user (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>EMAILADDR2</code></td><td>E-mail address 2 *</td><td>varchar</td></tr>
+<tr><td><code>EMAILADDR3</code></td><td>E-mail address 3 *</td><td>varchar</td></tr>
+<tr><td><code>LONGITUDE</code></td><td>Longitude *</td><td>varchar</td></tr>
+<tr><td><code>LATITUTE</code></td><td>Latitude (the field name is spelled this way in the database too) *</td><td>varchar</td></tr>
+<tr><td><code>TELCODES1</code></td><td>Area code of phone number 1</td><td>varchar</td></tr>
+<tr><td><code>DBSLIMIT1 … DBSLIMIT7</code></td><td>Bank DBS (direct debit system) limits †</td><td>-</td></tr>
+<tr><td><code>DBSTOTAL1 … DBSTOTAL7</code></td><td>Bank DBS (direct debit system) totals †</td><td>-</td></tr>
+<tr><td><code>FAXCODE</code></td><td>Fax area code ‡</td><td>varchar</td></tr>
+<tr><td><code>DEFINITION2</code></td><td>Customer/vendor account title 2 ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>BANKNAMES1 … BANKNAMES2</code></td><td>Bank names ‡</td><td>-</td></tr>
+<tr><td><code>BANKIBANS1 … BANKIBANS2</code></td><td>Bank IBANs ‡</td><td>-</td></tr>
+<tr><td><code>BANKBICS1 … BANKBICS2</code></td><td>Bank BIC (SWIFT) codes ‡</td><td>-</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PAYMENTREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>PPGROUPREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td><a href="LG_XXX_WFTASK.html"><code>LG_XXX_WFTASK</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_CLTOTFIL.html"><code>LG_XXX_XX_CLTOTFIL</code></a>, <a href="LG_XXX_XX_CLRNUMS.html"><code>LG_XXX_XX_CLRNUMS</code></a>, <a href="LG_XXX_CLINTEL.html"><code>LG_XXX_CLINTEL</code></a>, <a href="LG_XXX_SHIPINFO.html"><code>LG_XXX_SHIPINFO</code></a>, <a href="LG_XXX_XX_REMINDHIST.html"><code>LG_XXX_XX_REMINDHIST</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_INVOICEINTEL.html"><code>LG_XXX_XX_INVOICEINTEL</code></a>, <a href="LG_XXX_XX_INSTALCARD.html"><code>LG_XXX_XX_INSTALCARD</code></a>, <a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_ASCOND.html"><code>LG_XXX_ASCOND</code></a>, <a href="LG_XXX_SLSCLREL.html"><code>LG_XXX_SLSCLREL</code></a>, <a href="LG_SLSCLREL.html"><code>LG_SLSCLREL</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_CRDACREF.html"><code>LG_XXX_CRDACREF</code></a>, <a href="LG_XXX_SUPPASGN.html"><code>LG_XXX_SUPPASGN</code></a>, <a href="LV_XXX_XX_GNTOTCL.html"><code>LV_XXX_XX_GNTOTCL</code></a>, <a href="LV_XXX_XX_CLTOTFIL.html"><code>LV_XXX_XX_CLTOTFIL</code></a>, <a href="LV_XXX_XX_CLTOTFILV1.html"><code>LV_XXX_XX_CLTOTFILV1</code></a>, <a href="LV_XXX_XX_CLEKSTRE.html"><code>LV_XXX_XX_CLEKSTRE</code></a>, <a href="LV_XXX_XX_TRDGRP.html"><code>LV_XXX_XX_TRDGRP</code></a></p>
+<h2>Indexes</h2>
+<p>CODE (unique); DEFINITION_ + LOGICALREF; ACTIVE + CODE; ACTIVE + DEFINITION_ + LOGICALREF; SITEID + ORGLOGICREF + LOGICALREF; EDINO + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/03-cari.md#lg_xxx_clcard">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_CLCARD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

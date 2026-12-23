@@ -506,7 +506,7 @@ Cari hesap risk bilgileri ve toplamları
 | `REPRISKBALANCED` | float |  | RD ayarlanmış risk * |
 | `REPPS` | float |  | RD protestolu senetler * |
 | `REPKC` | float |  | RD karşılıksız çekler * |
-| `ORDRISKTOTAL` | float |  | Sipariş risk limiti * |
+| `ORDRISKTOTAL` | float |  | Sipariş risk toplamı * |
 | `ORDRISKTOTALSUGG` | float |  | Sipariş risk limiti (öneri) * |
 | `REPORDRISKTOTAL` | float |  | RD sipariş risk toplamı * |
 | `REPORDRISKTOTALSUGG` | float |  | RD sipariş risk toplamı (öneri) * |

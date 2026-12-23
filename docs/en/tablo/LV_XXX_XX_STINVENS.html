@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_XX_STINVENS table: Sales and purchase totals of the material by warehouse and month. Replaced the old `LG_XXX_XX_STINVENS` table | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_XX_STINVENS: Sales and purchase totals of the material by warehouse and month. Replaced the old `LG_XXX_XX_STINVENS` table. Descriptions and types of its 20 fields: LOGICALREF, STOCKREF, INVENNO, MONTH_, SALES_AMOUNT, SALES_CASHAMNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_STINVENS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_XX_STINVENS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_STINVENS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_XX_STINVENS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_STINVENS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_XX_STINVENS</code> table</h1>
+<p>Sales and purchase totals of the material by warehouse and month. Replaced the old <code>LG_XXX_XX_STINVENS</code> table. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_STINVENS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record reference ‡</td><td>int</td></tr>
+<tr><td><code>STOCKREF</code></td><td>Material reference ITEMS ‡</td><td>int</td></tr>
+<tr><td><code>INVENNO</code></td><td>Warehouse number ‡</td><td>int</td></tr>
+<tr><td><code>MONTH_</code></td><td>Month ‡</td><td>int</td></tr>
+<tr><td><code>SALES_AMOUNT</code></td><td>Sales quantity ‡</td><td>float</td></tr>
+<tr><td><code>SALES_CASHAMNT</code></td><td>Sales amount ‡</td><td>float</td></tr>
+<tr><td><code>SALES_CURRAMNT</code></td><td>Sales amount (RC) ‡</td><td>float</td></tr>
+<tr><td><code>SALES_VATAMNT</code></td><td>Sales VAT amount ‡</td><td>float</td></tr>
+<tr><td><code>SALES_DISCAMNT</code></td><td>Sales discount amount ‡</td><td>float</td></tr>
+<tr><td><code>SALES_RETAMNT</code></td><td>Sales return amount ‡</td><td>float</td></tr>
+<tr><td><code>PURCHASES_AMOUNT</code></td><td>Purchase quantity ‡</td><td>float</td></tr>
+<tr><td><code>PURCHASES_CASHAMNT</code></td><td>Purchase amount ‡</td><td>float</td></tr>
+<tr><td><code>PURCHASES_CURRAMNT</code></td><td>Purchase amount (RC) ‡</td><td>float</td></tr>
+<tr><td><code>PURCHASES_VATAMNT</code></td><td>Purchase VAT amount ‡</td><td>float</td></tr>
+<tr><td><code>PURCHASES_DISCAMNT</code></td><td>Purchase discount amount ‡</td><td>float</td></tr>
+<tr><td><code>PURCHASES_RETAMNT</code></td><td>Purchase return amount ‡</td><td>float</td></tr>
+<tr><td><code>YEAR_</code></td><td>Year ‡</td><td>int</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Material variant reference ‡</td><td>int</td></tr>
+<tr><td><code>MTRLINC</code></td><td>Contains the material ‡</td><td>int</td></tr>
+<tr><td><code>VIRTUALINVEN</code></td><td>Virtual warehouse information ‡</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>VARIANTREF</code></td><td><a href="LG_XXX_VARIANT.html"><code>LG_XXX_VARIANT</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_stinvens">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_XX_STINVENS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

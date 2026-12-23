@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_SLTRANS table: Serial/lot and storage location transactions | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_SLTRANS: Serial/lot and storage location transactions. Descriptions and types of its 50 fields: LOGICALREF, STFICHEREF, STTRANSREF, INTRANSREF, INSLTRANSREF, INSLAMOUNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_SLTRANS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_SLTRANS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_SLTRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_SLTRANS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_SLTRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m0">Material Management</a></nav>
+<h1><code>LG_XXX_XX_SLTRANS</code> table</h1>
+<p>Serial/lot and storage location transactions. Part of the Material Management module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_SLTRANS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number ‡</td><td>int</td></tr>
+<tr><td><code>STFICHEREF</code></td><td>Material slip reference</td><td>int</td></tr>
+<tr><td><code>STTRANSREF</code></td><td>Material transaction reference</td><td>int</td></tr>
+<tr><td><code>INTRANSREF</code></td><td>Receipt material transaction reference ‡</td><td>int</td></tr>
+<tr><td><code>INSLTRANSREF</code></td><td>Receipt lot/serial/storage location transaction reference *</td><td>int</td></tr>
+<tr><td><code>INSLAMOUNT</code></td><td>Quantity (receipt transaction unit) *</td><td>float</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference ‡</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date *</td><td>datetime</td></tr>
+<tr><td><code>IOCODE</code></td><td>Input/output code (1: Input; 2: Input from warehouse; 3: Output from warehouse; 4: Output) ‡</td><td>smallint</td></tr>
+<tr><td><code>INVENNO</code></td><td>Warehouse number</td><td>smallint</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Linked slip type ‡</td><td>smallint</td></tr>
+<tr><td><code>SLTYPE</code></td><td>Lot/serial type (1: Lot; 2: Serial) *</td><td>smallint</td></tr>
+<tr><td><code>SLREF</code></td><td>Lot/serial record reference</td><td>int</td></tr>
+<tr><td><code>LOCREF</code></td><td>Storage location record reference *</td><td>int</td></tr>
+<tr><td><code>MAINAMOUNT</code></td><td>Quantity (main unit) *</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference ‡</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity (line unit) *</td><td>float</td></tr>
+<tr><td><code>REMAMOUNT</code></td><td>Remaining quantity in main unit ‡</td><td>float</td></tr>
+<tr><td><code>REMLNUNITAMNT</code></td><td>Remaining quantity in line unit ‡</td><td>float</td></tr>
+<tr><td><code>UINFO1</code></td><td>Conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Dimension coefficient (6 fields) *</td><td>float</td></tr>
+<tr><td><code>EXPDATE</code></td><td>Expiration date *</td><td>datetime</td></tr>
+<tr><td><code>RATESCORE</code></td><td>Score *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled *</td><td>smallint</td></tr>
+<tr><td><code>OUTCOST</code></td><td>Issue slip cost *</td><td>float</td></tr>
+<tr><td><code>OUTCOSTCURR</code></td><td>Issue slip cost in foreign currency *</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOST</code></td><td>Price difference cost *</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOSTCURR</code></td><td>Cost arising from the price difference (foreign currency) *</td><td>float</td></tr>
+<tr><td><code>SERIQCOK</code></td><td>Quality control result of the transaction (1: Conforming, 0: Nonconforming) *</td><td>smallint</td></tr>
+<tr><td><code>LPRODSTAT</code></td><td>Status (0: Actual, 1: Planned) *</td><td>smallint</td></tr>
+<tr><td><code>SOURCETYPE</code></td><td>Source type (0: Warehouse, 1: Workstation) *</td><td>smallint</td></tr>
+<tr><td><code>SOURCEWSREF</code></td><td>Source workstation reference *</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>DISTORDREF</code></td><td>Distribution order reference *</td><td>int</td></tr>
+<tr><td><code>DISTORDLNREF</code></td><td>Distribution order line reference *</td><td>int</td></tr>
+<tr><td><code>INDORDSLTRNREF</code></td><td>Lot/serial transaction reference in distribution *</td><td>int</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1 *</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2 *</td><td>float</td></tr>
+<tr><td><code>ATAXPRCOST</code></td><td>Additional tax cost *</td><td>float</td></tr>
+<tr><td><code>ATAXPRCOSTCURR</code></td><td>Additional tax cost (reporting currency) *</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index *</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center *</td><td>varchar (25)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description *</td><td>varchar (31)</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>Import/export slip type *</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO reference *</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>Import/export transaction order *</td><td>smallint</td></tr>
+<tr><td><code>MAINSLLNREF</code></td><td>Lot/serial transactions *</td><td>int</td></tr>
+<tr><td><code>MADEOFSHRED</code></td><td>Created by splitting (0: No; 1: Yes) *</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STFICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+<tr><td><code>STTRANSREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>INTRANSREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>INSLTRANSREF</code></td><td><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>SLREF</code></td><td><a href="LG_XXX_XX_SERILOTN.html"><code>LG_XXX_XX_SERILOTN</code></a></td><td></td></tr>
+<tr><td><code>LOCREF</code></td><td><a href="LG_XXX_LOCATION.html"><code>LG_XXX_LOCATION</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>STTRANSREF + LINENR; SLREF; ITEMREF + INVENNO + IOCODE + DATE_; INSLTRANSREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_xx_sltrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_SLTRANS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

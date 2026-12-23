@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logo GO tables: list of 321 tables with descriptions</title>
+<meta name="description" content="List of 321 Logo GO database tables with English descriptions, grouped by module.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./../sayfa.css">
+</head>
+<body>
+<main>
+<nav><a href="./">Logo GO Table Guide</a></nav>
+<h1>Logo GO tables</h1>
+<p>321 tables with field lists, grouped by module. Open a table to see its fields with English descriptions.</p>
+<p><a href="#m0">Material Management</a>, <a href="#m1">Units, Barcodes and Variants</a>, <a href="#m2">Customer/vendor account</a>, <a href="#m3">Invoice</a>, <a href="#m4">Orders, Requisitions and Quotations</a>, <a href="#m5">Prices, Sales Definitions and Campaigns</a>, <a href="#m6">Service</a>, <a href="#m7">Checks and Promissory Notes</a>, <a href="#m8">Cash Desk</a>, <a href="#m9">Banking and Loans</a>, <a href="#m10">Payments and Collections</a>, <a href="#m11">Collateral</a>, <a href="#m12">General Ledger</a>, <a href="#m13">Fixed Assets</a>, <a href="#m14">Cost</a>, <a href="#m15">Exports</a>, <a href="#m16">e-Documents</a>, <a href="#m17">Taxes and Tax Returns</a>, <a href="#m18">Project</a>, <a href="#m19">Workflow, Approvals and Scheduled Tasks</a>, <a href="#m20">General Definitions</a>, <a href="#m21">Documents, History and Report Design</a>, <a href="#m22">System and Administration</a>, <a href="#m23">Vendors and Vendor Evaluation</a>, <a href="#m24">LV Views</a></p>
+<h2 id="m0">Material Management</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>Material (stock item) cards</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td>Headers of material slips and delivery notes</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td>Material transactions; lines of invoices, delivery notes and material slips</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_STINVTOT.html"><code>LG_XXX_XX_STINVTOT</code></a></td><td>Daily warehouse totals of materials (replaced by the LV_XXX_XX_STINVTOT view in newer versions; this table is no longer written to)</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_STINVENS.html"><code>LG_XXX_XX_STINVENS</code></a></td><td>Monthly purchase/sales totals of materials (replaced by the LV_XXX_XX_STINVENS view in newer versions; this table is no longer written to)</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_GNTOTST.html"><code>LG_XXX_XX_GNTOTST</code></a></td><td>Overall totals of materials by warehouse (GO 3 and GO Wings queries read them from the LV_XXX_XX_GNTOTST view)</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_SERILOTN.html"><code>LG_XXX_XX_SERILOTN</code></a></td><td>Serial and lot number definitions</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a></td><td>Serial/lot and storage location transactions</td></tr>
+<tr><td><a href="tablo/LG_XXX_INVDEF.html"><code>LG_XXX_INVDEF</code></a></td><td>Warehouse-level parameters of the material (minimum, maximum, safety stock)</td></tr>
+<tr><td><a href="tablo/LG_XXX_LOCATION.html"><code>LG_XXX_LOCATION</code></a></td><td>Storage location definitions within a warehouse ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_ITEMSUBS.html"><code>LG_XXX_ITEMSUBS</code></a></td><td>Alternative (substitute) materials ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_ITMCLSAS.html"><code>LG_XXX_ITMCLSAS</code></a></td><td>Links between materials and material classes</td></tr>
+<tr><td><a href="tablo/LG_XXX_STCOMPLN.html"><code>LG_XXX_STCOMPLN</code></a></td><td>Mixed package lines ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_CHARCODE.html"><code>LG_XXX_CHARCODE</code></a></td><td>Material characteristic codes ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_CHARVAL.html"><code>LG_XXX_CHARVAL</code></a></td><td>Values that material characteristics can take ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_CHARASGN.html"><code>LG_XXX_CHARASGN</code></a></td><td>Characteristics assigned to the material ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_SELCHVAL.html"><code>LG_XXX_SELCHVAL</code></a></td><td>Characteristic values assigned to the material ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_MARK.html"><code>LG_XXX_MARK</code></a></td><td>Brand definitions</td></tr>
+<tr><td><a href="tablo/LG_XXX_MARKET.html"><code>LG_XXX_MARKET</code></a></td><td>Retail store data of the material (scale, aisle, VAT department) *</td></tr>
+<tr><td><a href="tablo/LG_XXX_WHLIST.html"><code>LG_XXX_WHLIST</code></a></td><td>Warehouse lists *</td></tr>
+<tr><td><a href="tablo/LG_XXX_CHARSET.html"><code>LG_XXX_CHARSET</code></a></td><td>Characteristic sets *</td></tr>
+<tr><td><a href="tablo/LG_XXX_CHARSETASGN.html"><code>LG_XXX_CHARSETASGN</code></a></td><td>Characteristics in a characteristic set *</td></tr>
+<tr><td><a href="tablo/LG_XXX_ITEMCATEGORY.html"><code>LG_XXX_ITEMCATEGORY</code></a></td><td>Material categories *</td></tr>
+<tr><td><a href="tablo/LG_XXX_ITEMCATEGORYLINE.html"><code>LG_XXX_ITEMCATEGORYLINE</code></a></td><td>Materials linked to a category *</td></tr>
+</tbody></table>
+<h2 id="m1">Units, Barcodes and Variants</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td>Unit sets</td></tr>
+<tr><td><a href="tablo/LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td>Units in a unit set</td></tr>
+<tr><td><a href="tablo/LG_XXX_UNITSETC.html"><code>LG_XXX_UNITSETC</code></a></td><td>Conversion factors between unit sets ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_ITMUNITA.html"><code>LG_XXX_ITMUNITA</code></a></td><td>Units, dimensions and usage areas assigned to the material</td></tr>
+<tr><td><a href="tablo/LG_XXX_UNITBARCODE.html"><code>LG_XXX_UNITBARCODE</code></a></td><td>Barcodes of material units</td></tr>
+<tr><td><a href="tablo/LG_XXX_BARCODETMP.html"><code>LG_XXX_BARCODETMP</code></a></td><td>Barcode templates *</td></tr>
+<tr><td><a href="tablo/LG_XXX_VARIANT.html"><code>LG_XXX_VARIANT</code></a></td><td>Material variants ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_VRNTCHARASGN.html"><code>LG_XXX_VRNTCHARASGN</code></a></td><td>Characteristic values assigned to a variant *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_GNTOTVRNT.html"><code>LG_XXX_XX_GNTOTVRNT</code></a></td><td>General totals of variants by warehouse *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_VRNTINVENS.html"><code>LG_XXX_XX_VRNTINVENS</code></a></td><td>Monthly purchase/sales totals of variants (replaced by the LV_XXX_XX_VRNTINVENS view in newer versions; this table is no longer written to)</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_VRNTINVTOT.html"><code>LG_XXX_XX_VRNTINVTOT</code></a></td><td>Daily warehouse totals of variants (replaced by the LV_XXX_XX_VRNTINVTOT view in newer versions; this table is no longer written to)</td></tr>
+<tr><td><a href="tablo/LG_XXX_VRNTGENERICINF.html"><code>LG_XXX_VRNTGENERICINF</code></a></td><td>Additional variant information *</td></tr>
+<tr><td><a href="tablo/LG_XXX_DISTTEMP.html"><code>LG_XXX_DISTTEMP</code></a></td><td>Distribution templates ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_DISTLINE.html"><code>LG_XXX_DISTLINE</code></a></td><td>Distribution template lines ‡</td></tr>
+</tbody></table>
+<h2 id="m2">Customer/vendor account</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>Customer/vendor account cards</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a></td><td>Headers of customer/vendor account slips</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a></td><td>Customer/vendor account transactions</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CLTOTFIL.html"><code>LG_XXX_XX_CLTOTFIL</code></a></td><td>Monthly debit/credit totals of customer/vendor accounts (replaced by the LV_XXX_XX_CLTOTFIL view in newer versions; this table is no longer written to)</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_GNTOTCL.html"><code>LG_XXX_XX_GNTOTCL</code></a></td><td>Overall totals of customer/vendor accounts (replaced by the LV_XXX_XX_GNTOTCL view in newer versions; this table is no longer written to)</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CLRNUMS.html"><code>LG_XXX_XX_CLRNUMS</code></a></td><td>Customer/vendor risk information and totals</td></tr>
+<tr><td><a href="tablo/LG_XXX_CLINTEL.html"><code>LG_XXX_CLINTEL</code></a></td><td>Customer/vendor credit intelligence ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_SHIPINFO.html"><code>LG_XXX_SHIPINFO</code></a></td><td>Shipping addresses of the customer/vendor account</td></tr>
+<tr><td><a href="tablo/LG_XXX_TRGPAR.html"><code>LG_XXX_TRGPAR</code></a></td><td>Customer risk parameters ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CLCOLLATRLRISK.html"><code>LG_XXX_XX_CLCOLLATRLRISK</code></a></td><td>Collateral risk totals of the customer/vendor account *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_REMINDHIST.html"><code>LG_XXX_XX_REMINDHIST</code></a></td><td>History of reminders sent to customers/vendors *</td></tr>
+</tbody></table>
+<h2 id="m3">Invoice</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td>Invoice headers</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_INVOICEINTEL.html"><code>LG_XXX_XX_INVOICEINTEL</code></a></td><td>Additional invoice information *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_PRODUCER.html"><code>LG_XXX_XX_PRODUCER</code></a></td><td>Additional farmer receipt information ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_PRODUCERPARAMS.html"><code>LG_XXX_PRODUCERPARAMS</code></a></td><td>Farmer receipt deduction parameters *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_OKCINFO.html"><code>LG_XXX_XX_OKCINFO</code></a></td><td>Receipt information from payment recording devices (ÖKC, fiscal cash register) *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_INSTALCARD.html"><code>LG_XXX_XX_INSTALCARD</code></a></td><td>Installment cards *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_GUARANTOR.html"><code>LG_XXX_XX_GUARANTOR</code></a></td><td>Installment sale guarantors *</td></tr>
+</tbody></table>
+<h2 id="m4">Orders, Requisitions and Quotations</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td>Order slip headers</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></td><td>Order slip lines</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_ORDPEGGING.html"><code>LG_XXX_XX_ORDPEGGING</code></a></td><td>Purchase order fulfillment links</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_DEMANDFICHE.html"><code>LG_XXX_XX_DEMANDFICHE</code></a></td><td>Demand slips *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_DEMANDLINE.html"><code>LG_XXX_XX_DEMANDLINE</code></a></td><td>Demand slip lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_DEMANDPEGGING.html"><code>LG_XXX_XX_DEMANDPEGGING</code></a></td><td>Demand fulfillment links *</td></tr>
+<tr><td><a href="tablo/LG_XXX_PURCHOFFER.html"><code>LG_XXX_PURCHOFFER</code></a></td><td>Purchase quotations and contracts</td></tr>
+<tr><td><a href="tablo/LG_XXX_PURCHOFFERLN.html"><code>LG_XXX_PURCHOFFERLN</code></a></td><td>Purchase quotation/contract lines *</td></tr>
+</tbody></table>
+<h2 id="m5">Prices, Sales Definitions and Campaigns</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a></td><td>Purchase and sales prices</td></tr>
+<tr><td><a href="tablo/LG_XXX_PRCLSTDIV.html"><code>LG_XXX_PRCLSTDIV</code></a></td><td>Divisions where the prices are valid *</td></tr>
+<tr><td><a href="tablo/LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a></td><td>Purchase/sales promotion cards ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_DECARDS.html"><code>LG_XXX_DECARDS</code></a></td><td>Discount and expense cards</td></tr>
+<tr><td><a href="tablo/LG_XXX_ASCOND.html"><code>LG_XXX_ASCOND</code></a></td><td>Purchase/sales conditions ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td>Campaign cards ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a></td><td>Campaign lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td>Salespeople (by company) ‡</td></tr>
+<tr><td><a href="tablo/LG_SLSMAN.html"><code>LG_SLSMAN</code></a></td><td>Salespeople (shared by all companies)</td></tr>
+<tr><td><a href="tablo/LG_XXX_SLSCLREL.html"><code>LG_XXX_SLSCLREL</code></a></td><td>Links between salespeople and customer/vendor accounts</td></tr>
+<tr><td><a href="tablo/LG_SLSCLREL.html"><code>LG_SLSCLREL</code></a></td><td>Links between salespeople and customers/vendors *</td></tr>
+<tr><td><a href="tablo/LG_XXX_TARGETS.html"><code>LG_XXX_TARGETS</code></a></td><td>Salesperson targets ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_MARKETPLACE.html"><code>LG_XXX_MARKETPLACE</code></a></td><td>Marketplace definitions *</td></tr>
+<tr><td><a href="tablo/L_TRADGRP.html"><code>L_TRADGRP</code></a></td><td>Trading groups ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_TRADGRPAYPLANCON.html"><code>LG_XXX_TRADGRPAYPLANCON</code></a></td><td>Links between trading groups and payment plans *</td></tr>
+</tbody></table>
+<h2 id="m6">Service</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td>Cards for services received and services provided</td></tr>
+<tr><td><a href="tablo/LG_XXX_SRVUNITA.html"><code>LG_XXX_SRVUNITA</code></a></td><td>Units assigned to the service card</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_SRVTOT.html"><code>LG_XXX_XX_SRVTOT</code></a></td><td>Monthly purchase/sales totals of service cards (replaced by the LV_XXX_XX_SRVTOT view in newer versions; this table is no longer written to)</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_SRVNUMS.html"><code>LG_XXX_XX_SRVNUMS</code></a></td><td>Totals of service cards (replaced by the LV_XXX_XX_SRVNUMS view in newer versions; this table is no longer written to)</td></tr>
+</tbody></table>
+<h2 id="m7">Checks and Promissory Notes</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_CSCARD.html"><code>LG_XXX_XX_CSCARD</code></a></td><td>Check and promissory note cards</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a></td><td>Check/note slips</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></td><td>Check/note transactions</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CSPAYMENT.html"><code>LG_XXX_XX_CSPAYMENT</code></a></td><td>Partial collections and payments of checks/notes *</td></tr>
+</tbody></table>
+<h2 id="m8">Cash Desk</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_KSCARD.html"><code>LG_XXX_KSCARD</code></a></td><td>Cash desk cards ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td>Cash desk transactions</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_CSHTOTS.html"><code>LG_XXX_XX_CSHTOTS</code></a></td><td>Daily cash desk totals ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_GNTOTCSH.html"><code>LG_XXX_XX_GNTOTCSH</code></a></td><td>General cash desk totals *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_KSDISTDETLINES.html"><code>LG_XXX_XX_KSDISTDETLINES</code></a></td><td>G/L distribution details of cash desk transactions *</td></tr>
+</tbody></table>
+<h2 id="m9">Banking and Loans</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_BNCARD.html"><code>LG_XXX_BNCARD</code></a></td><td>Bank cards</td></tr>
+<tr><td><a href="tablo/LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td>Bank accounts</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_BNFICHE.html"><code>LG_XXX_XX_BNFICHE</code></a></td><td>Bank slip headers</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></td><td>Bank transactions</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_BNTOTFIL.html"><code>LG_XXX_XX_BNTOTFIL</code></a></td><td>Monthly bank account totals ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_GNTOTBN.html"><code>LG_XXX_XX_GNTOTBN</code></a></td><td>General bank account totals *</td></tr>
+<tr><td><a href="tablo/LG_XXX_BNCREDITCARD.html"><code>LG_XXX_BNCREDITCARD</code></a></td><td>Bank credit cards (loan definitions) *</td></tr>
+<tr><td><a href="tablo/LG_XXX_BNCREPAYTR.html"><code>LG_XXX_BNCREPAYTR</code></a></td><td>Bank loan repayment transactions</td></tr>
+<tr><td><a href="tablo/L_BANKCODE.html"><code>L_BANKCODE</code></a></td><td>Bank codes *</td></tr>
+<tr><td><a href="tablo/L_BNBRANCH.html"><code>L_BNBRANCH</code></a></td><td>Bank branches *</td></tr>
+</tbody></table>
+<h2 id="m10">Payments and Collections</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></td><td>Payment/collection transactions and debt closing information</td></tr>
+<tr><td><a href="tablo/LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td>Payment plans</td></tr>
+<tr><td><a href="tablo/LG_XXX_PAYLINES.html"><code>LG_XXX_PAYLINES</code></a></td><td>Payment plan lines</td></tr>
+<tr><td><a href="tablo/LG_XXX_REPAYPLANS.html"><code>LG_XXX_REPAYPLANS</code></a></td><td>Bank repayment plans *</td></tr>
+<tr><td><a href="tablo/LG_XXX_REPAYPLANSLN.html"><code>LG_XXX_REPAYPLANSLN</code></a></td><td>Bank repayment plan lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EXCDIFFTRANS.html"><code>LG_XXX_XX_EXCDIFFTRANS</code></a></td><td>Exchange difference transactions *</td></tr>
+</tbody></table>
+<h2 id="m11">Collateral</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_COLLATRLCARD.html"><code>LG_XXX_XX_COLLATRLCARD</code></a></td><td>Collateral cards *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_COLLATRLROLL.html"><code>LG_XXX_XX_COLLATRLROLL</code></a></td><td>Collateral slips *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_COLLATRLTRAN.html"><code>LG_XXX_XX_COLLATRLTRAN</code></a></td><td>Collateral transactions *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_COLLCOMMPAYTR.html"><code>LG_XXX_XX_COLLCOMMPAYTR</code></a></td><td>Collateral commission payments *</td></tr>
+</tbody></table>
+<h2 id="m12">General Ledger</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>Chart of accounts</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td>G/L slip headers</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EMFLINE.html"><code>LG_XXX_XX_EMFLINE</code></a></td><td>G/L slip lines</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EMUHTOT.html"><code>LG_XXX_XX_EMUHTOT</code></a></td><td>Monthly totals of G/L accounts (GO 3 and GO Wings queries read them from the LV_XXX_XX_EMUHTOT view)</td></tr>
+<tr><td><a href="tablo/LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>Cost centers ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_CRDACREF.html"><code>LG_XXX_CRDACREF</code></a></td><td>G/L accounts linked to cards</td></tr>
+<tr><td><a href="tablo/LG_XXX_ACCCODES.html"><code>LG_XXX_ACCCODES</code></a></td><td>G/L integration link codes ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_ACCOUNTTEMPLATES.html"><code>LG_XXX_ACCOUNTTEMPLATES</code></a></td><td>G/L account templates *</td></tr>
+<tr><td><a href="tablo/LG_XXX_ACCDISTTEMP.html"><code>LG_XXX_ACCDISTTEMP</code></a></td><td>G/L distribution templates *</td></tr>
+<tr><td><a href="tablo/LG_XXX_ACCDISTTEMPLN.html"><code>LG_XXX_ACCDISTTEMPLN</code></a></td><td>G/L distribution template lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_ACCDISTDETLN.html"><code>LG_XXX_XX_ACCDISTDETLN</code></a></td><td>Distribution details of G/L slip lines ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EMFLNINFCOEF.html"><code>LG_XXX_XX_EMFLNINFCOEF</code></a></td><td>Inflation adjustment coefficients of G/L lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_JOURNAL.html"><code>LG_XXX_XX_JOURNAL</code></a></td><td>Journal number tracking *</td></tr>
+<tr><td><a href="tablo/LG_XXX_FINTBLHEADER.html"><code>LG_XXX_FINTBLHEADER</code></a></td><td>Financial statement definitions *</td></tr>
+<tr><td><a href="tablo/LG_XXX_FINTABLEITEM.html"><code>LG_XXX_FINTABLEITEM</code></a></td><td>Financial statement lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_FINTBLLINEACC.html"><code>LG_XXX_FINTBLLINEACC</code></a></td><td>Accounts linked to financial statement lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_PREACCDISTDETLINE.html"><code>LG_XXX_XX_PREACCDISTDETLINE</code></a></td><td>Distribution details before G/L posting *</td></tr>
+<tr><td><a href="tablo/LG_XXX_GLCONNFILT.html"><code>LG_XXX_GLCONNFILT</code></a></td><td>G/L link code filters *</td></tr>
+<tr><td><a href="tablo/LG_XXX_REFLECT.html"><code>LG_XXX_REFLECT</code></a></td><td>Reflection definitions *</td></tr>
+<tr><td><a href="tablo/LG_XXX_REFLECTTRANS.html"><code>LG_XXX_REFLECTTRANS</code></a></td><td>Reflection transactions *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_REFLECTASGN.html"><code>LG_XXX_XX_REFLECTASGN</code></a></td><td>Links between reflections and G/L slips *</td></tr>
+</tbody></table>
+<h2 id="m13">Fixed Assets</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td>Fixed asset records ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_FAYEAR.html"><code>LG_XXX_FAYEAR</code></a></td><td>Annual depreciation and revaluation data of fixed assets ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_FAYEARSTOP.html"><code>LG_XXX_FAYEARSTOP</code></a></td><td>Periods in which depreciation is suspended *</td></tr>
+<tr><td><a href="tablo/LG_XXX_FATRANS.html"><code>LG_XXX_FATRANS</code></a></td><td>Fixed asset custody transactions *</td></tr>
+<tr><td><a href="tablo/LG_XXX_FAEXPENSE.html"><code>LG_XXX_FAEXPENSE</code></a></td><td>Expenses linked to a fixed asset *</td></tr>
+<tr><td><a href="tablo/LG_XXX_FAREGNEWVALUE.html"><code>LG_XXX_FAREGNEWVALUE</code></a></td><td>Fixed asset new value records *</td></tr>
+<tr><td><a href="tablo/L_FAREGEXPC.html"><code>L_FAREGEXPC</code></a></td><td>Fixed asset expense codes *</td></tr>
+<tr><td><a href="tablo/L_FAREGTYPES.html"><code>L_FAREGTYPES</code></a></td><td>Fixed asset types *</td></tr>
+</tbody></table>
+<h2 id="m14">Cost</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a></td><td>Cost period closing records ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_COSTDISTFC.html"><code>LG_XXX_XX_COSTDISTFC</code></a></td><td>Cost distribution slips *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_COSTDISTLN.html"><code>LG_XXX_XX_COSTDISTLN</code></a></td><td>Cost distribution lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_COSTDISTPEG.html"><code>LG_XXX_XX_COSTDISTPEG</code></a></td><td>Transaction links of distributed costs *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_STLNINFCOEF.html"><code>LG_XXX_XX_STLNINFCOEF</code></a></td><td>Inflation adjustment coefficients of material transactions *</td></tr>
+</tbody></table>
+<h2 id="m15">Exports</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_INVEXIMINFO.html"><code>LG_XXX_XX_INVEXIMINFO</code></a></td><td>Import/export operation slips *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_INVEXIMLINES.html"><code>LG_XXX_XX_INVEXIMLINES</code></a></td><td>Import/export invoice line information *</td></tr>
+<tr><td><a href="tablo/LG_XXX_EXIMBUSTYP.html"><code>LG_XXX_EXIMBUSTYP</code></a></td><td>Foreign trade business types *</td></tr>
+<tr><td><a href="tablo/L_CUSTOM.html"><code>L_CUSTOM</code></a></td><td>Customs offices *</td></tr>
+<tr><td><a href="tablo/L_FREEZONE.html"><code>L_FREEZONE</code></a></td><td>Free zones *</td></tr>
+<tr><td><a href="tablo/L_FRGTYPES.html"><code>L_FRGTYPES</code></a></td><td>Transport types *</td></tr>
+<tr><td><a href="tablo/L_GTIP_CODE.html"><code>L_GTIP_CODE</code></a></td><td>GTIP codes (Turkish customs tariff numbers) *</td></tr>
+<tr><td><a href="tablo/L_GTIP_DEF.html"><code>L_GTIP_DEF</code></a></td><td>GTIP code descriptions *</td></tr>
+</tbody></table>
+<h2 id="m16">e-Documents</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_EINVOICEDET.html"><code>LG_XXX_XX_EINVOICEDET</code></a></td><td>e-invoice (e-Fatura) and e-delivery note (&quot;e-İrsaliye&quot;) details *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EARCHIVEDET.html"><code>LG_XXX_XX_EARCHIVEDET</code></a></td><td>e-archive invoice (&quot;e-Arşiv&quot;) details</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EPRODUCERRECDET.html"><code>LG_XXX_XX_EPRODUCERRECDET</code></a></td><td>e-farmer receipt (e-Müstahsil makbuzu) details *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_ETRADESMANINVDET.html"><code>LG_XXX_XX_ETRADESMANINVDET</code></a></td><td>e-Self-employment/tradesman document details *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_RESPONSEHISTORY.html"><code>LG_XXX_XX_RESPONSEHISTORY</code></a></td><td>e-Document response history *</td></tr>
+<tr><td><a href="tablo/LG_XXX_EBOOKINFO.html"><code>LG_XXX_EBOOKINFO</code></a></td><td>e-ledger (e-Defter) period information *</td></tr>
+<tr><td><a href="tablo/LG_XXX_EBOOKPARAMS.html"><code>LG_XXX_EBOOKPARAMS</code></a></td><td>e-ledger (e-Defter) parameters *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EBOOKDETAILDOC.html"><code>LG_XXX_XX_EBOOKDETAILDOC</code></a></td><td>e-ledger (e-Defter) document details</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_GIBACCFICHE.html"><code>LG_XXX_XX_GIBACCFICHE</code></a></td><td>GIB (Revenue Administration) Defter Beyan slips *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_GIBACCFICHELN.html"><code>LG_XXX_XX_GIBACCFICHELN</code></a></td><td>GIB (Revenue Administration) Defter Beyan slip lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_EINVOICELOG.html"><code>LG_XXX_XX_EINVOICELOG</code></a></td><td>e-invoice (e-Fatura) matching records *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_LDXRECDELREQ.html"><code>LG_XXX_XX_LDXRECDELREQ</code></a></td><td>LDX record deletion requests *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_SPECTEMPLATES.html"><code>LG_XXX_XX_SPECTEMPLATES</code></a></td><td>Custom e-document design templates *</td></tr>
+<tr><td><a href="tablo/L_DRIVERS.html"><code>L_DRIVERS</code></a></td><td>Drivers *</td></tr>
+<tr><td><a href="tablo/L_GIBDOCTYPE.html"><code>L_GIBDOCTYPE</code></a></td><td>GIB (Revenue Administration) document types *</td></tr>
+<tr><td><a href="tablo/L_GIBLINETYPE.html"><code>L_GIBLINETYPE</code></a></td><td>GIB (Revenue Administration) line types *</td></tr>
+<tr><td><a href="tablo/L_GIBRECTYPE.html"><code>L_GIBRECTYPE</code></a></td><td>GIB (Revenue Administration) record types *</td></tr>
+<tr><td><a href="tablo/L_GIBSUBRECTYPE.html"><code>L_GIBSUBRECTYPE</code></a></td><td>GIB (Revenue Administration) record subtypes *</td></tr>
+<tr><td><a href="tablo/L_GIBDOCLINETYPEREL.html"><code>L_GIBDOCLINETYPEREL</code></a></td><td>Mapping of GIB document and line types *</td></tr>
+<tr><td><a href="tablo/L_GIBLINERECTYPEREL.html"><code>L_GIBLINERECTYPEREL</code></a></td><td>Mapping of GIB line and record types *</td></tr>
+<tr><td><a href="tablo/L_GIBLNSBRCTYPREL.html"><code>L_GIBLNSBRCTYPREL</code></a></td><td>Mapping of GIB line and record subtypes *</td></tr>
+<tr><td><a href="tablo/L_GIBFAREGTYPE.html"><code>L_GIBFAREGTYPE</code></a></td><td>GIB (Revenue Administration) fixed asset types *</td></tr>
+<tr><td><a href="tablo/L_GIBOTHERPARAMS.html"><code>L_GIBOTHERPARAMS</code></a></td><td>Other GIB (Revenue Administration) parameters *</td></tr>
+<tr><td><a href="tablo/L_GIBMMPARAM.html"><code>L_GIBMMPARAM</code></a></td><td>GIB (Revenue Administration) integration keys *</td></tr>
+</tbody></table>
+<h2 id="m17">Taxes and Tax Returns</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_ADDTAX.html"><code>LG_XXX_ADDTAX</code></a></td><td>Additional tax cards *</td></tr>
+<tr><td><a href="tablo/LG_XXX_ADDTAXLINE.html"><code>LG_XXX_ADDTAXLINE</code></a></td><td>Additional tax rate/amount lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_MULTIADDTAX.html"><code>LG_XXX_MULTIADDTAX</code></a></td><td>Multiple additional taxes linked to a card *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_MULTIADDTAXLN.html"><code>LG_XXX_XX_MULTIADDTAXLN</code></a></td><td>Additional tax details of slip lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_DEDUCTLIMITS.html"><code>LG_XXX_DEDUCTLIMITS</code></a></td><td>VAT withholding limits *</td></tr>
+<tr><td><a href="tablo/LG_XXX_TAXDECLHDR.html"><code>LG_XXX_TAXDECLHDR</code></a></td><td>Tax return headers *</td></tr>
+<tr><td><a href="tablo/LG_XXX_TAXDECLLINE.html"><code>LG_XXX_TAXDECLLINE</code></a></td><td>Tax return lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_TAXDECLLINEACC.html"><code>LG_XXX_TAXDECLLINEACC</code></a></td><td>Accounts linked to tax return lines *</td></tr>
+<tr><td><a href="tablo/L_TAXOFFICE.html"><code>L_TAXOFFICE</code></a></td><td>Tax offices ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_RETTAXPEGG.html"><code>LG_XXX_RETTAXPEGG</code></a></td><td>Purchase/sales matching for VAT refunds *</td></tr>
+</tbody></table>
+<h2 id="m18">Project</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td>Project cards</td></tr>
+</tbody></table>
+<h2 id="m19">Workflow, Approvals and Scheduled Tasks</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_WORKFLOWCARD.html"><code>LG_XXX_WORKFLOWCARD</code></a></td><td>Workflow cards *</td></tr>
+<tr><td><a href="tablo/LG_XXX_WORKFLOWLINE.html"><code>LG_XXX_WORKFLOWLINE</code></a></td><td>Workflow lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_WFLOWROLE.html"><code>LG_XXX_WFLOWROLE</code></a></td><td>Workflow roles *</td></tr>
+<tr><td><a href="tablo/LG_XXX_WFLOWROLELN.html"><code>LG_XXX_WFLOWROLELN</code></a></td><td>Users in a workflow role *</td></tr>
+<tr><td><a href="tablo/LG_XXX_WFTASK.html"><code>LG_XXX_WFTASK</code></a></td><td>Workflow tasks *</td></tr>
+<tr><td><a href="tablo/LG_XXX_WFTASKPER.html"><code>LG_XXX_WFTASKPER</code></a></td><td>Periodic task definitions *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_APPROVAL.html"><code>LG_XXX_XX_APPROVAL</code></a></td><td>Approval records *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_APPROVERS.html"><code>LG_XXX_XX_APPROVERS</code></a></td><td>Approvers *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_APPROVE.html"><code>LG_XXX_XX_APPROVE</code></a></td><td>Period/division approvals *</td></tr>
+<tr><td><a href="tablo/LG_XXX_APPROVEUSER.html"><code>LG_XXX_APPROVEUSER</code></a></td><td>Users who will approve records *</td></tr>
+<tr><td><a href="tablo/LG_XXX_TSKSHELN.html"><code>LG_XXX_TSKSHELN</code></a></td><td>Scheduled task lines *</td></tr>
+<tr><td><a href="tablo/L_TSPROPS.html"><code>L_TSPROPS</code></a></td><td>Scheduled task report settings *</td></tr>
+</tbody></table>
+<h2 id="m20">General Definitions</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_SPECODES.html"><code>LG_XXX_SPECODES</code></a></td><td>Special codes and authorization codes</td></tr>
+<tr><td><a href="tablo/LG_XXX_LNGEXCSETS.html"><code>LG_XXX_LNGEXCSETS</code></a></td><td>Record descriptions in other languages ‡</td></tr>
+<tr><td><a href="tablo/L_COUNTRY.html"><code>L_COUNTRY</code></a></td><td>Countries ‡</td></tr>
+<tr><td><a href="tablo/L_CITY.html"><code>L_CITY</code></a></td><td>Cities ‡</td></tr>
+<tr><td><a href="tablo/L_TOWN.html"><code>L_TOWN</code></a></td><td>Districts ‡</td></tr>
+<tr><td><a href="tablo/L_DISTRICT.html"><code>L_DISTRICT</code></a></td><td>Neighborhoods *</td></tr>
+<tr><td><a href="tablo/L_POSTCODE.html"><code>L_POSTCODE</code></a></td><td>Postal codes ‡</td></tr>
+<tr><td><a href="tablo/L_CURRENCYLIST.html"><code>L_CURRENCYLIST</code></a></td><td>Currency types</td></tr>
+<tr><td><a href="tablo/L_DAILYEXCHANGES.html"><code>L_DAILYEXCHANGES</code></a></td><td>Daily exchange rates ‡</td></tr>
+<tr><td><a href="tablo/LG_EXCHANGE.html"><code>LG_EXCHANGE</code></a></td><td>Company exchange rates *</td></tr>
+<tr><td><a href="tablo/L_LDOCNUM.html"><code>L_LDOCNUM</code></a></td><td>Document numbering templates</td></tr>
+<tr><td><a href="tablo/L_SHPAGENT.html"><code>L_SHPAGENT</code></a></td><td>Carrier (shipping) companies</td></tr>
+<tr><td><a href="tablo/L_SHPTYPES.html"><code>L_SHPTYPES</code></a></td><td>Delivery methods ‡</td></tr>
+<tr><td><a href="tablo/L_CURRENCYPARS.html"><code>L_CURRENCYPARS</code></a></td><td>Currency parameters *</td></tr>
+<tr><td><a href="tablo/L_PRICEINDEX.html"><code>L_PRICEINDEX</code></a></td><td>Price index values *</td></tr>
+<tr><td><a href="tablo/L_PRICEINDEXTYP.html"><code>L_PRICEINDEXTYP</code></a></td><td>Price index types *</td></tr>
+</tbody></table>
+<h2 id="m21">Documents, History and Report Design</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_XX_PERDOC.html"><code>LG_XXX_XX_PERDOC</code></a></td><td>Period documents (e.g. material image) ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_FOLDER.html"><code>LG_XXX_XX_FOLDER</code></a></td><td>Document catalogs linked to slips and records ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_FIRMDOC.html"><code>LG_XXX_FIRMDOC</code></a></td><td>Company documents ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_LOGREP.html"><code>LG_XXX_LOGREP</code></a></td><td>Trace (log) records ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_DEFNFLDSCARDV.html"><code>LG_XXX_DEFNFLDSCARDV</code></a></td><td>User-defined (additional) field values of cards ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_DEFNFLDSTRANV.html"><code>LG_XXX_XX_DEFNFLDSTRANV</code></a></td><td>User-defined (additional) field values of slips</td></tr>
+<tr><td><a href="tablo/L_DEFNFLDSD.html"><code>L_DEFNFLDSD</code></a></td><td>Definitions of user-defined (additional) fields *</td></tr>
+<tr><td><a href="tablo/L_MANDFLDS.html"><code>L_MANDFLDS</code></a></td><td>Mandatory field definitions *</td></tr>
+<tr><td><a href="tablo/L_RPFILTS.html"><code>L_RPFILTS</code></a></td><td>Report filters *</td></tr>
+<tr><td><a href="tablo/L_RPLAYS.html"><code>L_RPLAYS</code></a></td><td>Report designs *</td></tr>
+<tr><td><a href="tablo/LOGRPFLT.html"><code>LOGRPFLT</code></a></td><td>Logo report filters *</td></tr>
+<tr><td><a href="tablo/LOGRPLAYS.html"><code>LOGRPLAYS</code></a></td><td>Logo report designs *</td></tr>
+<tr><td><a href="tablo/L_TABLELAYS.html"><code>L_TABLELAYS</code></a></td><td>Table designs *</td></tr>
+<tr><td><a href="tablo/LG_FIRMDOC.html"><code>LG_FIRMDOC</code></a></td><td>Documents shared by all companies *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_DOCPRINT.html"><code>LG_XXX_XX_DOCPRINT</code></a></td><td>Document print records *</td></tr>
+<tr><td><a href="tablo/LG_XXX_PRINTLIMITS.html"><code>LG_XXX_PRINTLIMITS</code></a></td><td>Print limits *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_LABELS.html"><code>LG_XXX_XX_LABELS</code></a></td><td>Record labels *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_DATAEXCHHISTORY.html"><code>LG_XXX_XX_DATAEXCHHISTORY</code></a></td><td>Data exchange history *</td></tr>
+<tr><td><a href="tablo/LG_HISTORY.html"><code>LG_HISTORY</code></a></td><td>Record change history (shared)</td></tr>
+<tr><td><a href="tablo/LG_XXX_HISTORY.html"><code>LG_XXX_HISTORY</code></a></td><td>Record change history (by company)</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_HISTORY.html"><code>LG_XXX_XX_HISTORY</code></a></td><td>Record change history (by period)</td></tr>
+<tr><td><a href="tablo/LG_XXX_RECKEEPING.html"><code>LG_XXX_RECKEEPING</code></a></td><td>Record retention requirements (by company) *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_RECKEEPING.html"><code>LG_XXX_XX_RECKEEPING</code></a></td><td>Record retention requirements (by period) *</td></tr>
+</tbody></table>
+<h2 id="m22">System and Administration</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/L_CAPIFIRM.html"><code>L_CAPIFIRM</code></a></td><td>Companies</td></tr>
+<tr><td><a href="tablo/L_CAPIPERIOD.html"><code>L_CAPIPERIOD</code></a></td><td>Fiscal periods</td></tr>
+<tr><td><a href="tablo/L_CAPIDIV.html"><code>L_CAPIDIV</code></a></td><td>Divisions</td></tr>
+<tr><td><a href="tablo/L_CAPIDEPT.html"><code>L_CAPIDEPT</code></a></td><td>Departments ‡</td></tr>
+<tr><td><a href="tablo/L_CAPIFACTORY.html"><code>L_CAPIFACTORY</code></a></td><td>Factories ‡</td></tr>
+<tr><td><a href="tablo/L_CAPIWHOUSE.html"><code>L_CAPIWHOUSE</code></a></td><td>Warehouses</td></tr>
+<tr><td><a href="tablo/L_CAPIUSER.html"><code>L_CAPIUSER</code></a></td><td>Users</td></tr>
+<tr><td><a href="tablo/L_CAPIGROUP.html"><code>L_CAPIGROUP</code></a></td><td>User groups *</td></tr>
+<tr><td><a href="tablo/L_CAPIROLE.html"><code>L_CAPIROLE</code></a></td><td>User roles *</td></tr>
+<tr><td><a href="tablo/L_CAPIRIGHT.html"><code>L_CAPIRIGHT</code></a></td><td>User/group permissions *</td></tr>
+<tr><td><a href="tablo/L_FIRMPARAMS.html"><code>L_FIRMPARAMS</code></a></td><td>Company parameters *</td></tr>
+<tr><td><a href="tablo/LG_XXX_XX_TRANSAC.html"><code>LG_XXX_XX_TRANSAC</code></a></td><td>Period approval information ‡</td></tr>
+<tr><td><a href="tablo/L_GOUSERS.html"><code>L_GOUSERS</code></a></td><td>Active users connected to the program ‡</td></tr>
+<tr><td><a href="tablo/L_NET.html"><code>L_NET</code></a></td><td>Network lock information ‡</td></tr>
+<tr><td><a href="tablo/L_CAPIDRIGHT.html"><code>L_CAPIDRIGHT</code></a></td><td>Data access permissions *</td></tr>
+<tr><td><a href="tablo/L_CAPIROLEOBJ.html"><code>L_CAPIROLEOBJ</code></a></td><td>Objects linked to roles *</td></tr>
+<tr><td><a href="tablo/L_CAPIROLETASK.html"><code>L_CAPIROLETASK</code></a></td><td>Tasks linked to roles *</td></tr>
+<tr><td><a href="tablo/L_CAPITERMINAL.html"><code>L_CAPITERMINAL</code></a></td><td>Terminals *</td></tr>
+<tr><td><a href="tablo/L_CAPISITE.html"><code>L_CAPISITE</code></a></td><td>Data center (site) and license information *</td></tr>
+<tr><td><a href="tablo/L_CAPIVERS.html"><code>L_CAPIVERS</code></a></td><td>Database versions *</td></tr>
+<tr><td><a href="tablo/L_CAPIDEF.html"><code>L_CAPIDEF</code></a></td><td>System definition records (internal use) ‡</td></tr>
+<tr><td><a href="tablo/L_CAPIDMCONN.html"><code>L_CAPIDMCONN</code></a></td><td>Document management links *</td></tr>
+<tr><td><a href="tablo/L_CAPIWEBCONN.html"><code>L_CAPIWEBCONN</code></a></td><td>Web links *</td></tr>
+<tr><td><a href="tablo/L_WEBPAGE.html"><code>L_WEBPAGE</code></a></td><td>Web page settings *</td></tr>
+<tr><td><a href="tablo/LG_XXX_APPPARAM.html"><code>LG_XXX_APPPARAM</code></a></td><td>User interface parameters *</td></tr>
+<tr><td><a href="tablo/LG_XXX_GENMODP.html"><code>LG_XXX_GENMODP</code></a></td><td>General module parameters *</td></tr>
+<tr><td><a href="tablo/LG_NTLCK.html"><code>LG_NTLCK</code></a></td><td>Record locks *</td></tr>
+<tr><td><a href="tablo/LG_NET_XXX.html"><code>LG_NET_XXX</code></a></td><td>Network lock information by company *</td></tr>
+<tr><td><a href="tablo/L_LOG.html"><code>L_LOG</code></a></td><td>System logs *</td></tr>
+<tr><td><a href="tablo/L_USERSDEF.html"><code>L_USERSDEF</code></a></td><td>User defaults *</td></tr>
+<tr><td><a href="tablo/L_MESSAGES.html"><code>L_MESSAGES</code></a></td><td>User messages *</td></tr>
+<tr><td><a href="tablo/L_MESSAGEATT.html"><code>L_MESSAGEATT</code></a></td><td>Message attachments *</td></tr>
+<tr><td><a href="tablo/L_SMS.html"><code>L_SMS</code></a></td><td>SMS tasks *</td></tr>
+<tr><td><a href="tablo/L_SMSUSER.html"><code>L_SMSUSER</code></a></td><td>SMS users *</td></tr>
+<tr><td><a href="tablo/LG_XXX_MBLINFOUSER.html"><code>LG_XXX_MBLINFOUSER</code></a></td><td>Mobile notification users *</td></tr>
+<tr><td><a href="tablo/LG_XXX_MBLINFOGROUP.html"><code>LG_XXX_MBLINFOGROUP</code></a></td><td>Mobile notification groups *</td></tr>
+<tr><td><a href="tablo/LG_XXX_MBLINFUSRGRPLN.html"><code>LG_XXX_MBLINFUSRGRPLN</code></a></td><td>Links between mobile notification users and groups *</td></tr>
+</tbody></table>
+<h2 id="m23">Vendors and Vendor Evaluation</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LG_XXX_SUPPASGN.html"><code>LG_XXX_SUPPASGN</code></a></td><td>Vendor/customer links of the material ‡</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPEVALCR.html"><code>LG_XXX_SUPPEVALCR</code></a></td><td>Vendor evaluation criteria *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPEVALCRLN.html"><code>LG_XXX_SUPPEVALCRLN</code></a></td><td>Evaluation criterion lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SPEVALLNSCORE.html"><code>LG_XXX_SPEVALLNSCORE</code></a></td><td>Criterion score ranges *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPCRSET.html"><code>LG_XXX_SUPPCRSET</code></a></td><td>Evaluation criteria sets *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPCRSETLN.html"><code>LG_XXX_SUPPCRSETLN</code></a></td><td>Criteria set lines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPCRSETSUB.html"><code>LG_XXX_SUPPCRSETSUB</code></a></td><td>Criteria set sublines *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPEVALFICHE.html"><code>LG_XXX_SUPPEVALFICHE</code></a></td><td>Vendor evaluation slips *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPEVALTRANS.html"><code>LG_XXX_SUPPEVALTRANS</code></a></td><td>Vendor evaluation results *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPEVALTRSET.html"><code>LG_XXX_SUPPEVALTRSET</code></a></td><td>Evaluation results by criterion *</td></tr>
+<tr><td><a href="tablo/LG_XXX_SUPPEVALTRSUB.html"><code>LG_XXX_SUPPEVALTRSUB</code></a></td><td>Evaluation results by subcriterion *</td></tr>
+</tbody></table>
+<h2 id="m24">LV Views</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/LV_XXX_XX_STINVTOT.html"><code>LV_XXX_XX_STINVTOT</code></a></td><td>Material totals by warehouse and date. Sum <code>ONHAND</code> for the physical stock; <code>INVENNO = -1</code> is the total of all warehouses. Replaced the old <code>LG_XXX_XX_STINVTOT</code> table</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_GNTOTST.html"><code>LV_XXX_XX_GNTOTST</code></a></td><td>Current material totals by warehouse (not broken down by date). The current stock is in <code>ONHAND</code>; <code>INVENNO = -1</code> is the total of all warehouses</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_STINVENS.html"><code>LV_XXX_XX_STINVENS</code></a></td><td>Sales and purchase totals of the material by warehouse and month. Replaced the old <code>LG_XXX_XX_STINVENS</code> table</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_VRNTINVTOT.html"><code>LV_XXX_XX_VRNTINVTOT</code></a></td><td>Material variant totals by warehouse and date. Replaced the old <code>LG_XXX_XX_VRNTINVTOT</code> table</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_VRNTINVENS.html"><code>LV_XXX_XX_VRNTINVENS</code></a></td><td>Sales and purchase totals of the material variant by warehouse and month. Replaced the old <code>LG_XXX_XX_VRNTINVENS</code> table</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_GNTOTVRNT.html"><code>LV_XXX_XX_GNTOTVRNT</code></a></td><td>Current material variant totals by warehouse (not broken down by date) ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_GNTOTCL.html"><code>LV_XXX_XX_GNTOTCL</code></a></td><td>Total debit and credit of the customer/vendor account. The balance is <code>DEBIT - CREDIT</code>; read the row with <code>TOTTYP = 1</code> for the account&#x27;s own turnover. Replaced the old <code>LG_XXX_XX_GNTOTCL</code> table</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_CLTOTFIL.html"><code>LV_XXX_XX_CLTOTFIL</code></a></td><td>Monthly debit and credit totals of the customer/vendor account. Replaced the old <code>LG_XXX_XX_CLTOTFIL</code> table</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_CLTOTFILV1.html"><code>LV_XXX_XX_CLTOTFILV1</code></a></td><td>Debit and credit totals of the customer/vendor account by month, division and department</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_EMUHTOT.html"><code>LV_XXX_XX_EMUHTOT</code></a></td><td>Monthly debit and credit totals of G/L accounts; the trial balance is read from this view</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_SRVNUMS.html"><code>LV_XXX_XX_SRVNUMS</code></a></td><td>Period totals of service cards. Replaced the old <code>LG_XXX_XX_SRVNUMS</code> table</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_SRVTOT.html"><code>LV_XXX_XX_SRVTOT</code></a></td><td>Monthly totals of service cards. Replaced the old <code>LG_XXX_XX_SRVTOT</code> table</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_CLEKSTRE.html"><code>LV_XXX_XX_CLEKSTRE</code></a></td><td>Customer/vendor account statement: transactions split into debit and credit columns ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_CCARD.html"><code>LV_XXX_CCARD</code></a></td><td>Customer/vendor account cards with Turkish column names ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_TRDGRP.html"><code>LV_XXX_XX_TRDGRP</code></a></td><td>Debit, credit and balance of customer/vendor accounts with their trading group ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_CLACC_TRX.html"><code>LV_XXX_XX_CLACC_TRX</code></a></td><td>Customer/vendor account transactions with division, due date, salesperson and currency details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_BACC_TRX.html"><code>LV_XXX_XX_BACC_TRX</code></a></td><td>Bank account transactions with bank, account and customer/vendor details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_CSH_TRX.html"><code>LV_XXX_XX_CSH_TRX</code></a></td><td>Cash desk transactions with cash desk, division and currency details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_CSCARD_TRX.html"><code>LV_XXX_XX_CSCARD_TRX</code></a></td><td>Check and note transactions with status, slip and due date details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_GLACC_TRX.html"><code>LV_XXX_XX_GLACC_TRX</code></a></td><td>G/L slip lines with account, cost center and project details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_GLACCTOT_TRX.html"><code>LV_XXX_XX_GLACCTOT_TRX</code></a></td><td>Balances of G/L accounts by division and month ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_ITEMS.html"><code>LV_XXX_ITEMS</code></a></td><td>Material card with material class, unit set and unit details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_ITEMS_TRX.html"><code>LV_XXX_XX_ITEMS_TRX</code></a></td><td>Material transactions with warehouse, customer/vendor, material and cost details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_ORDERS_TRX.html"><code>LV_XXX_XX_ORDERS_TRX</code></a></td><td>Order lines with pending and shipped quantities, customer/vendor and material details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_SALES_INV_TRX.html"><code>LV_XXX_XX_SALES_INV_TRX</code></a></td><td>Sales invoice lines with customer/vendor, material, salesperson and cost details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_PURCHASE_INV_TRX.html"><code>LV_XXX_XX_PURCHASE_INV_TRX</code></a></td><td>Purchase invoice lines with customer/vendor, material and import details ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_ORDER_ITEMS.html"><code>LV_XXX_ORDER_ITEMS</code></a></td><td>Material lines of orders with fields from the linked cards and slips ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_ORDER_SERVICE.html"><code>LV_XXX_ORDER_SERVICE</code></a></td><td>Service lines of orders with fields from the linked cards and slips ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_SALES_ITEMS.html"><code>LV_XXX_SALES_ITEMS</code></a></td><td>Material transaction lines with fields from the linked material, delivery note, invoice and customer/vendor account ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_SALES_ITEMS_TOTAL.html"><code>LV_XXX_SALES_ITEMS_TOTAL</code></a></td><td>Material transaction totals by material class, invoice type and time ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_SALES_SERVICE.html"><code>LV_XXX_SALES_SERVICE</code></a></td><td>Service transaction lines with fields from the linked service card, invoice and customer/vendor account ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_SALES_SERVICE_TOTAL.html"><code>LV_XXX_SALES_SERVICE_TOTAL</code></a></td><td>Service transaction totals by service card, invoice type and time ‡</td></tr>
+<tr><td><a href="tablo/LV_XXX_XX_MULTIADDTAXLN.html"><code>LV_XXX_XX_MULTIADDTAXLN</code></a></td><td>Amounts of multiple additional taxes applied to slip lines ‡</td></tr>
+</tbody></table>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="./">Search tables and fields</a>, <a href="./tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="./../tablolar.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.2.0 (2026-12-23)
+
+- İngilizce sürüm eklendi: tablo ve alan açıklamaları, belgeler, 18 rapor ve arama sayfası
+- Stok hareketi, fiş, sipariş ve paket tablolarında 12 alanın yanlış açıklaması düzeltildi
+
 ## 1.1.0 (2026-12-23)
 
 - 88 yeni tablo: özellik setleri, malzeme kategorileri, tedarikçi değerlendirme, onay ve zamanlanmış görev, kayıt geçmişi, yansıtma, e-belge ve GİB tanımları, rol ve yetki, SMS ve mobil bilgilendirme, rapor tasarımı

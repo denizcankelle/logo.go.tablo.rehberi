@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_SALES_SERVICE_TOTAL table: Service transaction totals by service card, invoice type and time | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_SALES_SERVICE_TOTAL: Service transaction totals by service card, invoice type and time. Descriptions and types of its 44 fields: PERIOD, SRVCARD_CODE, INVOICE_GRPCODE, INVOICE_GRPCODE_TIPI, STLINE_CANCELLED, STLINE_CANCELLED_AÇIKLAMA.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_SALES_SERVICE_TOTAL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_SALES_SERVICE_TOTAL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_SALES_SERVICE_TOTAL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_SALES_SERVICE_TOTAL", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_SALES_SERVICE_TOTAL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_SALES_SERVICE_TOTAL</code> table</h1>
+<p>Service transaction totals by service card, invoice type and time ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LV_001_SALES_SERVICE_TOTAL</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PERIOD</code></td><td>Period number ‡</td><td>int</td></tr>
+<tr><td><code>SRVCARD_CODE</code></td><td>Service card code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>INVOICE_GRPCODE</code></td><td>Invoice: group code (1: Purchase invoice; 2: Sales invoice) ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_GRPCODE_TIPI</code></td><td>Invoice: group code (as text) ‡</td><td>varchar (40)</td></tr>
+<tr><td><code>STLINE_CANCELLED</code></td><td>Transaction: canceled (1: Yes, 0: No) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_CANCELLED_AÇIKLAMA</code></td><td>Transaction: canceled (as text) ‡</td><td>varchar (43)</td></tr>
+<tr><td><code>STLINE_YEAR</code></td><td>Year of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_QUARTER</code></td><td>Quarter of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_HALF</code></td><td>Half-year of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_MONTH</code></td><td>Month of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_WEEK</code></td><td>Week of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_DAY</code></td><td>Day of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>CAPIDIV_NR</code></td><td>Division: number ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIDEPT_NR</code></td><td>Department: number ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIWHOUSE_NR</code></td><td>Warehouse: number ‡</td><td>smallint</td></tr>
+<tr><td><code>SLSMAN_CODE</code></td><td>Salesperson code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>STLINE_INPUT_AMOUNT</code></td><td>Transaction: quantity (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_AMOUNT</code></td><td>Transaction: quantity (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_PRICE</code></td><td>Transaction: unit price (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_PRICE</code></td><td>Transaction: unit price (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_TOTAL</code></td><td>Transaction: total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_TOTAL</code></td><td>Transaction: total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTCOST</code></td><td>Transaction: cost distributed to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTCOST</code></td><td>Transaction: cost distributed to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTDISC</code></td><td>Transaction: discount distributed to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTDISC</code></td><td>Transaction: discount distributed to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTEXP</code></td><td>Transaction: expense distributed to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTEXP</code></td><td>Transaction: expense distributed to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTPROM</code></td><td>Transaction: promotion distributed to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTPROM</code></td><td>Transaction: promotion distributed to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_VATAMNT</code></td><td>Transaction: net VAT amount (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_VATAMNT</code></td><td>Transaction: net VAT amount (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_VATMATRAH</code></td><td>Transaction: VAT base (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_VATMATRAH</code></td><td>Transaction: VAT base (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_OUTCOST</code></td><td>Transaction: issue slip cost (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_OUTCOST</code></td><td>Transaction: issue slip cost (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_LINENET</code></td><td>Transaction: net line total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_LINENET</code></td><td>Transaction: net line total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFPRCOST</code></td><td>Transaction: price difference cost (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFPRCOST</code></td><td>Transaction: price difference cost (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFREPPRICE</code></td><td>Transaction: total price difference (RC) (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFREPPRICE</code></td><td>Transaction: total price difference (RC) (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFPRCRCOST</code></td><td>Transaction: RC cost arising from the price difference (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFPRCRCOST</code></td><td>Transaction: RC cost arising from the price difference (issues) ‡</td><td>float</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_sales_service_total">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_SALES_SERVICE_TOTAL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

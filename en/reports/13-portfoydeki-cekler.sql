@@ -1,0 +1,14 @@
+-- Customer checks and notes in portfolio
+-- DOC 1 is a customer check, 2 is a customer note. CURRSTAT 1: in portfolio.
+-- If DAYS_LEFT is negative, the due date has passed.
+DECLARE @TODAY DATE = CAST(GETDATE() AS DATE);
+
+SELECT CASE WHEN k.DOC = 1 THEN 'Check' ELSE 'Note' END AS DOC_TYPE,
+       k.PORTFOYNO AS PORTFOLIO_NO, k.OWING AS DEBTOR, k.BANKNAME AS BANK,
+       k.DUEDATE AS DUE_DATE, DATEDIFF(DAY, @TODAY, k.DUEDATE) AS DAYS_LEFT,
+       k.AMOUNT AS AMT,
+       SUM(k.AMOUNT) OVER (ORDER BY k.DUEDATE, k.LOGICALREF ROWS UNBOUNDED PRECEDING) AS RUNNING_AMOUNT
+FROM LG_001_01_CSCARD k
+WHERE k.DOC IN (1, 2)
+  AND k.CURRSTAT = 1
+ORDER BY k.DUEDATE, k.LOGICALREF;
