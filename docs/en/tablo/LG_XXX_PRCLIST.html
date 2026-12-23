@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_PRCLIST table: Purchase and sales prices | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_PRCLIST: Purchase and sales prices. Descriptions and types of its 35 fields: LOGICALREF, CARDREF, CLIENTCODE, CLSPECODE, PAYPLANREF, PRICE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PRCLIST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_PRCLIST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PRCLIST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_PRCLIST", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PRCLIST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m5">Prices, Sales Definitions and Campaigns</a></nav>
+<h1><code>LG_XXX_PRCLIST</code> table</h1>
+<p>Purchase and sales prices. Part of the Prices, Sales Definitions and Campaigns module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_PRCLIST</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CARDREF</code></td><td>Card reference</td><td>int</td></tr>
+<tr><td><code>CLIENTCODE</code></td><td>Customer/vendor account code</td><td>varchar (17)</td></tr>
+<tr><td><code>CLSPECODE</code></td><td>Customer/vendor account special code</td><td>varchar</td></tr>
+<tr><td><code>PAYPLANREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>PRICE</code></td><td>Unit price</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>INCVAT</code></td><td>VAT (0: Excluded, 1: Included) *</td><td>smallint</td></tr>
+<tr><td><code>CURRENCY</code></td><td>Currency type</td><td>smallint</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority</td><td>smallint</td></tr>
+<tr><td><code>PTYPE</code></td><td>Price type (1: Purchase price; 2: Sales price)</td><td>smallint</td></tr>
+<tr><td><code>MTRLTYPE</code></td><td>Material type *</td><td>smallint</td></tr>
+<tr><td><code>LEADTIME</code></td><td>Lead time *</td><td>int</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>CONDITION</code></td><td>Condition *</td><td>varchar (81)</td></tr>
+<tr><td><code>SHIPTYP</code></td><td>Delivery method *</td><td>varchar (5)</td></tr>
+<tr><td><code>SPECIALIZED</code></td><td>Not in use *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>UNITCONVERT</code></td><td>Unit conversion will be applied</td><td>smallint</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>1: Accessible in e-business, 2: Accessible at points of sale *</td><td>int</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center *</td><td>varchar (25)</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group *</td><td>varchar (17)</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Start time *</td><td>int</td></tr>
+<tr><td><code>ENDTIME</code></td><td>End time *</td><td>int</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Description *</td><td>varchar (51)</td></tr>
+<tr><td><code>CODE</code></td><td>Code</td><td>varchar (25)</td></tr>
+<tr><td><code>GRPCODE</code></td><td>Group code</td><td>varchar (17)</td></tr>
+<tr><td><code>ORDERNR</code></td><td>Sort order *</td><td>smallint</td></tr>
+<tr><td><code>GENIUSPAYTYPE</code></td><td>POS payment type *</td><td>varchar (3)</td></tr>
+<tr><td><code>PRCALTERLMT1</code></td><td>Price change limit 1 (one GO query reads it as the highest discount rate) †</td><td>-</td></tr>
+<tr><td><code>CLSPECODE2</code></td><td>Customer/vendor account special code 2</td><td>varchar</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division number</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status (0: In use, 1: Not in use)</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>MTRLTYPE = 2, 3</td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td>MTRLTYPE = 1</td></tr>
+<tr><td><code>PAYPLANREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>PTYPE + LOGICALREF + CLIENTCODE; PTYPE + CARDREF + LOGICALREF + MTRLTYPE; PTYPE + CARDREF + BEGDATE + ENDDATE + LOGICALREF; UOMREF + LOGICALREF; CARDREF + MTRLTYPE + PTYPE + LOGICALREF + SPECIALIZED; SITEID + ORGLOGICREF + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/06-satis-ve-fiyat.md#lg_xxx_prclist">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_PRCLIST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

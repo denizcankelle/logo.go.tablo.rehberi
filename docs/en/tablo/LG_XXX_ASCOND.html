@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ASCOND table: Purchase/sales conditions | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_ASCOND: Purchase/sales conditions. Descriptions and types of its 13 fields: LOGICALREF, USETYPE, LINENO_, CARDREF, LINETYPE, ACTIVE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_ASCOND.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_ASCOND.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_ASCOND.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ASCOND", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_ASCOND.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m5">Prices, Sales Definitions and Campaigns</a></nav>
+<h1><code>LG_XXX_ASCOND</code> table</h1>
+<p>Purchase/sales conditions ‡. Part of the Prices, Sales Definitions and Campaigns module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_ASCOND</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>USETYPE</code></td><td>Purchase / sales (1: For purchasing (slip line); 2: For purchasing (whole slip); 3: For sales (slip line); 4: For sales (whole slip)) *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>CARDREF</code></td><td>Card reference *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type (1: Discount; 2: Expense; 3: Promotion) *</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Status (0: In use, 1: Not in use) *</td><td>smallint</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority *</td><td>smallint</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date *</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date *</td><td>datetime</td></tr>
+<tr><td><code>CICODES</code></td><td>Customer/vendor account code *</td><td>varchar (101)</td></tr>
+<tr><td><code>PAYCODES</code></td><td>Payment code *</td><td>varchar (101)</td></tr>
+<tr><td><code>STCODES</code></td><td>Material code *</td><td>varchar (101)</td></tr>
+<tr><td><code>ITEMTYPE</code></td><td>Material card type *</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_DECARDS.html"><code>LG_XXX_DECARDS</code></a></td><td>LINETYPE = 1</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_DECARDS.html"><code>LG_XXX_DECARDS</code></a></td><td>LINETYPE = 2</td></tr>
+<tr><td><code>LOGICALREF</code></td><td><a href="LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a></td><td>LINETYPE = 3</td></tr>
+<tr><td><code>STCODES</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>CICODES</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>PAYCODES</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></p>
+<h2>Indexes</h2>
+<p>LINENO_ + USETYPE + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/06-satis-ve-fiyat.md#lg_xxx_ascond">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_ASCOND.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

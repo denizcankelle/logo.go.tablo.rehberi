@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EBOOKDETAILDOC table: e-ledger (e-Defter) document details | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_EBOOKDETAILDOC: e-ledger (e-Defter) document details. Descriptions and types of its 12 fields: LOGICALREF, EMFICHEREF, DOCUMENTTYPE, EXPLAIN, DOCUMENTNR, DOCUMENTDATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_EBOOKDETAILDOC.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_EBOOKDETAILDOC.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_EBOOKDETAILDOC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EBOOKDETAILDOC", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_EBOOKDETAILDOC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m16">e-Documents</a></nav>
+<h1><code>LG_XXX_XX_EBOOKDETAILDOC</code> table</h1>
+<p>e-ledger (e-Defter) document details. Part of the e-Documents module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_EBOOKDETAILDOC</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>EMFICHEREF</code></td><td>G/L slip reference †</td><td>int</td></tr>
+<tr><td><code>DOCUMENTTYPE</code></td><td>Document type *</td><td>smallint</td></tr>
+<tr><td><code>EXPLAIN</code></td><td>Description *</td><td>varchar</td></tr>
+<tr><td><code>DOCUMENTNR</code></td><td>Document number *</td><td>varchar</td></tr>
+<tr><td><code>DOCUMENTDATE</code></td><td>Document date *</td><td>datetime</td></tr>
+<tr><td><code>PAYTYPE</code></td><td>Payment type *</td><td>varchar</td></tr>
+<tr><td><code>UNDOCUMENTED</code></td><td>Without a document *</td><td>smallint</td></tr>
+<tr><td><code>NOPAYMENT</code></td><td>Without payment *</td><td>smallint</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td>G/L line reference †</td><td>int</td></tr>
+<tr><td><code>MODULENR</code></td><td>Module number *</td><td>smallint</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td>Slip reference in the specified module *</td><td>int</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>EMFICHEREF; EMFLINEREF; MODULENR + SOURCEFREF; EMFICHEREF + EMFLINEREF + MODULENR + SOURCEFREF; LOGICALREF + EMFICHEREF + DOCUMENTTYPE + EXPLAIN + DOCUMENTNR + DOCUMENTDATE + PAYTYPE + NOPAYMENT + UNDOCUMENTED + SOURCEFREF + MODULENR + EMFLINEREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/17-e-belge.md#lg_xxx_xx_ebookdetaildoc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_EBOOKDETAILDOC.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

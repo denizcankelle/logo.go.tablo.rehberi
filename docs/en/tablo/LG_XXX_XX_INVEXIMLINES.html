@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_INVEXIMLINES table: Import/export invoice line information | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_INVEXIMLINES: Import/export invoice line information. Descriptions and types of its 27 fields: LOGICALREF, INVOICEREF, STTRANSREF, DIIBLINEREF, EXIMCREDITREF, PRODCLREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_INVEXIMLINES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_INVEXIMLINES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_INVEXIMLINES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_INVEXIMLINES", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_INVEXIMLINES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m15">Exports</a></nav>
+<h1><code>LG_XXX_XX_INVEXIMLINES</code> table</h1>
+<p>Import/export invoice line information *. Part of the Exports module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_INVEXIMLINES</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>INVOICEREF</code></td><td>Invoice reference *</td><td>int</td></tr>
+<tr><td><code>STTRANSREF</code></td><td>Material transaction reference *</td><td>int</td></tr>
+<tr><td><code>DIIBLINEREF</code></td><td>DIIB (inward processing permit) line reference *</td><td>int</td></tr>
+<tr><td><code>EXIMCREDITREF</code></td><td>Export loan reference *</td><td>int</td></tr>
+<tr><td><code>PRODCLREF</code></td><td>Customer/vendor account reference *</td><td>int</td></tr>
+<tr><td><code>CUSTOMREF</code></td><td>Customs office reference *</td><td>int</td></tr>
+<tr><td><code>CUSTDOCNO</code></td><td>GGB (customs import declaration) form number *</td><td>varchar (25)</td></tr>
+<tr><td><code>CUSTDOCDATE</code></td><td>GGB (customs import declaration) form date *</td><td>datetime</td></tr>
+<tr><td><code>EXIMCREPAR</code></td><td>Eximbank parity *</td><td>float</td></tr>
+<tr><td><code>DIIBPAR</code></td><td>DIIB (inward processing permit) parity *</td><td>float</td></tr>
+<tr><td><code>COUNTRYTYPE</code></td><td>Destination/origin country type (1: EU member, 2: ECSC member, 3: EFTA member, 4: Pan-European cumulation of origin, 5: Other) *</td><td>smallint</td></tr>
+<tr><td><code>COUNTRYREF</code></td><td>Country reference *</td><td>int</td></tr>
+<tr><td><code>PRESTATDOCNO</code></td><td>Pre-status document no. *</td><td>varchar (25)</td></tr>
+<tr><td><code>FZONEOUTDOCNO</code></td><td>Free zone document code *</td><td>varchar (25)</td></tr>
+<tr><td><code>ORIGINCNTRREF</code></td><td>Country of origin reference *</td><td>int</td></tr>
+<tr><td><code>CIFTOTAL</code></td><td>CIF amount *</td><td>float</td></tr>
+<tr><td><code>TMPALINEREF</code></td><td>DIIB (inward processing permit) line reference *</td><td>int</td></tr>
+<tr><td><code>TMPAPAR</code></td><td>Temporary admission parity *</td><td>float</td></tr>
+<tr><td><code>TMPAREF</code></td><td>Temporary admission reference *</td><td>int</td></tr>
+<tr><td><code>LINEFREIGHT</code></td><td>Line freight *</td><td>float</td></tr>
+<tr><td><code>LINEINSURANCE</code></td><td>Line insurance *</td><td>float</td></tr>
+<tr><td><code>TAXRATE1 … TAXRATE5</code></td><td>Tax rate * (5 fields) *</td><td>float</td></tr>
+<tr><td><code>TRACKNR</code></td><td>Package/parcel no. *</td><td>varchar</td></tr>
+<tr><td><code>PCKCODESREF</code></td><td>Package code reference *</td><td>int</td></tr>
+<tr><td><code>CAPEUNIT</code></td><td>Number of packages *</td><td>float</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTIP code (Turkish customs tariff number) *</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>INVOICEREF + STTRANSREF; STTRANSREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/16-ihracat.md#lg_xxx_xx_inveximlines">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_INVEXIMLINES.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

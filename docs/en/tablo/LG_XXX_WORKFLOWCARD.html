@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_WORKFLOWCARD table: Workflow cards | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_WORKFLOWCARD: Workflow cards. Descriptions and types of its 27 fields: LOGICALREF, CODE, NAME, SPECODE, CYPHCODE, WORKPLACE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_WORKFLOWCARD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_WORKFLOWCARD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_WORKFLOWCARD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_WORKFLOWCARD", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_WORKFLOWCARD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m19">Workflow, Approvals and Scheduled Tasks</a></nav>
+<h1><code>LG_XXX_WORKFLOWCARD</code> table</h1>
+<p>Workflow cards *. Part of the Workflow, Approvals and Scheduled Tasks module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_WORKFLOWCARD</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Code *</td><td>varchar (25)</td></tr>
+<tr><td><code>NAME</code></td><td>Name *</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>WORKPLACE</code></td><td>Division *</td><td>int</td></tr>
+<tr><td><code>ACTIONTYPE</code></td><td>Transaction *</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>In use / not in use *</td><td>smallint</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority *</td><td>smallint</td></tr>
+<tr><td><code>WFUSERNR</code></td><td>User number *</td><td>smallint</td></tr>
+<tr><td><code>WFROLEREF</code></td><td>Workflow role reference *</td><td>int</td></tr>
+<tr><td><code>CONDITION</code></td><td>Condition *</td><td>varchar (251)</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date *</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date *</td><td>datetime</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>NEXTWFREF</code></td><td>Next workflow reference *</td><td>int</td></tr>
+<tr><td><code>STATUSGRPA</code></td><td>Status group A *</td><td>smallint</td></tr>
+<tr><td><code>STATUSGRPB</code></td><td>Status group B *</td><td>smallint</td></tr>
+<tr><td><code>STATUSGRPC</code></td><td>Status group C *</td><td>smallint</td></tr>
+<tr><td><code>STATUSGRPD</code></td><td>Status group D *</td><td>smallint</td></tr>
+<tr><td><code>STATUSGRPE</code></td><td>Status group E *</td><td>smallint</td></tr>
+<tr><td><code>STATUSGRPF</code></td><td>Status group F *</td><td>smallint</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Card type *</td><td>smallint</td></tr>
+<tr><td><code>MODULE_</code></td><td>Module *</td><td>smallint</td></tr>
+<tr><td><code>PROCTYPE</code></td><td>Transaction type *</td><td>smallint</td></tr>
+<tr><td><code>MSGTEMPREF</code></td><td>Message template reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WFROLEREF</code></td><td><a href="LG_XXX_WFLOWROLE.html"><code>LG_XXX_WFLOWROLE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_WORKFLOWLINE.html"><code>LG_XXX_WORKFLOWLINE</code></a></p>
+<h2>Indexes</h2>
+<p>CODE + CARDTYPE; ACTIVE + CODE + CARDTYPE</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/20-is-akisi.md#lg_xxx_workflowcard">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_WORKFLOWCARD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

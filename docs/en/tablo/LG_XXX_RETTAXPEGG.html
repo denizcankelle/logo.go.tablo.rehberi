@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_RETTAXPEGG table: Purchase/sales matching for VAT refunds | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_RETTAXPEGG: Purchase/sales matching for VAT refunds. Descriptions and types of its 34 fields: LOGICALREF, TAXDECLREF, LINENR, RETTYPE, PINVREF, PLINEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_RETTAXPEGG.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_RETTAXPEGG.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_RETTAXPEGG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_RETTAXPEGG", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_RETTAXPEGG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m17">Taxes and Tax Returns</a></nav>
+<h1><code>LG_XXX_RETTAXPEGG</code> table</h1>
+<p>Purchase/sales matching for VAT refunds *. Part of the Taxes and Tax Returns module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_RETTAXPEGG</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>TAXDECLREF</code></td><td>Tax return reference *</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>RETTYPE</code></td><td>Refund type *</td><td>smallint</td></tr>
+<tr><td><code>PINVREF</code></td><td>Purchase invoice reference *</td><td>int</td></tr>
+<tr><td><code>PLINEREF</code></td><td>Purchase line reference *</td><td>int</td></tr>
+<tr><td><code>SINVREF</code></td><td>Sales invoice reference *</td><td>int</td></tr>
+<tr><td><code>SLINEREF</code></td><td>Sales line reference *</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference *</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity/amount *</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>Total *</td><td>float</td></tr>
+<tr><td><code>TOTALVAT</code></td><td>Total VAT *</td><td>float</td></tr>
+<tr><td><code>PINVDATE</code></td><td>Purchase invoice date *</td><td>datetime</td></tr>
+<tr><td><code>PINVDOCODE</code></td><td>Purchase invoice document number *</td><td>varchar</td></tr>
+<tr><td><code>PINVFICHENO</code></td><td>Purchase invoice slip number *</td><td>varchar</td></tr>
+<tr><td><code>PPERIODNR</code></td><td>Purchase period number *</td><td>int</td></tr>
+<tr><td><code>SPERIODNR</code></td><td>Sales period number *</td><td>int</td></tr>
+<tr><td><code>EXPORTVATAMNT</code></td><td>Export VAT amount *</td><td>float</td></tr>
+<tr><td><code>CUSTDOCNO</code></td><td>GGB (customs import declaration) form number *</td><td>varchar</td></tr>
+<tr><td><code>RETTRANSCODE</code></td><td>Refund transaction code *</td><td>varchar</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference *</td><td>int</td></tr>
+<tr><td><code>PEXIMFCTYPE</code></td><td>Purchase foreign trade slip type *</td><td>smallint</td></tr>
+<tr><td><code>SEXIMFCTYPE</code></td><td>Sales foreign trade slip type *</td><td>smallint</td></tr>
+<tr><td><code>PLINETYPE</code></td><td>Purchase line type *</td><td>smallint</td></tr>
+<tr><td><code>UPLOADTYPE</code></td><td>Incurred VAT type *</td><td>varchar</td></tr>
+<tr><td><code>DOCDISPER</code></td><td>Document deduction period *</td><td>int</td></tr>
+<tr><td><code>DOCUPLPER</code></td><td>Document period in which the VAT was incurred *</td><td>int</td></tr>
+<tr><td><code>SMAINAMNT</code></td><td>Sales main unit quantity *</td><td>float</td></tr>
+<tr><td><code>PAMOUNT</code></td><td>Purchase quantity in the refund *</td><td>float</td></tr>
+<tr><td><code>VREGNUMBER</code></td><td>Vehicle registration number *</td><td>varchar</td></tr>
+<tr><td><code>VIDENNUMBER</code></td><td>Vehicle chassis number *</td><td>varchar</td></tr>
+<tr><td><code>TOTALBASEDSLP</code></td><td>Supporting slip total *</td><td>float</td></tr>
+<tr><td><code>TOTALVATBASEDSLP</code></td><td>Supporting slip VAT total *</td><td>float</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/18-vergi-ve-beyanname.md#lg_xxx_rettaxpegg">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_RETTAXPEGG.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_XX_CLEKSTRE table: Customer/vendor account statement: transactions split into debit and credit columns | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_XX_CLEKSTRE: Customer/vendor account statement: transactions split into debit and credit columns. Descriptions and types of its 18 fields: LOGICALREF, CLIENTREF, SOURCEFREF, DATE_, TRANNO, TRCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CLEKSTRE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_XX_CLEKSTRE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CLEKSTRE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_XX_CLEKSTRE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CLEKSTRE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_XX_CLEKSTRE</code> table</h1>
+<p>Customer/vendor account statement: transactions split into debit and credit columns ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_CLEKSTRE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record reference ‡</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference ‡</td><td>int</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td>Source slip reference ‡</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date ‡</td><td>datetime</td></tr>
+<tr><td><code>TRANNO</code></td><td>Transaction number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type ‡</td><td>smallint</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description ‡</td><td>varchar (251)</td></tr>
+<tr><td><code>MODULENR</code></td><td>Number of the module the transaction came from ‡</td><td>smallint</td></tr>
+<tr><td><code>FTIME</code></td><td>Slip time (encoded number) ‡</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount ‡</td><td>float</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>DEBIT</code></td><td>Debit total ‡</td><td>float</td></tr>
+<tr><td><code>CREDIT</code></td><td>Credit total ‡</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>Transaction currency type ‡</td><td>smallint</td></tr>
+<tr><td><code>TRNET</code></td><td>Transaction currency amount ‡</td><td>float</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Cancellation status (0: Valid, 1: Canceled) ‡</td><td>smallint</td></tr>
+<tr><td><code>PAIDINCASH</code></td><td>Paid in cash ‡</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_clekstre">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_XX_CLEKSTRE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

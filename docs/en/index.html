@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logo GO Table Guide: search tables, fields and ready-made queries</title>
+<meta name="description" content="Search the 321 tables of the Logo GO ERP database with English descriptions and copy ready-made SQL queries with your own company and period numbers. Free, unofficial guide.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#f4f6f9;--fg:#18212e;--mut:#556274;--line:#d3dae4;--card:#fff;--ac:#3b3fa0;--hl:#ffe9a8}
+@media(prefers-color-scheme:dark){:root{--bg:#11161d;--fg:#e4e9f0;--mut:#9aa7b8;--line:#2b3543;--card:#19202a;--ac:#adb0f7;--hl:#5c4a10}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.5rem;line-height:1.25;margin:0}
+p{margin:.4rem 0;color:var(--mut)}
+a{color:var(--ac)}
+button,input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;min-width:0;min-height:44px}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.fd{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:16px 0 4px}
+.fd label{display:flex;gap:8px;align-items:center}
+.fd input{width:5.2em;text-align:center;font-family:ui-monospace,Consolas,monospace}
+.gor{display:flex;gap:20px;border-bottom:1px solid var(--line);margin-top:12px}
+.gor button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;padding:10px 0;color:var(--mut)}
+.gor button[aria-pressed=true]{color:var(--fg);border-color:var(--ac);font-weight:600}
+form{position:sticky;top:0;background:var(--bg);padding:12px 0;display:flex;gap:8px;flex-wrap:wrap;z-index:1}
+#q{flex:1 1 260px}#m{flex:0 1 240px}
+code,pre{font-family:ui-monospace,Consolas,monospace;font-size:.92em}
+code{overflow-wrap:anywhere}
+mark{background:var(--hl);color:inherit}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;margin:8px 0}
+summary{cursor:pointer;padding:10px 12px}
+summary code,summary b{font-weight:600}
+summary span{color:var(--mut);display:block;font-size:.92rem}
+.ic{padding:0 12px 12px}
+.ic h2{font-size:1rem;margin:16px 0 4px}
+.ic p code{color:var(--fg)}
+.ust{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.bag{background:none;border:0;padding:0;min-height:0;color:var(--ac);text-decoration:underline;text-align:left}
+pre{overflow-x:auto;background:var(--bg);border-radius:6px;padding:12px;margin:0;line-height:1.45;font-size:.85rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:6px 10px 6px 0;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:500}
+td:nth-child(3){color:var(--mut);white-space:nowrap}
+@media(min-width:601px){td:first-child code{white-space:nowrap}}
+@media(max-width:600px){#q,#m{flex:1 1 100%}thead{display:none}tr{display:block;border-top:1px solid var(--line);padding:8px 0}td{display:block;border:0;padding:0}td:nth-child(3){font-size:.85rem}}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../" hreflang="tr" lang="tr">Türkçe</a></p>
+<h1>Logo GO Table Guide</h1>
+<p>Type a table name, field name or description. Examples: <code>CLFLINE</code>, <code>due date</code>, <code>invoice type</code></p>
+<div class="fd">
+<label>Company <input id="f" inputmode="numeric" maxlength="3" placeholder="XXX" autocomplete="off"></label>
+<label>Period <input id="n" inputmode="numeric" maxlength="2" placeholder="XX" autocomplete="off"></label>
+<p id="fa">Enter your numbers and all table names and queries change to match.</p>
+</div>
+<div class="gor"><button type="button" id="gt" aria-pressed="true">Tables</button><button type="button" id="gr" aria-pressed="false">Ready-made queries</button></div>
+<form role="search" onsubmit="return false">
+<input id="q" type="search" placeholder="Search tables or fields" aria-label="Search" autocomplete="off" autocapitalize="off" spellcheck="false">
+<select id="m" aria-label="Module"><option value="">All modules</option></select>
+</form>
+<p id="d" role="status">Loading…</p>
+<div id="s"></div>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Names starting with LV_ are views. Not official Logo documentation; verify in your own database.</p>
+<p><a href="tablolar.html">All tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/">search ten programs at once</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">compare tables</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a>, <a href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/">Tiger table guide</a>, <a href="https://denizcankelle.github.io/netsis.tablo.rehberi/">Netsis table guide</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP table guide</a></p>
+<p><a id="sur" href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/CHANGELOG.md">Versions and changes</a></p>
+</main>
+<script>
+const $=i=>document.getElementById(i),SINIR=50,DEPO='https://github.com/denizcankelle/logo.go.tablo.rehberi';let V,T=[],R=[],gor='t',tekil='';
+const sade=s=>s.toLocaleLowerCase('en').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const kac=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const oku=(k)=>{try{return localStorage.getItem(k)||''}catch{return''}},yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const firma=()=>$('f').value?$('f').value.padStart(3,'0'):'',donem=()=>$('n').value?$('n').value.padStart(2,'0'):'';
+// LG_XXX_XX_INVOICE -> LG_001_01_INVOICE
+const tad=t=>t.replace(/^(L[GV])_XXX_XX_/,`$1_${firma()||'XXX'}_${donem()||'XX'}_`).replace(/^LV_XXX/,`LV_${firma()||'XXX'}`).replace(/^LG_(NET_)?XXX/,(_,a)=>`LG_${a||''}${firma()||'XXX'}`);
+const sorgu=s=>s.replace(/(L[GV])_001_01_/g,`$1_${firma()||'001'}_${donem()||'01'}_`).replace(/LG_001_/g,`LG_${firma()||'001'}_`).replace(/FIRMNR = 1\b/g,`FIRMNR = ${+(firma()||1)}`);
+// Main tables whose description matches come first.
+const ANA=new Set('CLCARD CLFLINE ITEMS STLINE STFICHE GNTOTST INVOICE ORFICHE ORFLINE EMUHACC EMFICHE EMFLINE KSCARD KSLINES BNCARD BANKACC BNFLINE CSCARD CSTRANS PAYTRANS PAYPLANS PRCLIST SLSMAN UNITBARCODE SERILOTN SLTRANS FAREGIST EMCENTER PROJECT SRVCARD SHIPINFO GNTOTCL UNITSETL BNFICHE CLFICHE EMUHTOT CRDACREF'.split(' '));
+// Synonyms: the first word of each group is the one the descriptions use.
+const ES=[['customer','client','buyer','cari'],['vendor','supplier','seller'],['material','item','product','stock item','goods'],['warehouse','depot','store','inventory location'],['storage location','bin'],['delivery note','waybill','dispatch note','shipment'],['invoice','bill'],['check','cheque'],['promissory note','note payable','bond'],['fixed asset','equipment'],['exchange rate','fx'],['currency','fx'],['salesperson','sales rep','salespeople'],['salespeople','sales rep','salesperson'],['carrier','shipping company','freight'],['national id','tckn','identity'],['tax number','tax identification','vkn'],['trial balance','g/l account'],['g/l','general ledger','accounting'],['discount','rebate'],['division','branch','workplace'],['due date','maturity'],['journal','g/l slip'],['quotation','offer','quote','proposal'],['voucher','slip'],['collateral','guarantee'],['scrap','waste'],['phone','telephone'],['quantity','qty'],['number','no.']];
+// Two-word synonyms such as "delivery note" are kept together in the search.
+const CIFT=ES.flat().filter(x=>x.includes(' ')).sort((a,b)=>b.length-a.length),ifade=s=>CIFT.reduce((a,x)=>a.replace(new RegExp('(?<![\\w])'+x+'(?!\\w{3})','g'),x.replace(/ /g,'_')),s);
+const kok=w=>w.length<4||/(ss|us|is)$/.test(w)?w:/ies$/.test(w)?w.slice(0,-3)+'y':/(x|ch|sh|ss)es$/.test(w)?w.slice(0,-2):/s$/.test(w)?w.slice(0,-1):w;
+const kars=v=>{const w=CIFT.find(x=>v.startsWith(x.replace(/ /g,'_')))?v.replace(/_/g,' '):v;return [...new Set([w,kok(w),...ES.filter(g=>g.includes(w)||g.includes(kok(w))).map(g=>g[0])])]};
+const var_=(k,s)=>k.every(a=>a.some(w=>s.includes(w)));
+function vurgu(s,k){const n=[...s].map(sade);if(n.some(x=>x.length!==1)||!k.length)return kac(s);
+ const d=n.join(''),a=[...s],i=new Set();
+ k.forEach(w=>{let p=-1;while((p=d.indexOf(w,p+1))>-1)for(let j=0;j<w.length;j++)i.add(p+j)});
+ return a.map((c,j)=>i.has(j)?`<mark>${kac(c)}</mark>`:kac(c)).join('').replace(/<\/mark><mark>/g,'')}
+async function kopya(b,m){const e=b.textContent;try{await navigator.clipboard.writeText(m);b.textContent='Copied'}catch{b.textContent='Could not copy, select it by hand'}setTimeout(()=>b.textContent=e,1600)}
+function kart(ozet,ic){const e=document.createElement('details');e.innerHTML=`<summary>${ozet}</summary>`;
+ e.ac=()=>{if(e.dataset.y)return;e.dataset.y=1;const c=document.createElement('div');c.className='ic';ic(c);e.append(c)};
+ e.addEventListener('toggle',()=>e.open&&e.ac());return e}
+function git(t){tekil=t;$('q').value=t.replace(/^L[GV]_XXX_(XX_)?/,'');$('m').value='';ara();scrollTo(0,0)}
+function tabloKart(t,a,k,p){
+ const ek=a.length&&p>=1.5?`<span>Matching fields: ${a.slice(0,6).map(x=>'<code>'+vurgu(x.v[0],k)+'</code>').join(', ')}${a.length>6?` and ${a.length-6} more`:''}</span>`:'';
+ return kart(`<code>${vurgu(tad(t.t),k)}</code><span>${vurgu(t.d,k)} (${kac(V.m[t.m][0])})</span>${ek}`,c=>{
+  c.innerHTML=`<div class="ust"><button type="button" class="kp">Copy table name</button><a href="${'tablo/'+t.t.replace(/^\/|\/$/g,'').replace(/\W+/g,'_')+'.html'}">Table page</a><a href="${DEPO}/blob/main/en/modules/${V.m[t.m][1]}#${t.t.toLowerCase()}">Open on GitHub</a></div>
+  <table><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[3],k)}</td><td>${kac(v[1])}${v[2]?` (${kac(v[2])})`:''}</td></tr>`).join('')}</tbody></table>`
+  +(t.i.length?`<h2>Related tables</h2><table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>${t.i.map(x=>`<tr><td><code>${kac(x[0])}</code></td><td><button type="button" class="bag" data-t="${x[1]}"><code>${tad(x[1])}</code></button></td><td style="white-space:normal">${kac(x[2])}</td></tr>`).join('')}</tbody></table>`:'')
+  +(t.x?`<h2>Indexes</h2><p><code>${kac(t.x)}</code></p>`:'')+(t.y?`<h2>System fields</h2><p><code>${kac(t.y)}</code></p>`:'');
+  c.querySelector('.kp').onclick=e=>kopya(e.target,tad(t.t));
+  c.querySelectorAll('.bag').forEach(b=>b.onclick=()=>git(b.dataset.t))})}
+function ara(){
+ const ham=$('q').value.trim(),k=ifade(sade(ham)).split(/\s+/).filter(Boolean),m=$('m').value;
+ $('m').hidden=gor==='r';$('gt').setAttribute('aria-pressed',gor==='t');$('gr').setAttribute('aria-pressed',gor==='r');
+ $('q').placeholder=gor==='t'?'Search tables or fields':'Search queries';
+ const u=new URLSearchParams({...(gor==='r'&&{g:'queries'}),...(ham&&{q:ham}),...(m&&gor==='t'&&{m:V.m[m][0]})}).toString();
+ history.replaceState(null,'',u?'?'+u:location.pathname);
+ if(gor==='r'){
+  const r=R.filter(x=>var_(k.map(kars),x.s));
+  $('d').textContent=r.length?`${r.length} ready-made quer${r.length>1?"ies":"y"}. They only read data; compare the results with your own GO reports.`:'No results. Try a shorter word.';
+  $('s').replaceChildren(...r.map(x=>kart(`<b>${vurgu(x.v[0],k)}</b><span>${vurgu(x.v[1],k)}</span>`,c=>{
+   c.innerHTML='<div class="ust"><button type="button">Copy query</button></div><pre tabindex="0"></pre>';
+   c.querySelector('pre').textContent=sorgu(x.v[2]);c.querySelector('button').onclick=e=>kopya(e.target,sorgu(x.v[2]))})));return}
+ let r=[];
+ for(const t of T){
+  if(m!==''&&t.m!=m)continue;
+  if(!k.length){r.push([0,t,[]]);continue}
+  // Names typed with real company/period numbers are found too.
+  const w1=k.map(w=>w.replace(/^l[gv]_\d{3}_(\d{2}_)?/,'')||w),w2=w1.map(kars);
+  const a=t.a.filter(x=>var_(w2,x.s));
+  let p=tekil===t.t||t.kis===w1.join('')||t.ad===w1.join('')?0:w1.every(w=>t.ad.includes(w))?1:w1.every(w=>t.s.includes(w))?1.5:var_(w2,t.s)?2:a.length?3:var_(w2,t.s+' '+t.h)?4:-1;
+  if(p>1&&ANA.has(t.t.replace(/^L[GV]_XXX_(XX_)?/,''))&&var_(w2,t.s))p=.9;
+  if(p===0&&/^lv_/.test(k[0])&&!t.t.startsWith('LV_'))p=.5;
+  if(p>=0)r.push([tekil===t.t?-1:p,t,a]);
+ }
+ r.sort((x,y)=>x[0]-y[0]);
+ $('d').textContent=r.length?`${r.length} table${r.length>1?'s':''} found${r.length>SINIR?`, showing the first ${SINIR}`:''}.`:'No results. Try a shorter word.';
+ $('s').replaceChildren(...r.slice(0,SINIR).map(([p,t,a],i)=>{const e=tabloKart(t,a,k,p);if(p<=0&&k.length&&i===0){e.ac();e.open=true}return e}));
+ tekil='';
+}
+fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
+ V=v;if(v.s)$('sur').textContent=`Version ${v.s} and changes`;T=v.t.map(([t,m,d,c,i,x,y])=>{const a=c.map(x=>({v:x,s:sade(x[0]+' '+x[3])}));return{t,m,d,a,i,x,y,ad:sade(t),kis:sade(t.replace(/^L[GV]_XXX_(XX_)?|^LG_|^L_/,'')),s:sade(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ R=v.r.map(x=>({v:x,s:sade(x.join(' '))}));
+ v.m.forEach((x,i)=>$('m').add(new Option(x[0],i)));
+ const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.findIndex(x=>x[0]===u.get('m'));if(i>=0)$('m').value=i;if(u.get('g')==='queries')gor='r';
+ $('f').value=oku('logogo-firma');$('n').value=oku('logogo-donem');
+ let z;const gec=()=>{clearTimeout(z);z=setTimeout(ara,120)};
+ $('q').addEventListener('input',gec);$('m').addEventListener('change',ara);
+ for(const[i,k]of[['f','logogo-firma'],['n','logogo-donem']])$(i).addEventListener('input',()=>{$(i).value=$(i).value.replace(/\D/g,'');yaz(k,$(i).value);gec()});
+ $('gt').onclick=()=>{gor='t';$('q').value='';ara()};$('gr').onclick=()=>{gor='r';$('q').value='';ara()};ara();
+}).catch(()=>{$('d').textContent='Could not load the data. Refresh the page.'});
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_XX_BACC_TRX table: Bank account transactions with bank, account and customer/vendor details | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_XX_BACC_TRX: Bank account transactions with bank, account and customer/vendor details. Descriptions and types of its 46 fields: ISYERI, ISYERI_NO, BOLUM, BOLUM_NO, BANKA_ADI, BANKA_OZEL_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_BACC_TRX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_XX_BACC_TRX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_BACC_TRX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_XX_BACC_TRX", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_BACC_TRX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_XX_BACC_TRX</code> table</h1>
+<p>Bank account transactions with bank, account and customer/vendor details ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_BACC_TRX</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISYERI</code></td><td>Division ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>ISYERI_NO</code></td><td>Division number ‡</td><td>smallint</td></tr>
+<tr><td><code>BOLUM</code></td><td>Department ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>BOLUM_NO</code></td><td>Department number ‡</td><td>smallint</td></tr>
+<tr><td><code>BANKA_ADI</code></td><td>Bank name ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>BANKA_OZEL_KODU</code></td><td>Bank special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>FIS_OZEL_KODU</code></td><td>Slip special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>BANKA_HESAP_KODU</code></td><td>Bank account code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>BANKA_HESAP_ADI</code></td><td>Bank account name ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>BANKA_HESAP_DURUMU</code></td><td>Bank account status ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>BANKA_HESABI_TIPI</code></td><td>Bank account type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>HAREKET_TURU</code></td><td>Transaction type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>ISLEM_TURU</code></td><td>Transaction type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>ISLEM_NO</code></td><td>Transaction number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>BELGE_NO</code></td><td>Document number ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>TARIH</code></td><td>Date ‡</td><td>smalldatetime</td></tr>
+<tr><td><code>CH_KODU</code></td><td>Customer/vendor account code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CH_UNVANI</code></td><td>Customer/vendor account title ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>OZEL_KOD</code></td><td>Special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>YETKI_KODU</code></td><td>Authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>TICARI_ISLEM_GRUBU</code></td><td>Trading group ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount ‡</td><td>float</td></tr>
+<tr><td><code>BORC</code></td><td>Debit ‡</td><td>float</td></tr>
+<tr><td><code>ALACAK</code></td><td>Credit ‡</td><td>float</td></tr>
+<tr><td><code>BAKIYE</code></td><td>Balance ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZ_TURU</code></td><td>Transaction currency type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>ISLEM_DOVIZ_KURU</code></td><td>Transaction currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZ_TUTARI</code></td><td>Amount (TC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZI_BORC</code></td><td>Debit (TC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZI_ALACAK</code></td><td>Credit (TC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZI_BAKIYE</code></td><td>Balance (TC) ‡</td><td>float</td></tr>
+<tr><td><code>RD_TUTARI</code></td><td>Amount (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RD_KURU</code></td><td>Reporting currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>RD_BORC</code></td><td>Debit (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RD_ALACAK</code></td><td>Credit (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RD_BAKIYE</code></td><td>Balance (RC) ‡</td><td>float</td></tr>
+<tr><td><code>YIL</code></td><td>Year ‡</td><td>int</td></tr>
+<tr><td><code>AY</code></td><td>Month ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>TRANSTYPE</code></td><td>Subaccount the transaction is posted to ‡</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type ‡</td><td>smallint</td></tr>
+<tr><td><code>MASRAF_MERK_KODU</code></td><td>Cost center code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>MASRAF_MERK_ACIKLAMA</code></td><td>Cost center description ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>MODULENR</code></td><td>Number of the module the transaction came from ‡</td><td>smallint</td></tr>
+<tr><td><code>MUHASEBELESMIS_MI</code></td><td>Whether it is posted to the G/L ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>MALIYET</code></td><td>Cost ‡</td><td>float</td></tr>
+<tr><td><code>BNFLINE_LOGREF</code></td><td>Bank transaction (<code>BNFLINE</code>) record reference ‡</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BNFLINE_LOGREF</code></td><td><a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_bacc_trx">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_XX_BACC_TRX.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

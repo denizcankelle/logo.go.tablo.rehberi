@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_REMINDHIST table: History of reminders sent to customers/vendors | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_REMINDHIST: History of reminders sent to customers/vendors. Descriptions and types of its 13 fields: LOGICALREF, CLIENTREF, SENTDATE, REMLEVEL, DEBIT, CREDIT.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_REMINDHIST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_REMINDHIST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_REMINDHIST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_REMINDHIST", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_REMINDHIST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m2">Customer/vendor account</a></nav>
+<h1><code>LG_XXX_XX_REMINDHIST</code> table</h1>
+<p>History of reminders sent to customers/vendors *. Part of the Customer/vendor account module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_REMINDHIST</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference *</td><td>int</td></tr>
+<tr><td><code>SENTDATE</code></td><td>Reminder sending date *</td><td>datetime</td></tr>
+<tr><td><code>REMLEVEL</code></td><td>Reminder sending level *</td><td>smallint</td></tr>
+<tr><td><code>DEBIT</code></td><td>Customer/vendor account debit *</td><td>float</td></tr>
+<tr><td><code>CREDIT</code></td><td>Customer/vendor account credit *</td><td>float</td></tr>
+<tr><td><code>PAYTRANSDATE</code></td><td>Payment transaction date *</td><td>datetime</td></tr>
+<tr><td><code>PAYTRANSTOTAL</code></td><td>Payment transaction total *</td><td>float</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Material slip reference *</td><td>int</td></tr>
+<tr><td><code>PAYTRANSREF</code></td><td>Payment/collection transaction reference *</td><td>int</td></tr>
+<tr><td><code>PAYPLANREF</code></td><td>Payment plan reference *</td><td>int</td></tr>
+<tr><td><code>PAYTRCURR</code></td><td>Payment exchange rate *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+<tr><td><code>PAYTRANSREF</code></td><td><a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></td><td></td></tr>
+<tr><td><code>PAYPLANREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>CLIENTREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/03-cari.md#lg_xxx_xx_remindhist">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_REMINDHIST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

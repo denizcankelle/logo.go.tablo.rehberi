@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_ORDPEGGING table: Purchase order fulfillment links | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_ORDPEGGING: Purchase order fulfillment links. Descriptions and types of its 22 fields: LOGICALREF, PURORDLNREF, PURORDFREF, PARENTTYPE, PARENTREF, ITEMALTER.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ORDPEGGING.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_ORDPEGGING.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ORDPEGGING.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_ORDPEGGING", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_ORDPEGGING.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m4">Orders, Requisitions and Quotations</a></nav>
+<h1><code>LG_XXX_XX_ORDPEGGING</code> table</h1>
+<p>Purchase order fulfillment links. Part of the Orders, Requisitions and Quotations module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_ORDPEGGING</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>PURORDLNREF</code></td><td>Purchase order line reference *</td><td>int</td></tr>
+<tr><td><code>PURORDFREF</code></td><td>Purchase order slip reference *</td><td>int</td></tr>
+<tr><td><code>PARENTTYPE</code></td><td>Demand/source type (0=Manual 1=MPS 2=MRP 4=Sales orders) *</td><td>smallint</td></tr>
+<tr><td><code>PARENTREF</code></td><td>Sales order reference</td><td>int</td></tr>
+<tr><td><code>ITEMALTER</code></td><td>Use of alternative materials *</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Alternative material reference *</td><td>int</td></tr>
+<tr><td><code>UNITREF</code></td><td>Alternative unit reference *</td><td>int</td></tr>
+<tr><td><code>MAINITEMREF</code></td><td>Material reference *</td><td>int</td></tr>
+<tr><td><code>MAINUNITREF</code></td><td>Unit reference *</td><td>int</td></tr>
+<tr><td><code>MEETAMNT</code></td><td>Alternative related quantity *</td><td>float</td></tr>
+<tr><td><code>MAINMEETAMNT</code></td><td>Related quantity</td><td>float</td></tr>
+<tr><td><code>SUPPLIERREF</code></td><td>Purchase order vendor account reference *</td><td>int</td></tr>
+<tr><td><code>CUSTREF</code></td><td>Sales order customer account reference *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type *</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detail line *</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Demand determination reference *</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Parent material class line number *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference *</td><td>int</td></tr>
+<tr><td><code>MAINVARIANTREF</code></td><td>Main variant reference *</td><td>int</td></tr>
+<tr><td><code>SALEORDFREF</code></td><td>Sales order slip reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>PARENTTYPE + PARENTREF; PURORDLNREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/05-siparis-ve-talep.md#lg_xxx_xx_ordpegging">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_ORDPEGGING.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

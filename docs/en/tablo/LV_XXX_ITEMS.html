@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_ITEMS table: Material card with material class, unit set and unit details | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_ITEMS: Material card with material class, unit set and unit details. Descriptions and types of its 54 fields: CLASS_ACTIVE, CLASS_ACTIVE_ADI, CLASS_CARDTYPE, CLASS_CARDTYPE_TIPI, CLASS_CODE, CLASS_NAME.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_ITEMS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_ITEMS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_ITEMS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_ITEMS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_ITEMS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_ITEMS</code> table</h1>
+<p>Material card with material class, unit set and unit details ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LV_001_ITEMS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CLASS_ACTIVE</code></td><td>Material class: material card status (0: Active, 1: Inactive) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLASS_ACTIVE_ADI</code></td><td>Material class: material card status (as text) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>CLASS_CARDTYPE</code></td><td>Material class: material card type (1: (TM) Trade good; 2: (KK) Mixed package; 3: (DM) Deposit good; 4: (SK) Fixed asset; 10: (HM) Raw material; 11: (YM) Semi-finished good; 12: (MM) Finished good; 13: (TK) Consumable; 20: (MS) Material class (general); 21: (MT) Material class (tabular)) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLASS_CARDTYPE_TIPI</code></td><td>Material class: material card type (as text) ‡</td><td>varchar (49)</td></tr>
+<tr><td><code>CLASS_CODE</code></td><td>Material class: material card code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>CLASS_NAME</code></td><td>Material class: material card description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>CLASS_STGRPCODE</code></td><td>Material class: material group code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>CLASS_PRODUCERCODE</code></td><td>Material class: manufacturer code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>CLASS_SPECODE</code></td><td>Material class: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLASS_CYPHCODE</code></td><td>Material class: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_ACTIVE</code></td><td>Material card status (0: Active, 1: Inactive) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_ACTIVE_ADI</code></td><td>Material card status (as text) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>ITEMS_CARDTYPE</code></td><td>Material card type (1: (TM) Trade good; 2: (KK) Mixed package; 3: (DM) Deposit good; 4: (SK) Fixed asset; 10: (HM) Raw material; 11: (YM) Semi-finished good; 12: (MM) Finished good; 13: (TK) Consumable; 20: (MS) Material class (general); 21: (MT) Material class (tabular)) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_CARDTYPE_TIPI</code></td><td>Material card type (as text) ‡</td><td>varchar (49)</td></tr>
+<tr><td><code>ITEMS_CODE</code></td><td>Material card code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>ITEMS_NAME</code></td><td>Material card description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITEMS_STGRPCODE</code></td><td>Material group code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>ITEMS_PRODUCERCODE</code></td><td>Material: manufacturer code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>ITEMS_SPECODE</code></td><td>Material: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_CYPHCODE</code></td><td>Material: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_TRACKTYPE</code></td><td>Material: tracking method (0: No tracking, 1: By lot number, 2: By serial number) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_IZLEME_TURU</code></td><td>Material: tracking type name ‡</td><td>varchar (41)</td></tr>
+<tr><td><code>UNITSETF_CODE</code></td><td>Unit set code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>UNITSETF_NAME</code></td><td>Unit set description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>UNITSETF_SPECODE</code></td><td>Unit set: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETF_CYPHCODE</code></td><td>Unit set: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_CODE</code></td><td>Unit: unit code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_NAME</code></td><td>Unit: unit description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_2_KATSAYI</code></td><td>Conversion factor of the 2nd unit ‡</td><td>float</td></tr>
+<tr><td><code>UNITSETL_2_CODE</code></td><td>2nd unit: unit code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_2_NAME</code></td><td>2nd unit: unit description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_3_KATSAYI</code></td><td>Conversion factor of the 3rd unit ‡</td><td>float</td></tr>
+<tr><td><code>UNITSETL_3_CODE</code></td><td>3rd unit: unit code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_3_NAME</code></td><td>3rd unit: unit description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_LINENR</code></td><td>Material unit: line number ‡</td><td>smallint</td></tr>
+<tr><td><code>ITMUNITA_BARCODE</code></td><td>Material unit: barcode ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>ITMUNITA_WIDTH</code></td><td>Material unit: width ‡</td><td>float</td></tr>
+<tr><td><code>WIDTH_CODE</code></td><td>Unit code of the width ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_LENGTH</code></td><td>Material unit: length ‡</td><td>float</td></tr>
+<tr><td><code>LENGTH_CODE</code></td><td>Unit code of the length ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_HEIGHT</code></td><td>Material unit: height ‡</td><td>float</td></tr>
+<tr><td><code>HEIGHT_CODE</code></td><td>Unit code of the height ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_AREA</code></td><td>Material unit: area ‡</td><td>float</td></tr>
+<tr><td><code>AREA_CODE</code></td><td>Unit code of the area ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_VOLUME_</code></td><td>Material unit: volume ‡</td><td>float</td></tr>
+<tr><td><code>VOLUME_CODE</code></td><td>Unit code of the volume ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_GROSSVOLUME</code></td><td>Material unit: gross volume ‡</td><td>float</td></tr>
+<tr><td><code>GROSSVOLUME_CODE</code></td><td>Unit code of the gross volume ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_WEIGHT</code></td><td>Material unit: weight ‡</td><td>float</td></tr>
+<tr><td><code>WEIGHT_CODE</code></td><td>Unit code of the weight ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_GROSSWEIGHT</code></td><td>Material unit: gross weight ‡</td><td>float</td></tr>
+<tr><td><code>GROSSWEIGHT_CODE</code></td><td>Unit code of the gross weight ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_CONVFACT1</code></td><td>Material unit: conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>ITMUNITA_CONVFACT2</code></td><td>Material unit: conversion factor ‡</td><td>float</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_items">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_ITEMS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L_CAPIUSER table: Users | Logo GO</title>
+<meta name="description" content="Logo GO table L_CAPIUSER: Users. Descriptions and types of its 68 fields: LOGICALREF, NR, NAME, KEY_, GROUPS1 … GROUPS100, FIRMNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_CAPIUSER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_CAPIUSER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_CAPIUSER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "L_CAPIUSER", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_CAPIUSER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m22">System and Administration</a></nav>
+<h1><code>L_CAPIUSER</code> table</h1>
+<p>Users. Part of the System and Administration module in the Logo GO database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>NR</code></td><td>Number †</td><td>smallint</td></tr>
+<tr><td><code>NAME</code></td><td>Name/description</td><td>varchar</td></tr>
+<tr><td><code>KEY_</code></td><td>Key *</td><td>varchar</td></tr>
+<tr><td><code>GROUPS1 … GROUPS100</code></td><td>User groups the user belongs to * (100 fields) *</td><td>smallint</td></tr>
+<tr><td><code>FIRMNR</code></td><td>Company number *</td><td>smallint</td></tr>
+<tr><td><code>LANG</code></td><td>Language *</td><td>smallint</td></tr>
+<tr><td><code>OPTIONS</code></td><td>Options *</td><td>smallint</td></tr>
+<tr><td><code>BLOCKED</code></td><td>Blocked status *</td><td>smallint</td></tr>
+<tr><td><code>LOGFLAG</code></td><td>Logging flag *</td><td>smallint</td></tr>
+<tr><td><code>INTFRES</code></td><td>Interface source *</td><td>varchar</td></tr>
+<tr><td><code>EMAILA</code></td><td>E-mail address *</td><td>varchar</td></tr>
+<tr><td><code>DEFROLE</code></td><td>Default role *</td><td>smallint</td></tr>
+<tr><td><code>ROLES1 … ROLES5</code></td><td>Role * (5 fields) *</td><td>smallint</td></tr>
+<tr><td><code>USEREXT</code></td><td>Additional user information *</td><td>int</td></tr>
+<tr><td><code>UNIFLOG</code></td><td>Single session flag *</td><td>smallint</td></tr>
+<tr><td><code>DMCONN</code></td><td>Document management link *</td><td>smallint</td></tr>
+<tr><td><code>WEBCONN</code></td><td>Web link *</td><td>smallint</td></tr>
+<tr><td><code>EXTROLES1 … EXTROLES5</code></td><td>Additional role * (5 fields) *</td><td>smallint</td></tr>
+<tr><td><code>SELLER</code></td><td>Salesperson user *</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar</td></tr>
+<tr><td><code>DIVNR</code></td><td>Division number *</td><td>smallint</td></tr>
+<tr><td><code>DEPTNR</code></td><td>Department number *</td><td>smallint</td></tr>
+<tr><td><code>WHNR</code></td><td>Warehouse number *</td><td>smallint</td></tr>
+<tr><td><code>KEYCDATE</code></td><td>Password change date *</td><td>datetime</td></tr>
+<tr><td><code>DISABLED</code></td><td>Disabled *</td><td>smallint</td></tr>
+<tr><td><code>PRCLIMITGRP</code></td><td>Price limit group *</td><td>smallint</td></tr>
+<tr><td><code>BUDGETADMIN</code></td><td>Budget manager *</td><td>smallint</td></tr>
+<tr><td><code>PREVKEY1</code></td><td>Previous key 1 *</td><td>varchar</td></tr>
+<tr><td><code>PREVKEY2</code></td><td>Previous key 2 *</td><td>varchar</td></tr>
+<tr><td><code>FOCUSADMIN</code></td><td>Focus administrator *</td><td>smallint</td></tr>
+<tr><td><code>BLOCKEDTHEME</code></td><td>Theme change blocked *</td><td>smallint</td></tr>
+<tr><td><code>FACTNR</code></td><td>Factory number *</td><td>smallint</td></tr>
+<tr><td><code>ACTIVEDIRECTORYUSER</code></td><td>Active Directory user *</td><td>smallint</td></tr>
+<tr><td><code>ADUSERCANNOTMODIFY</code></td><td>Active Directory user cannot be changed *</td><td>smallint</td></tr>
+<tr><td><code>SINGLESIGNON</code></td><td>Single sign-on *</td><td>smallint</td></tr>
+<tr><td><code>WORKSPACE</code></td><td>Workspace *</td><td>smallint</td></tr>
+<tr><td><code>LOCALCALDR</code></td><td>Local calendar *</td><td>smallint</td></tr>
+<tr><td><code>FORCERELOGIN</code></td><td>Force re-login *</td><td>smallint</td></tr>
+<tr><td><code>FAILEDLOGINS</code></td><td>Number of failed logins *</td><td>smallint</td></tr>
+<tr><td><code>PHONENO</code></td><td>Phone number *</td><td>varchar</td></tr>
+<tr><td><code>LOGINBLCKCNT</code></td><td>Number of login blocks *</td><td>smallint</td></tr>
+<tr><td><code>USERNAME</code></td><td>User name *</td><td>varchar</td></tr>
+<tr><td><code>USERSURNAME</code></td><td>User&#x27;s last name *</td><td>varchar</td></tr>
+<tr><td><code>MOBILSECURITYCODE</code></td><td>Mobile security code *</td><td>varchar</td></tr>
+<tr><td><code>FORCERELOGINMSG</code></td><td>Forced re-login message *</td><td>varchar</td></tr>
+<tr><td><code>DONTSHOWLOGOBIPAGE</code></td><td>Do not show the Logo BI page *</td><td>smallint</td></tr>
+<tr><td><code>ONLYOBJECT</code></td><td>Object permission only *</td><td>smallint</td></tr>
+<tr><td><code>OBJECTFULLRIGHT</code></td><td>Full permission on the object *</td><td>smallint</td></tr>
+<tr><td><code>FAXUSERNAME</code></td><td>Fax user name *</td><td>varchar</td></tr>
+<tr><td><code>FAXUSERKEY</code></td><td>Fax user key *</td><td>varchar</td></tr>
+<tr><td><code>FAXUSEREMAIL</code></td><td>Fax user&#x27;s e-mail *</td><td>varchar</td></tr>
+<tr><td><code>KEY_MD5</code></td><td>Key hash (MD5) *</td><td>varchar</td></tr>
+<tr><td><code>ACCESSTYPE</code></td><td>Access type *</td><td>smallint</td></tr>
+<tr><td><code>USERTYPE</code></td><td>User type *</td><td>smallint</td></tr>
+<tr><td><code>KVKKUSER</code></td><td>KVKK (Turkish personal data protection law) user *</td><td>smallint</td></tr>
+<tr><td><code>USRPROJECTCODE</code></td><td>User project code *</td><td>varchar</td></tr>
+<tr><td><code>SELLERADMIN</code></td><td>Sales manager *</td><td>smallint</td></tr>
+<tr><td><code>IDMTRANSFERRED</code></td><td>Transferred to IDM *</td><td>smallint</td></tr>
+<tr><td><code>USEIDMUSER</code></td><td>Use the IDM user *</td><td>smallint</td></tr>
+<tr><td><code>IDMLOGINNAME</code></td><td>IDM user name *</td><td>varchar</td></tr>
+<tr><td><code>PAYROLLUSERNAME</code></td><td>Payroll user name *</td><td>varchar</td></tr>
+<tr><td><code>PAYROLLUSERKEY</code></td><td>Payroll user key *</td><td>varchar</td></tr>
+<tr><td><code>IDMUSERID</code></td><td>IDM user ID *</td><td>varchar</td></tr>
+<tr><td><code>FLOWUSERNAME</code></td><td>Flow user name *</td><td>varchar</td></tr>
+<tr><td><code>LIMITADMIN</code></td><td>Limit manager *</td><td>smallint</td></tr>
+<tr><td><code>B2BUSERNAME</code></td><td>B2B user name *</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>NR; NAME</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/23-sistem.md#l_capiuser">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/L_CAPIUSER.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

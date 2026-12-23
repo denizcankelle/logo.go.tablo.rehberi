@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_PAYTRANS table: Payment/collection transactions and debt closing information | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_PAYTRANS: Payment/collection transactions and debt closing information. Descriptions and types of its 57 fields: LOGICALREF, CARDREF, DATE_, MODULENR, SIGN, FICHEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_PAYTRANS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_PAYTRANS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_PAYTRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_PAYTRANS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_PAYTRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m10">Payments and Collections</a></nav>
+<h1><code>LG_XXX_XX_PAYTRANS</code> table</h1>
+<p>Payment/collection transactions and debt closing information. Part of the Payments and Collections module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_PAYTRANS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CARDREF</code></td><td>Customer/vendor account card reference</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>MODULENR</code></td><td>Card module number (4: Invoice, 5: Customer/vendor account, 6: Check/note, 7: Bank, 10: Cash desk transaction, 61-62: Check/note - customer/vendor account transaction)</td><td>smallint</td></tr>
+<tr><td><code>SIGN</code></td><td>Debit/credit sign</td><td>smallint</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Slip reference</td><td>int</td></tr>
+<tr><td><code>FICHELINEREF</code></td><td>Slip line reference</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Specified slip type</td><td>smallint</td></tr>
+<tr><td><code>TOTAL</code></td><td>Total</td><td>float</td></tr>
+<tr><td><code>PAID</code></td><td>Amount paid</td><td>float</td></tr>
+<tr><td><code>EARLYINTRATE</code></td><td>Early payment interest *</td><td>float</td></tr>
+<tr><td><code>LATELYINTRATE</code></td><td>Late payment *</td><td>float</td></tr>
+<tr><td><code>CROSSREF</code></td><td>Closed transaction reference</td><td>int</td></tr>
+<tr><td><code>PAIDINCASH</code></td><td>Paid</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>PROCDATE</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate *</td><td>float</td></tr>
+<tr><td><code>MODIFIED</code></td><td>Modified (yes / no) *</td><td>smallint</td></tr>
+<tr><td><code>REMINDLEV</code></td><td>Reminder level *</td><td>smallint</td></tr>
+<tr><td><code>REMINDSENT</code></td><td>Reminder sent (yes/no) *</td><td>smallint</td></tr>
+<tr><td><code>CROSSCURR</code></td><td>Closed transaction currency type *</td><td>smallint</td></tr>
+<tr><td><code>CROSSTOTAL</code></td><td>Closed transaction total *</td><td>float</td></tr>
+<tr><td><code>DISCFLAG</code></td><td>Discount line (yes / no) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>CLOSINGRATE</code></td><td>Debt tracking currency type *</td><td>float</td></tr>
+<tr><td><code>DISCDUEDATE</code></td><td>Not in use *</td><td>datetime</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status *</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index *</td><td>float</td></tr>
+<tr><td><code>PAYNO</code></td><td>Payment no. *</td><td>smallint</td></tr>
+<tr><td><code>DELAYTOTAL</code></td><td>Overdue amount *</td><td>float</td></tr>
+<tr><td><code>LASTSENDREMLEV</code></td><td>Sending level *</td><td>int</td></tr>
+<tr><td><code>POINTTRANS</code></td><td>Points transaction *</td><td>smallint</td></tr>
+<tr><td><code>BANKPAYDATE</code></td><td>Repayment date (bank) *</td><td>datetime</td></tr>
+<tr><td><code>POSCOMSN</code></td><td>Service *</td><td>float</td></tr>
+<tr><td><code>POINTCOMSN</code></td><td>Commission *</td><td>float</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Payment type (0: No action; 1: Cash; 2: Check; 3: Promissory note; 4: Credit card; 5: Store card) *</td><td>smallint</td></tr>
+<tr><td><code>CASHACCREF</code></td><td>Cash desk reference *</td><td>int</td></tr>
+<tr><td><code>TRNET</code></td><td>Material slip reference *</td><td>float</td></tr>
+<tr><td><code>REPAYPLANREF</code></td><td>Repayment plan reference *</td><td>int</td></tr>
+<tr><td><code>DUEDIFFCOMSN</code></td><td>Late charge *</td><td>float</td></tr>
+<tr><td><code>CALCTYPE</code></td><td>Amount calculation *</td><td>smallint</td></tr>
+<tr><td><code>NETTOTAL</code></td><td>Net total *</td><td>float</td></tr>
+<tr><td><code>REPYPLNAPPLIED</code></td><td>Apply the repayment plan? *</td><td>smallint</td></tr>
+<tr><td><code>PAYTRCURR</code></td><td>Offset transaction payment currency *</td><td>smallint</td></tr>
+<tr><td><code>PAYTRRATE</code></td><td>Offset transaction payment exchange rate *</td><td>float</td></tr>
+<tr><td><code>PAYTRNET</code></td><td>Offset transaction payment amount *</td><td>float</td></tr>
+<tr><td><code>BNTRCREATED</code></td><td>Has the credit card wizard processed the open credit card amount? *</td><td>smallint</td></tr>
+<tr><td><code>BNFCHREF</code></td><td>Bank slip reference *</td><td>int</td></tr>
+<tr><td><code>BNFLNREF</code></td><td>Bank transaction reference *</td><td>int</td></tr>
+<tr><td><code>INSTALTYPE</code></td><td>Installment type (1: Installment payment; 2: Collection) *</td><td>smallint</td></tr>
+<tr><td><code>INSTALREF</code></td><td>Installment reference *</td><td>int</td></tr>
+<tr><td><code>MAININSTALREF</code></td><td>Installment reference *</td><td>int</td></tr>
+<tr><td><code>APPROVENUM</code></td><td>POS approval number †</td><td>-</td></tr>
+<tr><td><code>DEVIRPROCDATE</code></td><td>Date of the carry-forward transaction †</td><td>datetime</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a></td><td>MODULENR=4 and TRCODE=INVOICE.TRCODE</td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a></td><td>MODULENR=5 AND TRCODE=CLFLINE.TRCODE</td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></td><td>MODULENR=6 AND TRCODE=CSROLL.TRCODE</td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td>MODULENR=7</td></tr>
+<tr><td><code>FICHELINEREF</code></td><td><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></td><td>MODULENR=10</td></tr>
+<tr><td><code>CROSSREF</code></td><td><a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></td><td>MODULENR=6</td></tr>
+<tr><td><code>BANKACCREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td></td></tr>
+<tr><td><code>CASHACCREF</code></td><td><a href="LG_XXX_KSCARD.html"><code>LG_XXX_KSCARD</code></a></td><td></td></tr>
+<tr><td><code>REPAYPLANREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>BNFCHREF</code></td><td><a href="LG_XXX_XX_BNFICHE.html"><code>LG_XXX_XX_BNFICHE</code></a></td><td></td></tr>
+<tr><td><code>BNFLNREF</code></td><td><a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></td><td></td></tr>
+<tr><td><code>INSTALREF</code></td><td><a href="LG_XXX_XX_INSTALCARD.html"><code>LG_XXX_XX_INSTALCARD</code></a></td><td></td></tr>
+<tr><td><code>MAININSTALREF</code></td><td><a href="LG_XXX_XX_INSTALCARD.html"><code>LG_XXX_XX_INSTALCARD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_REMINDHIST.html"><code>LG_XXX_XX_REMINDHIST</code></a></p>
+<h2>Indexes</h2>
+<p>CARDREF + TRCURR + DATE_ + SIGN + MODULENR + FICHEREF; MODULENR + FICHEREF + SIGN; DATE_</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/11-odeme.md#lg_xxx_xx_paytrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_PAYTRANS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

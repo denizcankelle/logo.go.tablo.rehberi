@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DEMANDFICHE table: Demand slips | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_DEMANDFICHE: Demand slips. Descriptions and types of its 24 fields: LOGICALREF, FICHENO, DATE_, TIME_, DOCODE, STATUS.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDFICHE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDFICHE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDFICHE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DEMANDFICHE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDFICHE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m4">Orders, Requisitions and Quotations</a></nav>
+<h1><code>LG_XXX_XX_DEMANDFICHE</code> table</h1>
+<p>Demand slips *. Part of the Orders, Requisitions and Quotations module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_DEMANDFICHE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>FICHENO</code></td><td>Slip number *</td><td>varchar (17)</td></tr>
+<tr><td><code>DATE_</code></td><td>Date *</td><td>datetime</td></tr>
+<tr><td><code>TIME_</code></td><td>Time *</td><td>int</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number *</td><td>varchar (9)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status *</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Source warehouse number *</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Branch *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department *</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>DEMANDTYPE</code></td><td>Demand type *</td><td>smallint</td></tr>
+<tr><td><code>DEMANDREF</code></td><td>MRPHEAD reference *</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description *</td><td>smallint</td></tr>
+<tr><td><code>USERNO</code></td><td>User number *</td><td>smallint</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference *</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+<tr><td><code>PERREF</code></td><td>Employee reference *</td><td>int</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date *</td><td>datetime</td></tr>
+<tr><td><code>NOTIFYCRDREF</code></td><td>Reference of the customer/vendor account to notify *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WFLOWCRDREF</code></td><td><a href="LG_XXX_WFTASK.html"><code>LG_XXX_WFTASK</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_DEMANDPEGGING.html"><code>LG_XXX_XX_DEMANDPEGGING</code></a></p>
+<h2>Indexes</h2>
+<p>DEMANDTYPE + FICHENO; DEMANDTYPE + DATE_ + TIME_</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/05-siparis-ve-talep.md#lg_xxx_xx_demandfiche">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_DEMANDFICHE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

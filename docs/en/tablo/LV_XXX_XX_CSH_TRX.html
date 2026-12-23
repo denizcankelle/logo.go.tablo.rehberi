@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_XX_CSH_TRX table: Cash desk transactions with cash desk, division and currency details | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_XX_CSH_TRX: Cash desk transactions with cash desk, division and currency details. Descriptions and types of its 27 fields: ISYERI, ISYERI_NO, BOLUM, BOLUM_NO, KASA_ADI, KASA_KODU.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CSH_TRX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_XX_CSH_TRX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CSH_TRX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_XX_CSH_TRX", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CSH_TRX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_XX_CSH_TRX</code> table</h1>
+<p>Cash desk transactions with cash desk, division and currency details ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_CSH_TRX</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISYERI</code></td><td>Division ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>ISYERI_NO</code></td><td>Division number ‡</td><td>smallint</td></tr>
+<tr><td><code>BOLUM</code></td><td>Department ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>BOLUM_NO</code></td><td>Department number ‡</td><td>smallint</td></tr>
+<tr><td><code>KASA_ADI</code></td><td>Cash desk name ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>KASA_KODU</code></td><td>Cash desk code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>KASA_ACIKLAMASI</code></td><td>Cash desk description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>TARIH</code></td><td>Date ‡</td><td>datetime</td></tr>
+<tr><td><code>YIL</code></td><td>Year ‡</td><td>int</td></tr>
+<tr><td><code>AY</code></td><td>Month ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>MASRAF_MERK_KODU</code></td><td>Cost center code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>MASRAF_MERK_ACIKLAMA</code></td><td>Cost center description ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>ISLEM_TURU</code></td><td>Transaction type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>ISLEM_ACIKLAMA</code></td><td>Operation description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount ‡</td><td>float</td></tr>
+<tr><td><code>BORC</code></td><td>Debit ‡</td><td>float</td></tr>
+<tr><td><code>ALACAK</code></td><td>Credit ‡</td><td>float</td></tr>
+<tr><td><code>TL_BAKIYE</code></td><td>Balance in TL ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZ_TURU</code></td><td>Transaction currency type ‡</td><td>varchar (6)</td></tr>
+<tr><td><code>KASA_DOVIZ_TURU</code></td><td>Cash desk currency type ‡</td><td>varchar (6)</td></tr>
+<tr><td><code>CURTYPE</code></td><td>Currency type number ‡</td><td>smallint</td></tr>
+<tr><td><code>DOVIZ_BAKIYE</code></td><td>Balance in foreign currency ‡</td><td>float</td></tr>
+<tr><td><code>ID_BAKIYE</code></td><td>Balance (TC) ‡</td><td>float</td></tr>
+<tr><td><code>BORC_ALACAK</code></td><td>Direction of the transaction (debit or credit) ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>FIRMA_DOVIZ_TURU</code></td><td>Company currency type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>KSLINES_LOGREF</code></td><td>Cash desk transaction (<code>KSLINES</code>) record reference ‡</td><td>int</td></tr>
+<tr><td><code>KSCARD_SPECODE</code></td><td>Cash desk card special code ‡</td><td>varchar (11)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>KSLINES_LOGREF</code></td><td><a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_csh_trx">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_XX_CSH_TRX.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_EMUHACC table: Chart of accounts | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_EMUHACC: Chart of accounts. Descriptions and types of its 32 fields: LOGICALREF, ACTIVE, CODE, DEFINITION_, EXTNAME, SPECODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_EMUHACC.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_EMUHACC.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_EMUHACC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_EMUHACC", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_EMUHACC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m12">General Ledger</a></nav>
+<h1><code>LG_XXX_EMUHACC</code> table</h1>
+<p>Chart of accounts. Part of the General Ledger module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_EMUHACC</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>0: In use, 1: Not in use *</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>G/L account code</td><td>varchar (25)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Description</td><td>varchar (51)</td></tr>
+<tr><td><code>EXTNAME</code></td><td>Second description *</td><td>varchar (41)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITS</code></td><td>Unit *</td><td>varchar (5)</td></tr>
+<tr><td><code>ADDINFOPTR</code></td><td>Additional information reference *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference *</td><td>int</td></tr>
+<tr><td><code>CURRDIFREF</code></td><td>Exchange difference account reference *</td><td>int</td></tr>
+<tr><td><code>SUBACCOUNTS</code></td><td>Number of subaccounts (internal use) *</td><td>smallint</td></tr>
+<tr><td><code>LEVEL_</code></td><td>Level *</td><td>smallint</td></tr>
+<tr><td><code>GROUPCODE</code></td><td>Group code</td><td>smallint</td></tr>
+<tr><td><code>ACCTYPE</code></td><td>Account type (0: Debit, 1: Credit, 2: Debit and credit) *</td><td>smallint</td></tr>
+<tr><td><code>QUANCTRL</code></td><td>Level control *</td><td>smallint</td></tr>
+<tr><td><code>CENTERCTRL</code></td><td>Cost center control *</td><td>smallint</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference *</td><td>int</td></tr>
+<tr><td><code>ORGLOGICALREF</code></td><td>Original record reference *</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>POSTINGONLY</code></td><td>Not in use *</td><td>smallint</td></tr>
+<tr><td><code>CATEGORY</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>FTFLAGS</code></td><td>Not in use *</td><td>varchar (51)</td></tr>
+<tr><td><code>MONETARY</code></td><td>Monetary / non-monetary *</td><td>smallint</td></tr>
+<tr><td><code>PROJECTCTRL</code></td><td>Project control (0=Continue; 1=Warn the user; 2=Stop the transaction) *</td><td>smallint</td></tr>
+<tr><td><code>NOTINFLATED</code></td><td>Inflation calculation flag (0=Combine; 1=Do not combine) *</td><td>smallint</td></tr>
+<tr><td><code>CURRDIFFDEBTREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>INFDIFFACCREF</code></td><td>Inflation difference account reference *</td><td>int</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar</td></tr>
+<tr><td><code>SPECODE3</code></td><td>Special code 3</td><td>varchar</td></tr>
+<tr><td><code>SPECODE4</code></td><td>Special code 4</td><td>varchar</td></tr>
+<tr><td><code>SPECODE5</code></td><td>Special code 5</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CURRDIFREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CURRDIFFDEBTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a>, <a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_PRODUCER.html"><code>LG_XXX_XX_PRODUCER</code></a>, <a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_KSDISTDETLINES.html"><code>LG_XXX_XX_KSDISTDETLINES</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_EMFLINE.html"><code>LG_XXX_XX_EMFLINE</code></a>, <a href="LG_XXX_XX_EMUHTOT.html"><code>LG_XXX_XX_EMUHTOT</code></a>, <a href="LG_XXX_CRDACREF.html"><code>LG_XXX_CRDACREF</code></a>, <a href="LG_XXX_ACCCODES.html"><code>LG_XXX_ACCCODES</code></a>, <a href="LG_XXX_REFLECT.html"><code>LG_XXX_REFLECT</code></a>, <a href="LG_XXX_REFLECTTRANS.html"><code>LG_XXX_REFLECTTRANS</code></a>, <a href="LV_XXX_XX_EMUHTOT.html"><code>LV_XXX_XX_EMUHTOT</code></a></p>
+<h2>Indexes</h2>
+<p>CODE; DEFINITION_; ACTIVE + CODE + DEFINITION_ + ACTIVE</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_emuhacc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_EMUHACC.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

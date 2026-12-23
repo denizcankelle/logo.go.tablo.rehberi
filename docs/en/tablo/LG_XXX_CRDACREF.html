@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_CRDACREF table: G/L accounts linked to cards | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_CRDACREF: G/L accounts linked to cards. Descriptions and types of its 7 fields: LOGICALREF, TRCODE, CARDREF, TYP, ACCOUNTREF, CENTERREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CRDACREF.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_CRDACREF.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CRDACREF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_CRDACREF", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_CRDACREF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m12">General Ledger</a></nav>
+<h1><code>LG_XXX_CRDACREF</code> table</h1>
+<p>G/L accounts linked to cards. Part of the General Ledger module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_CRDACREF</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Card type (1: Material; 3: Service received; 4: Service sold; 5: Customer/vendor account; 8: Cash desk transaction; 9: Purchase promotion; 10: Sales promotion; 11: Purchase discount; 12: Sales discount; 13: Purchase expense; 14: Sales expense)</td><td>smallint</td></tr>
+<tr><td><code>CARDREF</code></td><td>Customer/vendor account card reference</td><td>int</td></tr>
+<tr><td><code>TYP</code></td><td>Transaction type (for trCode=1: 1: Purchase, 2: Other receipt, 3: Sale, 4: Other issue, 5: Consumption, 6: Scrap, 7: Other receipt, 8: User-defined receipt, 9: User-defined issue, 10: Purchase return, 11: Sales return, 12: Purchase discount, 13: Sales discount, 14: Purchase expense, 15: Sales expense, 16: Promotion received, 17: Promotion given, 18: Promotion VAT, 19: Profit/loss on sale, 20: Depreciation and depletion shares, 21: Revaluations, 22: Deductible next year, 23: Accumulated depreciation, 24: Fixed asset expenses) (for trcode=3: 1: Services, 2: Service discounts, 3: Service expenses, 4: Service promotions, 5: Service returns)</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference *</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>TRCODE=1</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td>TRCODE=3,4</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>TRCODE=5</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_KSCARD.html"><code>LG_XXX_KSCARD</code></a></td><td>TRCODE=8</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a></td><td>TRCODE=9,10</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_DECARDS.html"><code>LG_XXX_DECARDS</code></a></td><td>TRCODE=11,12,13,14</td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>TRCODE + CARDREF + TYP</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_crdacref">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_CRDACREF.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_PURCHOFFERLN table: Purchase quotation/contract lines | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_PURCHOFFERLN: Purchase quotation/contract lines. Descriptions and types of its 174 fields: LOGICALREF, STOCKREF, ORDFICHEREF, CLIENTREF, LINETYPE, PREVLINEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PURCHOFFERLN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_PURCHOFFERLN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PURCHOFFERLN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_PURCHOFFERLN", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_PURCHOFFERLN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m4">Orders, Requisitions and Quotations</a></nav>
+<h1><code>LG_XXX_PURCHOFFERLN</code> table</h1>
+<p>Purchase quotation/contract lines *. Part of the Orders, Requisitions and Quotations module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_PURCHOFFERLN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>STOCKREF</code></td><td>Material card reference *</td><td>int</td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td>Order slip reference *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type *</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Parent material class line reference *</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Parent material class line number *</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detail line *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type *</td><td>smallint</td></tr>
+<tr><td><code>DATE_</code></td><td>Date *</td><td>datetime</td></tr>
+<tr><td><code>TIME_</code></td><td>Time *</td><td>int</td></tr>
+<tr><td><code>GLOBTRANS</code></td><td>Discount / expense and promotion lines *</td><td>smallint</td></tr>
+<tr><td><code>CALCTYPE</code></td><td>Amount calculation *</td><td>smallint</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference *</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>VATACCREF</code></td><td>VAT G/L account reference *</td><td>int</td></tr>
+<tr><td><code>VATCENTERREF</code></td><td>VAT cost center reference *</td><td>int</td></tr>
+<tr><td><code>PRACCREF</code></td><td>Promotion account reference *</td><td>int</td></tr>
+<tr><td><code>PRCENTERREF</code></td><td>Promotion cost center reference *</td><td>int</td></tr>
+<tr><td><code>PRVATACCREF</code></td><td>Promotion VAT G/L account reference *</td><td>int</td></tr>
+<tr><td><code>PRVATCENREF</code></td><td>Promotion VAT cost center reference *</td><td>int</td></tr>
+<tr><td><code>PROMREF</code></td><td>Promotion card reference *</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar</td></tr>
+<tr><td><code>DELVRYCODE</code></td><td>Delivery code *</td><td>varchar</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity/amount *</td><td>float</td></tr>
+<tr><td><code>PRICE</code></td><td>Price *</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>Total *</td><td>float</td></tr>
+<tr><td><code>SHIPPEDAMOUNT</code></td><td>Shipped quantity *</td><td>float</td></tr>
+<tr><td><code>DISCPER</code></td><td>Discount percentage *</td><td>float</td></tr>
+<tr><td><code>DISTCOST</code></td><td>Cost distributed to the line *</td><td>float</td></tr>
+<tr><td><code>DISTDISC</code></td><td>Discount distributed to the line *</td><td>float</td></tr>
+<tr><td><code>DISTEXP</code></td><td>Expense distributed to the line *</td><td>float</td></tr>
+<tr><td><code>DISTPROM</code></td><td>Promotion distributed to the line *</td><td>float</td></tr>
+<tr><td><code>VAT</code></td><td>KDV *</td><td>float</td></tr>
+<tr><td><code>VATAMNT</code></td><td>Net VAT amount *</td><td>float</td></tr>
+<tr><td><code>VATMATRAH</code></td><td>VAT base *</td><td>float</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description *</td><td>varchar</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference *</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Unit set reference *</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Unit conversion factor 1 *</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Unit conversion factor 2 *</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Dimension coefficient (6 fields) *</td><td>float</td></tr>
+<tr><td><code>VATINC</code></td><td>VAT included / excluded *</td><td>smallint</td></tr>
+<tr><td><code>CLOSED</code></td><td>Closed quotation *</td><td>smallint</td></tr>
+<tr><td><code>DORESERVE</code></td><td>Material will be reserved *</td><td>smallint</td></tr>
+<tr><td><code>INUSE</code></td><td>In use *</td><td>smallint</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Due date *</td><td>datetime</td></tr>
+<tr><td><code>PRCURR</code></td><td>Pricing currency type *</td><td>smallint</td></tr>
+<tr><td><code>PRPRICE</code></td><td>Price (pricing currency) *</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate *</td><td>float</td></tr>
+<tr><td><code>BILLEDITEM</code></td><td>Material to be invoiced *</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Payment plan reference *</td><td>int</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference *</td><td>int</td></tr>
+<tr><td><code>CPSTFLAG</code></td><td>Mixed package line *</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Warehouse number *</td><td>smallint</td></tr>
+<tr><td><code>SOURCECOSTGRP</code></td><td>Source warehouse cost group *</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department *</td><td>smallint</td></tr>
+<tr><td><code>LINENET</code></td><td>Net line total *</td><td>float</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference *</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Status *</td><td>smallint</td></tr>
+<tr><td><code>DREF</code></td><td>Distribution template reference *</td><td>int</td></tr>
+<tr><td><code>TRGFLAG</code></td><td>Trigger flag *</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Workflow status *</td><td>int</td></tr>
+<tr><td><code>NETDISCFLAG</code></td><td>Net discount line and amount flag *</td><td>smallint</td></tr>
+<tr><td><code>NETDISCPERC</code></td><td>Net discount rate (%) *</td><td>float</td></tr>
+<tr><td><code>NETDISCAMNT</code></td><td>Net discount amount *</td><td>float</td></tr>
+<tr><td><code>CONDITIONREF</code></td><td>Purchase/sales condition reference *</td><td>int</td></tr>
+<tr><td><code>DISTRESERVED</code></td><td>Distribution reserved quantity *</td><td>float</td></tr>
+<tr><td><code>ONVEHICLE</code></td><td>In distribution *</td><td>float</td></tr>
+<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Campaign card reference (5 fields) *</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td>Campaign points reference *</td><td>int</td></tr>
+<tr><td><code>CAMPPOINT</code></td><td>Campaign points *</td><td>float</td></tr>
+<tr><td><code>PROMCLASITEMREF</code></td><td>Promotion class reference (from the campaign) *</td><td>int</td></tr>
+<tr><td><code>REASONFORNOTSHP</code></td><td>Reason it cannot be shipped *</td><td>smallint</td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td>Campaign line reference *</td><td>int</td></tr>
+<tr><td><code>PRRATE</code></td><td>Pricing currency exchange rate *</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1 *</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2 *</td><td>float</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled *</td><td>smallint</td></tr>
+<tr><td><code>DEMPEGGEDAMNT</code></td><td>Quantity used in demand fulfillment *</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description *</td><td>smallint</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference *</td><td>int</td></tr>
+<tr><td><code>ORDERPARAM</code></td><td>Order parameter *</td><td>smallint</td></tr>
+<tr><td><code>ITEMASGREF</code></td><td>Material assignment reference *</td><td>int</td></tr>
+<tr><td><code>EXIMAMOUNT</code></td><td>Foreign trade quantity *</td><td>float</td></tr>
+<tr><td><code>OFFTRANSREF</code></td><td>Quotation line reference *</td><td>int</td></tr>
+<tr><td><code>ORDEREDAMOUNT</code></td><td>Ordered quantity *</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Source data center record *</td><td>varchar</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type *</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate *</td><td>float</td></tr>
+<tr><td><code>WITHPAYTRANS</code></td><td>With / without payment? *</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS1</code></td><td>Points campaign card reference 1 *</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS2</code></td><td>Points campaign card reference 2 *</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS3</code></td><td>Points campaign card reference 3 *</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS4</code></td><td>Points campaign card reference 4 *</td><td>int</td></tr>
+<tr><td><code>CAMPPOINTS1</code></td><td>Campaign points 1 *</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS2</code></td><td>Campaign points 2 *</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS3</code></td><td>Campaign points 3 *</td><td>float</td></tr>
+<tr><td><code>CAMPPOINTS4</code></td><td>Campaign points 4 *</td><td>float</td></tr>
+<tr><td><code>CMPGLINEREFS1</code></td><td>Campaign line reference 1 *</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS2</code></td><td>Campaign line reference 2 *</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS3</code></td><td>Campaign line reference 3 *</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS4</code></td><td>Campaign line reference 4 *</td><td>int</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td>Purchase/sales price card reference *</td><td>int</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk (0: Does not affect, 1: Affects) *</td><td>smallint</td></tr>
+<tr><td><code>FCTYP</code></td><td>Slip type *</td><td>smallint</td></tr>
+<tr><td><code>PURCHOFFNR</code></td><td>Purchase quotation number *</td><td>smallint</td></tr>
+<tr><td><code>DEMFICHEREF</code></td><td>Demand slip reference *</td><td>int</td></tr>
+<tr><td><code>DEMTRANSREF</code></td><td>Demand line reference *</td><td>int</td></tr>
+<tr><td><code>ALTPROMFLAG</code></td><td>Alternative promotion applied *</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference *</td><td>int</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td>Reflected VAT G/L account reference *</td><td>int</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td>Reflected VAT offset G/L account reference *</td><td>int</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority *</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk *</td><td>smallint</td></tr>
+<tr><td><code>BOMREF</code></td><td>Product BOM reference *</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Product BOM revision reference *</td><td>int</td></tr>
+<tr><td><code>ROUTINGREF</code></td><td>Production routing reference *</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>Operation reference *</td><td>int</td></tr>
+<tr><td><code>WSREF</code></td><td>Workstation reference *</td><td>int</td></tr>
+<tr><td><code>ADDTAXRATE</code></td><td>Additional tax rate *</td><td>float</td></tr>
+<tr><td><code>ADDTAXCONVFACT</code></td><td>Additional tax conversion factor *</td><td>float</td></tr>
+<tr><td><code>ADDTAXAMOUNT</code></td><td>Additional tax amount *</td><td>float</td></tr>
+<tr><td><code>ADDTAXACCREF</code></td><td>Additional tax G/L account reference *</td><td>int</td></tr>
+<tr><td><code>ADDTAXCENTERREF</code></td><td>Additional tax cost center reference *</td><td>int</td></tr>
+<tr><td><code>ADDTAXAMNTISUPD</code></td><td>Current additional tax amount *</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXDISCAMOUNT</code></td><td>Additional tax discount amount *</td><td>float</td></tr>
+<tr><td><code>EXADDTAXRATE</code></td><td>Exempt additional tax rate *</td><td>float</td></tr>
+<tr><td><code>EXADDTAXCONVF</code></td><td>Exempt additional tax conversion factor *</td><td>float</td></tr>
+<tr><td><code>EXADDTAXAMNT</code></td><td>Exempt additional tax amount *</td><td>float</td></tr>
+<tr><td><code>EUVATSTATUS</code></td><td>EU VAT status *</td><td>int</td></tr>
+<tr><td><code>ADDTAXVATMATRAH</code></td><td>Additional tax base *</td><td>float</td></tr>
+<tr><td><code>CAMPPAYDEFREF</code></td><td>Campaign payment plan reference *</td><td>int</td></tr>
+<tr><td><code>RPRICE</code></td><td>RC unit price *</td><td>float</td></tr>
+<tr><td><code>ORGDUEDATE</code></td><td>Original delivery date *</td><td>datetime</td></tr>
+<tr><td><code>ORGAMOUNT</code></td><td>Original quantity *</td><td>float</td></tr>
+<tr><td><code>ORGPRICE</code></td><td>Original price *</td><td>float</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2 *</td><td>varchar</td></tr>
+<tr><td><code>RESERVEDATE</code></td><td>Reservation date *</td><td>datetime</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Apply VAT withholding *</td><td>smallint</td></tr>
+<tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Below the VAT withholding limit *</td><td>smallint</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global identifier *</td><td>varchar</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Numerator of the VAT withholding rate *</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Denominator of the VAT withholding rate *</td><td>smallint</td></tr>
+<tr><td><code>PARENTLNREF</code></td><td>Parent material transaction reference *</td><td>int</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>DISTEXPVAT</code></td><td>Distributed expense VAT *</td><td>float</td></tr>
+<tr><td><code>SHIPPEDAMNTSUGG</code></td><td>Shipped quantity (suggested) *</td><td>float</td></tr>
+<tr><td><code>RESERVEAMOUNT</code></td><td>Reserved quantity *</td><td>float</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code *</td><td>varchar</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>BOM type *</td><td>smallint</td></tr>
+<tr><td><code>DEVIR</code></td><td>Carry-forward *</td><td>smallint</td></tr>
+<tr><td><code>FAREGREF</code></td><td>Fixed asset record reference *</td><td>int</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code *</td><td>varchar</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason *</td><td>varchar</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code *</td><td>varchar</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason *</td><td>varchar</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA code *</td><td>varchar</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTIP code (Turkish customs tariff number) *</td><td>varchar</td></tr>
+<tr><td><code>PUBLICCOUNTRYREF</code></td><td>Country reference *</td><td>int</td></tr>
+<tr><td><code>DISTDISCVAT</code></td><td>Distributed discount VAT *</td><td>float</td></tr>
+<tr><td><code>ITMDISC</code></td><td>Material discount *</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td>Additional tax reference *</td><td>int</td></tr>
+<tr><td><code>ADDTAXEFFECTKDV</code></td><td>Additional tax affects the VAT base *</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXINLINENET</code></td><td>Additional tax included in the line net amount *</td><td>smallint</td></tr>
+<tr><td><code>DRAFTSTOCKNAME</code></td><td>Draft material name *</td><td>varchar</td></tr>
+<tr><td><code>DRAFTSTOCKNAME2</code></td><td>Draft material name 2 *</td><td>varchar</td></tr>
+<tr><td><code>DRAFTSTOCKNAME3</code></td><td>Draft material name 3 *</td><td>varchar</td></tr>
+<tr><td><code>PARENTSTOCKREF</code></td><td>Parent material reference *</td><td>int</td></tr>
+<tr><td><code>PURCHOFFCAPTION</code></td><td>Purchase quotation title *</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>ORDFICHEREF + PURCHOFFNR + LINENO_; ORDFICHEREF + PURCHOFFNR + PREVLINEREF + PREVLINENO; FCTYP + ORDFICHEREF + PURCHOFFNR + DEMTRANSREF; FCTYP + ORDFICHEREF + PURCHOFFNR + OFFTRANSREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/05-siparis-ve-talep.md#lg_xxx_purchofferln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_PURCHOFFERLN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

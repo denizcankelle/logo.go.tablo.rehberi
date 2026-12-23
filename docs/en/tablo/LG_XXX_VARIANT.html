@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_VARIANT table: Material variants | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_VARIANT: Material variants. Descriptions and types of its 27 fields: LOGICALREF, ITEMREF, CARDTYPE, CODE, NAME, ACTIVE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_VARIANT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_VARIANT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_VARIANT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_VARIANT", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_VARIANT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m1">Units, Barcodes and Variants</a></nav>
+<h1><code>LG_XXX_VARIANT</code> table</h1>
+<p>Material variants ‡. Part of the Units, Barcodes and Variants module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_VARIANT</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number ‡</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference *</td><td>int</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Card type *</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Code ‡</td><td>varchar</td></tr>
+<tr><td><code>NAME</code></td><td>Name/description ‡</td><td>varchar</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status (0: In use, 1: Not in use) *</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar</td></tr>
+<tr><td><code>UNITSETREF</code></td><td>Unit set reference *</td><td>int</td></tr>
+<tr><td><code>QCCSETREF</code></td><td>Quality control criteria set reference *</td><td>int</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description *</td><td>smallint</td></tr>
+<tr><td><code>USEDINPERIODS</code></td><td>Used in other periods *</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Source data center record *</td><td>varchar</td></tr>
+<tr><td><code>CREATEDIN</code></td><td>Where it was created *</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>NAME2</code></td><td>Description 2 *</td><td>varchar</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2 *</td><td>varchar</td></tr>
+<tr><td><code>SPECODE3</code></td><td>Special code 3 *</td><td>varchar</td></tr>
+<tr><td><code>SPECODE4</code></td><td>Special code 4 *</td><td>varchar</td></tr>
+<tr><td><code>SPECODE5</code></td><td>Special code 5 *</td><td>varchar</td></tr>
+<tr><td><code>STGRPCODE</code></td><td>Material group code *</td><td>varchar</td></tr>
+<tr><td><code>PRODUCERCODE</code></td><td>Manufacturer code *</td><td>varchar</td></tr>
+<tr><td><code>IMAGEINC</code></td><td>Has an image *</td><td>smallint</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTIP code (Turkish customs tariff number) *</td><td>varchar</td></tr>
+<tr><td><code>PORDAMNTTOLERANCE</code></td><td>Purchase order quantity tolerance *</td><td>float</td></tr>
+<tr><td><code>SORDAMNTTOLERANCE</code></td><td>Sales order quantity tolerance *</td><td>float</td></tr>
+<tr><td><code>IMAGE2INC</code></td><td>Has a second image *</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<h2>Tables that refer to this table</h2>
+<p><a href="LV_XXX_XX_STINVTOT.html"><code>LV_XXX_XX_STINVTOT</code></a>, <a href="LV_XXX_XX_GNTOTST.html"><code>LV_XXX_XX_GNTOTST</code></a>, <a href="LV_XXX_XX_STINVENS.html"><code>LV_XXX_XX_STINVENS</code></a>, <a href="LV_XXX_XX_VRNTINVTOT.html"><code>LV_XXX_XX_VRNTINVTOT</code></a>, <a href="LV_XXX_XX_VRNTINVENS.html"><code>LV_XXX_XX_VRNTINVENS</code></a>, <a href="LV_XXX_XX_GNTOTVRNT.html"><code>LV_XXX_XX_GNTOTVRNT</code></a></p>
+<h2>Indexes</h2>
+<p>ITEMREF + CODE; ITEMREF + NAME; ITEMREF + ACTIVE + CODE; ITEMREF + ACTIVE + NAME; ACTIVE + ITEMREF + CODE + NAME; ITEMREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/02-birim-ve-varyant.md#lg_xxx_variant">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_VARIANT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

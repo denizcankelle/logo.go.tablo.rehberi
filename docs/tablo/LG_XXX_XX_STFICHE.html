@@ -6,6 +6,8 @@
 <title>LG_XXX_XX_STFICHE tablosu: Malzeme fişleri ve irsaliyelerin başlık bilgileri | Logo GO</title>
 <meta name="description" content="Logo GO LG_XXX_XX_STFICHE tablosu: Malzeme fişleri ve irsaliyelerin başlık bilgileri. 163 alanın Türkçe açıklaması ve tipi: LOGICALREF, GRPCODE, TRCODE, IOCODE, FICHENO, DATE_.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STFICHE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STFICHE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_STFICHE.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_STFICHE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_STFICHE.html"}]}</script>
@@ -32,7 +34,7 @@
 <tr><td><code>INVOICEREF</code></td><td>Fatura Referansı</td><td>int</td></tr>
 <tr><td><code>CLIENTREF</code></td><td>Cari Hesap Referansı</td><td>int</td></tr>
 <tr><td><code>RECVREF</code></td><td>Müşteri Cari Hesap Referansı</td><td>int</td></tr>
-<tr><td><code>ACCOUNTREF</code></td><td>Malzeme Fişleri referansı</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Muhasebe hesabı referansı</td><td>int</td></tr>
 <tr><td><code>CENTERREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
 <tr><td><code>PRODORDERREF</code></td><td>Üretim Emri Referansı</td><td>int</td></tr>
 <tr><td><code>PORDERFICHENO</code></td><td>Üretim Emri Fiş Numarası</td><td>varchar (17)</td></tr>
@@ -42,7 +44,7 @@
 <tr><td><code>SOURCEPOLNREF</code></td><td>Kaynak İş Emri Referansı</td><td>int</td></tr>
 <tr><td><code>SOURCECOSTGRP</code></td><td>Kaynak Ambar Maliyet Grubu</td><td>smallint</td></tr>
 <tr><td><code>DESTTYPE</code></td><td>Hedef türü (0: Ambar, 1: İş İstasyonu)</td><td>smallint</td></tr>
-<tr><td><code>DESTINDEX</code></td><td>Giriş (Kaynak) Ambar Numarası</td><td>smallint</td></tr>
+<tr><td><code>DESTINDEX</code></td><td>Giriş (Hedef) Ambar Numarası</td><td>smallint</td></tr>
 <tr><td><code>DESTWSREF</code></td><td>Hedef İş İstasyonu Referansı</td><td>int</td></tr>
 <tr><td><code>DESTPOLNREF</code></td><td>Hedef İş Emri Referansı</td><td>int</td></tr>
 <tr><td><code>DESTCOSTGRP</code></td><td>Hedef Ambar Maliyet Grubu</td><td>smallint</td></tr>
@@ -110,7 +112,7 @@
 <tr><td><code>TRNET</code></td><td>İD Net Tutar</td><td>float</td></tr>
 <tr><td><code>EXIMWHFCREF</code></td><td>İthalat / İhracat Ambar Fişi Referansı</td><td>int</td></tr>
 <tr><td><code>EXIMFCTYPE</code></td><td>İthalat / İhracat Fiş Türü</td><td>smallint</td></tr>
-<tr><td><code>MAINSTFCREF</code></td><td>Ana Malzeme Fiş Türü</td><td>int</td></tr>
+<tr><td><code>MAINSTFCREF</code></td><td>Ana malzeme fişi referansı</td><td>int</td></tr>
 <tr><td><code>FROMORDWITHPAY</code></td><td>Ödemeli / Ödemesiz Sipariş?</td><td>smallint</td></tr>
 <tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
 <tr><td><code>WFLOWCRDREF</code></td><td>İş Akış Kartı Referansı</td><td>int</td></tr>
@@ -206,7 +208,7 @@
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_xx_stfiche">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* GO kaynağında görülmedi, Tiger rehberinden alındı. ‡ yalnızca GO ve Tiger için ortak sorgularda görüldü. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
-<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/LG_XXX_XX_STFICHE.html" hreflang="en" lang="en">English</a></p>
 </footer>
 </main>
 </body>

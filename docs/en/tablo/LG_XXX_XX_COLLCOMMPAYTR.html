@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_COLLCOMMPAYTR table: Collateral commission payments | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_COLLCOMMPAYTR: Collateral commission payments. Descriptions and types of its 25 fields: LOGICALREF, COLLATCARDREF, COLLATROLLREF, COLLATTRNREF, PERNR, TRANSTYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_COLLCOMMPAYTR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_COLLCOMMPAYTR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_COLLCOMMPAYTR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_COLLCOMMPAYTR", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_COLLCOMMPAYTR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m11">Collateral</a></nav>
+<h1><code>LG_XXX_XX_COLLCOMMPAYTR</code> table</h1>
+<p>Collateral commission payments *. Part of the Collateral module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_COLLCOMMPAYTR</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>COLLATCARDREF</code></td><td>Collateral card reference *</td><td>int</td></tr>
+<tr><td><code>COLLATROLLREF</code></td><td>Collateral slip reference *</td><td>int</td></tr>
+<tr><td><code>COLLATTRNREF</code></td><td>Collateral transaction reference *</td><td>int</td></tr>
+<tr><td><code>PERNR</code></td><td>Period number *</td><td>smallint</td></tr>
+<tr><td><code>TRANSTYPE</code></td><td>Transaction type *</td><td>smallint</td></tr>
+<tr><td><code>PARENTREF</code></td><td>Parent record reference *</td><td>int</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Due date *</td><td>datetime</td></tr>
+<tr><td><code>OPRDATE</code></td><td>Operation date *</td><td>datetime</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>COMMISSIONTOTAL</code></td><td>Commission total *</td><td>float</td></tr>
+<tr><td><code>BSMVTOTAL</code></td><td>BSMV (banking and insurance transactions tax) amount *</td><td>float</td></tr>
+<tr><td><code>STAMPTAXTOTAL</code></td><td>Stamp tax total *</td><td>float</td></tr>
+<tr><td><code>BNFCHREF</code></td><td>Bank slip reference *</td><td>int</td></tr>
+<tr><td><code>MODIFIED</code></td><td>Modified *</td><td>smallint</td></tr>
+<tr><td><code>BNACCREF</code></td><td>Bank account reference *</td><td>int</td></tr>
+<tr><td><code>TRRATECR</code></td><td>Loan exchange rate *</td><td>float</td></tr>
+<tr><td><code>TRRATEACC</code></td><td>G/L exchange rate *</td><td>float</td></tr>
+<tr><td><code>EARLYINTRATE</code></td><td>Early payment interest *</td><td>float</td></tr>
+<tr><td><code>EARLYINTTOT</code></td><td>Early payment interest amount *</td><td>float</td></tr>
+<tr><td><code>LATEINTRATE</code></td><td>Late payment interest rate *</td><td>float</td></tr>
+<tr><td><code>LATEINTTOT</code></td><td>Late payment interest amount *</td><td>float</td></tr>
+<tr><td><code>ORGLOGICALREF</code></td><td>Original record reference *</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Workflow status *</td><td>int</td></tr>
+<tr><td><code>DEVIR</code></td><td>Carry-forward *</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS</code></p>
+<h2>Indexes</h2>
+<p>COLLATCARDREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/12-teminat.md#lg_xxx_xx_collcommpaytr">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_COLLCOMMPAYTR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

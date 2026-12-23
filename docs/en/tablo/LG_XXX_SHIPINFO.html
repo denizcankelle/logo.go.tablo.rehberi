@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_SHIPINFO table: Shipping addresses of the customer/vendor account | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_SHIPINFO: Shipping addresses of the customer/vendor account. Descriptions and types of its 52 fields: LOGICALREF, CLIENTREF, CODE, NAME, SPECODE, CYPHCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_SHIPINFO.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_SHIPINFO.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_SHIPINFO.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_SHIPINFO", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_SHIPINFO.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m2">Customer/vendor account</a></nav>
+<h1><code>LG_XXX_SHIPINFO</code> table</h1>
+<p>Shipping addresses of the customer/vendor account. Part of the Customer/vendor account module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_SHIPINFO</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference *</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>NAME</code></td><td>Description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>ADDR1</code></td><td>Address line 1</td><td>varchar (51)</td></tr>
+<tr><td><code>ADDR2</code></td><td>Address line 2</td><td>varchar (51)</td></tr>
+<tr><td><code>CITY</code></td><td>City name</td><td>varchar (21)</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Country name ‡</td><td>varchar (21)</td></tr>
+<tr><td><code>POSTCODE</code></td><td>Postal code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>TELNRS1</code></td><td>Phone number 1 ‡</td><td>varchar (16)</td></tr>
+<tr><td><code>TELNRS2</code></td><td>Phone number 2 *</td><td>varchar (16)</td></tr>
+<tr><td><code>FAXNR</code></td><td>Fax number ‡</td><td>varchar (16)</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group *</td><td>varchar (17)</td></tr>
+<tr><td><code>VATNR</code></td><td>VAT number *</td><td>varchar (33)</td></tr>
+<tr><td><code>TAXNR</code></td><td>Tax number ‡</td><td>varchar (16)</td></tr>
+<tr><td><code>TAXOFFICE</code></td><td>Tax office ‡</td><td>varchar (16)</td></tr>
+<tr><td><code>TOWNCODE</code></td><td>District code *</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWN</code></td><td>District name</td><td>varchar (51)</td></tr>
+<tr><td><code>DISTRICTCODE</code></td><td>Neighborhood code *</td><td>varchar (13)</td></tr>
+<tr><td><code>DISTRICT</code></td><td>Neighborhood name ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>CITYCODE</code></td><td>City code *</td><td>varchar (13)</td></tr>
+<tr><td><code>COUNTRYCODE</code></td><td>Country code *</td><td>varchar (13)</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description *</td><td>smallint</td></tr>
+<tr><td><code>EMAILADDR</code></td><td>E-mail address ‡</td><td>varchar</td></tr>
+<tr><td><code>INCHANGE</code></td><td>Contact person *</td><td>varchar</td></tr>
+<tr><td><code>TELCODES1</code></td><td>Phone area code 1 ‡</td><td>varchar</td></tr>
+<tr><td><code>TELCODES2</code></td><td>Phone area code 2 *</td><td>varchar</td></tr>
+<tr><td><code>FAXCODE</code></td><td>Fax area code ‡</td><td>varchar</td></tr>
+<tr><td><code>LONGITUDE</code></td><td>Longitude *</td><td>varchar</td></tr>
+<tr><td><code>LATITUTE</code></td><td>Latitude *</td><td>varchar</td></tr>
+<tr><td><code>CITYID</code></td><td>City ID *</td><td>varchar</td></tr>
+<tr><td><code>TOWNID</code></td><td>District ID *</td><td>varchar</td></tr>
+<tr><td><code>SHIPBEGTIME1</code></td><td>Shipping start time 1 *</td><td>int</td></tr>
+<tr><td><code>SHIPBEGTIME2</code></td><td>Shipping start time 2 *</td><td>int</td></tr>
+<tr><td><code>SHIPBEGTIME3</code></td><td>Shipping start time 3 *</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME1</code></td><td>Shipping end time 1 *</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME2</code></td><td>Shipping end time 2 *</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME3</code></td><td>Shipping end time 3 *</td><td>int</td></tr>
+<tr><td><code>POSTLABELCODE</code></td><td>Mailbox label (PK, the receiver&#x27;s e-invoice alias) *</td><td>varchar</td></tr>
+<tr><td><code>SENDERLABELCODE</code></td><td>Sender unit label (GB, the sender&#x27;s e-invoice alias) *</td><td>varchar</td></tr>
+<tr><td><code>TITLE</code></td><td>Title ‡</td><td>varchar</td></tr>
+<tr><td><code>DEFAULTFLG</code></td><td>Default *</td><td>smallint</td></tr>
+<tr><td><code>POSTCODELEDESP</code></td><td>e-delivery note (&quot;e-İrsaliye&quot;) mailbox label *</td><td>varchar</td></tr>
+<tr><td><code>SENDERCODELEDESP</code></td><td>e-delivery note (&quot;e-İrsaliye&quot;) sender unit label *</td><td>varchar</td></tr>
+<tr><td><code>ISPERSCOMP</code></td><td>Sole proprietorship *</td><td>smallint</td></tr>
+<tr><td><code>TCKNO</code></td><td>Turkish national ID number *</td><td>varchar</td></tr>
+<tr><td><code>SNAME</code></td><td>Person&#x27;s first name ‡</td><td>varchar</td></tr>
+<tr><td><code>SSURNAME</code></td><td>Person&#x27;s last name ‡</td><td>varchar</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID) *</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></p>
+<h2>Indexes</h2>
+<p>CLIENTREF + CODE; CLIENTREF + NAME; CLIENTREF + ACTIVE + CODE; CLIENTREF + ACTIVE + NAME</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/03-cari.md#lg_xxx_shipinfo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_SHIPINFO.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EMFICHE table: G/L slip headers | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_EMFICHE: G/L slip headers. Descriptions and types of its 36 fields: LOGICALREF, TRCODE, FICHENO, DATE_, SPECODE, CYPHCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_EMFICHE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_EMFICHE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_EMFICHE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EMFICHE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_EMFICHE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m12">General Ledger</a></nav>
+<h1><code>LG_XXX_XX_EMFICHE</code> table</h1>
+<p>G/L slip headers. Part of the General Ledger module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_EMFICHE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Slip type (1: Opening, 2: Collection, 3: Payment, 4: Journal, 5: Special, 6: Exchange difference) ‡</td><td>smallint</td></tr>
+<tr><td><code>FICHENO</code></td><td>Slip number ‡</td><td>varchar (9)</td></tr>
+<tr><td><code>DATE_</code></td><td>Date *</td><td>datetime</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number *</td><td>varchar (9)</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department *</td><td>smallint</td></tr>
+<tr><td><code>MODULENO</code></td><td>Module number (integrated modules) *</td><td>smallint</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td>Reference of the related slip in the related module *</td><td>int</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference *</td><td>int</td></tr>
+<tr><td><code>GENEXP1</code></td><td>General description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP2</code></td><td>General description *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP3</code></td><td>General description *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP4</code></td><td>General description *</td><td>varchar (51)</td></tr>
+<tr><td><code>JOURNALNO</code></td><td>Journal entry number *</td><td>int</td></tr>
+<tr><td><code>TOTALACTIVE</code></td><td>Total active *</td><td>float</td></tr>
+<tr><td><code>TOTALPASSIVE</code></td><td>Not-in-use total *</td><td>float</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled ‡</td><td>smallint</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed *</td><td>smallint</td></tr>
+<tr><td><code>MODULENR</code></td><td>Module number ‡</td><td>smallint</td></tr>
+<tr><td><code>CANCFREF</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>EMUTOTACTIVE</code></td><td>Total active (EURO) *</td><td>float</td></tr>
+<tr><td><code>EMUTOTPASSIVE</code></td><td>Not-in-use total (EURO) *</td><td>float</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Currency type (general) *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line) *</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGICALREF</code></td><td>Original record reference *</td><td>int</td></tr>
+<tr><td><code>REPTOTACTIVE</code></td><td>Total active (RC) *</td><td>float</td></tr>
+<tr><td><code>REPTOTPASSIVE</code></td><td>Not-in-use total (RC) *</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>CROSSFREF</code></td><td>Reversing entry reference *</td><td>int</td></tr>
+<tr><td><code>CROSSFLAG</code></td><td>Reversal flag (0: Original; 1: Reversed) *</td><td>smallint</td></tr>
+<tr><td><code>DOCTYPE</code></td><td>Slip cost of sales status (0: Normal; 1: Cost of sales; 2: Cost of sales differences) ‡</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center *</td><td>varchar (25)</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS</code></p>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_BNFICHE.html"><code>LG_XXX_XX_BNFICHE</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_EMFLINE.html"><code>LG_XXX_XX_EMFLINE</code></a>, <a href="LG_XXX_FAYEAR.html"><code>LG_XXX_FAYEAR</code></a></p>
+<h2>Indexes</h2>
+<p>TRCODE + FICHENO; DATE_ + TRCODE + FICHENO; MODULENR + CANCFREF; SITEID + ORGLOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_xx_emfiche">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_EMFICHE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

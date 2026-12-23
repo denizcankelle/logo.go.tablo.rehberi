@@ -1,0 +1,32 @@
+-- Profitability by material
+-- Returns (2, 3) are deducted from invoiced retail (7) and wholesale (8) sales.
+-- Cost is the unit cost on the transaction (OUTCOST, or RETCOST for returns). It is 0 if costing has not been run.
+DECLARE @START_DATE DATE = '20260101', @END_DATE DATE = '20270101';
+
+WITH S AS (
+    SELECT STOCKREF,
+           CASE WHEN TRCODE IN (7, 8) THEN 1 ELSE -1 END AS DIRECTION,
+           AMOUNT * COALESCE(UINFO2 / NULLIF(UINFO1, 0), 1) AS QUANTITY,
+           LINENET,
+           CASE WHEN TRCODE IN (7, 8) THEN OUTCOST ELSE RETCOST END AS COST
+    FROM LG_001_01_STLINE
+    WHERE TRCODE IN (2, 3, 7, 8)
+      AND LINETYPE = 0
+      AND CANCELLED = 0
+      AND BILLED = 1
+      AND DATE_ >= @START_DATE AND DATE_ < @END_DATE
+), O AS (
+    SELECT STOCKREF,
+           SUM(DIRECTION * QUANTITY) AS QUANTITY,
+           SUM(DIRECTION * LINENET) AS NET_SALES,
+           SUM(DIRECTION * QUANTITY * COALESCE(COST, 0)) AS COST
+    FROM S
+    GROUP BY STOCKREF
+)
+SELECT i.CODE AS MATERIAL_CODE, i.NAME AS MATERIAL_NAME,
+       o.QUANTITY, o.NET_SALES, o.COST,
+       o.NET_SALES - o.COST AS PROFIT,
+       100.0 * (o.NET_SALES - o.COST) / NULLIF(o.NET_SALES, 0) AS PROFIT_PERCENT
+FROM O o
+JOIN LG_001_ITEMS i ON i.LOGICALREF = o.STOCKREF
+ORDER BY PROFIT DESC;

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_ORDER_ITEMS table: Material lines of orders with fields from the linked cards and slips | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_ORDER_ITEMS: Material lines of orders with fields from the linked cards and slips. Descriptions and types of its 184 fields: PERIOD, CLASS_ACTIVE, CLASS_ACTIVE_ADI, CLASS_CARDTYPE, CLASS_CARDTYPE_TIPI, CLASS_CODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_ORDER_ITEMS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_ORDER_ITEMS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_ORDER_ITEMS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_ORDER_ITEMS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_ORDER_ITEMS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_ORDER_ITEMS</code> table</h1>
+<p>Material lines of orders with fields from the linked cards and slips ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LV_001_ORDER_ITEMS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PERIOD</code></td><td>Period number ‡</td><td>int</td></tr>
+<tr><td><code>CLASS_ACTIVE</code></td><td>Material class: material card status (0: Active, 1: Inactive) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLASS_ACTIVE_ADI</code></td><td>Material class: material card status (as text) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>CLASS_CARDTYPE</code></td><td>Material class: material card type (1: (TM) Trade good; 2: (KK) Mixed package; 3: (DM) Deposit good; 4: (SK) Fixed asset; 10: (HM) Raw material; 11: (YM) Semi-finished good; 12: (MM) Finished good; 13: (TK) Consumable; 20: (MS) Material class (general); 21: (MT) Material class (tabular)) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLASS_CARDTYPE_TIPI</code></td><td>Material class: material card type (as text) ‡</td><td>varchar (49)</td></tr>
+<tr><td><code>CLASS_CODE</code></td><td>Material class: material card code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>CLASS_NAME</code></td><td>Material class: material card description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>CLASS_STGRPCODE</code></td><td>Material class: material group code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>CLASS_PRODUCERCODE</code></td><td>Material class: manufacturer code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>CLASS_SPECODE</code></td><td>Material class: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLASS_CYPHCODE</code></td><td>Material class: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_ACTIVE</code></td><td>Material card status (0: Active, 1: Inactive) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_ACTIVE_ADI</code></td><td>Material card status (as text) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>ITEMS_CARDTYPE</code></td><td>Material card type (1: (TM) Trade good; 2: (KK) Mixed package; 3: (DM) Deposit good; 4: (SK) Fixed asset; 10: (HM) Raw material; 11: (YM) Semi-finished good; 12: (MM) Finished good; 13: (TK) Consumable; 20: (MS) Material class (general); 21: (MT) Material class (tabular)) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_MALZEME_TIPI</code></td><td>Material: card type name ‡</td><td>varchar (49)</td></tr>
+<tr><td><code>ITEMS_CODE</code></td><td>Material card code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>ITEMS_NAME</code></td><td>Material card description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITEMS_STGRPCODE</code></td><td>Material group code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>ITEMS_PRODUCERCODE</code></td><td>Material: manufacturer code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>ITEMS_SPECODE</code></td><td>Material: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_CYPHCODE</code></td><td>Material: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITEMS_TRACKTYPE</code></td><td>Material: tracking method (0: No tracking, 1: By lot number, 2: By serial number) ‡</td><td>smallint</td></tr>
+<tr><td><code>ITEMS_IZLEME_TURU</code></td><td>Material: tracking type name ‡</td><td>varchar (41)</td></tr>
+<tr><td><code>UNITSETF_CODE</code></td><td>Unit set code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>UNITSETF_NAME</code></td><td>Unit set description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>UNITSETF_SPECODE</code></td><td>Unit set: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETF_CYPHCODE</code></td><td>Unit set: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_CODE</code></td><td>Unit: unit code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_NAME</code></td><td>Unit: unit description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_2_KATSAYI</code></td><td>Conversion factor of the 2nd unit ‡</td><td>float</td></tr>
+<tr><td><code>UNITSETL_2_CODE</code></td><td>2nd unit: unit code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_2_NAME</code></td><td>2nd unit: unit description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_3_KATSAYI</code></td><td>Conversion factor of the 3rd unit ‡</td><td>float</td></tr>
+<tr><td><code>UNITSETL_3_CODE</code></td><td>3rd unit: unit code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_3_NAME</code></td><td>3rd unit: unit description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ITMUNITA_LINENR</code></td><td>Material unit: line number ‡</td><td>smallint</td></tr>
+<tr><td><code>ITMUNITA_BARCODE</code></td><td>Material unit: barcode ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>ITMUNITA_WIDTH</code></td><td>Material unit: width ‡</td><td>float</td></tr>
+<tr><td><code>WIDTH_CODE</code></td><td>Unit code of the width ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_LENGTH</code></td><td>Material unit: length ‡</td><td>float</td></tr>
+<tr><td><code>LENGTH_CODE</code></td><td>Unit code of the length ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_HEIGHT</code></td><td>Material unit: height ‡</td><td>float</td></tr>
+<tr><td><code>HEIGHT_CODE</code></td><td>Unit code of the height ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_AREA</code></td><td>Material unit: area ‡</td><td>float</td></tr>
+<tr><td><code>AREA_CODE</code></td><td>Unit code of the area ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_VOLUME_</code></td><td>Material unit: volume ‡</td><td>float</td></tr>
+<tr><td><code>VOLUME_CODE</code></td><td>Unit code of the volume ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_GROSSVOLUME</code></td><td>Material unit: gross volume ‡</td><td>float</td></tr>
+<tr><td><code>GROSSVOLUME_CODE</code></td><td>Unit code of the gross volume ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_WEIGHT</code></td><td>Material unit: weight ‡</td><td>float</td></tr>
+<tr><td><code>WEIGHT_CODE</code></td><td>Unit code of the weight ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_GROSSWEIGHT</code></td><td>Material unit: gross weight ‡</td><td>float</td></tr>
+<tr><td><code>GROSSWEIGHT_CODE</code></td><td>Unit code of the gross weight ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ITMUNITA_CONVFACT1</code></td><td>Material unit: conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>ITMUNITA_CONVFACT2</code></td><td>Material unit: conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_LOGICALREF</code></td><td>Order line: record number ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_LINETYPE</code></td><td>Order line: line type (0: Material line; 1: Promotion; 2: Discount; 3: Expense; 4: Service; 5: Deposit; 6: Mixed package line; 7: Mixed package detail; 8: Fixed asset line) ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_SATIR_TURU</code></td><td>Order line: line type name ‡</td><td>varchar (39)</td></tr>
+<tr><td><code>ORFLINE_PREVLINEREF</code></td><td>Order line: parent material class line reference ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_PREVLINENO</code></td><td>Order line: parent material class line number ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_TRCODE</code></td><td>Order line: slip type (1: Sales orders received; 2: Purchase orders placed) ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_DATE_</code></td><td>Order line: date ‡</td><td>datetime</td></tr>
+<tr><td><code>ORFLINE_YEAR</code></td><td>Year of the order line date ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_HALF</code></td><td>Half-year of the order line date ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_QUARTER</code></td><td>Quarter of the order line date ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_MONTH</code></td><td>Month of the order line date ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_WEEK</code></td><td>Week of the order line date ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_DAY</code></td><td>Day of the order line date ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_TIME_</code></td><td>Order line: time ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_GLOBTRANS</code></td><td>Order line: discount / expense and promotion lines (0: Line; 1: General) ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_SOURCEINDEX</code></td><td>Order line: warehouse number ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_SOURCECOSTGRP</code></td><td>Order line: warehouse cost group ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_ORDFICHEREF</code></td><td>Order line: order slip reference ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_LINENO_</code></td><td>Order line: line number ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_CLIENTREF</code></td><td>Order line: customer/vendor account reference ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_SPECODE</code></td><td>Order line: special code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>ORFLINE_DELVRYCODE</code></td><td>Order line: delivery code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ORFLINE_INPUT_AMOUNT</code></td><td>Order line: quantity (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_AMOUNT</code></td><td>Order line: quantity (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_INPUT_PRICE</code></td><td>Order line: price (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_PRICE</code></td><td>Order line: price (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_INPUT_TOTAL</code></td><td>Order line: total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_TOTAL</code></td><td>Order line: total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_PRCURR</code></td><td>Order line: pricing currency exchange rate ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_INPUT_PRPRICE</code></td><td>Order line: price (pricing currency) (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_PRPRICE</code></td><td>Order line: price (pricing currency) (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_TRCURR</code></td><td>Order line: TC type ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_TRRATE</code></td><td>Order line: transaction currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_REPORTRATE</code></td><td>Order line: price (reporting currency) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_INPUT_DISTCOST</code></td><td>Order line: cost distributed to the line (mixed package) (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_DISTCOST</code></td><td>Order line: cost distributed to the line (mixed package) (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_INPUT_DISTDISC</code></td><td>Order line: discount distributed to the line (mixed package) (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_DISTDISC</code></td><td>Order line: discount distributed to the line (mixed package) (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_INPUT_DISTEXP</code></td><td>Order line: expense distributed to the line (mixed package) (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_DISTEXP</code></td><td>Order line: expense distributed to the line (mixed package) (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_INPUT_DISTPROM</code></td><td>Order line: promotion distributed to the line (mixed package) (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_DISTPROM</code></td><td>Order line: promotion distributed to the line (mixed package) (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_DISCPER</code></td><td>Order line: discount percentage ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_LINEEXP</code></td><td>Order line: line description ‡</td><td>varchar (251)</td></tr>
+<tr><td><code>ORFLINE_UOMREF</code></td><td>Order line: unit reference ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_USREF</code></td><td>Order line: unit set reference ‡</td><td>int</td></tr>
+<tr><td><code>ORFLINE_UINFO1</code></td><td>Order line: conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_UINFO2</code></td><td>Order line: conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_VATINC</code></td><td>Order line: VAT included / excluded ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_VAT</code></td><td>Order line: VAT ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_INPUT_VATAMNT</code></td><td>Order line: net VAT amount (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_VATAMNT</code></td><td>Order line: net VAT amount (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_INPUT_VATMATRAH</code></td><td>Order line: VAT base (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_VATMATRAH</code></td><td>Order line: VAT base (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_CANCELLED</code></td><td>Order line: canceled ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFLINE_INPUT_LINENET</code></td><td>Order line: net line total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFLINE_OUTPUT_LINENET</code></td><td>Order line: net line total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_TRCODE</code></td><td>Order: slip type (1: Sales orders received; 2: Purchase orders placed) ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFICHE_TRCODE_ADI</code></td><td>Order: slip type (as text) ‡</td><td>varchar (45)</td></tr>
+<tr><td><code>ORFICHE_FICHENO</code></td><td>Order: slip number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>ORFICHE_DATE_</code></td><td>Order: date ‡</td><td>datetime</td></tr>
+<tr><td><code>ORFICHE_TIME_</code></td><td>Order: time ‡</td><td>int</td></tr>
+<tr><td><code>ORFICHE_DOCODE</code></td><td>Order: document number ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>ORFICHE_SPECODE</code></td><td>Order: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ORFICHE_CYPHCODE</code></td><td>Order: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>ORFICHE_STATUS</code></td><td>Order: approval status (1: Proposal, 2: Cannot be shipped, 4: Can be shipped) ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFICHE_STATUS_ADI</code></td><td>Order: approval information (as text) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>FORFICHE_CLIENTREF</code></td><td>Order: customer/vendor account reference ‡</td><td>int</td></tr>
+<tr><td><code>ORFICHE_RECVREF</code></td><td>Order: receiving customer account reference ‡</td><td>int</td></tr>
+<tr><td><code>ORFICHE_INPUT_ADDDISCOUNTS</code></td><td>Order: additional discounts (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_ADDDISCOUNTS</code></td><td>Order: additional discounts (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_TOTALDISCOUNTS</code></td><td>Order: total discounts (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_TOTALDISCOUNTS</code></td><td>Order: total discounts (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_TOTALDISCOUNTED</code></td><td>Order: line total of discounts (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_TOTALDISCOUNTED</code></td><td>Order: line total of discounts (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_ADDEXPENSES</code></td><td>Order: additional expenses (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_ADDEXPENSES</code></td><td>Order: additional expenses (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_TOTALEXPENSES</code></td><td>Order: total expenses (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_TOTALEXPENSES</code></td><td>Order: total expenses (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_TOTALPROMOTIONS</code></td><td>Order: total promotions (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_TOTALPROMOTIONS</code></td><td>Order: total promotions (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_TOTALVAT</code></td><td>Order: total VAT (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_TOTALVAT</code></td><td>Order: total VAT (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_GROSSTOTAL</code></td><td>Order: total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_GROSSTOTAL</code></td><td>Order: total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_NETTOTAL</code></td><td>Order: net total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_NETTOTAL</code></td><td>Order: net total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_REPORTRATE</code></td><td>Order: RC exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_REPORTNET</code></td><td>Order: RC amount (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_REPORTNET</code></td><td>Order: RC amount (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_TRCURR</code></td><td>Order: TC type ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFICHE_TRRATE</code></td><td>Order: transaction currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_INPUT_TRNET</code></td><td>Order: transaction currency amount (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_OUTPUT_TRNET</code></td><td>Order: transaction currency amount (issues) ‡</td><td>float</td></tr>
+<tr><td><code>ORFICHE_CANCELLED</code></td><td>Order: canceled ‡</td><td>smallint</td></tr>
+<tr><td><code>ORFICHE_CANCELLED_AÇIKLAMA</code></td><td>Order: canceled (as text) ‡</td><td>varchar (43)</td></tr>
+<tr><td><code>SHIPINFO_CODE</code></td><td>Shipping address: code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SHIPINFO_NAME</code></td><td>Shipping address: description ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>SHIPINFO_SPECODE</code></td><td>Shipping address: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>SHIPINFO_CYPHCODE</code></td><td>Shipping address: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CAPIWHOUSE_NR</code></td><td>Warehouse: number ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIWHOUSE_NAME</code></td><td>Warehouse: name/description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>CAPIDIV_NR</code></td><td>Division: number ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIDIV_NAME</code></td><td>Division: name/description ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>CAPIDEPT_NR</code></td><td>Department: number ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIDEPT_NAME</code></td><td>Department: name/description ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>CLCARD_CODE</code></td><td>Customer/vendor account code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CLCARD_DEFINITION_</code></td><td>Customer/vendor account title ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>CLCARD_SPECODE</code></td><td>Customer/vendor account: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLCARD_TAXOFFICE</code></td><td>Customer/vendor account: tax office ‡</td><td>varchar (31)</td></tr>
+<tr><td><code>CLCARD_TAXNR</code></td><td>Customer/vendor account: tax number ‡</td><td>varchar (16)</td></tr>
+<tr><td><code>CLCARD_CYPHCODE</code></td><td>Customer/vendor account: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLCARD_INCHARGE</code></td><td>Customer/vendor account: contact person ‡</td><td>varchar (41)</td></tr>
+<tr><td><code>CLCARD_ACTIVE</code></td><td>Customer/vendor account: status (0: In use, 1: Not in use) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLCARD_ACTIVE_ADI</code></td><td>Customer/vendor account: status (as text) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>CLCARD_CITY</code></td><td>Customer/vendor account: city name ‡</td><td>varchar (21)</td></tr>
+<tr><td><code>CLCARD_TRADINGGRP</code></td><td>Customer/vendor account: trading group ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CLCARD_CARDTYPE</code></td><td>Customer/vendor account: card type (1: Customer, 2: Vendor, 3: Customer and vendor) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLCARD_CARDTYPE_ADI</code></td><td>Customer/vendor account: card type (as text) ‡</td><td>varchar (40)</td></tr>
+<tr><td><code>PAYPLANS_CODE</code></td><td>Payment plan code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>PAYPLANS_DEFINITION_</code></td><td>Payment plan description ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>PAYPLANS_SPECODE</code></td><td>Payment plan: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>PAYPLANS_CYPHCODE</code></td><td>Payment plan: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>PROJECT_CODE</code></td><td>Project code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>PROJECT_NAME</code></td><td>Project description ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>EMCENTER_CODE</code></td><td>Cost center: overhead code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>EMCENTER_DEFINITION_</code></td><td>Cost center: overhead description ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>SLSMAN_CODE</code></td><td>Salesperson code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SLSMAN_DEFINITION_</code></td><td>Salesperson description ‡</td><td>varchar (51)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_order_items">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_ORDER_ITEMS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

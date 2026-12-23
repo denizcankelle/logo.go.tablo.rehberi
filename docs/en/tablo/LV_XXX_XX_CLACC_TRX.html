@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_XX_CLACC_TRX table: Customer/vendor account transactions with division, due date, salesperson and currency details | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_XX_CLACC_TRX: Customer/vendor account transactions with division, due date, salesperson and currency details. Descriptions and types of its 53 fields: ISYERI, ISYERI_NO, BOLUM, BOLUM_NO, SATIS_ELEMANI_KODU, HAREKET_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CLACC_TRX.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_XX_CLACC_TRX.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CLACC_TRX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_XX_CLACC_TRX", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_XX_CLACC_TRX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_XX_CLACC_TRX</code> table</h1>
+<p>Customer/vendor account transactions with division, due date, salesperson and currency details ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_CLACC_TRX</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ISYERI</code></td><td>Division ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>ISYERI_NO</code></td><td>Division number ‡</td><td>smallint</td></tr>
+<tr><td><code>BOLUM</code></td><td>Department ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>BOLUM_NO</code></td><td>Department number ‡</td><td>smallint</td></tr>
+<tr><td><code>SATIS_ELEMANI_KODU</code></td><td>Salesperson code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>HAREKET_ID</code></td><td>Transaction record number ‡</td><td>int</td></tr>
+<tr><td><code>SATIS_ELEMANI_ADI</code></td><td>Salesperson name ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>ISLEM_TURU</code></td><td>Transaction type ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>VADE_TARIHI</code></td><td>Due date ‡</td><td>datetime</td></tr>
+<tr><td><code>HAREKET_TARIHI</code></td><td>Transaction date ‡</td><td>datetime</td></tr>
+<tr><td><code>VADE_UYG</code></td><td>Due date match information ‡</td><td>int</td></tr>
+<tr><td><code>VADE_GECIKME</code></td><td>Days overdue ‡</td><td>int</td></tr>
+<tr><td><code>TUTAR_BORC</code></td><td>Debit amount ‡</td><td>float</td></tr>
+<tr><td><code>TUTAR_ALACAK</code></td><td>Credit amount ‡</td><td>float</td></tr>
+<tr><td><code>ACIK_KAPALI</code></td><td>Whether the transaction is open or closed ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>TOPLAM</code></td><td>Total ‡</td><td>float</td></tr>
+<tr><td><code>GUN</code></td><td>Day ‡</td><td>int</td></tr>
+<tr><td><code>CH_KODU</code></td><td>Customer/vendor account code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CH_UNVANI</code></td><td>Customer/vendor account title ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>CH_OZEL_KODU</code></td><td>Customer/vendor account special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CH_OZEL_KODU2</code></td><td>Customer/vendor account special code 2 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CH_OZEL_KODU3</code></td><td>Customer/vendor account special code 3 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CH_OZEL_KODU4</code></td><td>Customer/vendor account special code 4 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CH_OZEL_KODU5</code></td><td>Customer/vendor account special code 5 ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CH_YETKI_KODU</code></td><td>Customer/vendor account authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>FIS_NO</code></td><td>Slip number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>KASA_FIS_NO</code></td><td>Cash desk slip number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>EVRAK_NO</code></td><td>Document number ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>SATIR_ACIKLAMA</code></td><td>Line description ‡</td><td>varchar (251)</td></tr>
+<tr><td><code>TARIH</code></td><td>Date ‡</td><td>datetime</td></tr>
+<tr><td><code>YIL</code></td><td>Year ‡</td><td>int</td></tr>
+<tr><td><code>AY</code></td><td>Month ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>AYNO</code></td><td>Month number ‡</td><td>varchar (2)</td></tr>
+<tr><td><code>VADESI</code></td><td>Due date ‡</td><td>datetime</td></tr>
+<tr><td><code>BORC_ALACAK</code></td><td>Direction of the transaction (debit or credit) ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>TUTAR</code></td><td>Amount ‡</td><td>float</td></tr>
+<tr><td><code>BORC</code></td><td>Debit ‡</td><td>float</td></tr>
+<tr><td><code>ALACAK</code></td><td>Credit ‡</td><td>float</td></tr>
+<tr><td><code>BAKIYE</code></td><td>Balance ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZ_TURU</code></td><td>Transaction currency type ‡</td><td>varchar (6)</td></tr>
+<tr><td><code>ISLEM_DOVIZI_KURU</code></td><td>Transaction currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZI_TUTARI</code></td><td>Amount (TC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZI_BORC</code></td><td>Debit (TC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZI_ALACAK</code></td><td>Credit (TC) ‡</td><td>float</td></tr>
+<tr><td><code>ISLEM_DOVIZI_BAKIYE</code></td><td>Balance (TC) ‡</td><td>float</td></tr>
+<tr><td><code>RAPORLAMA_DOVIZ_KURU</code></td><td>Reporting currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>RAPORLAMA_DOVIZ_TUTARI</code></td><td>Amount (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RAPORLAMA_DOVIZ_BORC</code></td><td>Debit (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RAPORLAMA_DOVIZI_ALACAK</code></td><td>Credit (RC) ‡</td><td>float</td></tr>
+<tr><td><code>RAPORLAMA_DOVIZI_BAKIYESI</code></td><td>Balance (RC) ‡</td><td>float</td></tr>
+<tr><td><code>MUHASEBELESMIS_MI</code></td><td>Whether it is posted to the G/L ‡</td><td>varchar (50)</td></tr>
+<tr><td><code>MUHASEBE_FISI_NO</code></td><td>G/L slip number ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>MUHASEBE_FISI_TARIHI</code></td><td>G/L slip date ‡</td><td>datetime</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_clacc_trx">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_XX_CLACC_TRX.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

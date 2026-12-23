@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CSROLL table: Check/note slips | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_CSROLL: Check/note slips. Descriptions and types of its 43 fields: LOGICALREF, CARDREF, CENTERREF, ROLLNO, SPECODE, CYPHCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CSROLL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CSROLL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CSROLL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CSROLL", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_CSROLL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m7">Checks and Promissory Notes</a></nav>
+<h1><code>LG_XXX_XX_CSROLL</code> table</h1>
+<p>Check/note slips. Part of the Checks and Promissory Notes module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_CSROLL</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CARDREF</code></td><td>Bank account reference *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference *</td><td>int</td></tr>
+<tr><td><code>ROLLNO</code></td><td>Slip number *</td><td>varchar (9)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code *</td><td>varchar (11)</td></tr>
+<tr><td><code>DATE_</code></td><td>Date *</td><td>datetime</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type (1: Check receipt, 2: Note receipt, 3: Check issue (to customer/vendor), 4: Note issue (to customer/vendor), 5: Check issue (bank collection), 6: Note issue (bank collection), 7: Check issue (bank collateral), 8: Note issue (bank collateral), 9: Transaction slip (customer check), 10: Transaction slip (customer note), 11: Transaction slip (own check), 12: Transaction slip (own note payable))</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department *</td><td>smallint</td></tr>
+<tr><td><code>DESTBRANCH</code></td><td>Destination division *</td><td>smallint</td></tr>
+<tr><td><code>DESTDEPARTMENT</code></td><td>Destination department *</td><td>smallint</td></tr>
+<tr><td><code>CARDMD</code></td><td>Card module number (1: 4 Customer/vendor account (5); 5: 8 Bank account (7)) *</td><td>smallint</td></tr>
+<tr><td><code>PROCTYPE</code></td><td>Transaction slip type *</td><td>smallint</td></tr>
+<tr><td><code>ONEPAYLINE</code></td><td>(Average) single-line payment *</td><td>smallint</td></tr>
+<tr><td><code>FROMCASH</code></td><td>From cash desk *</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>Posted to G/L *</td><td>smallint</td></tr>
+<tr><td><code>AVERAGEAGE</code></td><td>Average age *</td><td>int</td></tr>
+<tr><td><code>DOCCNT</code></td><td>Number of checks/notes on the slip *</td><td>smallint</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed *</td><td>smallint</td></tr>
+<tr><td><code>TOTAL</code></td><td>Amount *</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type *</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Transaction amount *</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate *</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RC amount *</td><td>float</td></tr>
+<tr><td><code>GENEXP1</code></td><td>Description *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP2</code></td><td>Description *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP3</code></td><td>Description *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP4</code></td><td>Description *</td><td>varchar (51)</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>G/L slip reference *</td><td>int</td></tr>
+<tr><td><code>CASHTRANSREF</code></td><td>Cash desk transaction reference *</td><td>int</td></tr>
+<tr><td><code>ACCREF</code></td><td>G/L account reference *</td><td>int</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLEDACC</code></td><td>G/L posting canceled (0: No, 1: Yes) *</td><td>smallint</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group *</td><td>varchar (17)</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Currency type (general) *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line) *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description (1: Yes, 0: No) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status *</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index *</td><td>float</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>TRCODE=01, 02, 03, 04, 09, 10, 11, 12</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td>TRCODE=05, 06, 07, 08,</td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>
+<tr><td><code>CASHTRANSREF</code></td><td><a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td></td></tr>
+<tr><td><code>ACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></p>
+<h2>Indexes</h2>
+<p>TRCODE + ROLLNO; DATE_ + TRCODE + ROLLNO; ACCFICHEREF; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/08-cek-ve-senet.md#lg_xxx_xx_csroll">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_CSROLL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

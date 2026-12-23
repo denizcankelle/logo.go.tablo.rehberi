@@ -116,7 +116,7 @@ Malzeme (stok) kartları
 | `GTIPCODE` | varchar | 25 | GTIP Kodu * |
 | `EXPCTGNO` | varchar | 25 | İhracat Kategori Numarası * |
 | `B2CCODE` | varchar | 25 | E-Mağaza Kodu * |
-| `MARKREF` | int |  | İşaretle |
+| `MARKREF` | int |  | Marka referansı |
 | `IMAGE2INC` | smallint |  | İkinci resim var mı (0: Hayır, 1: Evet) * |
 | `AVRWHDURATION` | float |  | Stokta Kalma Süresi * |
 | `EXTCARDFLAGS` | int |  | Firma İlişkisi * |
@@ -286,7 +286,7 @@ Malzeme fişleri ve irsaliyelerin başlık bilgileri
 | `INVOICEREF` | int |  | Fatura Referansı |
 | `CLIENTREF` | int |  | Cari Hesap Referansı |
 | `RECVREF` | int |  | Müşteri Cari Hesap Referansı |
-| `ACCOUNTREF` | int |  | Malzeme Fişleri referansı |
+| `ACCOUNTREF` | int |  | Muhasebe hesabı referansı |
 | `CENTERREF` | int |  | Masraf Merkezi Referansı |
 | `PRODORDERREF` | int |  | Üretim Emri Referansı |
 | `PORDERFICHENO` | varchar | 17 | Üretim Emri Fiş Numarası |
@@ -296,7 +296,7 @@ Malzeme fişleri ve irsaliyelerin başlık bilgileri
 | `SOURCEPOLNREF` | int |  | Kaynak İş Emri Referansı |
 | `SOURCECOSTGRP` | smallint |  | Kaynak Ambar Maliyet Grubu |
 | `DESTTYPE` | smallint |  | Hedef türü (0: Ambar, 1: İş İstasyonu) |
-| `DESTINDEX` | smallint |  | Giriş (Kaynak) Ambar Numarası |
+| `DESTINDEX` | smallint |  | Giriş (Hedef) Ambar Numarası |
 | `DESTWSREF` | int |  | Hedef İş İstasyonu Referansı |
 | `DESTPOLNREF` | int |  | Hedef İş Emri Referansı |
 | `DESTCOSTGRP` | smallint |  | Hedef Ambar Maliyet Grubu |
@@ -364,7 +364,7 @@ Malzeme fişleri ve irsaliyelerin başlık bilgileri
 | `TRNET` | float |  | İD Net Tutar |
 | `EXIMWHFCREF` | int |  | İthalat / İhracat Ambar Fişi Referansı |
 | `EXIMFCTYPE` | smallint |  | İthalat / İhracat Fiş Türü |
-| `MAINSTFCREF` | int |  | Ana Malzeme Fiş Türü |
+| `MAINSTFCREF` | int |  | Ana malzeme fişi referansı |
 | `FROMORDWITHPAY` | smallint |  | Ödemeli / Ödemesiz Sipariş? |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı |
@@ -493,7 +493,7 @@ Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları
 | `DESTPOLNREF` | int |  | Hedef İş Emri Referansı |
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
 | `IOCODE` | smallint |  | Girdi/Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı) |
-| `STFICHEREF` | int |  | Malzeme Fiş Türü |
+| `STFICHEREF` | int |  | Malzeme fişi referansı |
 | `STFICHELNNO` | smallint |  | Malzeme Fişi Satır Numarası |
 | `INVOICEREF` | int |  | Fatura referansı |
 | `INVOICELNNO` | smallint |  | Fatura Satır Numarası |
@@ -505,7 +505,7 @@ Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları
 | `VATACCREF` | int |  | KDV hesabı referansı |
 | `VATCENTERREF` | int |  | KDV masraf merkezi referansı |
 | `PRACCREF` | int |  | Promosyon hesabı referansı |
-| `PRCENTERREF` | int |  | Promosyom masraf merkezi referansı |
+| `PRCENTERREF` | int |  | Promosyon masraf merkezi referansı |
 | `PRVATACCREF` | int |  | Promosyon KDV'si muhasebe hesabı referansı |
 | `PRVATCENREF` | int |  | Promosyon KDV'si masraf merkezi referansı |
 | `PROMREF` | int |  | Promosyon kartı referansı |
@@ -551,8 +551,8 @@ Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları
 | `CANCELLED` | smallint |  | İptal Edilmiş (1: Evet, 0: Hayır) |
 | `LINENET` | float |  | Net Satır Toplamı |
 | `DISTADDEXP` | float |  | Satıra Dağıtılan Ek Masraf |
-| `FADACCREF` | int |  | Sabit Kiymet Birikmiş Amortisman Hesabı |
-| `FADCENTERREF` | int |  | Sabit Kiymet Birikmiş Amortisman Masraf Merkezi referansı |
+| `FADACCREF` | int |  | Sabit Kıymet Birikmiş Amortisman Hesabı |
+| `FADCENTERREF` | int |  | Sabit Kıymet Birikmiş Amortisman Masraf Merkezi referansı |
 | `FARACCREF` | int |  | Sabit Kıymet Değerleme Hesabı |
 | `FARCENTERREF` | int |  | Sabit Kıymet Amortisman Değerleme Masraf Merkezi referansı |
 | `DIFFPRICE` | float |  | Fiyat farkı toplamı |
@@ -622,7 +622,7 @@ Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları
 | `STDUNITCOST` | float |  | Standart malzeme maliyeti |
 | `STDRPUNITCOST` | float |  | Standart malzeme maliyeti (RD) |
 | `COSTDIFFACCREF` | int |  | Ayrıntılı Açıklama İçerir |
-| `COSTDIFFCENREF` | int |  | Ek Vergi İndirim Tutarı |
+| `COSTDIFFCENREF` | int |  | Maliyet farkı masraf merkezi referansı |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `ADDTAXDISCAMOUNT` | float |  | Ek Vergi İndirim Tutarı |
 | `ORGLOGOID` | varchar | 25 | Veri Merkezi |
@@ -863,7 +863,7 @@ Malzemelerin günlük ambar toplamları (yeni sürümlerde yerini LV_XXX_XX_STIN
 | `ACTPRODIN` | float |  | Gerçekleşen Üretimden Girişler * |
 | `ACTOTHERIN` | float |  | Gerçekleşen Diğer Girişler * |
 | `ACTSORDER` | float |  | Alınan Siparişler * |
-| `SHIPPED` | float |  | Sevkedilmiş verilen siparişler * |
+| `SHIPPED` | float |  | Alınan siparişlerden sevk edilen * |
 | `ACTWASTE` | float |  | Gerçekleşen Sarf / Fire * |
 | `ACTOTHEROUT` | float |  | Gerçekleşen Diğer Çıkışlar * |
 | `TRANSFERRED` | float |  | Açılış tutarı * |
@@ -953,7 +953,7 @@ Malzemelerin ambar bazında genel toplamları (GO 3 ve GO Wings sorgularında LV
 | `ACTPRODIN` | float |  | Gerçekleşen Üretimden Girişler * |
 | `ACTOTHERIN` | float |  | Gerçekleşen Diğer Girişler * |
 | `ACTSORDER` | float |  | Alınan Siparişler * |
-| `SHIPPED` | float |  | Sevkedilmiş verilen siparişler * |
+| `SHIPPED` | float |  | Alınan siparişlerden sevk edilen * |
 | `ACTWASTE` | float |  | Gerçekleşen Sarf / Fire * |
 | `ACTOTHEROUT` | float |  | Gerçekleşen Diğer Çıkışlar * |
 | `TRANSFERRED` | float |  | Açılış tutarı * |

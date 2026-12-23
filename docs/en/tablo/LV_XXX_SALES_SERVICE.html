@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LV_XXX_SALES_SERVICE table: Service transaction lines with fields from the linked service card, invoice and customer/vendor account | Logo GO</title>
+<meta name="description" content="Logo GO table LV_XXX_SALES_SERVICE: Service transaction lines with fields from the linked service card, invoice and customer/vendor account. Descriptions and types of its 159 fields: PERIOD, SRVCARD_ACTIVE, SRVCARD_ACTIVE_ADI, SRVCARD_CARDTYPE, SRVCARD_CODE, SRVCARD_DEFINITION_.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_SALES_SERVICE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LV_XXX_SALES_SERVICE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_SALES_SERVICE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LV_XXX_SALES_SERVICE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LV_XXX_SALES_SERVICE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m24">LV Views</a></nav>
+<h1><code>LV_XXX_SALES_SERVICE</code> table</h1>
+<p>Service transaction lines with fields from the linked service card, invoice and customer/vendor account ‡. Part of the LV Views module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LV_001_SALES_SERVICE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PERIOD</code></td><td>Period number ‡</td><td>int</td></tr>
+<tr><td><code>SRVCARD_ACTIVE</code></td><td>Service card: 0: In use, 1: Not in use ‡</td><td>smallint</td></tr>
+<tr><td><code>SRVCARD_ACTIVE_ADI</code></td><td>Service card: 0: In use, 1: Not in use (as text) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>SRVCARD_CARDTYPE</code></td><td>Service card: card type (1: Services received, 2: Services provided) ‡</td><td>smallint</td></tr>
+<tr><td><code>SRVCARD_CODE</code></td><td>Service card code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SRVCARD_DEFINITION_</code></td><td>Service card description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>SRVCARD_SPECODE</code></td><td>Service card: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>SRVCARD_CYPHCODE</code></td><td>Service card: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETF_CODE</code></td><td>Unit set code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>UNITSETF_NAME</code></td><td>Unit set description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>UNITSETF_SPECODE</code></td><td>Unit set: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETF_CYPHCODE</code></td><td>Unit set: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_CODE</code></td><td>Unit: unit code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITSETL_NAME</code></td><td>Unit: unit description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>STLINE_LOGICALREF</code></td><td>Transaction: record number ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_LINETYPE</code></td><td>Transaction: line type (0: Material; 1: Promotion; 2: Discount; 3: Expense; 4: Service; 5: Deposit; 6: Mixed package; 7: Mixed package line; 8: Fixed asset; 9: Additional material; 10: Material class; 11: Subcontracting) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_SATIR_TURU</code></td><td>Transaction: line type name ‡</td><td>varchar (39)</td></tr>
+<tr><td><code>STLINE_PREVLINEREF</code></td><td>Transaction: parent material class line reference ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_PREVLINENO</code></td><td>Transaction: parent material class line number ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_TRCODE</code></td><td>Transaction: type of the linked slip (same codes as TRCODE in the STFICHE table) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_DATE_</code></td><td>Transaction: slip date ‡</td><td>datetime</td></tr>
+<tr><td><code>STLINE_YEAR</code></td><td>Year of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_HALF</code></td><td>Half-year of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_QUARTER</code></td><td>Quarter of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_MONTH</code></td><td>Month of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_WEEK</code></td><td>Week of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_DAY</code></td><td>Day of the transaction date ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_FTIME</code></td><td>Transaction: slip time ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_GLOBTRANS</code></td><td>Transaction: (For discount, expense and promotion lines) Applied to the whole slip (1: General, 0: Detail) (1: Yes, 0: No) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_SOURCEINDEX</code></td><td>Transaction: source warehouse number ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_SOURCECOSTGRP</code></td><td>Transaction: source warehouse cost group ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_DESTINDEX</code></td><td>Transaction: destination warehouse number ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_DESTCOSTGRP</code></td><td>Transaction: destination warehouse cost group ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_IOCODE</code></td><td>Transaction: input/output code (1: Input; 2: Input from warehouse; 3: Output from warehouse; 4: Output) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_IOCODE_TURU</code></td><td>Transaction: input/output code (as text) ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>STLINE_INVOICEREF</code></td><td>Transaction: invoice reference ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_INVOICELNNO</code></td><td>Transaction: invoice line number ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_CLIENTREF</code></td><td>Transaction: customer/vendor account reference ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_ORDTRANSREF</code></td><td>Transaction: order slip line logical reference ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_ORDFICHEREF</code></td><td>Transaction: order slip reference ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_SPECODE</code></td><td>Transaction: special code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>STLINE_DELVRYCODE</code></td><td>Transaction: delivery code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>STLINE_INPUT_AMOUNT</code></td><td>Transaction: quantity (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_AMOUNT</code></td><td>Transaction: quantity (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_PRICE</code></td><td>Transaction: unit price (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_PRICE</code></td><td>Transaction: unit price (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_TOTAL</code></td><td>Transaction: total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_TOTAL</code></td><td>Transaction: total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_PRCURR</code></td><td>Transaction: pricing currency type ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_INPUT_PRPRICE</code></td><td>Transaction: price (pricing currency) (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_PRPRICE</code></td><td>Transaction: price (pricing currency) (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_TRCURR</code></td><td>Transaction: TC type ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_TRRATE</code></td><td>Transaction currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_REPORTRATE</code></td><td>Transaction: RC exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTCOST</code></td><td>Transaction: cost distributed to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTCOST</code></td><td>Transaction: cost distributed to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTDISC</code></td><td>Transaction: discount distributed to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTDISC</code></td><td>Transaction: discount distributed to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTEXP</code></td><td>Transaction: expense distributed to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTEXP</code></td><td>Transaction: expense distributed to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DISTPROM</code></td><td>Transaction: promotion distributed to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DISTPROM</code></td><td>Transaction: promotion distributed to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_DISCPER</code></td><td>Transaction: discount percentage ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_LINEEXP</code></td><td>Transaction: line description ‡</td><td>varchar (251)</td></tr>
+<tr><td><code>STLINE_UOMREF</code></td><td>Transaction: unit reference ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_USREF</code></td><td>Transaction: unit set reference ‡</td><td>int</td></tr>
+<tr><td><code>STLINE_UINFO1</code></td><td>Transaction: conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_UINFO2</code></td><td>Transaction: conversion factor ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_VATINC</code></td><td>Transaction: VAT included/excluded (0: Excluded, 1: Included) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_VAT</code></td><td>Transaction: VAT ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_VATAMNT</code></td><td>Transaction: net VAT amount (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_VATAMNT</code></td><td>Transaction: net VAT amount (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_VATMATRAH</code></td><td>Transaction: VAT base (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_VATMATRAH</code></td><td>Transaction: VAT base (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_OUTCOST</code></td><td>Transaction: issue slip cost (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_OUTCOST</code></td><td>Transaction: issue slip cost (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_CANCELLED</code></td><td>Transaction: canceled (1: Yes, 0: No) ‡</td><td>smallint</td></tr>
+<tr><td><code>STLINE_INPUT_LINENET</code></td><td>Transaction: net line total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_LINENET</code></td><td>Transaction: net line total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFPRCOST</code></td><td>Transaction: price difference cost (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFPRCOST</code></td><td>Transaction: price difference cost (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFREPPRICE</code></td><td>Transaction: total price difference (RC) (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFREPPRICE</code></td><td>Transaction: total price difference (RC) (issues) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_INPUT_DIFFPRCRCOST</code></td><td>Transaction: RC cost arising from the price difference (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>STLINE_OUTPUT_DIFFPRCRCOST</code></td><td>Transaction: RC cost arising from the price difference (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_CANCELLED</code></td><td>Invoice: canceled ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_CANCELLED_AÇIKLAMA</code></td><td>Invoice: canceled (as text) ‡</td><td>varchar (49)</td></tr>
+<tr><td><code>INVOICE_GRPCODE</code></td><td>Invoice: group code (1: Purchase invoice; 2: Sales invoice) ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_GRPCODE_AÇIKLAMA</code></td><td>Invoice: group code (as text) ‡</td><td>varchar (44)</td></tr>
+<tr><td><code>INVOICE_TRCODE</code></td><td>Invoice type (1: Purchase invoice, 2: Retail sales return invoice, 3: Wholesale return invoice, 4: Service invoice received, 5: Proforma invoice received, 6: Purchase return invoice, 7: Retail sales invoice, 8: Wholesale invoice, 9: Service invoice issued, 10: Proforma invoice issued, 13: Price difference invoice received, 14: Price difference invoice issued, 26: Farmer receipt) ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_TRCODE_ADI</code></td><td>Invoice type (as text) ‡</td><td>varchar (54)</td></tr>
+<tr><td><code>INVOICE_FICHENO</code></td><td>Invoice number ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>INVOICE_DATE_</code></td><td>Invoice: date ‡</td><td>datetime</td></tr>
+<tr><td><code>INVOICE_TIME_</code></td><td>Invoice: time ‡</td><td>int</td></tr>
+<tr><td><code>INVOICE_DOCODE</code></td><td>Invoice: document number ‡</td><td>varchar (33)</td></tr>
+<tr><td><code>INVOICE_SPECODE</code></td><td>Invoice: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>INVOICE_CYPHCODE</code></td><td>Invoice: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>INVOICE_CLIENTREF</code></td><td>Invoice: customer/vendor account reference ‡</td><td>int</td></tr>
+<tr><td><code>INVOICE_RECVREF</code></td><td>Invoice: reference of the debtor (delivery) account ‡</td><td>int</td></tr>
+<tr><td><code>INVOICE_INPUT_ADDDISCOUNTS</code></td><td>Invoice: additional discounts applied to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_ADDDISCOUNTS</code></td><td>Invoice: additional discounts applied to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALDISCOUNTS</code></td><td>Invoice: total discounts (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALDISCOUNTS</code></td><td>Invoice: total discounts (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALDISCOUNTED</code></td><td>Invoice: line total of discounts (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALDISCOUNTED</code></td><td>Invoice: line total of discounts (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_ADDEXPENSES</code></td><td>Invoice: additional expenses applied to the line (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_ADDEXPENSES</code></td><td>Invoice: additional expenses applied to the line (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALEXPENSES</code></td><td>Invoice: total expenses (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALEXPENSES</code></td><td>Invoice: total expenses (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALDEPOZITO</code></td><td>Invoice: total deposit (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALDEPOZITO</code></td><td>Invoice: total deposit (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALPROMOTIONS</code></td><td>Invoice: total promotions (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALPROMOTIONS</code></td><td>Invoice: total promotions (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TOTALVAT</code></td><td>Invoice: total VAT (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TOTALVAT</code></td><td>Invoice: total VAT (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_GROSSTOTAL</code></td><td>Invoice: total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_GROSSTOTAL</code></td><td>Invoice: total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_NETTOTAL</code></td><td>Invoice: net total (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_NETTOTAL</code></td><td>Invoice: net total (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_REPORTRATE</code></td><td>Invoice: RC exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_REPORTNET</code></td><td>Invoice: RC amount (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_REPORTNET</code></td><td>Invoice: RC amount (issues) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_TRCURR</code></td><td>Invoice: TC type ‡</td><td>smallint</td></tr>
+<tr><td><code>INVOICE_TRRATE</code></td><td>Invoice: transaction currency exchange rate ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_INPUT_TRNET</code></td><td>Invoice: transaction currency amount (receipts) ‡</td><td>float</td></tr>
+<tr><td><code>INVOICE_OUTPUT_TRNET</code></td><td>Invoice: transaction currency amount (issues) ‡</td><td>float</td></tr>
+<tr><td><code>SHIPINFO_CODE</code></td><td>Shipping address: code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SHIPINFO_NAME</code></td><td>Shipping address: description ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>SHIPINFO_SPECODE</code></td><td>Shipping address: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>SHIPINFO_CYPHCODE</code></td><td>Shipping address: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CAPIWHOUSE_NR</code></td><td>Warehouse: number ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIWHOUSE_NAME</code></td><td>Warehouse: name/description ‡</td><td>varchar (51)</td></tr>
+<tr><td><code>CAPIDIV_NR</code></td><td>Division: number ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIDIV_NAME</code></td><td>Division: name/description ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>CAPIDEPT_NR</code></td><td>Department: number ‡</td><td>smallint</td></tr>
+<tr><td><code>CAPIDEPT_NAME</code></td><td>Department: name/description ‡</td><td>varchar (61)</td></tr>
+<tr><td><code>CLCARD_CODE</code></td><td>Customer/vendor account code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CLCARD_DEFINITION_</code></td><td>Customer/vendor account title ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>CLCARD_SPECODE</code></td><td>Customer/vendor account: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLCARD_TAXOFFICE</code></td><td>Customer/vendor account: tax office ‡</td><td>varchar (31)</td></tr>
+<tr><td><code>CLCARD_TAXNR</code></td><td>Customer/vendor account: tax number ‡</td><td>varchar (16)</td></tr>
+<tr><td><code>CLCARD_CYPHCODE</code></td><td>Customer/vendor account: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>CLCARD_INCHARGE</code></td><td>Customer/vendor account: contact person ‡</td><td>varchar (41)</td></tr>
+<tr><td><code>CLCARD_ACTIVE</code></td><td>Customer/vendor account: status (0: In use, 1: Not in use) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLCARD_ACTIVE_ADI</code></td><td>Customer/vendor account: status (as text) ‡</td><td>varchar (35)</td></tr>
+<tr><td><code>CLCARD_CITY</code></td><td>Customer/vendor account: city name ‡</td><td>varchar (21)</td></tr>
+<tr><td><code>CLCARD_TRADINGGRP</code></td><td>Customer/vendor account: trading group ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>CLCARD_CARDTYPE</code></td><td>Customer/vendor account: card type (1: Customer, 2: Vendor, 3: Customer and vendor) ‡</td><td>smallint</td></tr>
+<tr><td><code>CLCARD_CARDTYPE_ADI</code></td><td>Customer/vendor account: card type (as text) ‡</td><td>varchar (40)</td></tr>
+<tr><td><code>PAYPLANS_CODE</code></td><td>Payment plan code ‡</td><td>varchar (17)</td></tr>
+<tr><td><code>PAYPLANS_DEFINITION_</code></td><td>Payment plan description ‡</td><td>varchar (201)</td></tr>
+<tr><td><code>PAYPLANS_SPECODE</code></td><td>Payment plan: special code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>PAYPLANS_CYPHCODE</code></td><td>Payment plan: authorization code ‡</td><td>varchar (11)</td></tr>
+<tr><td><code>PROJECT_CODE</code></td><td>Project code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>PROJECT_NAME</code></td><td>Project description ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>EMCENTER_CODE</code></td><td>Cost center: overhead code ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>EMCENTER_DEFINITION_</code></td><td>Cost center: overhead description ‡</td><td>varchar (101)</td></tr>
+<tr><td><code>SLSMAN_CODE</code></td><td>Salesperson code ‡</td><td>varchar (25)</td></tr>
+<tr><td><code>SLSMAN_DEFINITION_</code></td><td>Salesperson description ‡</td><td>varchar (51)</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_sales_service">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LV_XXX_SALES_SERVICE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_GUARANTOR table: Installment sale guarantors | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_GUARANTOR: Installment sale guarantors. Descriptions and types of its 21 fields: LOGICALREF, FICHETYPE, FICHEREF, GUARANTORNR, GNAMESURNAME, ADDR1.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_GUARANTOR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_GUARANTOR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_GUARANTOR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_GUARANTOR", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_GUARANTOR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m3">Invoice</a></nav>
+<h1><code>LG_XXX_XX_GUARANTOR</code> table</h1>
+<p>Installment sale guarantors *. Part of the Invoice module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_GUARANTOR</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Slip type *</td><td>smallint</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Guarantor reference *</td><td>int</td></tr>
+<tr><td><code>GUARANTORNR</code></td><td>Installment number *</td><td>smallint</td></tr>
+<tr><td><code>GNAMESURNAME</code></td><td>Installment last name *</td><td>varchar (51)</td></tr>
+<tr><td><code>ADDR1</code></td><td>Installment address 1 *</td><td>varchar (51)</td></tr>
+<tr><td><code>ADDR2</code></td><td>Installment address 2 *</td><td>varchar (51)</td></tr>
+<tr><td><code>DISTRICT</code></td><td>Neighborhood *</td><td>varchar (51)</td></tr>
+<tr><td><code>TOWN</code></td><td>District *</td><td>varchar (51)</td></tr>
+<tr><td><code>CITY</code></td><td>City *</td><td>varchar (21)</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Country *</td><td>varchar (21)</td></tr>
+<tr><td><code>POSTCODE</code></td><td>Postal code *</td><td>varchar (11)</td></tr>
+<tr><td><code>TELNRS1</code></td><td>Phone number 1 *</td><td>varchar (16)</td></tr>
+<tr><td><code>TELNRS2</code></td><td>Phone number 2 *</td><td>varchar (16)</td></tr>
+<tr><td><code>FAXNR</code></td><td>Fax number *</td><td>varchar (16)</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference *</td><td>int</td></tr>
+<tr><td><code>TAXNR</code></td><td>Tax number *</td><td>varchar</td></tr>
+<tr><td><code>TAXOFFICE</code></td><td>Tax office *</td><td>varchar</td></tr>
+<tr><td><code>TAXOFFCODE</code></td><td>Tax office code *</td><td>varchar</td></tr>
+<tr><td><code>BANKBRANCHS</code></td><td>Bank branch *</td><td>varchar</td></tr>
+<tr><td><code>BANKACCOUNTS</code></td><td>Bank account *</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>FICHEREF + FICHETYPE + GUARANTORNR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/04-fatura.md#lg_xxx_xx_guarantor">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_GUARANTOR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

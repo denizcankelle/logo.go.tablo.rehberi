@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DEMANDPEGGING table: Demand fulfillment links | Logo GO</title>
+<meta name="description" content="Logo GO table LG_XXX_XX_DEMANDPEGGING: Demand fulfillment links. Descriptions and types of its 30 fields: LOGICALREF, DEMANDLINEREF, DEMANDFICHEREF, PARENTTYPE, PARENTREF, CHILDTYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDPEGGING.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDPEGGING.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDPEGGING.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DEMANDPEGGING", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/LG_XXX_XX_DEMANDPEGGING.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m4">Orders, Requisitions and Quotations</a></nav>
+<h1><code>LG_XXX_XX_DEMANDPEGGING</code> table</h1>
+<p>Demand fulfillment links *. Part of the Orders, Requisitions and Quotations module in the Logo GO database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_DEMANDPEGGING</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
+<tr><td><code>DEMANDLINEREF</code></td><td>Demand line reference *</td><td>int</td></tr>
+<tr><td><code>DEMANDFICHEREF</code></td><td>Demand slip reference *</td><td>int</td></tr>
+<tr><td><code>PARENTTYPE</code></td><td>Demand/source type (0=Manual 1=MPS 2=MRP) *</td><td>smallint</td></tr>
+<tr><td><code>PARENTREF</code></td><td>MRPHEAD (subtype = 1 ==&gt;) *</td><td>int</td></tr>
+<tr><td><code>CHILDTYPE</code></td><td>Demand fulfillment type (0=Purchase order; 1=Production order; 2=Warehouse transfer slip; 3=Fulfilled from stock) *</td><td>smallint</td></tr>
+<tr><td><code>CHILDREF</code></td><td>Linked child line reference *</td><td>int</td></tr>
+<tr><td><code>ITEMALTER</code></td><td>Alternative material supply *</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material reference *</td><td>int</td></tr>
+<tr><td><code>UNITREF</code></td><td>Unit set logical reference *</td><td>int</td></tr>
+<tr><td><code>MAINITEMREF</code></td><td>Material reference *</td><td>int</td></tr>
+<tr><td><code>MAINUNITREF</code></td><td>Unit set logical reference *</td><td>int</td></tr>
+<tr><td><code>MEETAMNT</code></td><td>Fulfillment quantity *</td><td>float</td></tr>
+<tr><td><code>MAINMEETAMNT</code></td><td>Shipped main material quantity *</td><td>float</td></tr>
+<tr><td><code>ORDPERIOD</code></td><td>Period number *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer card reference *</td><td>int</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Product BOM reference *</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Product BOM revision reference *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type *</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detail line *</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Demand determination reference *</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Parent material class line number *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number *</td><td>smallint</td></tr>
+<tr><td><code>PAYPLANREF</code></td><td>Payment plans *</td><td>int</td></tr>
+<tr><td><code>PRICE</code></td><td>Price *</td><td>float</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference *</td><td>int</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference *</td><td>int</td></tr>
+<tr><td><code>MAINVARIANTREF</code></td><td>Main variant reference *</td><td>int</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Slip type *</td><td>smallint</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>BOM type *</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DEMANDLINEREF</code></td><td><a href="LG_XXX_XX_DEMANDLINE.html"><code>LG_XXX_XX_DEMANDLINE</code></a></td><td></td></tr>
+<tr><td><code>DEMANDFICHEREF</code></td><td><a href="LG_XXX_XX_DEMANDFICHE.html"><code>LG_XXX_XX_DEMANDFICHE</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>PARENTTYPE + PARENTREF; CHILDTYPE + CHILDREF; DEMANDLINEREF + CHILDTYPE; LINETYPE + DEMANDFICHEREF; BOMREVREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/05-siparis-ve-talep.md#lg_xxx_xx_demandpegging">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_DEMANDPEGGING.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
