@@ -6,7 +6,7 @@ Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritaba
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LH_XXX_PERSON`](#lh_xxx_person) | Personel sicil kartları ‡ | 20 |
+| [`LH_XXX_PERSON`](#lh_xxx_person) | Personel sicil kartları ‡ | 24 |
 | [`LH_XXX_PNTCARD`](#lh_xxx_pntcard) | Puantaj kartları: personelin bir dönemdeki bordro sonucu ‡ | 48 |
 | [`LH_XXX_PNTLINE`](#lh_xxx_pntline) | Puantaj satırları: mesai, ek ödeme, kesinti ve yasal kesintiler ‡ | 10 |
 | [`LH_XXX_ASSIGN`](#lh_xxx_assign) | Personel görev ve ücret atamaları ‡ | 6 |
@@ -98,13 +98,13 @@ Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritaba
 | [`LH_XXX_CPINTLN`](#lh_xxx_cpintln) | Kariyer planı görüşmeleri ‡ | 0 |
 | [`LH_XXX_CARSUGS`](#lh_xxx_carsugs) | Kariyer önerileri ‡ | 0 |
 | [`LH_XXX_PERFSUM`](#lh_xxx_perfsum) | Performans özet bilgileri ‡ | 0 |
-| [`LH_XXX_ACTIVITY`](#lh_xxx_activity) | Aktivite tanımları ‡ | 0 |
+| [`LH_XXX_ACTIVITY`](#lh_xxx_activity) | Aktivite tanımları ‡ | 2 |
 | [`LH_XXX_VACGROUP`](#lh_xxx_vacgroup) | İzin grubu tanımları ‡ | 0 |
 | [`LH_XXX_VACGRPLN`](#lh_xxx_vacgrpln) | İzin grubu satırları ‡ | 0 |
 | [`LH_XXX_CRITCGRP`](#lh_xxx_critcgrp) | Kritik grup tanımları ‡ | 0 |
 | [`LH_XXX_CRIGRPLN`](#lh_xxx_crigrpln) | Kritik grup satırları ‡ | 0 |
 | [`LH_XXX_TIMEPLAN`](#lh_xxx_timeplan) | Zaman planlama kayıtları ‡ | 0 |
-| [`LH_XXX_ACTPLNLN`](#lh_xxx_actplnln) | İzin ve aktivite planı satırları ‡ | 0 |
+| [`LH_XXX_ACTPLNLN`](#lh_xxx_actplnln) | İzin ve aktivite planı satırları ‡ | 3 |
 | [`LH_XXX_VACTRANS`](#lh_xxx_vactrans) | Yıldan yıla devreden izinler ‡ | 0 |
 | [`LH_XXX_WORKDAYS`](#lh_xxx_workdays) | Çalışma günleri ‡ | 0 |
 | [`LH_XXX_EDUCFIRM`](#lh_xxx_educfirm) | Eğitim kurumları ‡ | 0 |
@@ -145,6 +145,10 @@ Personel sicil kartları ‡
 | `UNITNR` | smallint |  | Birim numarası ‡ |
 | `SSKNO` | varchar |  | SGK sicil numarası ‡ |
 | `TTFNO` | varchar |  | T.C. kimlik numarası ‡ |
+| `LOCNR` | smallint |  | İşyeri numarası ‡ |
+| `MIDNAME` | varchar |  | İkinci adı ‡ |
+| `TITLE` | varchar |  | Unvanı ‡ |
+| `APPDATE` | datetime |  | Başvuru tarihi ‡ |
 | `SPECODE` | - |  | Özel kod ‡ |
 | `SPECIALCODE` | - |  | İkinci özel kod ‡ |
 
@@ -941,7 +945,14 @@ Bu tablonun alanları henüz listelenmedi.
 
 Aktivite tanımları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Birincil anahtar:** `LREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LREF` | int |  | Kayıt numarası ‡ |
+| `EXP` | - |  | Aktivitenin adı; "Yıllık izin" gibi ‡ |
 
 ## LH_XXX_VACGROUP
 
@@ -977,7 +988,20 @@ Bu tablonun alanları henüz listelenmedi.
 
 İzin ve aktivite planı satırları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `PERREF` | int |  | Bağlı olduğu personel kaydı (PERSON.LREF) ‡ |
+| `ACTIVITYREF` | int |  | Aktivite kaydı (ACTIVITY.LREF) ‡ |
+| `PERIOD` | - |  | Gün olarak süre ‡ |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `PERREF` | [`LH_XXX_PERSON`](#lh_xxx_person) |  |
+| `ACTIVITYREF` | [`LH_XXX_ACTIVITY`](#lh_xxx_activity) |  |
 
 ## LH_XXX_VACTRANS
 

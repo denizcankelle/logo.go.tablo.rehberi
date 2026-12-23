@@ -2,6 +2,10 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.5.0 (2026-12-23)
+
+- Bordro: izin hareketleri için `LH_XXX_ACTPLNLN` ve `LH_XXX_ACTIVITY` tablolarının alanları, personel kartına 4 alan eklendi
+
 ## 1.4.0 (2026-12-23)
 
 - 3 yeni rapor: stok devir hızı, satınalma performansı, KDV kontrolü

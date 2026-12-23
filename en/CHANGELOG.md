@@ -2,6 +2,10 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.5.0 (2026-12-23)
+
+- Payroll: fields of `LH_XXX_ACTPLNLN` and `LH_XXX_ACTIVITY` (leave records) and 4 more fields on the employee card
+
 ## 1.4.0 (2026-12-23)
 
 - 3 new reports: inventory turnover, purchasing performance, VAT check

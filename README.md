@@ -2,7 +2,7 @@
 
 # Logo GO Tabloları
 
-Logo GO veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. GO 3 ve GO Wings esas alındı, GO Plus kullanıcıları da başlangıç noktası olarak yararlanabilir. 371 tablo ve 11.170 alan (tabloların 33 tanesi `LV_` görünümü); tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 95 bordro tablosunun adı ve ne işe yaradığı da listelenir.
+Logo GO veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. GO 3 ve GO Wings esas alındı, GO Plus kullanıcıları da başlangıç noktası olarak yararlanabilir. 373 tablo ve 11.179 alan (tabloların 33 tanesi `LV_` görünümü); tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 93 bordro tablosunun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamaların bir bölümü yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
