@@ -22,6 +22,9 @@
 | [Sales by salesperson](16-satis-elemani-satislari.sql) | Invoice count, sales, returns and net sales of each salesperson |
 | [Customer/vendor account statement](17-cari-ekstre.sql) | Transactions of one account with the balance brought forward and a running balance |
 | [Monthly G/L account activity](18-aylik-hesap-hareketleri.sql) | Debit and credit by account and month from the slip lines |
+| [Inventory turnover](19-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](20-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](21-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 - `001` is the company number and `01` is the period number; change them to your own.
 - Change the dates in the `DECLARE` lines at the top of each file.

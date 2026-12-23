@@ -2,6 +2,10 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.4.0 (2026-12-23)
+
+- 3 yeni rapor: stok devir hızı, satınalma performansı, KDV kontrolü
+
 ## 1.3.0 (2026-12-23)
 
 - Yeni modül: Bordro ve İnsan Kaynakları (Logo Bordro Plus). 110 tablo, 15 tanesinin alanları da yazıldı

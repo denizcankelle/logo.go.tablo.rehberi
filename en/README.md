@@ -66,7 +66,7 @@ Details: [differences between GO and Tiger](guide/differences-from-tiger.md)
 
 - [List of all tables](https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables and codes](guide/tables.md)
-- [Ready-made reports](reports/README.md): 18 reports, including aging, stock, account statement, open orders, trial balance and sales by salesperson
+- [Ready-made reports](reports/README.md): 21 reports, including aging, stock, account statement, open orders, trial balance, inventory turnover, purchasing performance, VAT check and sales by salesperson
 - [Table relationships](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md)
 - [Differences between GO and Tiger](guide/differences-from-tiger.md)
