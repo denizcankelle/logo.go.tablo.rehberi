@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_INVEXIMLINES tablosu: İthalat/ihracat fatura satırı bilgileri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_INVEXIMLINES tablosu: İthalat/ihracat fatura satırı bilgileri. 27 alanın Türkçe açıklaması ve tipi: LOGICALREF, INVOICEREF, STTRANSREF, DIIBLINEREF, EXIMCREDITREF, PRODCLREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_INVEXIMLINES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_INVEXIMLINES", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_INVEXIMLINES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m15">İhracat</a></nav>
+<h1><code>LG_XXX_XX_INVEXIMLINES</code> tablosu</h1>
+<p>İthalat/ihracat fatura satırı bilgileri *. Logo GO veritabanında, İhracat modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_INVEXIMLINES</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>INVOICEREF</code></td><td>Fatura Referansı *</td><td>int</td></tr>
+<tr><td><code>STTRANSREF</code></td><td>Malzeme Hareketleri referansı *</td><td>int</td></tr>
+<tr><td><code>DIIBLINEREF</code></td><td>DIIB Satırı referansı *</td><td>int</td></tr>
+<tr><td><code>EXIMCREDITREF</code></td><td>İhracat Kredisi referansı *</td><td>int</td></tr>
+<tr><td><code>PRODCLREF</code></td><td>Cari Hesap referansı *</td><td>int</td></tr>
+<tr><td><code>CUSTOMREF</code></td><td>Gümrük referansı *</td><td>int</td></tr>
+<tr><td><code>CUSTDOCNO</code></td><td>GGB Formu Numarası *</td><td>varchar (25)</td></tr>
+<tr><td><code>CUSTDOCDATE</code></td><td>GGB Formu Tarihi *</td><td>datetime</td></tr>
+<tr><td><code>EXIMCREPAR</code></td><td>Eximbank Paritesi *</td><td>float</td></tr>
+<tr><td><code>DIIBPAR</code></td><td>DİİB Paritesi *</td><td>float</td></tr>
+<tr><td><code>COUNTRYTYPE</code></td><td>Varış/çıkış ülke tipi (1: AB üyesi, 2: AKÇT üyesi, 3: EFTA üyesi, 4: Pan-Avrupa menşe kümülasyonu, 5: Diğer) *</td><td>smallint</td></tr>
+<tr><td><code>COUNTRYREF</code></td><td>Ülke referansı *</td><td>int</td></tr>
+<tr><td><code>PRESTATDOCNO</code></td><td>Ön Statü Belge No *</td><td>varchar (25)</td></tr>
+<tr><td><code>FZONEOUTDOCNO</code></td><td>Serbest Bölge Belge Kodu *</td><td>varchar (25)</td></tr>
+<tr><td><code>ORIGINCNTRREF</code></td><td>Menşe ülke referansı *</td><td>int</td></tr>
+<tr><td><code>CIFTOTAL</code></td><td>CIF Tutar *</td><td>float</td></tr>
+<tr><td><code>TMPALINEREF</code></td><td>DIIB Satırı referansı *</td><td>int</td></tr>
+<tr><td><code>TMPAPAR</code></td><td>Geçici kabul paritesi *</td><td>float</td></tr>
+<tr><td><code>TMPAREF</code></td><td>Geçici kabul referansı *</td><td>int</td></tr>
+<tr><td><code>LINEFREIGHT</code></td><td>Satır navlunu *</td><td>float</td></tr>
+<tr><td><code>LINEINSURANCE</code></td><td>Satır sigortası *</td><td>float</td></tr>
+<tr><td><code>TAXRATE1 … TAXRATE5</code></td><td>Vergi oranı * (5 alan) *</td><td>float</td></tr>
+<tr><td><code>TRACKNR</code></td><td>Paket/Koli No *</td><td>varchar</td></tr>
+<tr><td><code>PCKCODESREF</code></td><td>Paket kodu referansı *</td><td>int</td></tr>
+<tr><td><code>CAPEUNIT</code></td><td>Kap adedi *</td><td>float</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTIP Kodu *</td><td>varchar</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>INVOICEREF + STTRANSREF; STTRANSREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/16-ihracat.md#lg_xxx_xx_inveximlines">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

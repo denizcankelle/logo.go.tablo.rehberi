@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_CRDACREF tablosu: Kartlara bağlı muhasebe hesapları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_CRDACREF tablosu: Kartlara bağlı muhasebe hesapları. 7 alanın Türkçe açıklaması ve tipi: LOGICALREF, TRCODE, CARDREF, TYP, ACCOUNTREF, CENTERREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_CRDACREF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_CRDACREF", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_CRDACREF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m12">Genel Muhasebe</a></nav>
+<h1><code>LG_XXX_CRDACREF</code> tablosu</h1>
+<p>Kartlara bağlı muhasebe hesapları. Logo GO veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_CRDACREF</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Kart Türü (1: Malzeme; 3: Alınan Hizmet; 4: Satılan Hizmet; 5: Cari Hesap; 8: Kasa Hareketi; 9: Alış Promosyonu; 10: Satış Promosyonu; 11: Alış İndirimi; 12: Satış İndirimi; 13: Alış Masrafı; 14: Satış Masrafı)</td><td>smallint</td></tr>
+<tr><td><code>CARDREF</code></td><td>Cari Hesap Kartı referansı</td><td>int</td></tr>
+<tr><td><code>TYP</code></td><td>İşlem Tipi (trCode=1 İçin: 1: Alım, 2: diğer giriş, 3: satış, 4: diğer çıkış, 5: sarf, 6: fire, 7: diğer giriş, 8: kullanıcı tanımlı giriş, 9: kullanıcı tanımlı çıkış, 10: alım iade, 11: satış iade, 12: alım indirim, 13: satış indirim, 14: alım masraf, 15: satış masraf, 16: alınan promosyon, 17: verilen promosyon, 18: prom KDV, 19: satışta kar/zarar, 20: amortisman tükenme payları, 21: yeniden değerlendirmeler, 22: sonraki yıl indirilecek, 23: birikmiş amortismanlar, 24: sabit kıymet giderleri) (trcode=3 için: 1: hizmetler, 2: hizmet indirimleri, 3: hizmet masraflar, 4: hizmet promosyonlar, 5: hizmet iadeleri)</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Genel Muhasebe Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>TRCODE=1</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td>TRCODE=3,4</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>TRCODE=5</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_KSCARD.html"><code>LG_XXX_KSCARD</code></a></td><td>TRCODE=8</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a></td><td>TRCODE=9,10</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_DECARDS.html"><code>LG_XXX_DECARDS</code></a></td><td>TRCODE=11,12,13,14</td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>TRCODE + CARDREF + TYP</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/13-muhasebe.md#lg_xxx_crdacref">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

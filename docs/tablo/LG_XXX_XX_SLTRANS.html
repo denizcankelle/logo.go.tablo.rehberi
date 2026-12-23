@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_SLTRANS tablosu: Seri/lot ve stok yeri hareketleri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_SLTRANS tablosu: Seri/lot ve stok yeri hareketleri. 50 alanın Türkçe açıklaması ve tipi: LOGICALREF, STFICHEREF, STTRANSREF, INTRANSREF, INSLTRANSREF, INSLAMOUNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_SLTRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_SLTRANS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_SLTRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m0">Malzeme Yönetimi</a></nav>
+<h1><code>LG_XXX_XX_SLTRANS</code> tablosu</h1>
+<p>Seri/lot ve stok yeri hareketleri. Logo GO veritabanında, Malzeme Yönetimi modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_SLTRANS</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>STFICHEREF</code></td><td>Malzeme Fişi referansı</td><td>int</td></tr>
+<tr><td><code>STTRANSREF</code></td><td>Malzeme Hareketi referansı</td><td>int</td></tr>
+<tr><td><code>INTRANSREF</code></td><td>Giriş Malzeme Hareket referansı *</td><td>int</td></tr>
+<tr><td><code>INSLTRANSREF</code></td><td>Giriş Lot / Seri / Stok Yeri Hareket referansı *</td><td>int</td></tr>
+<tr><td><code>INSLAMOUNT</code></td><td>Miktar (Giriş hareket birimi) *</td><td>float</td></tr>
+<tr><td><code>LINENR</code></td><td>Satır Numarası *</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı *</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih *</td><td>datetime</td></tr>
+<tr><td><code>IOCODE</code></td><td>Girdi / Çıktı kodu (1: Girdi; 2: Ambardan giriş; 3: Ambardan çıkış; 4: Çıktı) *</td><td>smallint</td></tr>
+<tr><td><code>INVENNO</code></td><td>Ambar Numarası</td><td>smallint</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Bağlı fiş türü *</td><td>smallint</td></tr>
+<tr><td><code>SLTYPE</code></td><td>Lot / Seri Türü (1: Lot; 2: Seri) *</td><td>smallint</td></tr>
+<tr><td><code>SLREF</code></td><td>Lot / Seri Kayıt referansı</td><td>int</td></tr>
+<tr><td><code>LOCREF</code></td><td>Stok Yeri Kaydı referansı *</td><td>int</td></tr>
+<tr><td><code>MAINAMOUNT</code></td><td>Miktar (ana birim) *</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı *</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Miktar (satır birimi) *</td><td>float</td></tr>
+<tr><td><code>REMAMOUNT</code></td><td>Ana birim kalan miktar *</td><td>float</td></tr>
+<tr><td><code>REMLNUNITAMNT</code></td><td>Satır birimi kalan miktar *</td><td>float</td></tr>
+<tr><td><code>UINFO1</code></td><td>Çevrim Katsayısı *</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Çevrim Katsayısı *</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Boyut Katsayısı (6 alan) *</td><td>float</td></tr>
+<tr><td><code>EXPDATE</code></td><td>Son Kul.T. *</td><td>datetime</td></tr>
+<tr><td><code>RATESCORE</code></td><td>Not *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal Edilmiş *</td><td>smallint</td></tr>
+<tr><td><code>OUTCOST</code></td><td>Çıkış fişi maliyeti *</td><td>float</td></tr>
+<tr><td><code>OUTCOSTCURR</code></td><td>Çıkış fişi dövizli maliyeti *</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOST</code></td><td>Fiyat Farkı Maliyeti *</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOSTCURR</code></td><td>Fiyat farkından oluşan maliyet (dövizli) *</td><td>float</td></tr>
+<tr><td><code>SERIQCOK</code></td><td>Kalite kontrol işlemi uygunluğu (1: uygun 0: uygun değil) *</td><td>smallint</td></tr>
+<tr><td><code>LPRODSTAT</code></td><td>Durumu (0: Güncel, 1: Planlanan) *</td><td>smallint</td></tr>
+<tr><td><code>SOURCETYPE</code></td><td>Kaynak türü (0: Ambar, 1: İş İstasyonu) *</td><td>smallint</td></tr>
+<tr><td><code>SOURCEWSREF</code></td><td>Kaynak İş İstasyonu Referansı *</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>DISTORDREF</code></td><td>Dağıtım Emri Referansı *</td><td>int</td></tr>
+<tr><td><code>DISTORDLNREF</code></td><td>Dağıtım Emri Satırı referansı *</td><td>int</td></tr>
+<tr><td><code>INDORDSLTRNREF</code></td><td>Dağıtımda Lot / Seri Hareketi referansı *</td><td>int</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Brüt Çevrim Katsayısı 1 *</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Brüt Çevrim Katsayısı 2 *</td><td>float</td></tr>
+<tr><td><code>ATAXPRCOST</code></td><td>Ek Vergi Maliyeti *</td><td>float</td></tr>
+<tr><td><code>ATAXPRCOSTCURR</code></td><td>Ek Vergi Maliyeti (Raporlama Dövizi) *</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi *</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi *</td><td>varchar (25)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Satır Açıklaması *</td><td>varchar (31)</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>İthalat / İhracat Fiş Türü *</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO referansı *</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>İthalat / İhracat Hareket Emri *</td><td>smallint</td></tr>
+<tr><td><code>MAINSLLNREF</code></td><td>Lot / Seri Hareketleri *</td><td>int</td></tr>
+<tr><td><code>MADEOFSHRED</code></td><td>Parçalama Yoluyla Oluşmuş (0: Hayır; 1: Evet) *</td><td>smallint</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>STFICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+<tr><td><code>STTRANSREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>INTRANSREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>INSLTRANSREF</code></td><td><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>SLREF</code></td><td><a href="LG_XXX_XX_SERILOTN.html"><code>LG_XXX_XX_SERILOTN</code></a></td><td></td></tr>
+<tr><td><code>LOCREF</code></td><td><a href="LG_XXX_LOCATION.html"><code>LG_XXX_LOCATION</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>STTRANSREF + LINENR; SLREF; ITEMREF + INVENNO + IOCODE + DATE_; INSLTRANSREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_xx_sltrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

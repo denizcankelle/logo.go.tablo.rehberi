@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DEMANDLINE tablosu: Talep fişi satırları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_DEMANDLINE tablosu: Talep fişi satırları. 64 alanın Türkçe açıklaması ve tipi: LOGICALREF, DEMANDFICHEREF, ITEMREF, CLIENTREF, AMOUNT, MEETAMNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DEMANDLINE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş ve Talep</a></nav>
+<h1><code>LG_XXX_XX_DEMANDLINE</code> tablosu</h1>
+<p>Talep fişi satırları *. Logo GO veritabanında, Sipariş ve Talep modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_DEMANDLINE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>DEMANDFICHEREF</code></td><td>Talep Fişi referansı *</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzemeler referansı *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Müşteri Kartı referansı *</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar *</td><td>float</td></tr>
+<tr><td><code>MEETAMNT</code></td><td>Sevkedilen Miktar *</td><td>float</td></tr>
+<tr><td><code>CANCAMOUNT</code></td><td>Birim seti log. referansı *</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim seti log. referansı *</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Birim seti log. referansı *</td><td>int</td></tr>
+<tr><td><code>UINFO1 … UINFO8</code></td><td>Çevrim Katsayısı (8 alan) *</td><td>float</td></tr>
+<tr><td><code>MEETTYPE</code></td><td>Teslimat Şekli (0=Alış Siparişi; 1=Üretim Emri; 2=Ambar Fişi) *</td><td>smallint</td></tr>
+<tr><td><code>PROCUREDATE</code></td><td>Temin tarihi *</td><td>datetime</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Kaynak Ambar Numarası *</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Şube *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Bölüm *</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Fabrika Numarası *</td><td>smallint</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Ürün Reçetesi Referansı *</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Ürün Reçetesi Revizyonu Referansı *</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (17)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Satır Açıklaması *</td><td>varchar (51)</td></tr>
+<tr><td><code>STATUS</code></td><td>Durumu *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Ödeme planı log. referansı *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır Tipi *</td><td>smallint</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>CPSTFLAG</code></td><td>Karma Koli Satırı *</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detay Satırı *</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Malzemeler referansı *</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Üst Malzeme Sınıfı Satır Numarası *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Satır Numarası *</td><td>smallint</td></tr>
+<tr><td><code>USERNAME</code></td><td>Kullanıcı adı *</td><td>varchar (25)</td></tr>
+<tr><td><code>FICHEDATE</code></td><td>Fiş Tarihi *</td><td>datetime</td></tr>
+<tr><td><code>MRPLINEREF</code></td><td>MRPLINEREF referansı *</td><td>int</td></tr>
+<tr><td><code>MRPHEADREF</code></td><td>MRPHEADREF referansı *</td><td>int</td></tr>
+<tr><td><code>ALTITEMUSE</code></td><td>Alternatif malzeme kullanımı *</td><td>smallint</td></tr>
+<tr><td><code>MRPHEADTYPE</code></td><td>Talep/Teklif Planlama Türü (1=MPS 2=MRP) *</td><td>smallint</td></tr>
+<tr><td><code>ORDPEGUSE</code></td><td>Verilen sipariş bağlantıları *</td><td>smallint</td></tr>
+<tr><td><code>ORDPEGAMOUNT</code></td><td>Verilen sipariş bağlantıları miktarı *</td><td>float</td></tr>
+<tr><td><code>PRICE</code></td><td>Birim fiyat *</td><td>float</td></tr>
+<tr><td><code>PROCURETIME</code></td><td>Temin tarihi *</td><td>int</td></tr>
+<tr><td><code>INVUSEPARAM</code></td><td>0: Tüm Ambarlar Kontrol Edilecek 1: Seçilen Ambarlar Kontrol Edilecek *</td><td>smallint</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Üretim Emirleri referansı *</td><td>int</td></tr>
+<tr><td><code>POLINEREF</code></td><td>Üretim Emri Satırları referansı *</td><td>int</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>İş emirleri referansı *</td><td>int</td></tr>
+<tr><td><code>PLNSTFCREF</code></td><td>Malzeme Fişleri Referansı *</td><td>int</td></tr>
+<tr><td><code>PLNSTLREF</code></td><td>Malzeme Hareketleri referansı *</td><td>int</td></tr>
+<tr><td><code>PLNFICHEPER</code></td><td>Planlanan fiş periyodu *</td><td>smallint</td></tr>
+<tr><td><code>REALSRCINDEX</code></td><td>Talep Satırı Kaynak Ambarı *</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Genel Muhasebe Hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
+<tr><td><code>CRSACCOUNTREF</code></td><td>Karşı hesap referansı *</td><td>int</td></tr>
+<tr><td><code>CRSCENTERREF</code></td><td>Karşı masraf merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>CRSPROJECTREF</code></td><td>Karşı proje referansı *</td><td>int</td></tr>
+<tr><td><code>PRCURR</code></td><td>Fiyatlandırma dövizi türü *</td><td>smallint</td></tr>
+<tr><td><code>PRPRICE</code></td><td>Fiyat (Fiyatlandırma dövizi) *</td><td>float</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı *</td><td>int</td></tr>
+<tr><td><code>MEETWITHSTOCK</code></td><td>Stoktan karşıla *</td><td>smallint</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Fiş Türü *</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID) *</td><td>varchar</td></tr>
+<tr><td><code>PRODORDTYP</code></td><td>Üretim emri türü *</td><td>smallint</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Reçete türü *</td><td>smallint</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td>Alış/satış fiyat kartı referansı *</td><td>int</td></tr>
+<tr><td><code>FRCLINEREF</code></td><td>Tahmin satırı referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_DEMANDPEGGING.html"><code>LG_XXX_XX_DEMANDPEGGING</code></a></p>
+<h2>İndeksler</h2>
+<p>DEMANDFICHEREF + LINENO_; PROCUREDATE; DEMANDFICHEREF + PREVLINEREF + PREVLINENO; FICHEDATE; BOMREVREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/05-siparis-ve-talep.md#lg_xxx_xx_demandline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

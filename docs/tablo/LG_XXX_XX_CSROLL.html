@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CSROLL tablosu: Çek/senet bordroları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_CSROLL tablosu: Çek/senet bordroları. 43 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, CENTERREF, ROLLNO, SPECODE, CYPHCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CSROLL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CSROLL", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CSROLL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m7">Çek ve Senet</a></nav>
+<h1><code>LG_XXX_XX_CSROLL</code> tablosu</h1>
+<p>Çek/senet bordroları. Logo GO veritabanında, Çek ve Senet modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_CSROLL</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>CARDREF</code></td><td>Banka Hesabı Referansı *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>ROLLNO</code></td><td>Fiş numarası *</td><td>varchar (9)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih *</td><td>datetime</td></tr>
+<tr><td><code>TRCODE</code></td><td>İşlem türü (1: Çek girişi, 2: Senet girişi, 3: Çek çıkış (cari hesaba), 4: Senet çıkış (cari hesaba), 5: Çek çıkış (banka tahsil), 6: Senet çıkış (Banka tahsil), 7: Çek çıkış (banka teminat), 8: Senet çıkış (banka teminat), 9: İşlem Bordrosu (müşteri çeki), 10: İşlem bordrosu (müşteri senedi), 11: İşlem bordrosu (kendi çekimiz), 12: İşlem bordrosu (borç senedimiz))</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri *</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Bölüm *</td><td>smallint</td></tr>
+<tr><td><code>DESTBRANCH</code></td><td>Hedef işyeri *</td><td>smallint</td></tr>
+<tr><td><code>DESTDEPARTMENT</code></td><td>Hedef bölüm *</td><td>smallint</td></tr>
+<tr><td><code>CARDMD</code></td><td>Kart Modül Numarası (1: 4 Cari Hesap (5); 5: 8 Banka Hesabı (7)) *</td><td>smallint</td></tr>
+<tr><td><code>PROCTYPE</code></td><td>İşlem Bordrosu Türü *</td><td>smallint</td></tr>
+<tr><td><code>ONEPAYLINE</code></td><td>(Ortalama) Tek Satırdaki Ödeme *</td><td>smallint</td></tr>
+<tr><td><code>FROMCASH</code></td><td>Kasadan *</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>Muhasebeleştirildi *</td><td>smallint</td></tr>
+<tr><td><code>AVERAGEAGE</code></td><td>Ortalama Yaş *</td><td>int</td></tr>
+<tr><td><code>DOCCNT</code></td><td>Fişlere Ait Çek/Senet Sayısı *</td><td>smallint</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Basılmış Toplam Hesap *</td><td>smallint</td></tr>
+<tr><td><code>TOTAL</code></td><td>Tutar *</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>İD Türü *</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>İşlem dövizi kuru *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Hareket tutarı *</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD Kuru *</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RD Tutarı *</td><td>float</td></tr>
+<tr><td><code>GENEXP1</code></td><td>Açıklama *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP2</code></td><td>Açıklama *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP3</code></td><td>Açıklama *</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP4</code></td><td>Açıklama *</td><td>varchar (51)</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>Genel Muhasebe Fişi Referansı *</td><td>int</td></tr>
+<tr><td><code>CASHTRANSREF</code></td><td>Kasa hareketi referansı *</td><td>int</td></tr>
+<tr><td><code>ACCREF</code></td><td>Genel Muhasebe Hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal Edilmiş *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLEDACC</code></td><td>Muhasebeleştirme iptal (0: Hayır 1: Evet) *</td><td>smallint</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu *</td><td>varchar (17)</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Döviz Türü (Genel) *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır) *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Hareket durumu *</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi *</td><td>float</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>TRCODE=01, 02, 03, 04, 09, 10, 11, 12</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td>TRCODE=05, 06, 07, 08,</td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>
+<tr><td><code>CASHTRANSREF</code></td><td><a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td></td></tr>
+<tr><td><code>ACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></p>
+<h2>İndeksler</h2>
+<p>TRCODE + ROLLNO; DATE_ + TRCODE + ROLLNO; ACCFICHEREF; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/08-cek-ve-senet.md#lg_xxx_xx_csroll">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

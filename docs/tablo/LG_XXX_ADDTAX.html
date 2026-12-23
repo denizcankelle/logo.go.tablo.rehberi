@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ADDTAX tablosu: Ek vergi kartları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_ADDTAX tablosu: Ek vergi kartları. 12 alanın Türkçe açıklaması ve tipi: LOGICALREF, TAXGROUPID, TAXCODE, TAXDEF, ADDTOCOST, EFFECTKDV.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_ADDTAX.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ADDTAX", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_ADDTAX.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m17">Vergi ve Beyanname</a></nav>
+<h1><code>LG_XXX_ADDTAX</code> tablosu</h1>
+<p>Ek vergi kartları *. Logo GO veritabanında, Vergi ve Beyanname modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_ADDTAX</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>TAXGROUPID</code></td><td>Ek Vergi Grubu ID *</td><td>varchar (31)</td></tr>
+<tr><td><code>TAXCODE</code></td><td>Ek Vergi Kodu *</td><td>varchar (31)</td></tr>
+<tr><td><code>TAXDEF</code></td><td>Ek Vergi Açıklaması *</td><td>varchar (61)</td></tr>
+<tr><td><code>ADDTOCOST</code></td><td>Ek Vergi Maliyeti *</td><td>smallint</td></tr>
+<tr><td><code>EFFECTKDV</code></td><td>KDV matrahını etkiler *</td><td>smallint</td></tr>
+<tr><td><code>INLINENET</code></td><td>Satır netine dahil *</td><td>smallint</td></tr>
+<tr><td><code>GLOBALCODE</code></td><td>Global kod *</td><td>varchar</td></tr>
+<tr><td><code>CANTEFFECTCOST</code></td><td>Maliyeti etkilemez *</td><td>smallint</td></tr>
+<tr><td><code>MULTIPLEADDTAX</code></td><td>Birden fazla ek vergi *</td><td>smallint</td></tr>
+<tr><td><code>MULTIPLEORDERNO</code></td><td>Çoklu ek vergi sıra numarası *</td><td>smallint</td></tr>
+<tr><td><code>EFFECTTAXVAL</code></td><td>Vergi değerini etkiler *</td><td>smallint</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a>, <a href="LG_XXX_ADDTAXLINE.html"><code>LG_XXX_ADDTAXLINE</code></a></p>
+<h2>İndeksler</h2>
+<p>TAXCODE; TAXDEF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/18-vergi-ve-beyanname.md#lg_xxx_addtax">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

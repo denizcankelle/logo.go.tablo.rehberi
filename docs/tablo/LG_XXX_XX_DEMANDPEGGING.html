@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DEMANDPEGGING tablosu: Talep karşılama bağlantıları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_DEMANDPEGGING tablosu: Talep karşılama bağlantıları. 30 alanın Türkçe açıklaması ve tipi: LOGICALREF, DEMANDLINEREF, DEMANDFICHEREF, PARENTTYPE, PARENTREF, CHILDTYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDPEGGING.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DEMANDPEGGING", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEMANDPEGGING.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş ve Talep</a></nav>
+<h1><code>LG_XXX_XX_DEMANDPEGGING</code> tablosu</h1>
+<p>Talep karşılama bağlantıları *. Logo GO veritabanında, Sipariş ve Talep modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_DEMANDPEGGING</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>DEMANDLINEREF</code></td><td>Talep Satırı referansı *</td><td>int</td></tr>
+<tr><td><code>DEMANDFICHEREF</code></td><td>Talep Fişi referansı *</td><td>int</td></tr>
+<tr><td><code>PARENTTYPE</code></td><td>Talep/Kaynak Türü (0=Manüel 1=MPS 2=MRP) *</td><td>smallint</td></tr>
+<tr><td><code>PARENTREF</code></td><td>MRPHEAD (Alt Tür = 1 ==&gt;) *</td><td>int</td></tr>
+<tr><td><code>CHILDTYPE</code></td><td>Talep Karşılama Türü (0=Verilen sipariş; 1=Üretim emri; 2=Ambar fişi; 3=Stoktan Karşılanan) *</td><td>smallint</td></tr>
+<tr><td><code>CHILDREF</code></td><td>ALTMALZREF (0=Manual; 1=MPS; 2=MRP; 0=Manual; 1=MPS; 2=MRP; 0=Manual; 1=MPS; 2=MRP; 0=Manual; 1=MPS) *</td><td>int</td></tr>
+<tr><td><code>ITEMALTER</code></td><td>Alternatif Malzeme Temini *</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzemeler referansı *</td><td>int</td></tr>
+<tr><td><code>UNITREF</code></td><td>Birim seti log. referansı *</td><td>int</td></tr>
+<tr><td><code>MAINITEMREF</code></td><td>Malzemeler referansı *</td><td>int</td></tr>
+<tr><td><code>MAINUNITREF</code></td><td>Birim seti log. referansı *</td><td>int</td></tr>
+<tr><td><code>MEETAMNT</code></td><td>Karşılama Miktarı *</td><td>float</td></tr>
+<tr><td><code>MAINMEETAMNT</code></td><td>Sevkedilen Ana Malzeme Miktarı *</td><td>float</td></tr>
+<tr><td><code>ORDPERIOD</code></td><td>Periyot numarası *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Müşteri Kartı referansı *</td><td>int</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Ürün Reçetesi Referansı *</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Ürün Reçetesi Revizyonu Referansı *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır Tipi *</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detay Satırı *</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Talep Tespiti referansı *</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Üst Malzeme Sınıfı Satır Numarası *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Satır Numarası *</td><td>smallint</td></tr>
+<tr><td><code>PAYPLANREF</code></td><td>Ödeme Planları *</td><td>int</td></tr>
+<tr><td><code>PRICE</code></td><td>Fiyat *</td><td>float</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı *</td><td>int</td></tr>
+<tr><td><code>MAINVARIANTREF</code></td><td>Ana varyant referansı *</td><td>int</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Fiş Türü *</td><td>smallint</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Reçete türü *</td><td>smallint</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DEMANDLINEREF</code></td><td><a href="LG_XXX_XX_DEMANDLINE.html"><code>LG_XXX_XX_DEMANDLINE</code></a></td><td></td></tr>
+<tr><td><code>DEMANDFICHEREF</code></td><td><a href="LG_XXX_XX_DEMANDFICHE.html"><code>LG_XXX_XX_DEMANDFICHE</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>PARENTTYPE + PARENTREF; CHILDTYPE + CHILDREF; DEMANDLINEREF + CHILDTYPE; LINETYPE + DEMANDFICHEREF; BOMREVREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/05-siparis-ve-talep.md#lg_xxx_xx_demandpegging">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

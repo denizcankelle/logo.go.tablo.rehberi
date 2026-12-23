@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_BNCARD tablosu: Banka kartları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_BNCARD tablosu: Banka kartları. 24 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CODE, DEFINITION_, BRANCH, SPECODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_BNCARD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_BNCARD", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_BNCARD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m9">Banka ve Kredi</a></nav>
+<h1><code>LG_XXX_BNCARD</code> tablosu</h1>
+<p>Banka kartları. Logo GO veritabanında, Banka ve Kredi modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_BNCARD</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Durum (0: Kullanımda, 1: Kullanım dışı) *</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Banka Kodu</td><td>varchar (12)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Banka Adı</td><td>varchar (51)</td></tr>
+<tr><td><code>BRANCH</code></td><td>Banka Şubesi *</td><td>varchar (21)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>BRANCHNO</code></td><td>Şube Numarası *</td><td>varchar (17)</td></tr>
+<tr><td><code>ADDR1</code></td><td>Adres Satırı 1 *</td><td>varchar (51)</td></tr>
+<tr><td><code>ADDR2</code></td><td>İkinci adres satırı *</td><td>varchar (51)</td></tr>
+<tr><td><code>CITY</code></td><td>Şehir *</td><td>varchar (21)</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Ülke *</td><td>varchar (21)</td></tr>
+<tr><td><code>POSTCODE</code></td><td>Posta kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>TELNRS1</code></td><td>Telefon Numarası 1 *</td><td>varchar (16)</td></tr>
+<tr><td><code>TELNRS2</code></td><td>Telefon Numarası 2 *</td><td>varchar (16)</td></tr>
+<tr><td><code>FAXNR</code></td><td>Faks Numarası *</td><td>varchar (16)</td></tr>
+<tr><td><code>INCHARGE</code></td><td>İlgili *</td><td>varchar (21)</td></tr>
+<tr><td><code>EMAILADDR</code></td><td>E-Posta Adresi *</td><td>varchar (31)</td></tr>
+<tr><td><code>WEBADDR</code></td><td>WEB adresi *</td><td>varchar (41)</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Ayrıntılı Açıklama İçerir *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>CNTRYCODE</code></td><td>Ülke Kodu *</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWN</code></td><td>İlçe *</td><td>varchar (21)</td></tr>
+<tr><td><code>DISTRICT</code></td><td>Semt *</td><td>varchar (21)</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a>, <a href="LG_XXX_XX_BNFICHE.html"><code>LG_XXX_XX_BNFICHE</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></p>
+<h2>İndeksler</h2>
+<p>CODE (tekil); DEFINITION_ + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/10-banka.md#lg_xxx_bncard">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

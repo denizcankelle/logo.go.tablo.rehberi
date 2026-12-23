@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DEFNFLDSTRANV tablosu: Fişlerin tanımlı (ek) alan değerleri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_DEFNFLDSTRANV tablosu: Fişlerin tanımlı (ek) alan değerleri. 7 alanın Türkçe açıklaması ve tipi: LOGICALREF, MODULENR, LEVEL_, PARENTREF, OWNERREF, TEXTFLDS1 … TEXTFLDS50.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEFNFLDSTRANV.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DEFNFLDSTRANV", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_DEFNFLDSTRANV.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m21">Doküman, Ek Alan ve Rapor Tasarımı</a></nav>
+<h1><code>LG_XXX_XX_DEFNFLDSTRANV</code> tablosu</h1>
+<p>Fişlerin tanımlı (ek) alan değerleri *. Logo GO veritabanında, Doküman, Ek Alan ve Rapor Tasarımı modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_DEFNFLDSTRANV</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>MODULENR</code></td><td>Modül Numarası (4: Fatura; 5: Cari Hesap; 6: Malzeme) *</td><td>smallint</td></tr>
+<tr><td><code>LEVEL_</code></td><td>Seviye *</td><td>smallint</td></tr>
+<tr><td><code>PARENTREF</code></td><td>Modül Numarası referansı *</td><td>int</td></tr>
+<tr><td><code>OWNERREF</code></td><td>Malzeme Hareketi referansı *</td><td>int</td></tr>
+<tr><td><code>TEXTFLDS1 … TEXTFLDS50</code></td><td>Kullanıcı tanımlı alan (text) (50 alan) *</td><td>varchar (51)</td></tr>
+<tr><td><code>NUMFLDS1 … NUMFLDS50</code></td><td>Kullanıcı tanımlı alan (numerik) (50 alan) *</td><td>float</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>RECSTATUS, SITEID, ORGLOGICREF</code></p>
+<h2>İndeksler</h2>
+<p>MODULENR + LEVEL_ + PARENTREF + OWNERREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/22-dokuman-ve-rapor.md#lg_xxx_xx_defnfldstranv">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

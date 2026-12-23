@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_PAYPLANS tablosu: Ödeme planları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_PAYPLANS tablosu: Ödeme planları. 15 alanın Türkçe açıklaması ve tipi: LOGICALREF, CODE, DEFINITION_, SPECODE, CYPHCODE, EARLYINTEREST.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_PAYPLANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_PAYPLANS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_PAYPLANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m10">Ödeme ve Tahsilat</a></nav>
+<h1><code>LG_XXX_PAYPLANS</code> tablosu</h1>
+<p>Ödeme planları *. Logo GO veritabanında, Ödeme ve Tahsilat modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_PAYPLANS</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Ödeme planı kodu *</td><td>varchar (17)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Ödeme planı açıklaması *</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>EARLYINTEREST</code></td><td>Erken ödeme faizi *</td><td>float</td></tr>
+<tr><td><code>LATEINTEREST</code></td><td>Geç Ödeme *</td><td>float</td></tr>
+<tr><td><code>COUNTER</code></td><td>Basılmış Toplam Hesap *</td><td>int</td></tr>
+<tr><td><code>WRKDAYS</code></td><td>Çalışma günleri *</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>0: Kullanımda, 1: Kullanım dışı *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>PPGROUPCODE</code></td><td>Ödeme planı grup kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>PPGROUPREF</code></td><td>Ödeme planı grup referansı *</td><td>int</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>DEFINITION2</code></td><td>Açıklama 2 *</td><td>varchar (51)</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PPGROUPREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>BANKACCREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a>, <a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a>, <a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_REMINDHIST.html"><code>LG_XXX_XX_REMINDHIST</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a>, <a href="LG_XXX_ASCOND.html"><code>LG_XXX_ASCOND</code></a>, <a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_PAYLINES.html"><code>LG_XXX_PAYLINES</code></a></p>
+<h2>İndeksler</h2>
+<p>CODE; ACTIVE + CODE; LOGICALREF + SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/11-odeme.md#lg_xxx_payplans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

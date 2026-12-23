@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CSCARD tablosu: Çek ve senet kartları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_CSCARD tablosu: Çek ve senet kartları. 53 alanın Türkçe açıklaması ve tipi: LOGICALREF, DOC, CURRSTAT, OURBANKREF, PORTFOYNO, SERINO.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CSCARD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CSCARD", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CSCARD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m7">Çek ve Senet</a></nav>
+<h1><code>LG_XXX_XX_CSCARD</code> tablosu</h1>
+<p>Çek ve senet kartları. Logo GO veritabanında, Çek ve Senet modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_CSCARD</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>DOC</code></td><td>Çek/senet türü (1: müşteri çeki 2: müşteri senedi 3: kendi çekimiz 4: borç senedimiz)</td><td>smallint</td></tr>
+<tr><td><code>CURRSTAT</code></td><td>Mevcut durum (1: Portföyde, 2: Ciro edildi, 3: Teminata verildi, 4: Tahsile verildi, 5: Protestolu tahsile verildi, 6: İade edildi, 7: Protesto edildi, 8: Tahsil edildi, 9: Kendi çekimiz, 10: Borç senedimiz, 11: Karşılığı yok, 12: Tahsil edilemiyor)</td><td>smallint</td></tr>
+<tr><td><code>OURBANKREF</code></td><td>Banka Çeki *</td><td>int</td></tr>
+<tr><td><code>PORTFOYNO</code></td><td>Portföy numarası</td><td>varchar (9)</td></tr>
+<tr><td><code>SERINO</code></td><td>Çek Numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKNAME</code></td><td>Banka Adı</td><td>varchar (21)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>CITY</code></td><td>Şehir (Ödeme Yeri)</td><td>varchar (15)</td></tr>
+<tr><td><code>OWING</code></td><td>Borçlu - Çek/Senet</td><td>varchar (31)</td></tr>
+<tr><td><code>KEFIL</code></td><td>Kefil *</td><td>varchar (31)</td></tr>
+<tr><td><code>MUHABIR</code></td><td>Muhabir *</td><td>varchar (11)</td></tr>
+<tr><td><code>BRANCH</code></td><td>Şube *</td><td>smallint</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Vade</td><td>datetime</td></tr>
+<tr><td><code>SETDATE</code></td><td>Tanzim Tarihi</td><td>datetime</td></tr>
+<tr><td><code>STAMP</code></td><td>Pul *</td><td>float</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>İD Türü</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>İşlem dövizi kuru *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>İşlem dövizi tutarı</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD Kuru *</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RD Tutarı *</td><td>float</td></tr>
+<tr><td><code>RISKUPDATE</code></td><td>Riskten düşülecek *</td><td>smallint</td></tr>
+<tr><td><code>DEVIR</code></td><td>Devir</td><td>smallint</td></tr>
+<tr><td><code>INUSE</code></td><td>Kullanımda *</td><td>smallint</td></tr>
+<tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı *</td><td>int</td></tr>
+<tr><td><code>COLLREPRATE</code></td><td>Tahsilatta RD Kuru *</td><td>float</td></tr>
+<tr><td><code>COLLTRRATE</code></td><td>Tahsilatta işlem dövizi kuru *</td><td>float</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal edilmiş (0: Hayır 1: Evet) *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır) *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır) *</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>BNBRANCHNO</code></td><td>Banka Şubesi Numarası *</td><td>varchar (17)</td></tr>
+<tr><td><code>BNACCOUNTNO</code></td><td>Banka Hesabı Numarası *</td><td>varchar (17)</td></tr>
+<tr><td><code>DEPTADDR1</code></td><td>Borçlu Adresi 1 *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPTADDR2</code></td><td>Borçlu Adresi 2 *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPTCITY</code></td><td>Borçlu - Şehir Açıklaması *</td><td>varchar (21)</td></tr>
+<tr><td><code>DEPTCITYCODE</code></td><td>Borçlu - Şehir Kodu *</td><td>varchar (13)</td></tr>
+<tr><td><code>DEPTCOUNTRY</code></td><td>Borçlu - Ülke Açıklaması *</td><td>varchar (21)</td></tr>
+<tr><td><code>DEPTCOUNTRYCODE</code></td><td>Borçlu - Ülke Kodu *</td><td>varchar (13)</td></tr>
+<tr><td><code>DEPTPOSTCODE</code></td><td>Borçlu - Posta Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>DEPTTELNRS1</code></td><td>Borçlu - Telefon Numarası 1 *</td><td>varchar (16)</td></tr>
+<tr><td><code>DEPTTELNRS2</code></td><td>Borçlu - Telefon Numarası 2 *</td><td>varchar (16)</td></tr>
+<tr><td><code>DEPTFAXNR</code></td><td>Borçlu - Faks Numarası *</td><td>varchar (16)</td></tr>
+<tr><td><code>DEPTTOWN</code></td><td>Borçlu - İlçe Açıklaması *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPTTOWNCODE</code></td><td>Borçlu - İlçe Kodu *</td><td>varchar (13)</td></tr>
+<tr><td><code>DEPTDISTRICT</code></td><td>Borçlu - Semt Açıklaması *</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPTDISTRICTCODE</code></td><td>Borçlu - Semt Kodu *</td><td>varchar (13)</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Hareket durumu *</td><td>smallint</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Basılmış Olanların Sayısı *</td><td>smallint</td></tr>
+<tr><td><code>NEWSERINO</code></td><td>Yeni seri num. *</td><td>varchar (31)</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>OURBANKREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></p>
+<h2>İndeksler</h2>
+<p>DOC + PORTFOYNO; DOC + DUEDATE; DOC + SERINO; DUEDATE; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/08-cek-ve-senet.md#lg_xxx_xx_cscard">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

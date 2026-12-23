@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CSTRANS tablosu: Çek/senet hareketleri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_CSTRANS tablosu: Çek/senet hareketleri. 20 alanın Türkçe açıklaması ve tipi: LOGICALREF, DATE_, CSREF, ROLLREF, TRCODE, ACCOUNTED.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CSTRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CSTRANS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CSTRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m7">Çek ve Senet</a></nav>
+<h1><code>LG_XXX_XX_CSTRANS</code> tablosu</h1>
+<p>Çek/senet hareketleri. Logo GO veritabanında, Çek ve Senet modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_CSTRANS</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>CSREF</code></td><td>Çek / Senet Kartı referansı</td><td>int</td></tr>
+<tr><td><code>ROLLREF</code></td><td>Fiş referansı *</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Hareket türü *</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>Muhasebeleştirildi *</td><td>smallint</td></tr>
+<tr><td><code>DEVIR</code></td><td>Devir *</td><td>smallint</td></tr>
+<tr><td><code>STATUS</code></td><td>Statü (1: Portföyde, 2: Ciro edildi, 3: Teminata verildi, 4: Tahsile verildi, 5: Protestolu tahsile verildi, 6: İade edildi, 7: Protesto edildi, 8: Tahsil edildi, 9: Kendi çekimiz, 10: Borç senedimiz, 11: Karşılığı yok, 12: Tahsil edilemiyor)</td><td>smallint</td></tr>
+<tr><td><code>CARDMD</code></td><td>Kart Modül Numarası (1: 4 Cari Hesap (5); 5: 8 Banka Hesabı (7)) *</td><td>smallint</td></tr>
+<tr><td><code>CARDREF</code></td><td>Kart Referansı</td><td>int</td></tr>
+<tr><td><code>STATNO</code></td><td>Statü numarası *</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Fişin hangi satır numarası *</td><td>smallint</td></tr>
+<tr><td><code>ACCREF</code></td><td>Genel Muhasebe Hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>COSTREF</code></td><td>Masraf Merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>CRSACCREF</code></td><td>Kapanmış Hesabın Genel Muhasebe Hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>CRSCOSTREF</code></td><td>Kapanmış Hesap Masraf Merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>FROMCASH</code></td><td>Kasadan *</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal Edilmiş *</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır) *</td><td>smallint</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Hareket durumu *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CSREF</code></td><td><a href="LG_XXX_XX_CSCARD.html"><code>LG_XXX_XX_CSCARD</code></a></td><td></td></tr>
+<tr><td><code>ROLLREF</code></td><td><a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a></td><td></td></tr>
+<tr><td><code>ACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>COSTREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CRSACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CRSCOSTREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>TRCODE=01, 02, 03, 04, 09, 10, 11, 12</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td>TRCODE=05, 06, 07, 08,</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></p>
+<h2>İndeksler</h2>
+<p>CSREF + STATNO; ROLLREF + LINENO_; DATE_</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/08-cek-ve-senet.md#lg_xxx_xx_cstrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

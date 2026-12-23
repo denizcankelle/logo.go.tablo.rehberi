@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_COSTDISTLN tablosu: Maliyet dağıtım satırları | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_COSTDISTLN tablosu: Maliyet dağıtım satırları. 16 alanın Türkçe açıklaması ve tipi: LOGICALREF, SRVREF, DATE_, FTIME, COSTDISTFCREF, SRVFICHEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_COSTDISTLN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_COSTDISTLN", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_COSTDISTLN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m14">Maliyet</a></nav>
+<h1><code>LG_XXX_XX_COSTDISTLN</code> tablosu</h1>
+<p>Maliyet dağıtım satırları *. Logo GO veritabanında, Maliyet modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_COSTDISTLN</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası *</td><td>int</td></tr>
+<tr><td><code>SRVREF</code></td><td>Hizmet Kartları referansı *</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih *</td><td>datetime</td></tr>
+<tr><td><code>FTIME</code></td><td>Saat *</td><td>int</td></tr>
+<tr><td><code>COSTDISTFCREF</code></td><td>Maliyet dağıtım fişi referansı *</td><td>int</td></tr>
+<tr><td><code>SRVFICHEREF</code></td><td>Hizmet fişi referansı *</td><td>int</td></tr>
+<tr><td><code>SRVTRANSREF</code></td><td>Malzeme Hareketleri referansı *</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Satır numarası *</td><td>smallint</td></tr>
+<tr><td><code>SRVDISTTYPE</code></td><td>Dağıtım türü (1: malzeme değeri, 2: malzeme miktarı, 3: ağırlık) *</td><td>smallint</td></tr>
+<tr><td><code>DISTTOTAL</code></td><td>Dağılacak Toplam *</td><td>float</td></tr>
+<tr><td><code>SRVACCREF</code></td><td>Genel Muhasebe Hesapları Referansı *</td><td>int</td></tr>
+<tr><td><code>SRVCENTERREF</code></td><td>Masraf Merkezi Referansı *</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>İş akışı durumu *</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Hareket türü *</td><td>smallint</td></tr>
+<tr><td><code>DISTTOTALUFRS</code></td><td>Dağıtılan toplam (UFRS) *</td><td>float</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Fiş Türü *</td><td>smallint</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>İndeksler</h2>
+<p>SRVREF; SRVREF + DATE_ + FTIME; COSTDISTFCREF + LINENR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/15-maliyet.md#lg_xxx_xx_costdistln">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

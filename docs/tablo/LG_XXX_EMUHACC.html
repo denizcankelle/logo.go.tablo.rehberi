@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_EMUHACC tablosu: Muhasebe hesap planı | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_EMUHACC tablosu: Muhasebe hesap planı. 28 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CODE, DEFINITION_, EXTNAME, SPECODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_EMUHACC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_EMUHACC", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_EMUHACC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m12">Genel Muhasebe</a></nav>
+<h1><code>LG_XXX_EMUHACC</code> tablosu</h1>
+<p>Muhasebe hesap planı. Logo GO veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_EMUHACC</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>0: Kullanımda, 1: Kullanım dışı *</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Genel Muhasebe Hesap Kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
+<tr><td><code>EXTNAME</code></td><td>İkinci açıklama *</td><td>varchar (41)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod *</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu *</td><td>varchar (11)</td></tr>
+<tr><td><code>UNITS</code></td><td>Birim *</td><td>varchar (5)</td></tr>
+<tr><td><code>ADDINFOPTR</code></td><td>Ek Bilgi referansı *</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>CURRDIFREF</code></td><td>Döviz Kuru Farkı Hes. referansı *</td><td>int</td></tr>
+<tr><td><code>SUBACCOUNTS</code></td><td>Alt hesap sayısı (iç kullanım) *</td><td>smallint</td></tr>
+<tr><td><code>LEVEL_</code></td><td>Seviye *</td><td>smallint</td></tr>
+<tr><td><code>GROUPCODE</code></td><td>Grup Kodu *</td><td>smallint</td></tr>
+<tr><td><code>ACCTYPE</code></td><td>Hesap tipi (0: Borç, 1: Alacak, 2: Borç+Alacak) *</td><td>smallint</td></tr>
+<tr><td><code>QUANCTRL</code></td><td>Seviye Kontrolü *</td><td>smallint</td></tr>
+<tr><td><code>CENTERCTRL</code></td><td>Masraf Merkezi Kontrolü *</td><td>smallint</td></tr>
+<tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı *</td><td>int</td></tr>
+<tr><td><code>ORGLOGICALREF</code></td><td>Orijinal Kayıt referansı *</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>POSTINGONLY</code></td><td>Kullanımda Değil *</td><td>smallint</td></tr>
+<tr><td><code>CATEGORY</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
+<tr><td><code>FTFLAGS</code></td><td>Kullanımda Değil *</td><td>varchar (51)</td></tr>
+<tr><td><code>MONETARY</code></td><td>Parasal / Parasal Olmayan *</td><td>smallint</td></tr>
+<tr><td><code>PROJECTCTRL</code></td><td>Proje kontrol (0=İşleme devam edilecek; 1= Kullanıcı uyarılacak; 2= İşlem durdurulacak) *</td><td>smallint</td></tr>
+<tr><td><code>NOTINFLATED</code></td><td>Enflasyon Hesaplama İşareti (0=Birleştir; 1=Birleştirme) *</td><td>smallint</td></tr>
+<tr><td><code>CURRDIFFDEBTREF</code></td><td>EMUHACC LOGICALREF *</td><td>int</td></tr>
+<tr><td><code>INFDIFFACCREF</code></td><td>Enflasyon Fark Hesabı referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CURRDIFREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CURRDIFFDEBTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a>, <a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_PRODUCER.html"><code>LG_XXX_XX_PRODUCER</code></a>, <a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_EMFLINE.html"><code>LG_XXX_XX_EMFLINE</code></a>, <a href="LG_XXX_XX_EMUHTOT.html"><code>LG_XXX_XX_EMUHTOT</code></a>, <a href="LG_XXX_CRDACREF.html"><code>LG_XXX_CRDACREF</code></a>, <a href="LG_XXX_ACCCODES.html"><code>LG_XXX_ACCCODES</code></a></p>
+<h2>İndeksler</h2>
+<p>CODE; DEFINITION_; ACTIVE + CODE + DEFINITION_ + ACTIVE</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/13-muhasebe.md#lg_xxx_emuhacc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

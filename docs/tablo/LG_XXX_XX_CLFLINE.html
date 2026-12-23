@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CLFLINE tablosu: Cari hesap hareketleri | Logo GO</title>
+<meta name="description" content="Logo GO LG_XXX_XX_CLFLINE tablosu: Cari hesap hareketleri. 117 alanın Türkçe açıklaması ve tipi: LOGICALREF, CLIENTREF, CLACCREF, CLCENTERREF, CASHCENTERREF, CASHACCOUNTREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CLFLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Tablo Rehberi", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CLFLINE", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/LG_XXX_XX_CLFLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m2">Cari Hesap</a></nav>
+<h1><code>LG_XXX_XX_CLFLINE</code> tablosu</h1>
+<p>Cari hesap hareketleri. Logo GO veritabanında, Cari Hesap modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_CLFLINE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Cari Hesap referansı</td><td>int</td></tr>
+<tr><td><code>CLACCREF</code></td><td>Cari Hesap Muhasebe Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>CLCENTERREF</code></td><td>Cari Hesap Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>CASHCENTERREF</code></td><td>Kasa masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>CASHACCOUNTREF</code></td><td>Kasa muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>VIRMANREF</code></td><td>Virman satırı referansı</td><td>int</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td>Tanımlanmış modülde fiş referansı</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Bölüm</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri</td><td>smallint</td></tr>
+<tr><td><code>MODULENR</code></td><td>Modül numarası (4: Fatura, 5: Cari Hesap, 6: çek/senet, 7: banka 10: kasa)</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>Hareket türü (01: Nakit tahsilat, 02: Nakit ödeme, 03: Borç dekontu, 04: Alacak dekontu, 05: Virman İşlemi, 06: Kur farkı işlemi, 12: Özel işlem, 20: Gelen havaleler, 21: Gönderilen havaleler, 31: Mal alım fat., 32: Perakende satış iade fat. 33: Toptan satış iade fat., 34: Alınan hizmet fat., 35: Alınan proforma fat., 36: Alım iade fat., 37: Perakende satış fat., 38: Toptan satış fat., 39: Verilen hizmet faturası, 40: Verilen proforma fat., 41: Verilen vade farkı fat., 42: Alınan Vade farkı fat., 43: Alınan fiyat farkı fat., 44: Verilen fiyat farkı fat., 56: Müstahsil makbuzu, 61: Çek girişi, 62: Senet girişi, 63: Çek çıkış cari hesaba, 64: Senet çıkış cari hesaba)</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Hareket türü: virman</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>TRANNO</code></td><td>Hareket numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>DOCODE</code></td><td>Belge Numarası</td><td>varchar (33)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Hareket açıklaması</td><td>varchar (251)</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>Muhasebeleştirildi</td><td>smallint</td></tr>
+<tr><td><code>SIGN</code></td><td>Borç-alacak işareti (0: Borç,1: Alacak)</td><td>smallint</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>İD Türü</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>İşlem dövizi kuru</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>İşlem dövizi tutarı</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD Kuru</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RD Tutarı</td><td>float</td></tr>
+<tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Ödeme Planı Referansı</td><td>int</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>Genel Muhasebe Fişi Referansı</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Basılmış Toplam Hesap</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal Edilmiş</td><td>smallint</td></tr>
+<tr><td><code>TRGFLAG</code></td><td>Trigger işareti (0: Trigger kullanılacak; 1: Trigger kullanılmayacak)</td><td>smallint</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu</td><td>varchar (17)</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır)</td><td>smallint</td></tr>
+<tr><td><code>ONLYONEPAYLINE</code></td><td>Tek satırlı ödeme planı</td><td>smallint</td></tr>
+<tr><td><code>DISCFLAG</code></td><td>İndirim Satırı İşareti</td><td>smallint</td></tr>
+<tr><td><code>DISCRATE</code></td><td>İndirim Oranı</td><td>float</td></tr>
+<tr><td><code>VATRATE</code></td><td>KDV oranı</td><td>float</td></tr>
+<tr><td><code>CASHAMOUNT</code></td><td>Nakit (İndirimli)</td><td>float</td></tr>
+<tr><td><code>DISCACCREF</code></td><td>İndirim Genel Muhasebe Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>DISCCENREF</code></td><td>İndirim Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>VATRACCREF</code></td><td>KDV muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>VATRCENREF</code></td><td>KDV masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PAYMENTREF</code></td><td>Ödeme Planı Referansı</td><td>int</td></tr>
+<tr><td><code>VATAMOUNT</code></td><td>KDV tutarı</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi</td><td>float</td></tr>
+<tr><td><code>POSCOMMACCREF</code></td><td>Genel Muhasebe Hesapları Referansı</td><td>int</td></tr>
+<tr><td><code>POSCOMMCENREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>POINTCOMMACCREF</code></td><td>Genel Muhasebe Hesapları Referansı</td><td>int</td></tr>
+<tr><td><code>POINTCOMMCENREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>CHEQINFO</code></td><td>Çek Bilgisi</td><td>varchar (121)</td></tr>
+<tr><td><code>CREDITCNO</code></td><td>Açıklama 2</td><td>varchar (25)</td></tr>
+<tr><td><code>CLPRJREF</code></td><td>Proje Referansı</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Fiş durumu †</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>Dış ticaret operasyon fişi (INVEXIMINFO) referansı †</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>Dış ticaret işlem numarası †</td><td>smallint</td></tr>
+<tr><td><code>MONTH_</code></td><td>Ay</td><td>smallint</td></tr>
+<tr><td><code>YEAR_</code></td><td>Yıl</td><td>smallint</td></tr>
+<tr><td><code>FUNDSHARERAT</code></td><td>Fon payı oranı †</td><td>float</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Teminat riskini etkiler (0: etkilemez, 1: etkiler) †</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Grup firması hareketi †</td><td>smallint</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td>Yansıtılan KDV muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td>Yansıtılan KDV karşı muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Riski etkiler †</td><td>smallint</td></tr>
+<tr><td><code>BATCHNR</code></td><td>POS batch numarası (sayı) †</td><td>int</td></tr>
+<tr><td><code>APPROVENR</code></td><td>POS onay numarası (sayı) †</td><td>int</td></tr>
+<tr><td><code>BATCHNUM</code></td><td>POS batch numarası †</td><td>varchar (17)</td></tr>
+<tr><td><code>APPROVENUM</code></td><td>POS onay numarası †</td><td>varchar (17)</td></tr>
+<tr><td><code>EUVATSTATUS</code></td><td>AB KDV durumu †</td><td>int</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Kaydın geldiği Logo ID †</td><td>varchar (25)</td></tr>
+<tr><td><code>EXIMTYPE</code></td><td>Dış ticaret türü †</td><td>smallint</td></tr>
+<tr><td><code>EIDISTFLNNR</code></td><td>Dağıtım dosya sıra numarası †</td><td>smallint</td></tr>
+<tr><td><code>EISRVDSTTYP</code></td><td>Hizmet dağıtım türü †</td><td>smallint</td></tr>
+<tr><td><code>EXIMDISTTYP</code></td><td>Dış ticaret dağıtım türü †</td><td>smallint</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Satış elemanı referansı</td><td>int</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Banka hesabı referansı</td><td>int</td></tr>
+<tr><td><code>BNACCREF</code></td><td>Banka muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>BNCENTERREF</code></td><td>Banka masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>DEVIRPROCDATE</code></td><td>Devredilen kaydın işlem tarihi †</td><td>datetime</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Belge tarihi †</td><td>datetime</td></tr>
+<tr><td><code>INSTALREF</code></td><td>Taksit referansı †</td><td>int</td></tr>
+<tr><td><code>DEVIR</code></td><td>Devir kaydı işareti †</td><td>smallint</td></tr>
+<tr><td><code>DEVIRMODULENR</code></td><td>Devredilen kaydın modül numarası †</td><td>int</td></tr>
+<tr><td><code>FTIME</code></td><td>Fiş saati (kodlanmış sayı) †</td><td>int</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Teklif referansı †</td><td>int</td></tr>
+<tr><td><code>RETCCFCREF</code></td><td>İade edilen kredi kartı fişi referansı †</td><td>int</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td>Muhasebe satırı referansı †</td><td>int</td></tr>
+<tr><td><code>FROMEXCHDIFF</code></td><td>Kur farkından oluştu †</td><td>smallint</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Tevkifat uygulanabilir †</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Tevkifat oranının payı †</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Tevkifat oranının paydası †</td><td>smallint</td></tr>
+<tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Tevkifat limitinin altında †</td><td>smallint</td></tr>
+<tr><td><code>VATDEDUCTRATE</code></td><td>KDV tevkifat oranı †</td><td>float</td></tr>
+<tr><td><code>VATDEDUCTACCREF</code></td><td>KDV tevkifatı muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>VATDEDUCTOTHACCREF</code></td><td>KDV tevkifatı karşı muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>VATDEDUCTCENREF</code></td><td>KDV tevkifatı masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>VATDEDUCTOTHCENREF</code></td><td>KDV tevkifatı karşı masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>CANTCREDEDUCT</code></td><td>Tevkifat uygulanamaz †</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID) †</td><td>varchar (37)</td></tr>
+<tr><td><code>PAIDINCASH</code></td><td>Nakit ödendi †</td><td>smallint</td></tr>
+<tr><td><code>BRUTAMOUNT</code></td><td>Brüt tutar †</td><td>float</td></tr>
+<tr><td><code>NETAMOUNT</code></td><td>Net tutar †</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNTTR</code></td><td>Brüt tutar (işlem dövizi) †</td><td>float</td></tr>
+<tr><td><code>NETAMOUNTTR</code></td><td>Net tutar (işlem dövizi) †</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNTREP</code></td><td>Brüt tutar (raporlama dövizi) †</td><td>float</td></tr>
+<tr><td><code>NETAMOUNTREP</code></td><td>Net tutar (raporlama dövizi) †</td><td>float</td></tr>
+<tr><td><code>BNLNTRCURR</code></td><td>Banka satırı işlem dövizi türü †</td><td>smallint</td></tr>
+<tr><td><code>BNLNTRRATE</code></td><td>Banka satırı işlem dövizi kuru †</td><td>float</td></tr>
+<tr><td><code>BNLNTRNET</code></td><td>Banka satırı işlem dövizi tutarı †</td><td>float</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Yazdırma tarihi †</td><td>datetime</td></tr>
+<tr><td><code>INCDEDUCTAMNT</code></td><td>Tevkifat tutarı dahil †</td><td>smallint</td></tr>
+<tr><td><code>AFFECTCOST</code></td><td>Maliyeti etkiler †</td><td>smallint</td></tr>
+<tr><td><code>FOREXIM</code></td><td>Dış ticaret işlemi işareti †</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILECODECLF</code></td><td>Dış ticaret dosya kodu †</td><td>varchar (25)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Özel kod 2</td><td>varchar (41)</td></tr>
+<tr><td><code>SERVREASONDEF</code></td><td>Hizmet nedeni açıklaması †</td><td>varchar (251)</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, CAPIBLOCK_CREADEDDATE, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></td><td>TRCODE=3 AND MODULENR=61</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a></td><td>(TRCODE=01, 02, 03, 04, 05,06,12,14) AND MODULENR=5</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td>(TRCODE=31,32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44,56) AND MODULENR=4</td></tr>
+<tr><td><code>CLACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CLCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CASHCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>CASHACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></td><td>(TRCODE = 20 , 21)  MODULENR = 7</td></tr>
+<tr><td><code>PAYMENTREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>DISCACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>DISCCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>VATRACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>VATRCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>VIRMANREF</code></td><td><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a></td><td></td></tr>
+<tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td>MODULENR=10</td></tr>
+<tr><td><code>POSCOMMACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>POINTCOMMCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>POINTCOMMACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CLPRJREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a></p>
+<h2>İndeksler</h2>
+<p>TRCODE + TRANNO + LINENR; DATE_ + TRCODE + TRANNO; CLIENTREF + DATE_ + MODULENR + TRCODE; MODULENR + SOURCEFREF; ACCFICHEREF; SOURCEFREF + LINENR</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/03-cari.md#lg_xxx_xx_clfline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* GO kaynağında görülmedi, Tiger rehberinden alındı. † GO kaynağında görüldü, açıklaması yalnızca adına bakılarak yazıldı. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
