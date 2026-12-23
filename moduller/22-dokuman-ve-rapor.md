@@ -1,6 +1,6 @@
 # Doküman, Geçmiş ve Rapor Tasarımı Modülü
 
-[← Ana sayfa](../README.md) · 23 tablo
+[← Ana sayfa](../README.md) · 31 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -27,6 +27,14 @@
 | [`LG_XXX_XX_HISTORY`](#lg_xxx_xx_history) | Kayıt değişiklik geçmişi (dönem bazında) | 12 |
 | [`LG_XXX_RECKEEPING`](#lg_xxx_reckeeping) | Kayıt saklama gereksinimleri (firma bazında) * | 31 |
 | [`LG_XXX_XX_RECKEEPING`](#lg_xxx_xx_reckeeping) | Kayıt saklama gereksinimleri (dönem bazında) * | 31 |
+| [`L_DYNREP`](#l_dynrep) | Dinamik raporlar * | 21 |
+| [`L_DYNREPUSRR`](#l_dynrepusrr) | Dinamik rapor kullanıcı yetkileri * | 7 |
+| [`L_RPFILTS001`](#l_rpfilts001) | Rapor filtreleri (001 numaralı firma) ‡ | 19 |
+| [`L_RPLAYS_001`](#l_rplays_001) | Rapor tasarımları (001 numaralı firma) ‡ | 19 |
+| [`L_TEXTFAV`](#l_textfav) | Kullanıcının sık kullandığı metinler * | 3 |
+| [`LG_XXX_CHANGELOG`](#lg_xxx_changelog) | Kayıt değişiklik logları * | 11 |
+| [`LG_XXX_RELATEDDOCS`](#lg_xxx_relateddocs) | Akreditife bağlı belgeler * | 6 |
+| [`LG_XXX_XX_FICHEOBJECT`](#lg_xxx_xx_ficheobject) | Fişe bağlı nesneler * | 5 |
 
 ## LG_XXX_XX_PERDOC
 
@@ -684,3 +692,192 @@ Kayıt saklama gereksinimleri (dönem bazında) *
 | `STOCKCREXPRL` | smallint |  | Stok kaydı: XPRL oluştur * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+## L_DYNREP
+
+Dinamik raporlar *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `REPID` | int |  | Rapor kimliği * |
+| `MODULEID` | smallint |  | Modül kimliği * |
+| `REPORTGRPID` | smallint |  | Rapor grubu kimliği * |
+| `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
+| `REPORTOWNER` | smallint |  | Rapor sahibi * |
+| `REPORTTYPE` | smallint |  | Rapor türü * |
+| `GETTFROMFILTER` | smallint |  | Başlığı filtreden al * |
+| `PRNTTALLPAGES` | smallint |  | Başlığı bütün sayfalara yazdır * |
+| `GETSHWDETFILTER` | smallint |  | Detay gösterimini filtreden al * |
+| `ENGINEVER` | int |  | Rapor motoru sürümü * |
+| `REPORTVER` | varchar |  | Rapor sürümü * |
+| `DONTPRNTMSTRDETNOTEX` | smallint |  | Detayı olmayan ana satırı yazdırma * |
+| `NAME` | varchar |  | Ad/açıklama |
+| `NAME_LNGLISTID` | int |  | Rapor adı dil listesi kimliği * |
+| `TITLE` | varchar |  | Unvan/başlık |
+| `TITLE_LNGLISTID` | int |  | Rapor başlığı dil listesi kimliği * |
+| `DBTYPE` | smallint |  | Veritabanı türü * |
+| `USERCANSORTGRP` | smallint |  | Kullanıcı grupları sıralayabilir * |
+| `FLNAMEFORNAV` | varchar |  | Gezinme için dosya adı * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `REPID`
+
+## L_DYNREPUSRR
+
+Dinamik rapor kullanıcı yetkileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `USERNR` | smallint |  | Kullanıcı numarası |
+| `REPID` | int |  | Rapor kimliği * |
+| `ALLOWCUSTDSGN` | smallint |  | Tasarım değişikliğine izin ver * |
+| `ALLOWCUSTDSGNSEL` | smallint |  | Tasarım seçimine izin ver * |
+| `ALLOWUSEREPORT` | smallint |  | Rapor kullanımına izin ver * |
+| `FIRMNR` | smallint |  | Firma Numarası |
+
+**İndeksler:** `USERNR` + `FIRMNR`
+
+## L_RPFILTS001
+
+Rapor filtreleri (001 numaralı firma) ‡
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Tasarım tipi |
+| `OWNERID` | int |  | Tasarım no |
+| `INSTANCE` | int |  | Örnek no |
+| `DEFAULTFLG` | smallint |  | Default bayrağı 1: Default 0: Değil |
+| `TEMPNAME` | varchar |  | Tasarım adı |
+| `EXPLANATION` | varchar |  | Tasarım açıklaması |
+| `DATASIZE` | int |  | Veri uzunluğu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Kaydı Oluşturan Kullanıcının Kodu |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Kaydın Oluşturulduğu Tarih |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Kaydın Oluşturulduğu Saat |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Kaydın Oluşturulduğu Dakika |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Kaydın Oluşturulduğu Saniye |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Kaydı Değiştiren Kullanıcının Kodu |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Kaydın Değiştirildiği Tarih |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Kaydın Değiştirildiği Saat |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Kaydın Değiştirildiği Dakika |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Kaydın Değiştirildiği Saniye |
+| `LDATA` | image |  | İç kullanım |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG` + `LOGICALREF`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME` + `LOGICALREF`
+
+## L_RPLAYS_001
+
+Rapor tasarımları (001 numaralı firma) ‡
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Tasarım tipi |
+| `OWNERID` | int |  | Tasarım no |
+| `INSTANCE` | int |  | Örnek no |
+| `DEFAULTFLG` | smallint |  | Default bayrağı 1: Default 0: Değil |
+| `TEMPNAME` | varchar |  | Tasarım adı |
+| `EXPLANATION` | varchar |  | Tasarım açıklaması |
+| `DATASIZE` | int |  | Veri uzunluğu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Kaydı Oluşturan Kullanıcının Kodu |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Kaydın Oluşturulduğu Tarih |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Kaydın Oluşturulduğu Saat |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Kaydın Oluşturulduğu Dakika |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Kaydın Oluşturulduğu Saniye |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Kaydı Değiştiren Kullanıcının Kodu |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Kaydın Değiştirildiği Tarih |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Kaydın Değiştirildiği Saat |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Kaydın Değiştirildiği Dakika |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Kaydın Değiştirildiği Saniye |
+| `LDATA` | image |  | İç kullanım |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG` + `LOGICALREF`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME` + `LOGICALREF`
+
+## L_TEXTFAV
+
+Kullanıcının sık kullandığı metinler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `INFO` | varchar |  | Bilgi * |
+| `USERNR` | int |  | Kullanıcı numarası |
+
+## LG_XXX_CHANGELOG
+
+Kayıt değişiklik logları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `RECORDREF` | int |  | Kayıt referansı * |
+| `USERNR` | smallint |  | Kullanıcı numarası |
+| `OPERATION` | smallint |  | İşlem * |
+| `FORMID` | smallint |  | Form kimliği * |
+| `DESCRIPTION` | varchar |  | Açıklama |
+| `DATE_` | datetime |  | Tarih |
+| `TIME_` | int |  | Zaman |
+| `PERIOD` | smallint |  | Periyot |
+| `MODULETYPE` | smallint |  | Modül türü * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATE_`; `RECORDREF` + `MODULETYPE`
+
+## LG_XXX_RELATEDDOCS
+
+Akreditife bağlı belgeler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DOCCODE` | varchar |  | Belge kodu * |
+| `DOCDEF` | varchar |  | Belge açıklaması * |
+| `CRELETTERREF` | int |  | Akreditif referansı * |
+| `ORIGINALCNT` | smallint |  | Asıl nüsha sayısı * |
+| `COPYCNT` | smallint |  | Kopya sayısı * |
+
+## LG_XXX_XX_FICHEOBJECT
+
+Fişe bağlı nesneler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `FICHEREF` | int |  | Fiş referansı |
+| `FICHETYPE` | smallint |  | Fiş Türü |
+| `OBJECTTYPE` | smallint |  | Nesne türü * |
+| `LDATA` | image |  | İkili veri içeriği * |

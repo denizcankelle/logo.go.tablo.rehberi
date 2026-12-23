@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.3.0 (2026-12-23)
+
+- Yeni modül: Bordro ve İnsan Kaynakları (Logo Bordro Plus). 110 tablo, 15 tanesinin alanları da yazıldı
+- Sistem, rapor tasarımı, muhasebe ve ödeme modüllerine Tiger ile ortak 35 tablo eklendi (`*` veya `‡` işaretli)
+
 ## 1.2.0 (2026-12-23)
 
 - İngilizce sürüm eklendi: tablo ve alan açıklamaları, belgeler, 18 rapor ve arama sayfası

@@ -1,6 +1,6 @@
 # General Definitions
 
-[← Home](../README.md) · [Türkçe](../../moduller/21-genel-tanimlar.md) · 16 tables
+[← Home](../README.md) · [Türkçe](../../moduller/21-genel-tanimlar.md) · 19 tables
 
 | Table | Description |
 |---|---|
@@ -20,6 +20,9 @@
 | [`L_CURRENCYPARS`](#l_currencypars) | Currency parameters * |
 | [`L_PRICEINDEX`](#l_priceindex) | Price index values * |
 | [`L_PRICEINDEXTYP`](#l_priceindextyp) | Price index types * |
+| [`LG_XXX_AVGCURRS`](#lg_xxx_avgcurrs) | Period average exchange rates * |
+| [`L_PAYTYPES`](#l_paytypes) | Payment types * |
+| [`L_CONSCODES`](#l_conscodes) | Consulate codes * |
 
 ## LG_XXX_SPECODES
 
@@ -465,3 +468,44 @@ Price index types *
 | `LOGICALREF` | int |  | Record number * |
 | `TYPID` | smallint |  | Type ID * |
 | `TYPNAME` | varchar |  | Type name * |
+
+## LG_XXX_AVGCURRS
+
+Period average exchange rates *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `CURRTYPE` | smallint |  | Currency type |
+| `PERIODREF` | int |  | Period reference |
+| `AVGCURRVAL` | float |  | Average currency value |
+
+## L_PAYTYPES
+
+Payment types *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `CODE` | varchar |  | Code |
+| `NAME` | varchar |  | Name/description |
+| `NAME2` | varchar |  | Description 2 |
+
+## L_CONSCODES
+
+Consulate codes *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `CARDTYPE` | smallint |  | Card type |
+| `CODE` | varchar |  | Code |
+| `DEFINITION_` | varchar |  | Description |
+
+System fields: `SITEID, RECSTATUS, ORGLOGICREF`

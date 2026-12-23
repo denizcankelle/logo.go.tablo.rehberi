@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L_POSDEFS table: Organization chart positions | Logo GO</title>
+<meta name="description" content="Logo GO table L_POSDEFS: Organization chart positions. Descriptions and types of its 11 fields: LOGICALREF, CHARTREF, WORKID, UPID, BEGDATE, DEPTNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_POSDEFS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_POSDEFS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_POSDEFS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "L_POSDEFS", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_POSDEFS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m22">System and Administration</a></nav>
+<h1><code>L_POSDEFS</code> table</h1>
+<p>Organization chart positions *. Part of the System and Administration module in the Logo GO database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CHARTREF</code></td><td>Organization chart reference *</td><td>int</td></tr>
+<tr><td><code>WORKID</code></td><td>Position ID *</td><td>int</td></tr>
+<tr><td><code>UPID</code></td><td>Parent position ID *</td><td>int</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>DEPTNR</code></td><td>Department number *</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Code</td><td>varchar</td></tr>
+<tr><td><code>EXP</code></td><td>Description *</td><td>varchar</td></tr>
+<tr><td><code>UNITNR</code></td><td>Unit number</td><td>smallint</td></tr>
+<tr><td><code>ASSISTANT</code></td><td>Assistant position *</td><td>smallint</td></tr>
+<tr><td><code>EXPCENTER</code></td><td>Cost center *</td><td>varchar</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>CHARTREF + WORKID; CHARTREF + UPID + CODE</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/23-sistem.md#l_posdefs">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/L_POSDEFS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

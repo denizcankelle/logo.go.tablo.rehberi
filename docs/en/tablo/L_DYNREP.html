@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L_DYNREP table: Dynamic reports | Logo GO</title>
+<meta name="description" content="Logo GO table L_DYNREP: Dynamic reports. Descriptions and types of its 21 fields: LOGICALREF, REPID, MODULEID, REPORTGRPID, ACTIVE, REPORTOWNER.">
+<link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_DYNREP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/tablo/L_DYNREP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_DYNREP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo GO Table Guide", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "L_DYNREP", "item": "https://denizcankelle.github.io/logo.go.tablo.rehberi/en/tablo/L_DYNREP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo GO Table Guide</a> / <a href="../tablolar.html#m21">Documents, History and Report Design</a></nav>
+<h1><code>L_DYNREP</code> table</h1>
+<p>Dynamic reports *. Part of the Documents, History and Report Design module in the Logo GO database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>REPID</code></td><td>Report ID *</td><td>int</td></tr>
+<tr><td><code>MODULEID</code></td><td>Module ID *</td><td>smallint</td></tr>
+<tr><td><code>REPORTGRPID</code></td><td>Report group ID *</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status (0: In use, 1: Not in use)</td><td>smallint</td></tr>
+<tr><td><code>REPORTOWNER</code></td><td>Report owner *</td><td>smallint</td></tr>
+<tr><td><code>REPORTTYPE</code></td><td>Report type *</td><td>smallint</td></tr>
+<tr><td><code>GETTFROMFILTER</code></td><td>Take the title from the filter *</td><td>smallint</td></tr>
+<tr><td><code>PRNTTALLPAGES</code></td><td>Print the title on all pages *</td><td>smallint</td></tr>
+<tr><td><code>GETSHWDETFILTER</code></td><td>Take the detail display from the filter *</td><td>smallint</td></tr>
+<tr><td><code>ENGINEVER</code></td><td>Report engine version *</td><td>int</td></tr>
+<tr><td><code>REPORTVER</code></td><td>Report version *</td><td>varchar</td></tr>
+<tr><td><code>DONTPRNTMSTRDETNOTEX</code></td><td>Do not print main lines without details *</td><td>smallint</td></tr>
+<tr><td><code>NAME</code></td><td>Name/description</td><td>varchar</td></tr>
+<tr><td><code>NAME_LNGLISTID</code></td><td>Report name language list ID *</td><td>int</td></tr>
+<tr><td><code>TITLE</code></td><td>Title</td><td>varchar</td></tr>
+<tr><td><code>TITLE_LNGLISTID</code></td><td>Report title language list ID *</td><td>int</td></tr>
+<tr><td><code>DBTYPE</code></td><td>Database type *</td><td>smallint</td></tr>
+<tr><td><code>USERCANSORTGRP</code></td><td>User groups can sort *</td><td>smallint</td></tr>
+<tr><td><code>FLNAMEFORNAV</code></td><td>File name for navigation *</td><td>varchar</td></tr>
+<tr><td><code>LDATA</code></td><td>Binary data content *</td><td>image</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>REPID</p>
+<p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/22-dokuman-ve-rapor.md#l_dynrep">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/L_DYNREP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

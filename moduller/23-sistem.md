@@ -1,6 +1,6 @@
 # Sistem ve Yönetim Modülü
 
-[← Ana sayfa](../README.md) · 37 tablo
+[← Ana sayfa](../README.md) · 56 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -41,6 +41,25 @@
 | [`LG_XXX_MBLINFOUSER`](#lg_xxx_mblinfouser) | Mobil bilgilendirme kullanıcıları * | 10 |
 | [`LG_XXX_MBLINFOGROUP`](#lg_xxx_mblinfogroup) | Mobil bilgilendirme grupları * | 7 |
 | [`LG_XXX_MBLINFUSRGRPLN`](#lg_xxx_mblinfusrgrpln) | Mobil bilgilendirme kullanıcı/grup bağlantıları * | 5 |
+| [`L_CAPIUNIT`](#l_capiunit) | Birimler (organizasyon) * | 9 |
+| [`L_CAPIDO`](#l_capido) | Sistem dokümanları * | 6 |
+| [`L_CAPIDOC`](#l_capidoc) | Sistem dokümanları (ek) * | 6 |
+| [`L_CAPIEXTINFO`](#l_capiextinfo) | Firma dış sistem kullanıcı bilgileri * | 10 |
+| [`L_CAPIPROG`](#l_capiprog) | Kurulu programlar * | 16 |
+| [`L_CAPISIGN`](#l_capisign) | Sistem imza ve sürüm bilgileri * | 39 |
+| [`L_CAPIUPDATE`](#l_capiupdate) | Güncelleme zamanı * | 7 |
+| [`L_CDBTMP`](#l_cdbtmp) | Geçici sistem kayıtları (iç kullanım) ‡ | 6 |
+| [`L_USERWINPREF`](#l_userwinpref) | Kullanıcı pencere tercihleri * | 4 |
+| [`L_USERCOM`](#l_usercom) | Kullanıcılar arası iletişim istekleri * | 9 |
+| [`L_USERBLOBTABLE`](#l_userblobtable) | Kullanıcıya ait ikili veriler * | 4 |
+| [`L_BRWSSTAT`](#l_brwsstat) | Liste ekranı durumları * | 8 |
+| [`L_STATUSINFO`](#l_statusinfo) | Durum bilgileri * | 6 |
+| [`L_ADLOGS`](#l_adlogs) | Active Directory logları * | 6 |
+| [`L_LNGEXCLS`](#l_lngexcls) | Dil karşılığı kayıtları * | 9 |
+| [`L_ORGDEFS`](#l_orgdefs) | Organizasyon şeması tanımları * | 7 |
+| [`L_ORGDOC`](#l_orgdoc) | Organizasyon dokümanları * | 6 |
+| [`L_POSDEFS`](#l_posdefs) | Organizasyon şeması pozisyonları * | 11 |
+| [`LG_XXX_LNOPASGN`](#lg_xxx_lnopasgn) | Reçete satırı ve operasyon eşleşmeleri ‡ | 12 |
 
 ## L_CAPIFIRM
 
@@ -1278,3 +1297,420 @@ Mobil bilgilendirme kullanıcı/grup bağlantıları *
 | `MBLINFGROUPREF` | int |  | Mobil bilgilendirme grubu referansı * |
 | `LINENR` | smallint |  | Satır numarası * |
 | `MBLTYPE` | smallint |  | Mobil tür * |
+
+## L_CAPIUNIT
+
+Birimler (organizasyon) *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `FIRMNR` | smallint |  | Firma Numarası |
+| `NR` | smallint |  | Numara * |
+| `NAME` | varchar |  | Ad/açıklama |
+| `USEREXT` | int |  | Kullanıcı ek bilgisi * |
+| `MODDATE` | datetime |  | Değiştirilme tarihi * |
+| `MODTIME` | int |  | Değiştirilme saati * |
+| `PASSIVE` | smallint |  | Kullanım dışı * |
+| `NETFLAG` | varchar |  | Ağ işareti * |
+
+**İndeksler:** `FIRMNR` + `NR`; `FIRMNR` + `NAME`
+
+## L_CAPIDO
+
+Sistem dokümanları *
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LREF` | int |  | Kayıt referansı |
+| `INFOTYP` | smallint |  | Bilgi türü * |
+| `INFOREF` | int |  | Bilgi kaydı referansı * |
+| `DOCTYP` | int |  | Doküman türü * |
+| `DOCNR` | int |  | Doküman numarası * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `LREF`; `INFOTYP` + `INFOREF` + `DOCTYP` + `DOCNR`
+
+## L_CAPIDOC
+
+Sistem dokümanları (ek) *
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LREF` | int |  | Kayıt referansı |
+| `INFOTYP` | smallint |  | Bilgi türü * |
+| `INFOREF` | int |  | Bilgi kaydı referansı * |
+| `DOCTYP` | int |  | Doküman türü * |
+| `DOCNR` | int |  | Doküman numarası * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `LREF`; `INFOTYP` + `INFOREF` + `DOCTYP` + `DOCNR`
+
+## L_CAPIEXTINFO
+
+Firma dış sistem kullanıcı bilgileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `FIRMNR` | smallint |  | Firma Numarası |
+| `TYP` | smallint |  | Tür |
+| `LINENR` | smallint |  | Satır numarası |
+| `DEFAULT_` | smallint |  | Öndeğer * |
+| `USERNAME` | varchar |  | Kullanıcı adı |
+| `PASSWORD` | varchar |  | Parola * |
+| `SUBSCRIBER` | varchar |  | Abone * |
+| `SENDERDEF` | varchar |  | Gönderici tanımı * |
+| `COUNTRYTYPE` | smallint |  | Varış Ülke Tipi |
+
+## L_CAPIPROG
+
+Kurulu programlar *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `NAME` | varchar |  | Ad/açıklama |
+| `PROGID` | smallint |  | Program kimliği * |
+| `SERIAL` | int |  | Seri numarası * |
+| `VERSION` | smallint |  | Sürüm * |
+| `KEYCHG` | smallint |  | Parola değiştirme zorunluluğu * |
+| `KEYPERD` | smallint |  | Parola değiştirme periyodu * |
+| `KEYWARN` | smallint |  | Parola süresi uyarısı * |
+| `MINKEYLEN` | smallint |  | Asgari parola uzunluğu * |
+| `MINALPHALEN` | smallint |  | Asgari harf sayısı * |
+| `MINNUMLEN` | smallint |  | Asgari rakam sayısı * |
+| `LASTKEYUSE` | smallint |  | Son anahtar kullanımı * |
+| `TYP` | smallint |  | Tür |
+| `MAXFAILEDLOGINS` | smallint |  | Azami hatalı giriş sayısı * |
+| `FORCEUPLOWERCASE` | smallint |  | Büyük/küçük harf zorunlu * |
+| `SUPERVISORCHK` | smallint |  | Yönetici kontrolü * |
+
+**İndeksler:** `PROGID` + `TYP`
+
+## L_CAPISIGN
+
+Sistem imza ve sürüm bilgileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `SIGN` | varchar |  | Borç/Alacak İşareti |
+| `VERS` | int |  | Sürüm * |
+| `KEY1` | smallint |  | Anahtar 1 * |
+| `KEY2` | smallint |  | Anahtar 2 * |
+| `KEY3` | smallint |  | Anahtar 3 * |
+| `KEY4` | smallint |  | Anahtar 4 * |
+| `WEBACC` | varchar |  | Web erişimi * |
+| `WEBSERVER` | varchar |  | Web sunucusu * |
+| `MTYPE` | smallint |  | Makine türü * |
+| `OTHERPRGPATH` | varchar |  | Diğer program yolu * |
+| `ESLIBRARY` | smallint |  | e-İmza kütüphanesi * |
+| `NOTUSEHINT` | smallint |  | İpucu kullanma * |
+| `USESITEBTERM` | smallint |  | Terminal bazında veri merkezi kullan * |
+| `LCONNUSER` | varchar |  | Logo Connect kullanıcısı * |
+| `LCONNUSERPASS` | varchar |  | Logo Connect parolası * |
+| `WEBLINK` | varchar |  | Web bağlantısı * |
+| `EMAILSERVERADDR` | varchar |  | E-posta sunucu adresi * |
+| `EMAILADDR` | varchar |  | E-Posta Adresi |
+| `EMAILUSERNAME` | varchar |  | E-posta kullanıcı adı * |
+| `EMAILPASS` | varchar |  | E-posta parolası * |
+| `EMAILSERVERPORT` | int |  | E-posta sunucu portu * |
+| `USETLS` | smallint |  | TLS kullan * |
+| `SSLTYPE` | smallint |  | SSL türü * |
+| `LDBBACKUPUSER` | varchar |  | Bulut yedekleme kullanıcısı * |
+| `LDBBACKUPUSERPASS` | varchar |  | Bulut yedekleme parolası * |
+| `LDBBACKUPDOMAIN` | varchar |  | Bulut yedekleme alan adı * |
+| `LDBBACKUPDOMAINIP` | varchar |  | Bulut yedekleme alan adı IP adresi * |
+| `LDBBACKUPDATASETID` | varchar |  | Bulut yedekleme veri kümesi kimliği * |
+| `LDBBACKUPDATASETNAME` | varchar |  | Bulut yedekleme veri kümesi adı * |
+| `LDBBACKUPEXECAVREG` | smallint |  | Bulut yedekleme çalıştırma kaydı * |
+| `LDBBACKUPWEBSRVURL` | varchar |  | Bulut yedekleme web servis adresi * |
+| `LDBBACKUPREPORTLINK` | varchar |  | Bulut yedekleme rapor bağlantısı * |
+| `TIGERHR` | smallint |  | Tiger HR kullanımı * |
+| `MAXDOPNR` | smallint |  | Azami paralel işlem sayısı (MAXDOP) * |
+| `LICCHECKDATE` | datetime |  | Lisans kontrol tarihi * |
+| `TIGERHRABSENCE` | smallint |  | Tiger HR izin kullanımı * |
+| `EBOOKVERS` | int |  | e-Defter sürümü * |
+| `EBEYANNAMEVERS` | int |  | e-Beyanname sürümü * |
+
+## L_CAPIUPDATE
+
+Güncelleme zamanı *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATE_` | datetime |  | Tarih |
+| `HR` | smallint |  | Saat * |
+| `MIN_` | smallint |  | Dakika * |
+| `SEC` | smallint |  | Saniye * |
+| `MSEC` | smallint |  | Milisaniye * |
+| `UPDATES` | varchar |  | Güncellemeler * |
+
+**İndeksler:** `UPDATES`
+
+## L_CDBTMP
+
+Geçici sistem kayıtları (iç kullanım) ‡
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LREF` | int |  | Fiziksel adres |
+| `MODULE_` | int |  | İç kullanım |
+| `INFOTYPE` | smallint |  | İç kullanım |
+| `OBJID` | int |  | İç kullanım |
+| `INSTID` | int |  | İç kullanım |
+| `LDATA` | image |  | İç kullanım |
+
+**İndeksler:** `MODULE_` + `INFOTYPE` + `OBJID` + `INSTID`; `LREF`
+
+## L_USERWINPREF
+
+Kullanıcı pencere tercihleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `USERNR` | smallint |  | Kullanıcı numarası |
+| `FORMID` | smallint |  | Form kimliği * |
+| `TYP` | smallint |  | Tür |
+
+**İndeksler:** `USERNR` + `FORMID` + `TYP`
+
+## L_USERCOM
+
+Kullanıcılar arası iletişim istekleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `SENDERUSERNR` | smallint |  | Gönderen kullanıcı numarası * |
+| `RECEIVERUSERNR` | smallint |  | Alıcı kullanıcı numarası * |
+| `COMTYPE` | smallint |  | İletişim türü * |
+| `STATUS` | smallint |  | Durum |
+| `REQUESTDATE` | varchar |  | İstek tarihi * |
+| `STARTDATE` | varchar |  | Başlangıç tarihi |
+| `CONFIRMDATE` | varchar |  | Onay tarihi * |
+| `INFO` | varchar |  | Bilgi * |
+
+## L_USERBLOBTABLE
+
+Kullanıcıya ait ikili veriler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `USERNR` | smallint |  | Kullanıcı numarası |
+| `TYP` | smallint |  | Tür |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `USERNR`
+
+## L_BRWSSTAT
+
+Liste ekranı durumları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `OWNER` | smallint |  | Sahibi * |
+| `BRWNR` | smallint |  | Liste ekranı numarası * |
+| `DOCTYPE` | smallint |  | Belge türü |
+| `ACTIVATED` | smallint |  | Etkin * |
+| `CURREF` | int |  | Seçili kaydın referansı * |
+| `IDXNR` | smallint |  | Sıralama indeksi numarası * |
+| `STATTYPE` | smallint |  | Durum türü * |
+
+**İndeksler:** `OWNER` + `BRWNR`
+
+## L_STATUSINFO
+
+Durum bilgileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `INFOTYP` | smallint |  | Bilgi türü * |
+| `NR` | smallint |  | Numara * |
+| `DESCRIPTION` | varchar |  | Açıklama |
+| `FROMWHERE` | smallint |  | Kaynağı |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `INFOTYP` + `NR` + `FROMWHERE`
+
+## L_ADLOGS
+
+Active Directory logları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `ADUSER` | varchar |  | Active Directory kullanıcısı * |
+| `ADDATE` | varchar |  | Tarih * |
+| `ADTIME` | varchar |  | Saat * |
+| `ADMSG` | varchar |  | Mesaj * |
+| `ADINFO` | varchar |  | Bilgi * |
+
+## L_LNGEXCLS
+
+Dil karşılığı kayıtları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DOCID` | int |  | Doküman kimliği * |
+| `DOCREF` | int |  | Belge referansı |
+| `FIELDID` | int |  | Alan kimliği * |
+| `LANGID` | smallint |  | Dil kimliği * |
+| `FIELDCONT` | varchar |  | Alan içeriği * |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İndeksler:** `DOCID` + `DOCREF` + `FIELDID` + `LANGID`
+
+## L_ORGDEFS
+
+Organizasyon şeması tanımları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CHARTID` | int |  | Organizasyon şeması kimliği * |
+| `REVDATE` | datetime |  | Geçerlilik/revizyon tarihi |
+| `ENDDATE` | datetime |  | Bitiş Tarihi |
+| `CODE` | varchar |  | Kod |
+| `EXP` | varchar |  | Açıklama * |
+| `GROUPING` | smallint |  | Gruplama * |
+
+**İndeksler:** `CODE` + `REVDATE`; `CHARTID` + `REVDATE`
+
+## L_ORGDOC
+
+Organizasyon dokümanları *
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LREF` | int |  | Kayıt referansı |
+| `INFOTYP` | smallint |  | Bilgi türü * |
+| `INFOREF` | int |  | Bilgi kaydı referansı * |
+| `DOCTYP` | int |  | Doküman türü * |
+| `DOCNR` | int |  | Doküman numarası * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `LREF`; `INFOTYP` + `INFOREF` + `DOCTYP` + `DOCNR`
+
+## L_POSDEFS
+
+Organizasyon şeması pozisyonları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `CHARTREF` | int |  | Organizasyon şeması referansı * |
+| `WORKID` | int |  | Pozisyon kimliği * |
+| `UPID` | int |  | Üst pozisyon kimliği * |
+| `BEGDATE` | datetime |  | Başlangıç tarihi |
+| `DEPTNR` | smallint |  | Bölüm numarası * |
+| `CODE` | varchar |  | Kod |
+| `EXP` | varchar |  | Açıklama * |
+| `UNITNR` | smallint |  | Birim Numarası |
+| `ASSISTANT` | smallint |  | Yardımcı pozisyon * |
+| `EXPCENTER` | varchar |  | Masraf merkezi * |
+
+**İndeksler:** `CHARTREF` + `WORKID`; `CHARTREF` + `UPID` + `CODE`
+
+## LG_XXX_LNOPASGN
+
+Reçete satırı ve operasyon eşleşmeleri ‡
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `BOMREVREF` | int |  | Ürün Reçetesi Revizyonu Referansı |
+| `BOMLINEREF` | int |  | Ürün Reçetesi Satırı referansı |
+| `ROUTINGREF` | int |  | Üretim rotası referansı |
+| `ROUTLINEREF` | int |  | Üretim rota satırı referansı |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı |
+| `UOMREF` | int |  | Birim referansı |
+| `AMOUNT` | float |  | Miktar |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+
+Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
+
+**İndeksler:** `BOMREVREF` + `BOMLINEREF` + `LOGICALREF`; `ROUTLINEREF` + `BOMLINEREF`; `LOGICALREF` + `BOMREVREF`

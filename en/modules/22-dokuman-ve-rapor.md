@@ -1,6 +1,6 @@
 # Documents, History and Report Design
 
-[← Home](../README.md) · [Türkçe](../../moduller/22-dokuman-ve-rapor.md) · 23 tables
+[← Home](../README.md) · [Türkçe](../../moduller/22-dokuman-ve-rapor.md) · 31 tables
 
 | Table | Description |
 |---|---|
@@ -27,6 +27,14 @@
 | [`LG_XXX_XX_HISTORY`](#lg_xxx_xx_history) | Record change history (by period) |
 | [`LG_XXX_RECKEEPING`](#lg_xxx_reckeeping) | Record retention requirements (by company) * |
 | [`LG_XXX_XX_RECKEEPING`](#lg_xxx_xx_reckeeping) | Record retention requirements (by period) * |
+| [`L_DYNREP`](#l_dynrep) | Dynamic reports * |
+| [`L_DYNREPUSRR`](#l_dynrepusrr) | Dynamic report user permissions * |
+| [`L_RPFILTS001`](#l_rpfilts001) | Report filters (company number 001) ‡ |
+| [`L_RPLAYS_001`](#l_rplays_001) | Report designs (company number 001) ‡ |
+| [`L_TEXTFAV`](#l_textfav) | Texts frequently used by the user * |
+| [`LG_XXX_CHANGELOG`](#lg_xxx_changelog) | Record change logs * |
+| [`LG_XXX_RELATEDDOCS`](#lg_xxx_relateddocs) | Documents linked to a letter of credit * |
+| [`LG_XXX_XX_FICHEOBJECT`](#lg_xxx_xx_ficheobject) | Objects linked to a slip * |
 
 ## LG_XXX_XX_PERDOC
 
@@ -584,3 +592,166 @@ Record retention requirements (by period) *
 | `STOCKCREXPRL` | smallint |  | Stock record: create XPRL * |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+## L_DYNREP
+
+Dynamic reports *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `REPID` | int |  | Report ID * |
+| `MODULEID` | smallint |  | Module ID * |
+| `REPORTGRPID` | smallint |  | Report group ID * |
+| `ACTIVE` | smallint |  | Usage status (0: In use, 1: Not in use) |
+| `REPORTOWNER` | smallint |  | Report owner * |
+| `REPORTTYPE` | smallint |  | Report type * |
+| `GETTFROMFILTER` | smallint |  | Take the title from the filter * |
+| `PRNTTALLPAGES` | smallint |  | Print the title on all pages * |
+| `GETSHWDETFILTER` | smallint |  | Take the detail display from the filter * |
+| `ENGINEVER` | int |  | Report engine version * |
+| `REPORTVER` | varchar |  | Report version * |
+| `DONTPRNTMSTRDETNOTEX` | smallint |  | Do not print main lines without details * |
+| `NAME` | varchar |  | Name/description |
+| `NAME_LNGLISTID` | int |  | Report name language list ID * |
+| `TITLE` | varchar |  | Title |
+| `TITLE_LNGLISTID` | int |  | Report title language list ID * |
+| `DBTYPE` | smallint |  | Database type * |
+| `USERCANSORTGRP` | smallint |  | User groups can sort * |
+| `FLNAMEFORNAV` | varchar |  | File name for navigation * |
+| `LDATA` | image |  | Binary data content * |
+
+## L_DYNREPUSRR
+
+Dynamic report user permissions *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `USERNR` | smallint |  | User number |
+| `REPID` | int |  | Report ID * |
+| `ALLOWCUSTDSGN` | smallint |  | Allow design changes * |
+| `ALLOWCUSTDSGNSEL` | smallint |  | Allow design selection * |
+| `ALLOWUSEREPORT` | smallint |  | Allow report usage * |
+| `FIRMNR` | smallint |  | Company number |
+
+## L_RPFILTS001
+
+Report filters (company number 001) ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `DATATYPE` | smallint |  | Design type |
+| `OWNERID` | int |  | Design no. |
+| `INSTANCE` | int |  | Example no. |
+| `DEFAULTFLG` | smallint |  | Default flag 1: Default 0: Not default |
+| `TEMPNAME` | varchar |  | Design name |
+| `EXPLANATION` | varchar |  | Design description |
+| `DATASIZE` | int |  | Data length |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Code of the user who created the record |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Date the record was created |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Hour the record was created |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Minute the record was created |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Second the record was created |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Code of the user who modified the record |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Date the record was modified |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Hour the record was modified |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Minute the record was modified |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Second the record was modified |
+| `LDATA` | image |  | Internal use |
+
+## L_RPLAYS_001
+
+Report designs (company number 001) ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `DATATYPE` | smallint |  | Design type |
+| `OWNERID` | int |  | Design no. |
+| `INSTANCE` | int |  | Example no. |
+| `DEFAULTFLG` | smallint |  | Default flag 1: Default 0: Not default |
+| `TEMPNAME` | varchar |  | Design name |
+| `EXPLANATION` | varchar |  | Design description |
+| `DATASIZE` | int |  | Data length |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Code of the user who created the record |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Date the record was created |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Hour the record was created |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Minute the record was created |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Second the record was created |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Code of the user who modified the record |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Date the record was modified |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Hour the record was modified |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Minute the record was modified |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Second the record was modified |
+| `LDATA` | image |  | Internal use |
+
+## L_TEXTFAV
+
+Texts frequently used by the user *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `INFO` | varchar |  | Information * |
+| `USERNR` | int |  | User number |
+
+## LG_XXX_CHANGELOG
+
+Record change logs *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `RECORDREF` | int |  | Record reference * |
+| `USERNR` | smallint |  | User number |
+| `OPERATION` | smallint |  | Operation * |
+| `FORMID` | smallint |  | Form ID * |
+| `DESCRIPTION` | varchar |  | Description |
+| `DATE_` | datetime |  | Date |
+| `TIME_` | int |  | Time |
+| `PERIOD` | smallint |  | Period |
+| `MODULETYPE` | smallint |  | Module type * |
+| `LDATA` | image |  | Binary data content * |
+
+## LG_XXX_RELATEDDOCS
+
+Documents linked to a letter of credit *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `DOCCODE` | varchar |  | Document code * |
+| `DOCDEF` | varchar |  | Document description * |
+| `CRELETTERREF` | int |  | Letter of credit reference * |
+| `ORIGINALCNT` | smallint |  | Number of originals * |
+| `COPYCNT` | smallint |  | Number of copies * |
+
+## LG_XXX_XX_FICHEOBJECT
+
+Objects linked to a slip *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `FICHEREF` | int |  | Slip reference |
+| `FICHETYPE` | smallint |  | Slip type |
+| `OBJECTTYPE` | smallint |  | Object type * |
+| `LDATA` | image |  | Binary data content * |

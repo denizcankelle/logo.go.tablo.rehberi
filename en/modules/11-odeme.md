@@ -1,6 +1,6 @@
 # Payments and Collections
 
-[← Home](../README.md) · [Türkçe](../../moduller/11-odeme.md) · 6 tables
+[← Home](../README.md) · [Türkçe](../../moduller/11-odeme.md) · 8 tables
 
 | Table | Description |
 |---|---|
@@ -10,6 +10,8 @@
 | [`LG_XXX_REPAYPLANS`](#lg_xxx_repayplans) | Bank repayment plans * |
 | [`LG_XXX_REPAYPLANSLN`](#lg_xxx_repayplansln) | Bank repayment plan lines * |
 | [`LG_XXX_XX_EXCDIFFTRANS`](#lg_xxx_xx_excdifftrans) | Exchange difference transactions * |
+| [`LG_XXX_DISCPAYLINES`](#lg_xxx_discpaylines) | Payment plan discount lines * |
+| [`LG_XXX_XX_DISCPAYTRANS`](#lg_xxx_xx_discpaytrans) | Discounted payment transactions * |
 
 ## LG_XXX_XX_PAYTRANS
 
@@ -240,3 +242,62 @@ Exchange difference transactions *
 | `DEBIT` | float |  | Debit * |
 | `CREDIT` | float |  | Credit * |
 | `CCURRENCY` | smallint |  | Foreign currency * |
+
+## LG_XXX_DISCPAYLINES
+
+Payment plan discount lines *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `PAYPLANREF` | int |  | Payment plan logical reference |
+| `PAYLINEREF` | int |  | Payment line logical reference |
+| `DAY_` | varchar | 8 | Day |
+| `DISCRATE` | float |  | Discount rate |
+| `WFSTATUS` | int |  | Not in use |
+
+System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PAYPLANREF` | [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) |  |
+| `PAYLINEREF` | [`LG_XXX_PAYLINES`](#lg_xxx_paylines) |  |
+
+## LG_XXX_XX_DISCPAYTRANS
+
+Discounted payment transactions *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `PAYTRANREF` | int |  | KSLINES LOGICALREF |
+| `CARDREF` | int |  | KSCARD LOGICALREF |
+| `TRCODE` | smallint |  | Transaction type (11, 12: Customer/vendor account; 21, 22: Bank; 31-39: Invoice; 61-64: Check/note; 71-74: Cash desk) |
+| `MODULENR` | smallint |  | Card module number (10: Cash desk) |
+| `TSIGN` | smallint |  | Debit/credit sign |
+| `FICHEREF` | int |  | Slip reference |
+| `FICHELINEREF` | int |  | Slip line reference |
+| `DISCRATE` | float |  | Discount rate |
+| `DISCDUEDATE` | datetime |  | Validity date |
+| `WFSTATUS` | int |  | Not in use |
+
+System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PAYTRANREF` | [`LG_XXX_XX_KSLINES`](09-kasa.md#lg_xxx_xx_kslines) |  |
+| `CARDREF` | [`LG_XXX_KSCARD`](09-kasa.md#lg_xxx_kscard) |  |
+| `FICHEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | MODULENR=4 and TRCODE=INVOICE.TRCODE |
+| `FICHEREF` | [`LG_XXX_XX_CLFLINE`](03-cari.md#lg_xxx_xx_clfline) | MODULENR=5 AND TRCODE=CLFLINE.TRCODE |
+| `FICHEREF` | [`LG_XXX_XX_CSROLL`](08-cek-ve-senet.md#lg_xxx_xx_csroll) | MODULENR=6 AND TRCODE=CSROLL.TRCODE |
+| `FICHEREF` | [`LG_XXX_XX_BNFLINE`](10-banka.md#lg_xxx_xx_bnfline) | MODULENR=7 |
+| `FICHEREF` | [`LG_XXX_XX_KSLINES`](09-kasa.md#lg_xxx_xx_kslines) | MODULENR=10 |
+| `FICHELINEREF` | [`LG_XXX_XX_CSTRANS`](08-cek-ve-senet.md#lg_xxx_xx_cstrans) | MODULENR=6 |

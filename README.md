@@ -2,7 +2,7 @@
 
 # Logo GO Tabloları
 
-Logo GO veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. GO 3 ve GO Wings esas alındı, GO Plus kullanıcıları da başlangıç noktası olarak yararlanabilir. 321 tablo ve 10.682 alan (tabloların 33 tanesi `LV_` görünümü); tipleri, açıklamaları, ilişkileri ve indeksleriyle burada.
+Logo GO veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. GO 3 ve GO Wings esas alındı, GO Plus kullanıcıları da başlangıç noktası olarak yararlanabilir. 371 tablo ve 11.170 alan (tabloların 33 tanesi `LV_` görünümü); tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 95 bordro tablosunun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamaların bir bölümü yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -15,8 +15,8 @@ GO'nun açık bir tablo listesi yayımlanmadığı için her tablo ve alanın ne
 | İşaret | Anlamı | Tablo |
 |---|---|---|
 | yok | GO için yazılmış bir sorguda, GO veritabanına bağlanan bir uygulamada veya GO sürüm notunda görüldü | 81 |
-| `‡` | Logo (GO/Tiger ortak) sorgularında görüldü. Hangi programa ait olduğu belli olmayan ya da ikisi için birden yazılmış kaynaklardır; GO kanıtı sayılmaz | 71 |
-| `*` | GO kaynağında görülmedi. Modülü GO'da bulunduğu için Tiger rehberinden alındı | 169 |
+| `‡` | Logo (GO/Tiger ortak) sorgularında görüldü. Hangi programa ait olduğu belli olmayan ya da ikisi için birden yazılmış kaynaklardır; GO kanıtı sayılmaz | 186 |
+| `*` | GO kaynağında görülmedi. Modülü GO'da bulunduğu için Tiger rehberinden alındı | 199 |
 | `†` | Yalnızca alanlarda kullanılır: GO'da görüldü, ama açıklaması adına bakılarak yazıldı | |
 
 `*` ve `‡` işaretli tabloların GO'da da bulunması beklenir, ama kullanmadan önce kendi veritabanınızda doğrulayın.
@@ -45,9 +45,9 @@ Ayrıntılar: [GO ile Tiger arasındaki farklar](go/tiger-farklari.md)
 | [Çek ve Senet](moduller/08-cek-ve-senet.md) | 4 | 3 | 0 | 1 |
 | [Kasa](moduller/09-kasa.md) | 5 | 1 | 2 | 2 |
 | [Banka ve Kredi](moduller/10-banka.md) | 10 | 5 | 1 | 4 |
-| [Ödeme ve Tahsilat](moduller/11-odeme.md) | 6 | 3 | 0 | 3 |
+| [Ödeme ve Tahsilat](moduller/11-odeme.md) | 8 | 3 | 0 | 5 |
 | [Teminat](moduller/12-teminat.md) | 4 | 0 | 0 | 4 |
-| [Genel Muhasebe](moduller/13-muhasebe.md) | 21 | 5 | 3 | 13 |
+| [Genel Muhasebe](moduller/13-muhasebe.md) | 24 | 5 | 4 | 15 |
 | [Sabit Kıymet](moduller/14-sabit-kiymet.md) | 8 | 0 | 2 | 6 |
 | [Maliyet](moduller/15-maliyet.md) | 5 | 0 | 1 | 4 |
 | [İhracat](moduller/16-ihracat.md) | 8 | 0 | 0 | 8 |
@@ -55,11 +55,12 @@ Ayrıntılar: [GO ile Tiger arasındaki farklar](go/tiger-farklari.md)
 | [Vergi ve Beyanname](moduller/18-vergi-ve-beyanname.md) | 10 | 0 | 1 | 9 |
 | [Proje](moduller/19-proje.md) | 1 | 1 | 0 | 0 |
 | [İş Akışı, Onay ve Zamanlanmış Görev](moduller/20-is-akisi.md) | 12 | 0 | 0 | 12 |
-| [Genel Tanımlar](moduller/21-genel-tanimlar.md) | 16 | 4 | 7 | 5 |
-| [Doküman, Geçmiş ve Rapor Tasarımı](moduller/22-dokuman-ve-rapor.md) | 23 | 4 | 5 | 14 |
-| [Sistem ve Yönetim](moduller/23-sistem.md) | 37 | 5 | 6 | 26 |
+| [Genel Tanımlar](moduller/21-genel-tanimlar.md) | 19 | 4 | 7 | 8 |
+| [Doküman, Geçmiş ve Rapor Tasarımı](moduller/22-dokuman-ve-rapor.md) | 31 | 4 | 7 | 20 |
+| [Sistem ve Yönetim](moduller/23-sistem.md) | 56 | 5 | 8 | 43 |
 | [Tedarikçi ve Değerlendirme](moduller/24-tedarikci-degerlendirme.md) | 11 | 0 | 1 | 10 |
 | [LV Görünümleri](moduller/25-lv-gorunumleri.md) | 33 | 11 | 22 | 0 |
+| [Bordro ve İnsan Kaynakları (Bordro Plus)](moduller/26-bordro.md) | 110 | 0 | 110 | 0 |
 
 ## Diğer dosyalar
 
@@ -108,6 +109,7 @@ Birçok tabloda ortak olan bu alanlar, modül sayfalarında tek satırda listele
 İçerik kaynakları:
 
 - [denizcankelle/tiger.tablo.rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi), Apache 2.0. Tablo, alan ve açıklamaların temeli. Onun kaynakları: [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([lisans metni](lisanslar/Apache-2.0.txt)) ve [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([lisans metni](lisanslar/MIT-logo-tiger-araclar.txt))
+- [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: bordro tablolarında alan adlarının ve kodların denetimi; metin ya da kod alınmadı
 
 - [wolcy97/logo-erp-rehberi](https://github.com/wolcy97/logo-erp-rehberi), Apache 2.0 ([lisans metni](lisanslar/Apache-2.0.txt)): `LV_` görünümlerinin sütun adları ve tipleri. Açıklamalar burada yazıldı
 

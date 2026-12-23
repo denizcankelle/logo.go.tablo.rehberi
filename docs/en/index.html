@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Logo GO Table Guide: search tables, fields and ready-made queries</title>
-<meta name="description" content="Search the 321 tables of the Logo GO ERP database with English descriptions and copy ready-made SQL queries with your own company and period numbers. Free, unofficial guide.">
+<meta name="description" content="Search the 371 tables of the Logo GO ERP database with English descriptions and copy ready-made SQL queries with your own company and period numbers. Free, unofficial guide.">
 <link rel="canonical" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/logo.go.tablo.rehberi/en/">
@@ -78,7 +78,7 @@ const kac=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const oku=(k)=>{try{return localStorage.getItem(k)||''}catch{return''}},yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const firma=()=>$('f').value?$('f').value.padStart(3,'0'):'',donem=()=>$('n').value?$('n').value.padStart(2,'0'):'';
 // LG_XXX_XX_INVOICE -> LG_001_01_INVOICE
-const tad=t=>t.replace(/^(L[GV])_XXX_XX_/,`$1_${firma()||'XXX'}_${donem()||'XX'}_`).replace(/^LV_XXX/,`LV_${firma()||'XXX'}`).replace(/^LG_(NET_)?XXX/,(_,a)=>`LG_${a||''}${firma()||'XXX'}`);
+const tad=t=>t.replace(/^(L[GV])_XXX_XX_/,`$1_${firma()||'XXX'}_${donem()||'XX'}_`).replace(/^LV_XXX/,`LV_${firma()||'XXX'}`).replace(/^L([GH])_(NET_)?XXX/,(_,h,a)=>`L${h}_${a||''}${firma()||'XXX'}`);
 const sorgu=s=>s.replace(/(L[GV])_001_01_/g,`$1_${firma()||'001'}_${donem()||'01'}_`).replace(/LG_001_/g,`LG_${firma()||'001'}_`).replace(/FIRMNR = 1\b/g,`FIRMNR = ${+(firma()||1)}`);
 // Main tables whose description matches come first.
 const ANA=new Set('CLCARD CLFLINE ITEMS STLINE STFICHE GNTOTST INVOICE ORFICHE ORFLINE EMUHACC EMFICHE EMFLINE KSCARD KSLINES BNCARD BANKACC BNFLINE CSCARD CSTRANS PAYTRANS PAYPLANS PRCLIST SLSMAN UNITBARCODE SERILOTN SLTRANS FAREGIST EMCENTER PROJECT SRVCARD SHIPINFO GNTOTCL UNITSETL BNFICHE CLFICHE EMUHTOT CRDACREF'.split(' '));
@@ -101,8 +101,8 @@ function git(t){tekil=t;$('q').value=t.replace(/^L[GV]_XXX_(XX_)?/,'');$('m').va
 function tabloKart(t,a,k,p){
  const ek=a.length&&p>=1.5?`<span>Matching fields: ${a.slice(0,6).map(x=>'<code>'+vurgu(x.v[0],k)+'</code>').join(', ')}${a.length>6?` and ${a.length-6} more`:''}</span>`:'';
  return kart(`<code>${vurgu(tad(t.t),k)}</code><span>${vurgu(t.d,k)} (${kac(V.m[t.m][0])})</span>${ek}`,c=>{
-  c.innerHTML=`<div class="ust"><button type="button" class="kp">Copy table name</button><a href="${'tablo/'+t.t.replace(/^\/|\/$/g,'').replace(/\W+/g,'_')+'.html'}">Table page</a><a href="${DEPO}/blob/main/en/modules/${V.m[t.m][1]}#${t.t.toLowerCase()}">Open on GitHub</a></div>
-  <table><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[3],k)}</td><td>${kac(v[1])}${v[2]?` (${kac(v[2])})`:''}</td></tr>`).join('')}</tbody></table>`
+  c.innerHTML=`<div class="ust"><button type="button" class="kp">Copy table name</button>${t.a.length?`<a href="${'tablo/'+t.t.replace(/^\/|\/$/g,'').replace(/\W+/g,'_')+'.html'}">Table page</a>`:''}<a href="${DEPO}/blob/main/en/modules/${V.m[t.m][1]}#${t.t.toLowerCase()}">Open on GitHub</a></div>
+  ${t.a.length?`<table><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[3],k)}</td><td>${kac(v[1])}${v[2]?` (${kac(v[2])})`:''}</td></tr>`).join('')}</tbody></table>`:'<p>The fields of this table are not listed yet.</p>'}`
   +(t.i.length?`<h2>Related tables</h2><table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>${t.i.map(x=>`<tr><td><code>${kac(x[0])}</code></td><td><button type="button" class="bag" data-t="${x[1]}"><code>${tad(x[1])}</code></button></td><td style="white-space:normal">${kac(x[2])}</td></tr>`).join('')}</tbody></table>`:'')
   +(t.x?`<h2>Indexes</h2><p><code>${kac(t.x)}</code></p>`:'')+(t.y?`<h2>System fields</h2><p><code>${kac(t.y)}</code></p>`:'');
   c.querySelector('.kp').onclick=e=>kopya(e.target,tad(t.t));
@@ -126,7 +126,7 @@ function ara(){
   // Names typed with real company/period numbers are found too.
   const w1=k.map(w=>w.replace(/^l[gv]_\d{3}_(\d{2}_)?/,'')||w),w2=w1.map(kars);
   const a=t.a.filter(x=>var_(w2,x.s));
-  let p=tekil===t.t||t.kis===w1.join('')||t.ad===w1.join('')?0:w1.every(w=>t.ad.includes(w))?1:w1.every(w=>t.s.includes(w))?1.5:var_(w2,t.s)?2:a.length?3:var_(w2,t.s+' '+t.h)?4:-1;
+  let p=tekil===t.t||t.kis===w1.join('')||t.ad===w1.join('')?0:w1.every(w=>t.ad.includes(w))?1:w1.every(w=>(' '+t.s).includes(' '+w))?1.5:var_(w2,t.s)?2:w1.every(w=>t.s.includes(w))?2.5:a.length?3:var_(w2,t.s+' '+t.h)?4:-1;
   if(p>1&&ANA.has(t.t.replace(/^L[GV]_XXX_(XX_)?/,''))&&var_(w2,t.s))p=.9;
   if(p===0&&/^lv_/.test(k[0])&&!t.t.startsWith('LV_'))p=.5;
   if(p>=0)r.push([tekil===t.t?-1:p,t,a]);
