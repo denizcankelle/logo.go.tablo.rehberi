@@ -141,6 +141,10 @@ Employee records ‡
 | `UNITNR` | smallint |  | Unit number ‡ |
 | `SSKNO` | varchar |  | Social security number ‡ |
 | `TTFNO` | varchar |  | Turkish national ID number ‡ |
+| `LOCNR` | smallint |  | Division number ‡ |
+| `MIDNAME` | varchar |  | Middle name ‡ |
+| `TITLE` | varchar |  | Title ‡ |
+| `APPDATE` | datetime |  | Application date ‡ |
 | `SPECODE` | - |  | Special code ‡ |
 | `SPECIALCODE` | - |  | Second special code ‡ |
 
@@ -771,6 +775,13 @@ Performance summary ‡
 
 Activity definitions ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LREF` | int |  | Record number ‡ |
+| `EXP` | - |  | Activity name, such as "Yıllık izin" (annual leave) ‡ |
+
 ## LH_XXX_VACGROUP
 
 Leave group definitions ‡
@@ -794,6 +805,21 @@ Time planning records ‡
 ## LH_XXX_ACTPLNLN
 
 Leave and activity plan lines ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `PERREF` | int |  | Linked employee record (PERSON.LREF) ‡ |
+| `ACTIVITYREF` | int |  | Activity record (ACTIVITY.LREF) ‡ |
+| `PERIOD` | - |  | Duration in days ‡ |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERREF` | [`LH_XXX_PERSON`](#lh_xxx_person) |  |
+| `ACTIVITYREF` | [`LH_XXX_ACTIVITY`](#lh_xxx_activity) |  |
 
 ## LH_XXX_VACTRANS
 

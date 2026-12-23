@@ -2,7 +2,7 @@
 
 # Logo GO Tables
 
-A reference to the tables of the Logo GO database, grouped by module. Logo GO is a Turkish ERP system for small and medium-sized businesses that runs on SQL Server. The guide is based on GO 3 and GO Wings; GO Plus users can also use it as a starting point. 371 tables and 11,170 fields (33 of the tables are `LV_` views) with their types, descriptions, relationships and indexes. 95 more payroll tables are listed by name and purpose.
+A reference to the tables of the Logo GO database, grouped by module. Logo GO is a Turkish ERP system for small and medium-sized businesses that runs on SQL Server. The guide is based on GO 3 and GO Wings; GO Plus users can also use it as a starting point. 373 tables and 11,179 fields (33 of the tables are `LV_` views) with their types, descriptions, relationships and indexes. 93 more payroll tables are listed by name and purpose.
 
 > **Note:** Some of the descriptions were prepared with the help of AI. This project is not official Logo Yazılım documentation and may contain errors. Tables can change by version; check them in your own database before use.
 
