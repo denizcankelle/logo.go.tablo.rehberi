@@ -129,6 +129,8 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CRE
 | `TRANSREF` | [`LG_XXX_XX_BNFLINE`](10-banka.md#lg_xxx_xx_bnfline) | `TRCODE=21 - 22` |
 | `SMMVATACREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) |  |
+| `VATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EMFLINEREF` | [`LG_XXX_XX_EMFLINE`](13-muhasebe.md#lg_xxx_xx_emfline) | * |
 
 **İndeksler:** `CARDREF` + `DATE_` + `HOUR_` + `MINUTE_` + `FICHENO`; `CARDREF` + `FICHENO`; `TRANSREF`; `SIGN`; `ACCFICHEREF`; `SITEID` + `ORGLOGICREF`
 

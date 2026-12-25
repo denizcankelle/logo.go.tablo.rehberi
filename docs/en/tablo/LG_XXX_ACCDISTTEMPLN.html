@@ -28,6 +28,12 @@
 <tr><td><code>LINENR</code></td><td>Line number *</td><td>smallint</td></tr>
 <tr><td><code>LINEEXP</code></td><td>Line description *</td><td>varchar</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DISTTEMPREF</code></td><td><a href="LG_XXX_DISTTEMP.html"><code>LG_XXX_DISTTEMP</code></a></td><td>*</td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td>*</td></tr>
+</tbody></table>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_accdisttempln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>

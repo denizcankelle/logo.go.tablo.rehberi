@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_XX_CLFLINE</code> table</h1>
 <p>Customer/vendor account transactions. Part of the Customer/vendor account module in the Logo GO database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_CLFLINE</code>.</p>
+<p><a href="#sorgular">Ready queries that use this table: 7</a></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
@@ -163,7 +164,22 @@
 <tr><td><code>POINTCOMMCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
 <tr><td><code>POINTCOMMACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
 <tr><td><code>CLPRJREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+<tr><td><code>POSCOMMCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td><a href="LG_XXX_XX_INVEXIMINFO.html"><code>LG_XXX_XX_INVEXIMINFO</code></a></td><td>*</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>SALESMANREF</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td>*</td></tr>
+<tr><td><code>BANKACCREF</code></td><td><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td><a href="LG_XXX_XX_EMFLINE.html"><code>LG_XXX_XX_EMFLINE</code></a></td><td>*</td></tr>
+<tr><td><code>VATDEDUCTACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>VATDEDUCTOTHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>VATDEDUCTCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>VATDEDUCTOTHCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Customer/vendor%20aging">Customer/vendor aging</a></li><li><a href="../?g=sorgular&amp;q=Overdue%20receivables">Overdue receivables</a></li><li><a href="../?g=sorgular&amp;q=Customer/vendor%20balances">Customer/vendor balances</a></li><li><a href="../?g=sorgular&amp;q=Customer/vendor%20account%20statement">Customer/vendor account statement</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-cari-bakiye.html">Logo GO: account balance SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-cari-ekstre.html">Logo GO: account statement SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-vadesi-gecen-alacaklar.html">Logo GO: overdue receivables SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_XX_DISCPAYTRANS.html"><code>LG_XXX_XX_DISCPAYTRANS</code></a></p>
 <h2>Indexes</h2>

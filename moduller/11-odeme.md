@@ -243,6 +243,12 @@ Banka geri ödeme planı satırları *
 | `FORMULA2` | varchar |  | Formül 2 * |
 | `FORMULA3` | varchar |  | Formül 3 * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `REPAYPLANREF` | [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | * |
+
 **İndeksler:** `REPAYPLANREF` + `LINENO_`
 
 

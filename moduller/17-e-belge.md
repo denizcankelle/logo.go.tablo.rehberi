@@ -128,6 +128,13 @@ e-Fatura ve e-İrsaliye detayları *
 | `ESURAPORID` | varchar |  | ESÜ rapor kimliği * |
 | `ESURAPORIDDATE` | datetime |  | ESÜ rapor tarihi * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+
 **İndeksler:** `INVOICEREF`; `STFREF`; `ORDFCREF`
 
 
@@ -215,6 +222,13 @@ e-Arşiv fatura detayları
 | `ESURAPORID` | varchar |  | ESÜ rapor kimliği * |
 | `ESURAPORIDDATE` | datetime |  | ESÜ rapor tarihi * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+
 **İndeksler:** `INVOICEREF`; `STFREF`; `ORDFCREF`
 
 
@@ -255,6 +269,13 @@ e-Müstahsil makbuzu detayları *
 | `RESPONSECODE` | smallint |  | Yanıt kodu * |
 | `RESPONSESTATUS` | smallint |  | Yanıt durumu * |
 | `STATUSDESC` | varchar |  | Durum açıklaması * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
 
 **İndeksler:** `INVOICEREF`; `STFREF`
 
@@ -428,6 +449,12 @@ e-Defter belge detayları
 | `MODULENR` | smallint |  | Modül numarası * |
 | `SOURCEFREF` | int |  | Tanımlanmış modülde fiş referansı * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `EMFLINEREF` | [`LG_XXX_XX_EMFLINE`](13-muhasebe.md#lg_xxx_xx_emfline) | * |
+
 **İndeksler:** `EMFICHEREF`; `EMFLINEREF`; `MODULENR` + `SOURCEFREF`; `EMFICHEREF` + `EMFLINEREF` + `MODULENR` + `SOURCEFREF`; `LOGICALREF` + `EMFICHEREF` + `DOCUMENTTYPE` + `EXPLAIN` + `DOCUMENTNR` + `DOCUMENTDATE` + `PAYTYPE` + `NOPAYMENT` + `UNDOCUMENTED` + `SOURCEFREF` + `MODULENR` + `EMFLINEREF`
 
 
@@ -521,6 +548,14 @@ GİB defter beyan fişi satırları *
 | `PERIODICITY` | smallint |  | Dönemsellik * |
 | `PARENTPERCTYGIBID` | varchar |  | Üst dönemsellik kaydının GİB kimliği * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `VATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](14-sabit-kiymet.md#lg_xxx_faregist) | * |
+
 
 ## LG_XXX_XX_EINVOICELOG
 
@@ -547,6 +582,13 @@ e-Fatura eşleştirme kayıtları *
 | `ERRORTYP` | smallint |  | Hata türü * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
 
 **İndeksler:** `INVFCNO`; `ITEMCODE`
 

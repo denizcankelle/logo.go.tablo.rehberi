@@ -196,6 +196,33 @@
 <tr><td><code>PURCHOFFCAPTION</code></td><td>Purchase quotation title *</td><td>varchar</td></tr>
 </tbody></table>
 <p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>*</td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td>*</td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>*</td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>VATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>VATCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>PRCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>PRVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>PRVATCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td>*</td></tr>
+<tr><td><code>USREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td>*</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td>*</td></tr>
+<tr><td><code>SALESMANREF</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td>*</td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td>*</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td><a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a></td><td>*</td></tr>
+<tr><td><code>VARIANTREF</code></td><td><a href="LG_XXX_VARIANT.html"><code>LG_XXX_VARIANT</code></a></td><td>*</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>CAMPPAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td>*</td></tr>
+<tr><td><code>FAREGREF</code></td><td><a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td><a href="LG_XXX_ADDTAX.html"><code>LG_XXX_ADDTAX</code></a></td><td>*</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <p>ORDFICHEREF + PURCHOFFNR + LINENO_; ORDFICHEREF + PURCHOFFNR + PREVLINEREF + PREVLINENO; FCTYP + ORDFICHEREF + PURCHOFFNR + DEMTRANSREF; FCTYP + ORDFICHEREF + PURCHOFFNR + OFFTRANSREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/05-siparis-ve-talep.md#lg_xxx_purchofferln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

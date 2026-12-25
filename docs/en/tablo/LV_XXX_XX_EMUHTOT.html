@@ -18,6 +18,7 @@
 <h1><code>LV_XXX_XX_EMUHTOT</code> table</h1>
 <p>Monthly debit and credit totals of G/L accounts; the trial balance is read from this view. Part of the LV Views module in the Logo GO database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_EMUHTOT</code>.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record reference ‡</td><td>int</td></tr>
@@ -42,6 +43,8 @@
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Trial%20balance">Trial balance</a></li></ul>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_emuhtot">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>

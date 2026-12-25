@@ -287,6 +287,13 @@ Müstahsil makbuzu kesinti parametreleri *
 | `LINENR` | smallint |  | Satır numarası * |
 | `STFREF` | int |  | Malzeme fişi referansı * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+
 **İndeksler:** `INVOICEREF`
 
 
@@ -368,5 +375,11 @@ Taksitli satış kefilleri *
 | `BANKACCOUNTS` | varchar |  | Banka hesabı * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `FICHEREF` + `FICHETYPE` + `GUARANTORNR`

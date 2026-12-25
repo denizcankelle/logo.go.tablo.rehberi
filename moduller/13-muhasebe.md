@@ -346,6 +346,12 @@ Muhasebe hesabı şablonları *
 | `LASTCODE` | varchar |  | Son kod * |
 | `USECARDCODE` | smallint |  | Kart kodunu kullan * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
+
 **İndeksler:** `TRCODE` + `TYP`
 
 
@@ -378,6 +384,12 @@ Muhasebe dağıtım şablonları *
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
+
 **İndeksler:** `ACCOUNTREF` + `CODE`; `ACCOUNTREF` + `NAME`; `ACCOUNTREF` + `BEGDATE` + `ENDDATE`; `ACCOUNTREF` + `ACTIVE` + `CODE`; `ACCOUNTREF` + `ACTIVE` + `NAME`
 
 
@@ -398,6 +410,14 @@ Muhasebe dağıtım şablonu satırları *
 | `DISTFACT` | float |  | Dağıtım Katsayısı * |
 | `LINENR` | smallint |  | Satır Numarası * |
 | `LINEEXP` | varchar |  | Satır Açıklaması * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](02-birim-ve-varyant.md#lg_xxx_disttemp) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
 
 
 ## LG_XXX_XX_ACCDISTDETLN
@@ -440,6 +460,15 @@ Muhasebe fişi satırlarının dağıtım detayları ‡
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
+| `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](02-birim-ve-varyant.md#lg_xxx_disttemp) | * |
+
 **İndeksler:** `PREVLINEREF`; `CENTERREF` + `DATE_` + `TSIGN`; `PROJECTREF` + `DATE_` + `TSIGN`
 
 
@@ -459,6 +488,12 @@ Muhasebe satırlarının enflasyon düzeltme katsayıları *
 | `LINEREF` | int |  | Emfline referansı * |
 | `FICHEDATE` | datetime |  | Fiş tarihi * |
 | `COEFARR0` … `COEFARR13` | float |  | Enflasyon Katsayısı (14 alan) * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
 
 **İndeksler:** `FICHEREF` + `LINEREF`
 
@@ -564,6 +599,12 @@ Mali tablo satırlarına bağlı hesaplar *
 | `TBLTYP` | smallint |  | Tablo türü * |
 | `ACCOUNTREF` | int |  | Genel Muhasebe Hesabı referansı * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
+
 
 ## LG_XXX_XX_PREACCDISTDETLINE
 
@@ -596,6 +637,14 @@ Muhasebeleştirme öncesi dağıtım detayları *
 | `MADDTAXLNREF` | int |  | Çoklu ek vergi satırı referansı * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `CENTERREF` | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
+| `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](02-birim-ve-varyant.md#lg_xxx_disttemp) | * |
 
 **İndeksler:** `FICHEREF` + `PREVLINEREF` + `PREVLINETYPE`
 
@@ -696,6 +745,8 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `EXENDACCREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) |  |
 | `YHACCREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) |  |
 | `INACCREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | * |
 
 **İndeksler:** `FICHEREF`; `LINEREF`
 
@@ -718,6 +769,12 @@ Yansıtma ve muhasebe fişi bağlantıları *
 | `BEGDATE` | datetime |  | Başlangıç Tarihi * |
 | `ENDDATE` | datetime |  | Bitiş Tarihi * |
 | `DEPARTMENT` | smallint |  | Bölüm * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](#lg_xxx_xx_emfiche) | * |
 
 **İndeksler:** `ACCFICHEREF` + `FICHETYPE`
 
@@ -752,6 +809,12 @@ Muhasebe hesabı ve alt hesap eşleşmeleri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ACCOUNTREF` | int |  | Genel Muhasebe Hesabı referansı |
 | `SUBACCOUNTREF` | int |  | Alt hesap referansı * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
 
 **İndeksler:** `ACCOUNTREF`; `ACCOUNTREF` + `SUBACCOUNTREF`
 

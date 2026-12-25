@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_XX_EMFLINE</code> table</h1>
 <p>G/L slip lines. Part of the General Ledger module in the Logo GO database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_EMFLINE</code>.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number ‡</td><td>int</td></tr>
@@ -63,6 +64,10 @@
 <tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>
 <tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Monthly%20G/L%20account%20activity">Monthly G/L account activity</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-mizan.html">Logo GO: trial balance query</a></li></ul>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_EBOOKDETAILDOC.html"><code>LG_XXX_XX_EBOOKDETAILDOC</code></a></p>
 <h2>Indexes</h2>
 <p>KEBIRCODE + DATE_ + SIGN + ACCOUNTCODE; CENTERREF + DATE_ + SIGN; ACCFICHEREF + LINENO_; ACCOUNTREF + DATE_ + SIGN</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_xx_emfline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

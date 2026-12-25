@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_BNCARD</code> tablosu</h1>
 <p>Banka kartları. Logo GO veritabanında, Banka ve Kredi modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_BNCARD</code> olur.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
@@ -46,8 +47,10 @@
 <tr><td><code>DISTRICT</code></td><td>Semt *</td><td>varchar (21)</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Banka%20hesap%20bakiyeleri">Banka hesap bakiyeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-go-banka-bakiyeleri.html">Logo GO banka bakiyesi SQL sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a>, <a href="LG_XXX_XX_BNFICHE.html"><code>LG_XXX_XX_BNFICHE</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a></p>
+<p><a href="LG_XXX_BANKACC.html"><code>LG_XXX_BANKACC</code></a>, <a href="LG_XXX_XX_BNFICHE.html"><code>LG_XXX_XX_BNFICHE</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="L_BNBRANCH.html"><code>L_BNBRANCH</code></a>, <a href="LG_XXX_XX_COLLATRLCARD.html"><code>LG_XXX_XX_COLLATRLCARD</code></a>, <a href="LG_XXX_XX_COLLATRLTRAN.html"><code>LG_XXX_XX_COLLATRLTRAN</code></a></p>
 <h2>İndeksler</h2>
 <p>CODE (tekil); DEFINITION_ + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/10-banka.md#lg_xxx_bncard">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

@@ -196,6 +196,12 @@ Periods in which depreciation is suspended *
 | `STOPFORTAX` | smallint |  | Suspend for tax * |
 | `LINENO_` | smallint |  | Line number * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAREGREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
+
 ## LG_XXX_FATRANS
 
 Fixed asset custody transactions *
@@ -234,6 +240,14 @@ Fixed asset custody transactions *
 | `PROJECTREF` | int |  | Project reference * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERREF` | [`LH_XXX_PERSON`](26-bordro.md#lh_xxx_person) | * |
+| `FAREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
 
 ## LG_XXX_FAEXPENSE
 
@@ -274,6 +288,13 @@ Fixed asset new value records *
 | `NEWREPORTNET` | float |  | New value (RC) * |
 | `DEPTABTYP` | smallint |  | Depreciation table type * |
 | `LINEEXP` | varchar |  | Line description * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAREGREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
 
 ## L_FAREGEXPC
 

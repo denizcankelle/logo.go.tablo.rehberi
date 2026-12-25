@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_INVDEF</code> table</h1>
 <p>Warehouse-level parameters of the material (minimum, maximum, safety stock). Part of the Material Management module in the Logo GO database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_INVDEF</code>.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number *</td><td>int</td></tr>
@@ -40,6 +41,8 @@
 <tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
 <tr><td><code>LOCATIONREF</code></td><td><a href="LG_XXX_LOCATION.html"><code>LG_XXX_LOCATION</code></a></td><td></td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Stock%20below%20level">Stock below level</a></li></ul>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_invdef">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>

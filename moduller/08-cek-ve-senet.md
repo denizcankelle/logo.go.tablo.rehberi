@@ -230,3 +230,9 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CRE
 | `REPORTRATE` | float |  | RD Kuru * |
 | `REPORTNET` | float |  | RD Tutarı * |
 | `DEVIR` | smallint |  | Devir * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BNACCREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) | * |

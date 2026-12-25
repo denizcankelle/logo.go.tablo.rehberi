@@ -267,6 +267,13 @@ Receipt information from payment recording devices (ÖKC, fiscal cash register) 
 | `LINENR` | smallint |  | Line number * |
 | `STFREF` | int |  | Material slip reference * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+
 ## LG_XXX_XX_INSTALCARD
 
 Installment cards *
@@ -338,3 +345,9 @@ Installment sale guarantors *
 | `BANKACCOUNTS` | varchar |  | Bank account * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |

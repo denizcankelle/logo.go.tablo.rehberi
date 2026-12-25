@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_XX_STLINE</code> table</h1>
 <p>Material transactions; lines of invoices, delivery notes and material slips. Part of the Material Management module in the Logo GO database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_STLINE</code>.</p>
+<p><a href="#sorgular">Ready queries that use this table: 12</a></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
@@ -379,9 +380,41 @@
 <tr><td><code>PURCHCENTREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
 <tr><td><code>ADDTAXACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
 <tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+<tr><td><code>ADDTAXCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXCOSACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>COSTDIFFACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>COSTDIFFCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td><a href="LG_XXX_XX_INVEXIMINFO.html"><code>LG_XXX_XX_INVEXIMINFO</code></a></td><td>*</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td><a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a></td><td>*</td></tr>
+<tr><td><code>EXADDTAXAREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>EXADDTAXCREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>OTHRADDTAXAREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>OTHRADDTAXCREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>VARIANTREF</code></td><td><a href="LG_XXX_VARIANT.html"><code>LG_XXX_VARIANT</code></a></td><td>*</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>REFLACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>REFLOTHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>CAMPPAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td>*</td></tr>
+<tr><td><code>FAPROFITACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>FALOSSACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>KKEGACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>EXPRACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>EXPRCNTRREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>KKEGVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXVATCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>TAXFREECNTRREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>TAXFREEACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>CANCELLEDINVREF2</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td>*</td></tr>
+<tr><td><code>CANCELLEDINVREF1</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td>*</td></tr>
+<tr><td><code>CANCELLEDINVREF4</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td>*</td></tr>
+<tr><td><code>CANCELLEDINVREF3</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td>*</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Profitability%20by%20material">Profitability by material</a></li><li><a href="../?g=sorgular&amp;q=VAT%20list">VAT list</a></li><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="../?g=sorgular&amp;q=Monthly%20sales">Monthly sales</a></li><li><a href="../?g=sorgular&amp;q=Revenue%20by%20customer">Revenue by customer</a></li><li><a href="../?g=sorgular&amp;q=Best%20selling%20materials">Best-selling materials</a></li><li><a href="../?g=sorgular&amp;q=Inventory%20turnover">Inventory turnover</a></li><li><a href="../?g=sorgular&amp;q=Purchasing%20performance">Purchasing performance</a></li><li><a href="../?g=sorgular&amp;q=VAT%20check">VAT check</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-aylik-satis.html">Logo GO: monthly sales SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-hareketsiz-stok.html">Logo GO: slow-moving stock SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-kdv-listesi.html">Logo GO: VAT list SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
-<p><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a></p>
+<p><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a>, <a href="LG_XXX_XX_COSTDISTPEG.html"><code>LG_XXX_XX_COSTDISTPEG</code></a></p>
 <h2>Indexes</h2>
 <p>DATE_ + FTIME + IOCODE + STOCKREF + SOURCEINDEX; ORDTRANSREF; STFICHEREF + STFICHELNNO; INVOICEREF + INVOICELNNO; CLIENTREF + DATE_ + FTIME; SOURCELINK; STOCKREF + CLIENTREF + DATE_ + FTIME; SALESMANREF + STOCKREF + DATE_ + FTIME; UOMREF; STFICHEREF + PREVLINEREF + PREVLINENO; SITEID + ORGLOGICREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_xx_stline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

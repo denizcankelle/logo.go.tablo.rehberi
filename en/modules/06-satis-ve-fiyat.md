@@ -444,6 +444,9 @@ Campaign lines *
 | `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme.md#lg_xxx_payplans) | * |
 
 ## LG_XXX_SLSMAN
 
@@ -519,6 +522,8 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 |---|---|---|
 | `LOGICALREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) |  |
 | `LOGICALREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) |  |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_SLSCLREL
 
@@ -540,6 +545,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 |---|---|---|
 | `LOGICALREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) |  |
 | `LOGICALREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) |  |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) | * |
 
 ## LG_XXX_TARGETS
 
@@ -610,3 +616,9 @@ Links between trading groups and payment plans *
 | `LINENR` | smallint |  | Line number * |
 | `TRDGRPREF` | int |  | Trading group reference * |
 | `PAYPLANREF` | int |  | Payment plan reference * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PAYPLANREF` | [`LG_XXX_PAYPLANS`](11-odeme.md#lg_xxx_payplans) | * |

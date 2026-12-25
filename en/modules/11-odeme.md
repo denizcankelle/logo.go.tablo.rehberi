@@ -221,6 +221,12 @@ Bank repayment plan lines *
 | `FORMULA2` | varchar |  | Formula 2 * |
 | `FORMULA3` | varchar |  | Formula 3 * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `REPAYPLANREF` | [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | * |
+
 ## LG_XXX_XX_EXCDIFFTRANS
 
 Exchange difference transactions *

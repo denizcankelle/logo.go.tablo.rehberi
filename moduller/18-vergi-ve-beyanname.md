@@ -99,6 +99,12 @@ Karta bağlı birden fazla ek vergi *
 | `CARDREF` | int |  | Kart Referansı * |
 | `ADDTAXREF` | int |  | Ek Vergi Referansı * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](#lg_xxx_addtax) | * |
+
 
 ## LG_XXX_XX_MULTIADDTAXLN
 
@@ -137,6 +143,18 @@ Fiş satırlarının ek vergi detayları *
 | `ADDTAXDISCAMOUNTX` | float |  | Ek vergi indirim tutarı (ek döviz) * |
 | `EXADDTAXAMNTX` | float |  | İstisna ek vergi tutarı (ek döviz) * |
 | `EXADDTAXCONVFX` | float |  | İstisna ek vergi çevrim katsayısı (ek döviz) * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](#lg_xxx_addtax) | * |
+| `ADDTAXACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `ADDTAXCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXADDTAXAREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EXADDTAXCREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `OTHRADDTAXAREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `OTHRADDTAXCREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 
 ## LG_XXX_DEDUCTLIMITS
@@ -430,6 +448,12 @@ Beyanname satırlarına bağlı hesaplar *
 | `FIELDNR` | smallint |  | Alan numarası * |
 | `ISSUBACC` | smallint |  | Alt hesap mı * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+
 
 ## L_TAXOFFICE
 
@@ -497,3 +521,11 @@ KDV iadesi alış/satış eşleşmeleri *
 | `VIDENNUMBER` | varchar |  | Araç şasi numarası * |
 | `TOTALBASEDSLP` | float |  | Dayanak fiş toplamı * |
 | `TOTALVATBASEDSLP` | float |  | Dayanak fiş KDV toplamı * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |

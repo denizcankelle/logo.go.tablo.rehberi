@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_XX_EMFLINE</code> tablosu</h1>
 <p>Muhasebe fişi satırları. Logo GO veritabanında, Genel Muhasebe modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_EMFLINE</code> olur.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası ‡</td><td>int</td></tr>
@@ -63,6 +64,10 @@
 <tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>
 <tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Muhasebe%20hesaplar%C4%B1n%C4%B1n%20ayl%C4%B1k%20hareketi">Muhasebe hesaplarının aylık hareketi</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-go-mizan.html">Logo GO mizan sorgusu</a></li></ul>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_EBOOKDETAILDOC.html"><code>LG_XXX_XX_EBOOKDETAILDOC</code></a></p>
 <h2>İndeksler</h2>
 <p>KEBIRCODE + DATE_ + SIGN + ACCOUNTCODE; CENTERREF + DATE_ + SIGN; ACCFICHEREF + LINENO_; ACCOUNTREF + DATE_ + SIGN</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/13-muhasebe.md#lg_xxx_xx_emfline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
