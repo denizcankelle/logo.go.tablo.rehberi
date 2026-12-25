@@ -76,7 +76,9 @@ Details: [differences between GO and Tiger](guide/differences-from-tiger.md)
 
 Other guides: [Logo Tiger](https://github.com/denizcankelle/tiger.tablo.rehberi), [Netsis](https://github.com/denizcankelle/netsis.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
 
-Search several programs at once and compare tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
+Search all programs at once and compare tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
+
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
 
 ## Reading notes
 
