@@ -193,10 +193,10 @@ Additional farmer receipt information ‡
 | `EK2PER` | float |  | Additional deduction 2 rate (%) * |
 | `EK1` | float |  | Additional deduction 1 amount * |
 | `EK2` | float |  | Additional deduction 2 amount * |
-| `EK1ACCREF` | int |  | Additional deduction 1 G/L account code * |
-| `EK2ACCREF` | int |  | Additional deduction 2 G/L account code * |
-| `EK1CREF` | int |  | Additional deduction 1 cost center code * |
-| `EK2CREF` | int |  | Additional deduction 2 cost center code * |
+| `EK1ACCREF` | int |  | Ledger account reference for extra 1 * |
+| `EK2ACCREF` | int |  | Ledger account reference for extra 2 * |
+| `EK1CREF` | int |  | Cost centre reference for extra 1 * |
+| `EK2CREF` | int |  | Cost centre reference for extra 2 * |
 
 **Related tables**
 

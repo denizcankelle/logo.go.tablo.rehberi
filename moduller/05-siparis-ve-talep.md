@@ -172,7 +172,7 @@ Sipariş fişi satırları
 | `DUEDATE` | datetime |  | Teslimat Tarihi |
 | `PRCURR` | smallint |  | Fiyatlandırma dövizi kuru |
 | `PRPRICE` | float |  | Fiyat (Fiyatlandırma dövizi) * |
-| `REPORTRATE` | float |  | Fiyat (Raporlama dövizi) * |
+| `REPORTRATE` | float |  | Raporlama dövizi kuru * |
 | `BILLEDITEM` | int |  | Faturalanacak Malzeme * |
 | `PAYDEFREF` | int |  | Ödeme Planı Referansı * |
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı * |
@@ -362,7 +362,7 @@ Talep fişi satırları *
 | `CLIENTREF` | int |  | Müşteri Kartı referansı * |
 | `AMOUNT` | float |  | Tutar * |
 | `MEETAMNT` | float |  | Sevkedilen Miktar * |
-| `CANCAMOUNT` | float |  | Birim seti log. referansı * |
+| `CANCAMOUNT` | float |  | İptal edilen miktar * |
 | `UOMREF` | int |  | Birim seti log. referansı * |
 | `USREF` | int |  | Birim seti log. referansı * |
 | `UINFO1` … `UINFO8` | float |  | Çevrim Katsayısı (8 alan) * |

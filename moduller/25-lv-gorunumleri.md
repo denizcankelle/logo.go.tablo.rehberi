@@ -1720,12 +1720,12 @@ Siparişlerin malzeme satırları; bağlı kart ve fiş alanlarıyla birlikte �
 | `ORFLINE_OUTPUT_PRICE` | float |  | Sipariş satırı: Fiyat (çıkışlarda) ‡ |
 | `ORFLINE_INPUT_TOTAL` | float |  | Sipariş satırı: Toplam (girişlerde) ‡ |
 | `ORFLINE_OUTPUT_TOTAL` | float |  | Sipariş satırı: Toplam (çıkışlarda) ‡ |
-| `ORFLINE_PRCURR` | smallint |  | Sipariş satırı: Fiyatlandırma dövizi kuru ‡ |
+| `ORFLINE_PRCURR` | smallint |  | Sipariş satırı: Fiyatlandırma dövizi türü ‡ |
 | `ORFLINE_INPUT_PRPRICE` | float |  | Sipariş satırı: Fiyat (Fiyatlandırma dövizi) (girişlerde) ‡ |
 | `ORFLINE_OUTPUT_PRPRICE` | float |  | Sipariş satırı: Fiyat (Fiyatlandırma dövizi) (çıkışlarda) ‡ |
 | `ORFLINE_TRCURR` | smallint |  | Sipariş satırı: İD Türü ‡ |
 | `ORFLINE_TRRATE` | float |  | Sipariş satırı: İşlem dövizi kuru ‡ |
-| `ORFLINE_REPORTRATE` | float |  | Sipariş satırı: Fiyat (Raporlama dövizi) ‡ |
+| `ORFLINE_REPORTRATE` | float |  | Sipariş satırı: Raporlama dövizi kuru ‡ |
 | `ORFLINE_INPUT_DISTCOST` | float |  | Sipariş satırı: Satıra Dağıtılan Maliyet (Karma Koli) (girişlerde) ‡ |
 | `ORFLINE_OUTPUT_DISTCOST` | float |  | Sipariş satırı: Satıra Dağıtılan Maliyet (Karma Koli) (çıkışlarda) ‡ |
 | `ORFLINE_INPUT_DISTDISC` | float |  | Sipariş satırı: Satıra Dağıtılan İndirim (Karma Koli) (girişlerde) ‡ |
@@ -1880,12 +1880,12 @@ Siparişlerin hizmet satırları; bağlı kart ve fiş alanlarıyla birlikte ‡
 | `ORFLINE_OUTPUT_PRICE` | float |  | Sipariş satırı: Fiyat (çıkışlarda) ‡ |
 | `ORFLINE_INPUT_TOTAL` | float |  | Sipariş satırı: Toplam (girişlerde) ‡ |
 | `ORFLINE_OUTPUT_TOTAL` | float |  | Sipariş satırı: Toplam (çıkışlarda) ‡ |
-| `ORFLINE_PRCURR` | smallint |  | Sipariş satırı: Fiyatlandırma dövizi kuru ‡ |
+| `ORFLINE_PRCURR` | smallint |  | Sipariş satırı: Fiyatlandırma dövizi türü ‡ |
 | `ORFLINE_INPUT_PRPRICE` | float |  | Sipariş satırı: Fiyat (Fiyatlandırma dövizi) (girişlerde) ‡ |
 | `ORFLINE_OUTPUT_PRPRICE` | float |  | Sipariş satırı: Fiyat (Fiyatlandırma dövizi) (çıkışlarda) ‡ |
 | `ORFLINE_TRCURR` | smallint |  | Sipariş satırı: İD Türü ‡ |
 | `ORFLINE_TRRATE` | float |  | Sipariş satırı: İşlem dövizi kuru ‡ |
-| `ORFLINE_REPORTRATE` | float |  | Sipariş satırı: Fiyat (Raporlama dövizi) ‡ |
+| `ORFLINE_REPORTRATE` | float |  | Sipariş satırı: Raporlama dövizi kuru ‡ |
 | `ORFLINE_INPUT_DISTCOST` | float |  | Sipariş satırı: Satıra Dağıtılan Maliyet (Karma Koli) (girişlerde) ‡ |
 | `ORFLINE_OUTPUT_DISTCOST` | float |  | Sipariş satırı: Satıra Dağıtılan Maliyet (Karma Koli) (çıkışlarda) ‡ |
 | `ORFLINE_INPUT_DISTDISC` | float |  | Sipariş satırı: Satıra Dağıtılan İndirim (Karma Koli) (girişlerde) ‡ |

@@ -195,7 +195,7 @@ Kasa işlemlerinin muhasebe dağıtım detayları *
 | `LINENR` | smallint |  | Satır Numarası * |
 | `CSDISTTEMPLINE` | smallint |  | Kasa hesabı (0: Karşı hesap; 1: Kasa) * |
 | `ACCREF` | int |  | Muhasebe hesabı referansı * |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `CENTERREF` | int |  | Masraf merkezi referansı * |
 | `PROJECTREF` | int |  | Proje referansı * |
 | `DISTRATE` | float |  | Dağıtım Oranı * |
 | `DATE_` | datetime |  | Tarih * |

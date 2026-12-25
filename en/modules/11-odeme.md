@@ -32,7 +32,7 @@ Payment/collection transactions and debt closing information
 | `TOTAL` | float |  | Total |
 | `PAID` | float |  | Amount paid |
 | `EARLYINTRATE` | float |  | Early payment interest * |
-| `LATELYINTRATE` | float |  | Late payment * |
+| `LATELYINTRATE` | float |  | Late payment interest * |
 | `CROSSREF` | int |  | Closed transaction reference |
 | `PAIDINCASH` | smallint |  | Paid |
 | `CANCELLED` | smallint |  | Canceled |
@@ -47,7 +47,7 @@ Payment/collection transactions and debt closing information
 | `CROSSTOTAL` | float |  | Closed transaction total * |
 | `DISCFLAG` | smallint |  | Discount line (yes / no) * |
 | `WFSTATUS` | int |  | Not in use * |
-| `CLOSINGRATE` | float |  | Debt tracking currency type * |
+| `CLOSINGRATE` | float |  | Debt tracking exchange rate * |
 | `DISCDUEDATE` | datetime |  | Not in use * |
 | `OPSTAT` | smallint |  | Transaction status * |
 | `INFIDX` | float |  | Inflation index * |
@@ -56,12 +56,12 @@ Payment/collection transactions and debt closing information
 | `LASTSENDREMLEV` | int |  | Sending level * |
 | `POINTTRANS` | smallint |  | Points transaction * |
 | `BANKPAYDATE` | datetime |  | Repayment date (bank) * |
-| `POSCOMSN` | float |  | Service * |
-| `POINTCOMSN` | float |  | Commission * |
+| `POSCOMSN` | float |  | POS service commission * |
+| `POINTCOMSN` | float |  | Points commission * |
 | `BANKACCREF` | int |  | Bank account reference |
 | `PAYMENTTYPE` | smallint |  | Payment type (0: No action; 1: Cash; 2: Check; 3: Promissory note; 4: Credit card; 5: Store card) * |
 | `CASHACCREF` | int |  | Cash desk reference * |
-| `TRNET` | float |  | Material slip reference * |
+| `TRNET` | float |  | Net amount in transaction currency * |
 | `REPAYPLANREF` | int |  | Repayment plan reference * |
 | `DUEDIFFCOMSN` | float |  | Late charge * |
 | `CALCTYPE` | smallint |  | Amount calculation * |

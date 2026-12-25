@@ -609,7 +609,7 @@ Material transactions; lines of invoices, delivery notes and material slips
 | `DEMPEGGEDAMNT` | float |  | Quantity used in demand fulfillment |
 | `STDUNITCOST` | float |  | Standard material cost |
 | `STDRPUNITCOST` | float |  | Standard material cost (RC) |
-| `COSTDIFFACCREF` | int |  | Contains a detailed description |
+| `COSTDIFFACCREF` | int |  | Ledger account reference for the cost difference |
 | `COSTDIFFCENREF` | int |  | Cost difference cost center reference |
 | `TEXTINC` | smallint |  | Contains a detailed description |
 | `ADDTAXDISCAMOUNT` | float |  | Additional tax discount amount |

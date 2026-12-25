@@ -393,7 +393,7 @@ Muhasebe dağıtım şablonu satırları *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası * |
 | `DISTTEMPREF` | int |  | Hesap Dağıtım Şablonu LOGICALREF * |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `CENTERREF` | int |  | Masraf merkezi referansı * |
 | `PROJECTREF` | int |  | Proje referansı * |
 | `DISTFACT` | float |  | Dağıtım Katsayısı * |
 | `LINENR` | smallint |  | Satır Numarası * |
@@ -415,7 +415,7 @@ Muhasebe fişi satırlarının dağıtım detayları ‡
 | `LINENR` | smallint |  | Satır Numarası * |
 | `ACCOUNTREF` | int |  | Muhasebe hesabı referansı * |
 | `PREVLINEREF` | int |  | Proje referansı ‡ |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `CENTERREF` | int |  | Masraf merkezi referansı * |
 | `PROJECTREF` | int |  | Proje referansı ‡ |
 | `BRANCH` | smallint |  | İşyeri * |
 | `DISTRATE` | float |  | Dağıtım Oranı ‡ |
@@ -457,7 +457,7 @@ Muhasebe satırlarının enflasyon düzeltme katsayıları *
 | `FICHEREF` | int |  | Emfiche referansı * |
 | `INVREF` | int |  | Fatura referansı * |
 | `LINEREF` | int |  | Emfline referansı * |
-| `FICHEDATE` | datetime |  | Hesap Fiş Türü * |
+| `FICHEDATE` | datetime |  | Fiş tarihi * |
 | `COEFARR0` … `COEFARR13` | float |  | Enflasyon Katsayısı (14 alan) * |
 
 **İndeksler:** `FICHEREF` + `LINEREF`

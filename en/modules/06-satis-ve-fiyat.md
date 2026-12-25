@@ -431,7 +431,7 @@ Campaign lines *
 | `PROMISCLASS` | smallint |  | Material class * |
 | `LINEEXP` | varchar | 31 | Line description * |
 | `ACCOUNTREF` | int |  | G/L account reference * |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `CENTERREF` | int |  | Cost center reference * |
 | `VARIANTREF` | int |  | Variant reference * |
 | `PAYDEFREF` | int |  | Payment plan reference * |
 

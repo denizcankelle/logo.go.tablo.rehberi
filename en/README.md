@@ -68,7 +68,7 @@ Details: [differences between GO and Tiger](guide/differences-from-tiger.md)
 - [Quick start: most used tables and codes](guide/tables.md)
 - [Ready-made reports](reports/README.md): 21 reports, including aging, stock, account statement, open orders, trial balance, inventory turnover, purchasing performance, VAT check and sales by salesperson
 - How to: [Logo GO: trial balance query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-mizan.html)
-- [Table relationships](guide/relations.md)
+- [Table relationships](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/logo-go.html))
 - [Common mistakes](guide/common-mistakes.md)
 - [Differences between GO and Tiger](guide/differences-from-tiger.md)
 - [Checking against your own database](guide/verification.md)

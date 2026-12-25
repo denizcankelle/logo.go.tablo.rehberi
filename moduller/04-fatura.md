@@ -205,10 +205,10 @@ Müstahsil makbuzu ek bilgileri ‡
 | `EK2PER` | float |  | Ek 2 Oran (%) * |
 | `EK1` | float |  | Ek 1 Tutar * |
 | `EK2` | float |  | Ek 2 Tutar * |
-| `EK1ACCREF` | int |  | Ek 1 Genel Muhasebe Hesap Kodu * |
-| `EK2ACCREF` | int |  | Ek 2 Genel Muhasebe Hesap Kodu * |
-| `EK1CREF` | int |  | Ek 1 Masraf Merkezi Kodu * |
-| `EK2CREF` | int |  | Ek 2 Masraf Merkezi Kodu * |
+| `EK1ACCREF` | int |  | Ek 1 muhasebe hesabı referansı * |
+| `EK2ACCREF` | int |  | Ek 2 muhasebe hesabı referansı * |
+| `EK1CREF` | int |  | Ek 1 masraf merkezi referansı * |
+| `EK2CREF` | int |  | Ek 2 masraf merkezi referansı * |
 
 **İlişkiler**
 

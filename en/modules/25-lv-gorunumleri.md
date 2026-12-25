@@ -1692,12 +1692,12 @@ Material lines of orders with fields from the linked cards and slips ‡
 | `ORFLINE_OUTPUT_PRICE` | float |  | Order line: price (issues) ‡ |
 | `ORFLINE_INPUT_TOTAL` | float |  | Order line: total (receipts) ‡ |
 | `ORFLINE_OUTPUT_TOTAL` | float |  | Order line: total (issues) ‡ |
-| `ORFLINE_PRCURR` | smallint |  | Order line: pricing currency exchange rate ‡ |
+| `ORFLINE_PRCURR` | smallint |  | Order line: pricing currency type ‡ |
 | `ORFLINE_INPUT_PRPRICE` | float |  | Order line: price (pricing currency) (receipts) ‡ |
 | `ORFLINE_OUTPUT_PRPRICE` | float |  | Order line: price (pricing currency) (issues) ‡ |
 | `ORFLINE_TRCURR` | smallint |  | Order line: TC type ‡ |
 | `ORFLINE_TRRATE` | float |  | Order line: transaction currency exchange rate ‡ |
-| `ORFLINE_REPORTRATE` | float |  | Order line: price (reporting currency) ‡ |
+| `ORFLINE_REPORTRATE` | float |  | Order line: reporting currency rate ‡ |
 | `ORFLINE_INPUT_DISTCOST` | float |  | Order line: cost distributed to the line (mixed package) (receipts) ‡ |
 | `ORFLINE_OUTPUT_DISTCOST` | float |  | Order line: cost distributed to the line (mixed package) (issues) ‡ |
 | `ORFLINE_INPUT_DISTDISC` | float |  | Order line: discount distributed to the line (mixed package) (receipts) ‡ |
@@ -1851,12 +1851,12 @@ Service lines of orders with fields from the linked cards and slips ‡
 | `ORFLINE_OUTPUT_PRICE` | float |  | Order line: price (issues) ‡ |
 | `ORFLINE_INPUT_TOTAL` | float |  | Order line: total (receipts) ‡ |
 | `ORFLINE_OUTPUT_TOTAL` | float |  | Order line: total (issues) ‡ |
-| `ORFLINE_PRCURR` | smallint |  | Order line: pricing currency exchange rate ‡ |
+| `ORFLINE_PRCURR` | smallint |  | Order line: pricing currency type ‡ |
 | `ORFLINE_INPUT_PRPRICE` | float |  | Order line: price (pricing currency) (receipts) ‡ |
 | `ORFLINE_OUTPUT_PRPRICE` | float |  | Order line: price (pricing currency) (issues) ‡ |
 | `ORFLINE_TRCURR` | smallint |  | Order line: TC type ‡ |
 | `ORFLINE_TRRATE` | float |  | Order line: transaction currency exchange rate ‡ |
-| `ORFLINE_REPORTRATE` | float |  | Order line: price (reporting currency) ‡ |
+| `ORFLINE_REPORTRATE` | float |  | Order line: reporting currency rate ‡ |
 | `ORFLINE_INPUT_DISTCOST` | float |  | Order line: cost distributed to the line (mixed package) (receipts) ‡ |
 | `ORFLINE_OUTPUT_DISTCOST` | float |  | Order line: cost distributed to the line (mixed package) (issues) ‡ |
 | `ORFLINE_INPUT_DISTDISC` | float |  | Order line: discount distributed to the line (mixed package) (receipts) ‡ |

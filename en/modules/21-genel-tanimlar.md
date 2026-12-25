@@ -219,7 +219,7 @@ Document numbering templates
 | `EFFSDATE` | datetime |  | Assignment start date * |
 | `EFFEDATE` | datetime |  | Assignment end date * |
 | `NUMFORM` | smallint |  | Number format numeric/text * |
-| `LASTASGND` | varchar |  | Last assignment date * |
+| `LASTASGND` | varchar |  | Last document number assigned * |
 | `SEGMENTS1_SEGSTART` | varchar |  | Range start * |
 | `SEGMENTS1_SEGEND` | varchar |  | Range end * |
 | `SEGMENTS1_SEGLEN` | smallint |  | Number of characters * |

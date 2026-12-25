@@ -463,7 +463,7 @@ Kampanya satırları *
 | `PROMISCLASS` | smallint |  | Malzeme Sınıfı * |
 | `LINEEXP` | varchar | 31 | Satır Açıklaması * |
 | `ACCOUNTREF` | int |  | Muhasebe hesabı referansı * |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `CENTERREF` | int |  | Masraf merkezi referansı * |
 | `VARIANTREF` | int |  | Varyant referansı * |
 | `PAYDEFREF` | int |  | Ödeme Planı Referansı * |
 

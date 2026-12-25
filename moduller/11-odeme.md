@@ -34,7 +34,7 @@
 | `TOTAL` | float |  | Toplam |
 | `PAID` | float |  | Ödenen tutar |
 | `EARLYINTRATE` | float |  | Erken ödeme faizi * |
-| `LATELYINTRATE` | float |  | Geç Ödeme * |
+| `LATELYINTRATE` | float |  | Geç ödeme faizi * |
 | `CROSSREF` | int |  | Kapanmış İşlem referansı |
 | `PAIDINCASH` | smallint |  | Ödenmiş |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
@@ -49,7 +49,7 @@
 | `CROSSTOTAL` | float |  | Kapanmış İşlem Toplamı * |
 | `DISCFLAG` | smallint |  | İndirim Satırı (Evet / Hayır) * |
 | `WFSTATUS` | int |  | Kullanımda Değil * |
-| `CLOSINGRATE` | float |  | Borç Takip Döviz Türü * |
+| `CLOSINGRATE` | float |  | Borç takip döviz kuru * |
 | `DISCDUEDATE` | datetime |  | Kullanımda Değil * |
 | `OPSTAT` | smallint |  | Hareket durumu * |
 | `INFIDX` | float |  | Enflasyon Endeksi * |
@@ -58,12 +58,12 @@
 | `LASTSENDREMLEV` | int |  | Gönderim seviyesi * |
 | `POINTTRANS` | smallint |  | Puan hareketi * |
 | `BANKPAYDATE` | datetime |  | Geri Ödeme Tarihi (Banka) * |
-| `POSCOMSN` | float |  | Hizmet * |
-| `POINTCOMSN` | float |  | Komisyon * |
+| `POSCOMSN` | float |  | POS hizmet komisyonu * |
+| `POINTCOMSN` | float |  | Puan komisyonu * |
 | `BANKACCREF` | int |  | Banka Hesabı referansı |
 | `PAYMENTTYPE` | smallint |  | Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı) * |
 | `CASHACCREF` | int |  | Kasa referansı * |
-| `TRNET` | float |  | Malzeme Fişleri Referansı * |
+| `TRNET` | float |  | İşlem dövizi net tutarı * |
 | `REPAYPLANREF` | int |  | Geri Ödeme Planları Referansı * |
 | `DUEDIFFCOMSN` | float |  | Vade Farkı * |
 | `CALCTYPE` | smallint |  | Tutar Hesabı * |
