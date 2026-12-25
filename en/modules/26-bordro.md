@@ -519,6 +519,15 @@ Employee job descriptions ‡
 
 Employee qualifications ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `POINT` | float |  | Current level of the employee ‡ |
+| `PARM1` | float |  | Current reading level ‡ |
+| `PARM2` | float |  | Current writing level ‡ |
+| `PARM3` | float |  | Current speaking level ‡ |
+
 ## LH_XXX_PERFIXR
 
 Fixed assets given to employees ‡
@@ -535,9 +544,35 @@ Timesheet calculation templates ‡
 
 Timesheet defaults ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `FIRMNR` | smallint |  | Company number ‡ |
+| `DATE_` | datetime |  | Date of the defaults ‡ |
+| `CODE` | varchar |  | Defaults code ‡ |
+| `EXP` | varchar |  | Description ‡ |
+| `CURRDATEOP` | smallint |  | How the exchange rate date is chosen ‡ |
+| `ACTIVE` | smallint |  | Whether it is in use ‡ |
+
 ## LH_XXX_PDEFLINE
 
 Timesheet default lines ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TYP` | smallint |  | Timesheet parameter type ‡ |
+| `NR` | smallint |  | Parameter number ‡ |
+| `INCLUDE` | smallint |  | Whether it is included in the calculation ‡ |
+| `CLCTYPE` | smallint |  | Calculation method ‡ |
+| `OPTYPE` | smallint |  | Payment type ‡ |
+| `AMOUNT` | varchar |  | Amount formula ‡ |
+| `COEFF` | varchar |  | Coefficient formula ‡ |
+| `DAY_` | varchar |  | Day formula ‡ |
+| `HOUR_` | varchar |  | Hour formula ‡ |
+| `BOSSPAY` | varchar |  | Employer share formula ‡ |
 
 ## LH_XXX_PAYPERD
 
@@ -551,17 +586,65 @@ Period payments ‡
 
 Loan definitions ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CODE` | varchar |  | Loan definition code ‡ |
+
 ## LH_XXX_PERLOAN
 
 Employee loan tracking records ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `FIRMNR` | smallint |  | Company number ‡ |
+| `DEPTNR` | smallint |  | Department number ‡ |
+| `LOCNR` | smallint |  | Division number ‡ |
+| `DUEDATE` | datetime |  | Due date ‡ |
+| `PAYTYPE` | smallint |  | Payment type ‡ |
+| `DEBIT` | float |  | Debit amount ‡ |
+| `CURRTYPE` | smallint |  | Currency type ‡ |
+| `NOTENUM` | smallint |  | Number of installments ‡ |
+| `NOTEAMOUNT` | float |  | Instalment amount ‡ |
+| `REQAMOUNT` | float |  | Requested amount ‡ |
+| `APPAMOUNT` | float |  | Approved amount ‡ |
+| `STATUS` | smallint |  | Loan status ‡ |
 
 ## LH_XXX_JOBDESC
 
 Job descriptions ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CODE` | varchar |  | Job description code ‡ |
+| `NAME` | varchar |  | Job description name ‡ |
+| `EXP` | varchar |  | Description ‡ |
+| `TYP` | smallint |  | Job description type ‡ |
+
 ## LH_XXX_JOBDLINE
 
 Job description lines ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TRTYP` | smallint |  | List the line belongs to ‡ |
+| `TYP` | smallint |  | Qualification type ‡ |
+| `GROUP_` | varchar |  | Qualification group ‡ |
+| `POINT` | float |  | Expected qualification value ‡ |
+| `WEIGHT` | float |  | Weight in the evaluation ‡ |
+| `PERFWEIGHT` | float |  | Weight in performance ‡ |
+| `IMPORTANT` | smallint |  | Importance of the qualification ‡ |
+| `RISC` | float |  | Risk value ‡ |
+| `FREQ` | smallint |  | Number of recurrences ‡ |
+| `PERFNOTE` | smallint |  | Full score ‡ |
+| `EXP` | varchar |  | Description ‡ |
 
 ## LH_XXX_POSJOBDL
 
@@ -571,6 +654,13 @@ Job descriptions of positions ‡
 
 Grade and step definitions ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CODE` | varchar |  | Grade and step code ‡ |
+| `EXP` | varchar |  | Description ‡ |
+
 ## LH_XXX_STAFF
 
 Staff position definitions ‡
@@ -579,25 +669,101 @@ Staff position definitions ‡
 
 Career plans ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CODE` | varchar |  | Career plan code ‡ |
+| `EXP` | varchar |  | Description ‡ |
+| `STATUS` | smallint |  | Plan status ‡ |
+| `VALID` | smallint |  | Whether the plan is valid ‡ |
+
 ## LH_XXX_PERFDEF
 
 Performance definitions ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TYP` | smallint |  | Definition type: criterion or award ‡ |
+| `CODE` | varchar |  | Definition code ‡ |
+| `NAME` | varchar |  | Definition name ‡ |
+| `GRPCODE` | varchar |  | Group code ‡ |
+| `GRADETYPE` | smallint |  | Evaluation type ‡ |
+| `VALIDDATE` | datetime |  | Validity date ‡ |
+| `EXP1` | varchar |  | Description ‡ |
 
 ## LH_XXX_PERFPERD
 
 Periodic performance reviews ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `PERIOD1` | datetime |  | Period start date ‡ |
+| `PERIOD2` | datetime |  | Period end date ‡ |
+| `EVALDATE` | datetime |  | Evaluation date ‡ |
+| `RESULT` | float |  | Overall performance score ‡ |
+| `RESULTH` | float |  | Target evaluation result ‡ |
+| `RESULTY` | float |  | Competency evaluation result ‡ |
+| `RESULTG` | float |  | Duty and responsibility result ‡ |
+| `MODRESULT` | float |  | Adjusted overall score ‡ |
+| `STATUS` | smallint |  | Evaluation status ‡ |
+| `AWARDSTAT` | smallint |  | Award or penalty status ‡ |
+| `EXP` | varchar |  | Description ‡ |
+
 ## LH_XXX_PERFLN
 
 Performance review lines ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `EVALDATE` | datetime |  | Evaluation date ‡ |
+| `GROUP_` | varchar |  | Evaluation group ‡ |
+| `RESULT` | float |  | Evaluation result ‡ |
+| `SUCCRATE` | float |  | Success rate ‡ |
+| `WEIGHT` | smallint |  | Weight within the period ‡ |
+| `TARGET` | float |  | Target value ‡ |
+| `VALUE_` | float |  | Achieved value ‡ |
+| `CURRENT_` | float |  | Current level ‡ |
+| `EXPECT` | float |  | Expected level ‡ |
+| `STATUS` | smallint |  | Evaluation status ‡ |
+| `APPROVAL` | smallint |  | Approval status ‡ |
+| `AWARDSTAT` | smallint |  | Award or penalty status ‡ |
+| `EXP` | varchar |  | Description ‡ |
 
 ## LH_XXX_EDUCDEF
 
 Training definitions ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CODE` | varchar |  | Training definition code ‡ |
+| `NAME` | varchar |  | Training name ‡ |
+| `EXP` | varchar |  | Description ‡ |
+
 ## LH_XXX_EDUCPLAN
 
 Training plan detail lines ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LNNR` | smallint |  | Plan line number ‡ |
+| `TYP` | smallint |  | Line type: definition or record ‡ |
+| `DAYTIME` | smallint |  | Training day ‡ |
+| `ELAPSEDTIME` | smallint |  | Training duration ‡ |
+| `TIMETYPE` | smallint |  | Duration unit ‡ |
+| `STARTHOUR` | int |  | Start hour ‡ |
+| `ENDHOUR` | int |  | End hour ‡ |
+| `EXP` | varchar |  | Description ‡ |
 
 ## LH_XXX_EDUCPRE
 
@@ -607,17 +773,62 @@ Training prerequisites ‡
 
 Training records ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CODE` | varchar |  | Training record code ‡ |
+| `BEGDATE` | datetime |  | Training start date ‡ |
+| `STATUS` | smallint |  | Training status ‡ |
+| `EXP` | varchar |  | Description ‡ |
+
 ## LH_XXX_PEREDUC
 
 Employee training records ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `BEGDATE` | datetime |  | Training start date ‡ |
+| `GRADE` | smallint |  | Grade the employee received ‡ |
+| `ATTENDTYPE` | smallint |  | Attendance type ‡ |
+| `EDUCSTATUS` | smallint |  | Training attendance status ‡ |
+| `EXAMSTATUS` | smallint |  | Exam attendance status ‡ |
+| `RESULT` | smallint |  | Training result ‡ |
+| `STATUS` | smallint |  | Record status ‡ |
+| `EXP` | varchar |  | Description ‡ |
 
 ## LH_XXX_EDUCEVAL
 
 Training evaluations ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TYP` | smallint |  | Line type ‡ |
+| `BEGDATE` | datetime |  | Record start date ‡ |
+| `GRADE` | smallint |  | Overall grade ‡ |
+| `TOTDAYS` | float |  | Total working days ‡ |
+| `TOTHOURS` | float |  | Total working hours ‡ |
+| `TOTAL` | float |  | Total working fee ‡ |
+| `CURRTYPE` | smallint |  | Currency type ‡ |
+| `COSTTYPE` | smallint |  | Fee type ‡ |
+| `STATUSTYPE` | smallint |  | Actual or planned record ‡ |
+| `NOTES1` | varchar |  | Comment ‡ |
+
 ## LH_XXX_INSTDEF
 
 Instructor definitions ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CODE` | varchar |  | Instructor code ‡ |
+| `NAME` | varchar |  | Instructor first name ‡ |
+| `SURNAME` | varchar |  | Instructor surname ‡ |
 
 ## LH_XXX_EDUCPLC
 
@@ -626,6 +837,17 @@ Training location definitions ‡
 ## LH_XXX_EDUCREQ
 
 Training requests ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `PRIORITY` | smallint |  | Priority of the request ‡ |
+| `APPROVE` | smallint |  | Approval status ‡ |
+| `STATUS` | smallint |  | Request status ‡ |
+| `SOURCE` | smallint |  | Reason for the request ‡ |
+| `BEGDATE` | datetime |  | Planned start date ‡ |
+| `ENDDATE` | datetime |  | Planned end date ‡ |
 
 ## LH_XXX_EDUCQLF
 
@@ -667,6 +889,19 @@ Jobs applied for ‡
 
 Open position requests ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `FIRMNR` | smallint |  | Company number ‡ |
+| `CODE` | varchar |  | Open position code ‡ |
+| `REQNUM` | smallint |  | Number of people requested ‡ |
+| `PRJNUM` | smallint |  | Number of people assigned to the project ‡ |
+| `WORKINNUM` | smallint |  | Number of people hired ‡ |
+| `EVALDATE` | datetime |  | Operation date ‡ |
+| `STATUS` | smallint |  | Request status ‡ |
+| `EXP` | varchar |  | Description ‡ |
+
 ## LH_XXX_APPRJREQ
 
 Staffing needs of a recruitment project ‡
@@ -699,6 +934,17 @@ Performance period definitions ‡
 
 Performance review grades ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `FIRSTRANGE` | float |  | Lower bound of the range ‡ |
+| `LASTRANGE` | float |  | Upper bound of the range ‡ |
+| `GRADE` | varchar |  | Grade value ‡ |
+| `GRADEDEF` | varchar |  | Grade definition ‡ |
+| `POINT` | float |  | Points ‡ |
+| `FORMULA1` | varchar |  | Amount or formula ‡ |
+
 ## LH_XXX_FISERV
 
 Actual and nominal service periods ‡
@@ -706,6 +952,13 @@ Actual and nominal service periods ‡
 ## LH_XXX_PERAWARD
 
 Employee awards and penalties ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `CODE` | varchar |  | Award or penalty code ‡ |
+| `NAME` | varchar |  | Award or penalty name ‡ |
 
 ## LH_XXX_PERPAY
 
@@ -755,9 +1008,31 @@ Initial competency levels in career plans ‡
 
 Development activities in career plans ‡
 
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ACTDESC` | varchar |  | Activity description ‡ |
+| `PLANNEDDATE` | datetime |  | Planned date ‡ |
+| `ACTEDUCSTAT` | smallint |  | Activity status ‡ |
+| `EXP` | varchar |  | Description ‡ |
+
 ## LH_XXX_CPQLFLN
 
 Competency development in career plans ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TRGPOINT` | float |  | Target level ‡ |
+| `REALPOINT` | float |  | Achieved level ‡ |
+| `TRGRDPOINT` | float |  | Target reading level ‡ |
+| `TRGWRPOINT` | float |  | Target writing level ‡ |
+| `TRGSPPOINT` | float |  | Target speaking level ‡ |
+| `REALRDPOINT` | float |  | Achieved reading level ‡ |
+| `REALWRPOINT` | float |  | Achieved writing level ‡ |
+| `REALSPPOINT` | float |  | Achieved speaking level ‡ |
 
 ## LH_XXX_CPINTLN
 
@@ -801,6 +1076,14 @@ Critical group lines ‡
 ## LH_XXX_TIMEPLAN
 
 Time planning records ‡
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `PLANDATE` | datetime |  | Planning date ‡ |
+| `STATUS` | smallint |  | Plan status ‡ |
+| `EXP` | varchar |  | Description ‡ |
 
 ## LH_XXX_ACTPLNLN
 

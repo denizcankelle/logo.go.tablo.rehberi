@@ -2,7 +2,7 @@
 
 # Logo GO Tabloları
 
-Logo GO veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. GO 3 ve GO Wings esas alındı, GO Plus kullanıcıları da başlangıç noktası olarak yararlanabilir. 373 tablo ve 11.179 alan (tabloların 33 tanesi `LV_` görünümü); tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 93 bordro tablosunun adı ve ne işe yaradığı da listelenir.
+Logo GO veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. GO 3 ve GO Wings esas alındı, GO Plus kullanıcıları da başlangıç noktası olarak yararlanabilir. 398 tablo ve 11.337 alan (tabloların 33 tanesi `LV_` görünümü); tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 68 bordro tablosunun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamaların bir bölümü yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -113,6 +113,7 @@ Birçok tabloda ortak olan bu alanlar, modül sayfalarında tek satırda listele
 
 - [denizcankelle/tiger.tablo.rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi), Apache 2.0. Tablo, alan ve açıklamaların temeli. Onun kaynakları: [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([lisans metni](lisanslar/Apache-2.0.txt)) ve [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([lisans metni](lisanslar/MIT-logo-tiger-araclar.txt))
 - [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: bordro tablolarında alan adlarının ve kodların denetimi; metin ya da kod alınmadı
+- [Veri Aktarım Tabloları (Kasım 2012)](https://www.sdmyazilim.com.tr/var/uploads/1500538501-aktarimlar.pdf), Logo: 25 bordro tablosunun yalnızca alan adları; açıklamalar burada yazıldı
 
 - [wolcy97/logo-erp-rehberi](https://github.com/wolcy97/logo-erp-rehberi), Apache 2.0 ([lisans metni](lisanslar/Apache-2.0.txt)): `LV_` görünümlerinin sütun adları ve tipleri. Açıklamalar burada yazıldı
 

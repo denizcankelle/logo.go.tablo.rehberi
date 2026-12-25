@@ -2,6 +2,10 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.6.0 (2026-12-25)
+
+- Payroll: 158 fields added to 25 tables that were listed by name only; training, performance, career, job description and loan tables
+
 ## 1.5.0 (2026-12-23)
 
 - Payroll: fields of `LH_XXX_ACTPLNLN` and `LH_XXX_ACTIVITY` (leave records) and 4 more fields on the employee card
