@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_BANKACC</code> tablosu</h1>
 <p>Banka hesapları. Logo GO veritabanında, Banka ve Kredi modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_BANKACC</code> olur.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
@@ -49,8 +50,10 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BANKREF</code></td><td><a href="LG_XXX_BNCARD.html"><code>LG_XXX_BNCARD</code></a></td><td></td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Banka%20hesap%20bakiyeleri">Banka hesap bakiyeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-go-banka-bakiyeleri.html">Logo GO banka bakiyesi SQL sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="LG_XXX_XX_CSCARD.html"><code>LG_XXX_XX_CSCARD</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_BNTOTFIL.html"><code>LG_XXX_XX_BNTOTFIL</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a>, <a href="LG_XXX_PAYLINES.html"><code>LG_XXX_PAYLINES</code></a></p>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_CLFICHE.html"><code>LG_XXX_XX_CLFICHE</code></a>, <a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_PURCHOFFER.html"><code>LG_XXX_PURCHOFFER</code></a>, <a href="LG_XXX_XX_CSCARD.html"><code>LG_XXX_XX_CSCARD</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a>, <a href="LG_XXX_XX_CSPAYMENT.html"><code>LG_XXX_XX_CSPAYMENT</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_BNTOTFIL.html"><code>LG_XXX_XX_BNTOTFIL</code></a>, <a href="LG_XXX_BNCREDITCARD.html"><code>LG_XXX_BNCREDITCARD</code></a>, <a href="LG_XXX_BNCREPAYTR.html"><code>LG_XXX_BNCREPAYTR</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a>, <a href="LG_XXX_PAYLINES.html"><code>LG_XXX_PAYLINES</code></a>, <a href="LG_XXX_XX_COLLCOMMPAYTR.html"><code>LG_XXX_XX_COLLCOMMPAYTR</code></a></p>
 <h2>İndeksler</h2>
 <p>BANKREF + CARDTYPE + CODE; CARDTYPE + CODE; BANKREF + ACTIVE + CARDTYPE + CODE; CARDTYPE + CODE + ACCOUNTNO + ACTIVE + LOGICALREF; ACCOUNTNO + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/10-banka.md#lg_xxx_bankacc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

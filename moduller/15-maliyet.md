@@ -82,6 +82,13 @@ Maliyet dağıtım fişleri *
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
+
 **İndeksler:** `FICHENO` + `TRCODE`; `DATE_` + `FTIME` + `FICHENO` + `TRCODE`; `ACCOUNTED` + `ACCFICHEREF`
 
 
@@ -113,6 +120,12 @@ Maliyet dağıtım satırları *
 | `FICHETYPE` | smallint |  | Fiş Türü * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `SRVCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 **İndeksler:** `SRVREF`; `SRVREF` + `DATE_` + `FTIME`; `COSTDISTFCREF` + `LINENR`
 
@@ -161,6 +174,17 @@ Dağıtılan maliyetlerin hareket bağlantıları *
 | `TRANTYPE` | smallint |  | Tür * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFICHEREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+| `STTRANSREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) | * |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `STCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `COSTDISTFCREF` + `COSTDISTLNREF`; `COSTDISTLNREF` + `LINENR`; `COSTDISTFCREF`; `STTRANSREF`
 

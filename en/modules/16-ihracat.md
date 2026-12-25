@@ -61,6 +61,14 @@ Import/export operation slips *
 | `TRNSEXPDSTTYPE` | smallint |  | Freight expense distribution type * |
 | `GCBETGB` | smallint |  | GÇB/ETGB (customs export declaration / e-commerce customs declaration) document type * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `EXPRCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXPRACNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+
 ## LG_XXX_XX_INVEXIMLINES
 
 Import/export invoice line information *
@@ -96,6 +104,12 @@ Import/export invoice line information *
 | `PCKCODESREF` | int |  | Package code reference * |
 | `CAPEUNIT` | float |  | Number of packages * |
 | `GTIPCODE` | varchar |  | GTIP code (Turkish customs tariff number) * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
 
 ## LG_XXX_EXIMBUSTYP
 

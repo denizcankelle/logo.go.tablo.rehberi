@@ -17,6 +17,7 @@
 <nav><a href="../">Logo GO Tablo Rehberi</a> / <a href="../tablolar.html#m5">Fiyat, Satış Tanımları ve Kampanya</a></nav>
 <h1><code>LG_SLSMAN</code> tablosu</h1>
 <p>Satış elemanları (firmalar için ortak). Logo GO veritabanında, Fiyat, Satış Tanımları ve Kampanya modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 1 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
@@ -36,6 +37,8 @@
 <tr><td><code>EMAILADDR</code></td><td>E-Posta Adresi *</td><td>varchar</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Sat%C4%B1%C5%9F%20eleman%C4%B1%20baz%C4%B1nda%20sat%C4%B1%C5%9F">Satış elemanı bazında satış</a></li></ul>
 <h2>İndeksler</h2>
 <p>FIRMNR + CODE; DEFINITION_; FIRMNR + ACTIVE + CODE; ACTIVE + DEFINITION_; SITEID + ORGLOGICREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/06-satis-ve-fiyat.md#lg_slsman">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

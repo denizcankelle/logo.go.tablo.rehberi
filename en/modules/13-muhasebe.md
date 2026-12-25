@@ -309,6 +309,12 @@ G/L account templates *
 | `LASTCODE` | varchar |  | Last code * |
 | `USECARDCODE` | smallint |  | Use the card code * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
+
 ## LG_XXX_ACCDISTTEMP
 
 G/L distribution templates *
@@ -336,6 +342,12 @@ G/L distribution templates *
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
+
 ## LG_XXX_ACCDISTTEMPLN
 
 G/L distribution template lines *
@@ -351,6 +363,14 @@ G/L distribution template lines *
 | `DISTFACT` | float |  | Distribution factor * |
 | `LINENR` | smallint |  | Line number * |
 | `LINEEXP` | varchar |  | Line description * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](02-birim-ve-varyant.md#lg_xxx_disttemp) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
 
 ## LG_XXX_XX_ACCDISTDETLN
 
@@ -390,6 +410,15 @@ Distribution details of G/L slip lines ‡
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
+| `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](02-birim-ve-varyant.md#lg_xxx_disttemp) | * |
+
 ## LG_XXX_XX_EMFLNINFCOEF
 
 Inflation adjustment coefficients of G/L lines *
@@ -404,6 +433,12 @@ Inflation adjustment coefficients of G/L lines *
 | `LINEREF` | int |  | Emfline reference * |
 | `FICHEDATE` | datetime |  | Slip date * |
 | `COEFARR0 … COEFARR13` | float |  | Inflation coefficient (14 fields) * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
 
 ## LG_XXX_XX_JOURNAL
 
@@ -491,6 +526,12 @@ Accounts linked to financial statement lines *
 | `TBLTYP` | smallint |  | Statement type * |
 | `ACCOUNTREF` | int |  | G/L account reference * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
+
 ## LG_XXX_XX_PREACCDISTDETLINE
 
 Distribution details before G/L posting *
@@ -520,6 +561,14 @@ Distribution details before G/L posting *
 | `MADDTAXLNREF` | int |  | Multiple additional tax line reference * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CENTERREF` | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
+| `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](02-birim-ve-varyant.md#lg_xxx_disttemp) | * |
 
 ## LG_XXX_GLCONNFILT
 
@@ -605,6 +654,8 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 | `EXENDACCREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) |  |
 | `YHACCREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) |  |
 | `INACCREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](19-proje.md#lg_xxx_project) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | * |
 
 ## LG_XXX_XX_REFLECTASGN
 
@@ -622,6 +673,12 @@ Links between reflections and G/L slips *
 | `BEGDATE` | datetime |  | Start date * |
 | `ENDDATE` | datetime |  | End date * |
 | `DEPARTMENT` | smallint |  | Department * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](#lg_xxx_xx_emfiche) | * |
 
 ## LG_XXX_EMGRPASS
 
@@ -648,6 +705,12 @@ Mapping of G/L accounts and subaccounts *
 | `LOGICALREF` | int |  | Record number |
 | `ACCOUNTREF` | int |  | G/L account reference |
 | `SUBACCOUNTREF` | int |  | Subaccount reference * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | * |
 
 ## LG_XXX_COMPANSEACC
 

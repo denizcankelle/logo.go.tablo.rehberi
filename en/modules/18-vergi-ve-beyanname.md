@@ -87,6 +87,12 @@ Multiple additional taxes linked to a card *
 | `CARDREF` | int |  | Card reference * |
 | `ADDTAXREF` | int |  | Additional tax reference * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](#lg_xxx_addtax) | * |
+
 ## LG_XXX_XX_MULTIADDTAXLN
 
 Additional tax details of slip lines *
@@ -122,6 +128,18 @@ Additional tax details of slip lines *
 | `ADDTAXDISCAMOUNTX` | float |  | Additional tax discount amount (additional currency) * |
 | `EXADDTAXAMNTX` | float |  | Exempt additional tax amount (additional currency) * |
 | `EXADDTAXCONVFX` | float |  | Exempt additional tax conversion factor (additional currency) * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](#lg_xxx_addtax) | * |
+| `ADDTAXACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `ADDTAXCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXADDTAXAREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EXADDTAXCREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `OTHRADDTAXAREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `OTHRADDTAXCREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 ## LG_XXX_DEDUCTLIMITS
 
@@ -397,6 +415,12 @@ Accounts linked to tax return lines *
 | `FIELDNR` | smallint |  | Field number * |
 | `ISSUBACC` | smallint |  | Is a subaccount * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+
 ## L_TAXOFFICE
 
 Tax offices ‡
@@ -456,3 +480,11 @@ Purchase/sales matching for VAT refunds *
 | `VIDENNUMBER` | varchar |  | Vehicle chassis number * |
 | `TOTALBASEDSLP` | float |  | Supporting slip total * |
 | `TOTALVATBASEDSLP` | float |  | Supporting slip VAT total * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |

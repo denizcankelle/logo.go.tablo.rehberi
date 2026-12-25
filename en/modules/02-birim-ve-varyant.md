@@ -178,6 +178,13 @@ Barcodes of material units
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
+
 ## LG_XXX_BARCODETMP
 
 Barcode templates *
@@ -236,6 +243,13 @@ Material variants ‡
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `UNITSETREF` | [`LG_XXX_UNITSETF`](#lg_xxx_unitsetf) | * |
+
 ## LG_XXX_VRNTCHARASGN
 
 Characteristic values assigned to a variant *
@@ -253,6 +267,14 @@ Characteristic values assigned to a variant *
 | `ORGLOGOID` | varchar |  | Source data center record * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
+| `CHARCODEREF` | [`LG_XXX_CHARCODE`](01-malzeme.md#lg_xxx_charcode) | * |
 
 ## LG_XXX_XX_GNTOTVRNT
 
@@ -305,6 +327,13 @@ General totals of variants by warehouse *
 | `PLNRSRVWHOUSEIN` | float |  | Planned reservation (warehouse receipt) * |
 | `PLNRSRVWHOUSEOUT` | float |  | Planned reservation (warehouse issue) * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
+
 ## LG_XXX_XX_VRNTINVENS
 
 Monthly purchase/sales totals of variants (replaced by the LV_XXX_XX_VRNTINVENS view in newer versions; this table is no longer written to)
@@ -333,6 +362,13 @@ Monthly purchase/sales totals of variants (replaced by the LV_XXX_XX_VRNTINVENS 
 | `VARIANTREF` | int |  | Variant reference * |
 | `MTRLINC` | smallint |  | Contains the material * |
 | `VIRTUALINVEN` | smallint |  | Virtual warehouse * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
 
 ## LG_XXX_XX_VRNTINVTOT
 
@@ -388,6 +424,13 @@ Daily warehouse totals of variants (replaced by the LV_XXX_XX_VRNTINVTOT view in
 | `PLNRSRVWHOUSEIN` | float |  | Planned reservation (warehouse receipt) * |
 | `PLNRSRVWHOUSEOUT` | float |  | Planned reservation (warehouse issue) * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
+
 ## LG_XXX_VRNTGENERICINF
 
 Additional variant information *
@@ -403,6 +446,12 @@ Additional variant information *
 | `LDATA` | image |  | Binary data content * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
 
 ## LG_XXX_DISTTEMP
 

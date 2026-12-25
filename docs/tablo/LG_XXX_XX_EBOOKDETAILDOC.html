@@ -33,6 +33,10 @@
 <tr><td><code>MODULENR</code></td><td>Modül numarası *</td><td>smallint</td></tr>
 <tr><td><code>SOURCEFREF</code></td><td>Tanımlanmış modülde fiş referansı *</td><td>int</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>EMFLINEREF</code></td><td><a href="LG_XXX_XX_EMFLINE.html"><code>LG_XXX_XX_EMFLINE</code></a></td><td>*</td></tr>
+</tbody></table>
 <h2>İndeksler</h2>
 <p>EMFICHEREF; EMFLINEREF; MODULENR + SOURCEFREF; EMFICHEREF + EMFLINEREF + MODULENR + SOURCEFREF; LOGICALREF + EMFICHEREF + DOCUMENTTYPE + EXPLAIN + DOCUMENTNR + DOCUMENTDATE + PAYTYPE + NOPAYMENT + UNDOCUMENTED + SOURCEFREF + MODULENR + EMFLINEREF</p>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/moduller/17-e-belge.md#lg_xxx_xx_ebookdetaildoc">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

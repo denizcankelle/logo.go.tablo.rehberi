@@ -63,6 +63,14 @@
 | `TRNSEXPDSTTYPE` | smallint |  | Nakliye masrafı dağıtım türü * |
 | `GCBETGB` | smallint |  | GÇB/ETGB belge türü * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `EXPRCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXPRACNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+
 **İndeksler:** `EXIMFILECODE`; `EXIMFILENAME`; `INVOICEREF`; `EXIMFILECODE` + `EXIMFCTYPE` + `FILELINENR`
 
 
@@ -103,6 +111,12 @@
 | `PCKCODESREF` | int |  | Paket kodu referansı * |
 | `CAPEUNIT` | float |  | Kap adedi * |
 | `GTIPCODE` | varchar |  | GTIP Kodu * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
 
 **İndeksler:** `INVOICEREF` + `STTRANSREF`; `STTRANSREF`
 

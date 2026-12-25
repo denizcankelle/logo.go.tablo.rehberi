@@ -18,6 +18,7 @@
 <h1><code>LV_XXX_XX_STINVTOT</code> table</h1>
 <p>Material totals by warehouse and date. Sum <code>ONHAND</code> for the physical stock; <code>INVENNO = -1</code> is the total of all warehouses. Replaced the old <code>LG_XXX_XX_STINVTOT</code> table. Part of the LV Views module in the Logo GO database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LV_001_01_STINVTOT</code>.</p>
+<p><a href="#sorgular">Ready queries that use this table: 5</a></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record reference ‡</td><td>int</td></tr>
@@ -71,6 +72,8 @@
 <tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
 <tr><td><code>VARIANTREF</code></td><td><a href="LG_XXX_VARIANT.html"><code>LG_XXX_VARIANT</code></a></td><td></td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Stock%20by%20warehouse">Stock by warehouse</a></li><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="../?g=sorgular&amp;q=Stock%20below%20level">Stock below level</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-ambar-bazinda-stok.html">Logo GO: stock by warehouse SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-go-hareketsiz-stok.html">Logo GO: slow-moving stock SQL query</a></li></ul>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/25-lv-gorunumleri.md#lv_xxx_xx_stinvtot">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>

@@ -476,6 +476,9 @@ Kampanya satırları *
 | `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme.md#lg_xxx_payplans) | * |
 
 **İndeksler:** `CAMPCARDREF` + `LINENR`
 
@@ -566,6 +569,8 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 |---|---|---|
 | `LOGICALREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) |  |
 | `LOGICALREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) |  |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `SALESMANREF` + `CLIENTREF` + `LOGICALREF`; `SALESMANREF` + `CLIENTREF` + `LOGICALREF`; `SALESMANREF` + `LINENO_` + `LOGICALREF`
 
@@ -592,6 +597,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 |---|---|---|
 | `LOGICALREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) |  |
 | `LOGICALREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) |  |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) | * |
 
 **İndeksler:** `SALESMANREF` + `CSTVNDREF`
 
@@ -680,3 +686,9 @@ Ticari işlem grubu ve ödeme planı bağlantıları *
 | `LINENR` | smallint |  | Satır numarası * |
 | `TRDGRPREF` | int |  | Ticari işlem grubu referansı * |
 | `PAYPLANREF` | int |  | Ödeme Planı Referansı * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `PAYPLANREF` | [`LG_XXX_PAYPLANS`](11-odeme.md#lg_xxx_payplans) | * |

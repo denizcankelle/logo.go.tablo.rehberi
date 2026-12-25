@@ -213,3 +213,9 @@ Partial collections and payments of checks/notes *
 | `REPORTRATE` | float |  | RC exchange rate * |
 | `REPORTNET` | float |  | RC amount * |
 | `DEVIR` | smallint |  | Carry-forward * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BNACCREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) | * |

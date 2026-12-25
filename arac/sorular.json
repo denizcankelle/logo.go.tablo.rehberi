@@ -1,0 +1,13 @@
+[
+["logo-go-acik-siparisler", "Logo GO açık siparişler SQL sorgusu", "Logo GO: open orders SQL query", ["LG_XXX_XX_ORFICHE", "LG_XXX_XX_ORFLINE", "LG_XXX_ITEMS", "LG_XXX_CLCARD"]],
+["logo-go-ambar-bazinda-stok", "Logo GO ambar bazında stok SQL sorgusu", "Logo GO: stock by warehouse SQL query", ["LV_XXX_XX_STINVTOT", "LG_XXX_ITEMS", "L_CAPIWHOUSE"]],
+["logo-go-aylik-satis", "Logo GO aylık satış SQL sorgusu", "Logo GO: monthly sales SQL query", ["LG_XXX_XX_INVOICE", "LG_XXX_XX_STLINE"]],
+["logo-go-banka-bakiyeleri", "Logo GO banka bakiyesi SQL sorgusu", "Logo GO: bank balances SQL query", ["LG_XXX_XX_BNFLINE", "LG_XXX_BANKACC", "LG_XXX_BNCARD"]],
+["logo-go-cari-bakiye", "Logo GO cari bakiye SQL sorgusu", "Logo GO: account balance SQL query", ["LG_XXX_XX_CLFLINE", "LG_XXX_CLCARD"]],
+["logo-go-cari-ekstre", "Logo GO cari hesap ekstresi SQL sorgusu", "Logo GO: account statement SQL query", ["LG_XXX_XX_CLFLINE", "LG_XXX_CLCARD"]],
+["logo-go-cek-senet-portfoyu", "Logo GO portföydeki çek ve senetler SQL sorgusu", "Logo GO: checks and notes on hand SQL query", ["LG_XXX_XX_CSCARD"]],
+["logo-go-hareketsiz-stok", "Logo GO hareketsiz stok SQL sorgusu", "Logo GO: slow-moving stock SQL query", ["LG_XXX_ITEMS", "LV_XXX_XX_STINVTOT", "LG_XXX_XX_STLINE"]],
+["logo-go-kdv-listesi", "Logo GO KDV listesi SQL sorgusu", "Logo GO: VAT list SQL query", ["LG_XXX_XX_INVOICE", "LG_XXX_XX_STLINE"]],
+["logo-go-mizan", "Logo GO mizan sorgusu", "Logo GO: trial balance query", ["LG_XXX_XX_EMFLINE", "LG_XXX_EMUHACC"]],
+["logo-go-vadesi-gecen-alacaklar", "Logo GO vadesi geçen alacaklar SQL sorgusu", "Logo GO: overdue receivables SQL query", ["LG_XXX_CLCARD", "LG_XXX_XX_CLFLINE", "LG_XXX_XX_PAYTRANS"]]
+]

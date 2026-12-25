@@ -61,6 +61,12 @@
 <tr><td><code>PERIODICITY</code></td><td>Periodicity *</td><td>smallint</td></tr>
 <tr><td><code>PARENTPERCTYGIBID</code></td><td>GIB ID of the parent periodicity record *</td><td>varchar</td></tr>
 </tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>VATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>FAREGREF</code></td><td><a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td>*</td></tr>
+</tbody></table>
 <p><a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/blob/main/en/modules/17-e-belge.md#lg_xxx_xx_gibaccficheln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/logo.go.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* not seen in a GO source, taken from the Tiger guide. ‡ seen only in queries shared by GO and Tiger. † seen in a GO source, description interpreted from the name only. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
