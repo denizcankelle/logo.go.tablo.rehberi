@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md) · 110 tablo
 
-Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritabanında da durabilir. `XXX` firma numarasıdır. Logo bu ürünü GO 3 ve Tiger ile birlikte çalışacak şekilde sunar.
+Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritabanında da durabilir. `XXX` firma numarasıdır. Logo bu ürünü GO 3 ve Tiger ile birlikte çalışacak şekilde sunar. Eğitim, performans, kariyer, iş tanımı ve borç tablolarının alanları Logo'nun 2012 tarihli veri aktarım belgesinden alındı; bu listeler eksiksiz değildir.
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -34,34 +34,34 @@ Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritaba
 | [`LH_XXX_RELATION`](#lh_xxx_relation) | Personel yakınlık ilişkileri ‡ | 0 |
 | [`LH_XXX_TRANS`](#lh_xxx_trans) | TTF satırları ‡ | 0 |
 | [`LH_XXX_PERJOBD`](#lh_xxx_perjobd) | Personel iş tanımları ‡ | 0 |
-| [`LH_XXX_PERQUALF`](#lh_xxx_perqualf) | Personelin nitelikleri ‡ | 0 |
+| [`LH_XXX_PERQUALF`](#lh_xxx_perqualf) | Personelin nitelikleri ‡ | 4 |
 | [`LH_XXX_PERFIXR`](#lh_xxx_perfixr) | Personele verilen demirbaşlar ‡ | 0 |
 | [`LH_XXX_PERSPECD`](#lh_xxx_perspecd) | Personelin özel günleri ‡ | 0 |
 | [`LH_XXX_PNTTEMP`](#lh_xxx_pnttemp) | Puantaj hesaplama şablonları ‡ | 0 |
-| [`LH_XXX_PNTDEFS`](#lh_xxx_pntdefs) | Puantaj öndeğerleri ‡ | 0 |
-| [`LH_XXX_PDEFLINE`](#lh_xxx_pdefline) | Puantaj öndeğer satırları ‡ | 0 |
+| [`LH_XXX_PNTDEFS`](#lh_xxx_pntdefs) | Puantaj öndeğerleri ‡ | 6 |
+| [`LH_XXX_PDEFLINE`](#lh_xxx_pdefline) | Puantaj öndeğer satırları ‡ | 10 |
 | [`LH_XXX_PAYPERD`](#lh_xxx_payperd) | Bordro dönemleri ‡ | 0 |
 | [`LH_XXX_PERDPAYM`](#lh_xxx_perdpaym) | Dönem ödemeleri ‡ | 0 |
-| [`LH_XXX_LOANDEF`](#lh_xxx_loandef) | Borç tanımları ‡ | 0 |
-| [`LH_XXX_PERLOAN`](#lh_xxx_perloan) | Personel borç takip kayıtları ‡ | 0 |
-| [`LH_XXX_JOBDESC`](#lh_xxx_jobdesc) | İş tanımları ‡ | 0 |
-| [`LH_XXX_JOBDLINE`](#lh_xxx_jobdline) | İş tanımı satırları ‡ | 0 |
+| [`LH_XXX_LOANDEF`](#lh_xxx_loandef) | Borç tanımları ‡ | 1 |
+| [`LH_XXX_PERLOAN`](#lh_xxx_perloan) | Personel borç takip kayıtları ‡ | 12 |
+| [`LH_XXX_JOBDESC`](#lh_xxx_jobdesc) | İş tanımları ‡ | 4 |
+| [`LH_XXX_JOBDLINE`](#lh_xxx_jobdline) | İş tanımı satırları ‡ | 11 |
 | [`LH_XXX_POSJOBDL`](#lh_xxx_posjobdl) | Pozisyonların iş tanımları ‡ | 0 |
-| [`LH_XXX_RANKDEF`](#lh_xxx_rankdef) | Derece ve basamak tanımları ‡ | 0 |
+| [`LH_XXX_RANKDEF`](#lh_xxx_rankdef) | Derece ve basamak tanımları ‡ | 2 |
 | [`LH_XXX_STAFF`](#lh_xxx_staff) | Kadro tanımları ‡ | 0 |
-| [`LH_XXX_CARPLANS`](#lh_xxx_carplans) | Kariyer planları ‡ | 0 |
-| [`LH_XXX_PERFDEF`](#lh_xxx_perfdef) | Performans tanımları ‡ | 0 |
-| [`LH_XXX_PERFPERD`](#lh_xxx_perfperd) | Dönemsel performans değerlendirmeleri ‡ | 0 |
-| [`LH_XXX_PERFLN`](#lh_xxx_perfln) | Performans değerlendirme satırları ‡ | 0 |
-| [`LH_XXX_EDUCDEF`](#lh_xxx_educdef) | Eğitim tanımları ‡ | 0 |
-| [`LH_XXX_EDUCPLAN`](#lh_xxx_educplan) | Eğitim planı detay satırları ‡ | 0 |
+| [`LH_XXX_CARPLANS`](#lh_xxx_carplans) | Kariyer planları ‡ | 4 |
+| [`LH_XXX_PERFDEF`](#lh_xxx_perfdef) | Performans tanımları ‡ | 7 |
+| [`LH_XXX_PERFPERD`](#lh_xxx_perfperd) | Dönemsel performans değerlendirmeleri ‡ | 11 |
+| [`LH_XXX_PERFLN`](#lh_xxx_perfln) | Performans değerlendirme satırları ‡ | 13 |
+| [`LH_XXX_EDUCDEF`](#lh_xxx_educdef) | Eğitim tanımları ‡ | 3 |
+| [`LH_XXX_EDUCPLAN`](#lh_xxx_educplan) | Eğitim planı detay satırları ‡ | 8 |
 | [`LH_XXX_EDUCPRE`](#lh_xxx_educpre) | Eğitim önkoşulları ‡ | 0 |
-| [`LH_XXX_EDUCREG`](#lh_xxx_educreg) | Eğitim kayıtları ‡ | 0 |
-| [`LH_XXX_PEREDUC`](#lh_xxx_pereduc) | Personelin eğitim kayıtları ‡ | 0 |
-| [`LH_XXX_EDUCEVAL`](#lh_xxx_educeval) | Eğitim değerlendirmeleri ‡ | 0 |
-| [`LH_XXX_INSTDEF`](#lh_xxx_instdef) | Eğitmen tanımları ‡ | 0 |
+| [`LH_XXX_EDUCREG`](#lh_xxx_educreg) | Eğitim kayıtları ‡ | 4 |
+| [`LH_XXX_PEREDUC`](#lh_xxx_pereduc) | Personelin eğitim kayıtları ‡ | 8 |
+| [`LH_XXX_EDUCEVAL`](#lh_xxx_educeval) | Eğitim değerlendirmeleri ‡ | 10 |
+| [`LH_XXX_INSTDEF`](#lh_xxx_instdef) | Eğitmen tanımları ‡ | 3 |
 | [`LH_XXX_EDUCPLC`](#lh_xxx_educplc) | Eğitim yeri tanımları ‡ | 0 |
-| [`LH_XXX_EDUCREQ`](#lh_xxx_educreq) | Eğitim talepleri ‡ | 0 |
+| [`LH_XXX_EDUCREQ`](#lh_xxx_educreq) | Eğitim talepleri ‡ | 6 |
 | [`LH_XXX_EDUCQLF`](#lh_xxx_educqlf) | Eğitimlerin kazandırdığı nitelikler ‡ | 0 |
 | [`LH_XXX_REMINDER`](#lh_xxx_reminder) | Hatırlatıcılar ‡ | 0 |
 | [`LH_XXX_FIXREG`](#lh_xxx_fixreg) | Demirbaş tanımları ‡ | 0 |
@@ -71,7 +71,7 @@ Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritaba
 | [`LH_XXX_APPRJLN`](#lh_xxx_apprjln) | Başvuru projesi adımları ‡ | 0 |
 | [`LH_XXX_APNOTICE`](#lh_xxx_apnotice) | Başvuru ve duyuru planları ‡ | 0 |
 | [`LH_XXX_APPWORKS`](#lh_xxx_appworks) | Başvurulan işler ‡ | 0 |
-| [`LH_XXX_PERREQ`](#lh_xxx_perreq) | Açık kadro talepleri ‡ | 0 |
+| [`LH_XXX_PERREQ`](#lh_xxx_perreq) | Açık kadro talepleri ‡ | 8 |
 | [`LH_XXX_APPRJREQ`](#lh_xxx_apprjreq) | Başvuru projesinin personel ihtiyaçları ‡ | 0 |
 | [`LH_XXX_APPNOM`](#lh_xxx_appnom) | Projeye yapılan başvurular ‡ | 0 |
 | [`LH_XXX_APPLET`](#lh_xxx_applet) | Kayıtlı mektuplar ‡ | 0 |
@@ -79,9 +79,9 @@ Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritaba
 | [`LH_XXX_ERROR`](#lh_xxx_error) | Bakım işlemlerinin hata kayıtları ‡ | 0 |
 | [`LH_XXX_EDUCREL`](#lh_xxx_educrel) | Eğitim ilişkileri ‡ | 0 |
 | [`LH_XXX_PERDDEF`](#lh_xxx_perddef) | Performans dönemi tanımları ‡ | 0 |
-| [`LH_XXX_PERFGRD`](#lh_xxx_perfgrd) | Performans değerlendirme dereceleri ‡ | 0 |
+| [`LH_XXX_PERFGRD`](#lh_xxx_perfgrd) | Performans değerlendirme dereceleri ‡ | 6 |
 | [`LH_XXX_FISERV`](#lh_xxx_fiserv) | Fiilî ve itibarî hizmet süreleri ‡ | 0 |
-| [`LH_XXX_PERAWARD`](#lh_xxx_peraward) | Personel ödül ve cezaları ‡ | 0 |
+| [`LH_XXX_PERAWARD`](#lh_xxx_peraward) | Personel ödül ve cezaları ‡ | 2 |
 | [`LH_XXX_PERPAY`](#lh_xxx_perpay) | Personelin ödeme ve kesinti satırları ‡ | 0 |
 | [`LH_XXX_STAFFENT`](#lh_xxx_staffent) | Kadro ve pozisyon kartları ‡ | 0 |
 | [`LH_XXX_STAFHIST`](#lh_xxx_stafhist) | Kadro ve pozisyon tarihçesi ‡ | 0 |
@@ -93,8 +93,8 @@ Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritaba
 | [`LH_XXX_CARMATRX`](#lh_xxx_carmatrx) | Kariyer matrisi ‡ | 0 |
 | [`LH_XXX_CPTRGLN`](#lh_xxx_cptrgln) | Kariyer planı hedefleri ‡ | 0 |
 | [`LH_XXX_CPINTSLN`](#lh_xxx_cpintsln) | Kariyer planındaki yetkinliklerin başlangıç düzeyleri ‡ | 0 |
-| [`LH_XXX_CPEDUCLN`](#lh_xxx_cpeducln) | Kariyer planındaki gelişim faaliyetleri ‡ | 0 |
-| [`LH_XXX_CPQLFLN`](#lh_xxx_cpqlfln) | Kariyer planındaki yetkinlik gelişimi ‡ | 0 |
+| [`LH_XXX_CPEDUCLN`](#lh_xxx_cpeducln) | Kariyer planındaki gelişim faaliyetleri ‡ | 4 |
+| [`LH_XXX_CPQLFLN`](#lh_xxx_cpqlfln) | Kariyer planındaki yetkinlik gelişimi ‡ | 8 |
 | [`LH_XXX_CPINTLN`](#lh_xxx_cpintln) | Kariyer planı görüşmeleri ‡ | 0 |
 | [`LH_XXX_CARSUGS`](#lh_xxx_carsugs) | Kariyer önerileri ‡ | 0 |
 | [`LH_XXX_PERFSUM`](#lh_xxx_perfsum) | Performans özet bilgileri ‡ | 0 |
@@ -103,7 +103,7 @@ Bu tablolar ayrı bir ürün olan Logo Bordro Plus ile gelir; ayrı bir veritaba
 | [`LH_XXX_VACGRPLN`](#lh_xxx_vacgrpln) | İzin grubu satırları ‡ | 0 |
 | [`LH_XXX_CRITCGRP`](#lh_xxx_critcgrp) | Kritik grup tanımları ‡ | 0 |
 | [`LH_XXX_CRIGRPLN`](#lh_xxx_crigrpln) | Kritik grup satırları ‡ | 0 |
-| [`LH_XXX_TIMEPLAN`](#lh_xxx_timeplan) | Zaman planlama kayıtları ‡ | 0 |
+| [`LH_XXX_TIMEPLAN`](#lh_xxx_timeplan) | Zaman planlama kayıtları ‡ | 3 |
 | [`LH_XXX_ACTPLNLN`](#lh_xxx_actplnln) | İzin ve aktivite planı satırları ‡ | 3 |
 | [`LH_XXX_VACTRANS`](#lh_xxx_vactrans) | Yıldan yıla devreden izinler ‡ | 0 |
 | [`LH_XXX_WORKDAYS`](#lh_xxx_workdays) | Çalışma günleri ‡ | 0 |
@@ -561,7 +561,14 @@ Bu tablonun alanları henüz listelenmedi.
 
 Personelin nitelikleri ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `POINT` | float |  | Personelin mevcut düzeyi ‡ |
+| `PARM1` | float |  | Mevcut okuma düzeyi ‡ |
+| `PARM2` | float |  | Mevcut yazma düzeyi ‡ |
+| `PARM3` | float |  | Mevcut konuşma düzeyi ‡ |
 
 ## LH_XXX_PERFIXR
 
@@ -585,13 +592,35 @@ Bu tablonun alanları henüz listelenmedi.
 
 Puantaj öndeğerleri ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `FIRMNR` | smallint |  | Firma numarası ‡ |
+| `DATE_` | datetime |  | Öndeğerin tarihi ‡ |
+| `CODE` | varchar |  | Öndeğer kodu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
+| `CURRDATEOP` | smallint |  | Kur tarihinin nasıl seçildiği ‡ |
+| `ACTIVE` | smallint |  | Kullanımda olup olmadığı ‡ |
 
 ## LH_XXX_PDEFLINE
 
 Puantaj öndeğer satırları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TYP` | smallint |  | Puantaj parametresinin tipi ‡ |
+| `NR` | smallint |  | Parametre numarası ‡ |
+| `INCLUDE` | smallint |  | Hesaba katılıp katılmadığı ‡ |
+| `CLCTYPE` | smallint |  | Hesaplama şekli ‡ |
+| `OPTYPE` | smallint |  | Ödeme tipi ‡ |
+| `AMOUNT` | varchar |  | Tutar formülü ‡ |
+| `COEFF` | varchar |  | Katsayı formülü ‡ |
+| `DAY_` | varchar |  | Gün formülü ‡ |
+| `HOUR_` | varchar |  | Saat formülü ‡ |
+| `BOSSPAY` | varchar |  | İşveren payı formülü ‡ |
 
 ## LH_XXX_PAYPERD
 
@@ -609,25 +638,65 @@ Bu tablonun alanları henüz listelenmedi.
 
 Borç tanımları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `CODE` | varchar |  | Borç tanımının kodu ‡ |
 
 ## LH_XXX_PERLOAN
 
 Personel borç takip kayıtları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `FIRMNR` | smallint |  | Firma numarası ‡ |
+| `DEPTNR` | smallint |  | Bölüm numarası ‡ |
+| `LOCNR` | smallint |  | İşyeri numarası ‡ |
+| `DUEDATE` | datetime |  | Vade tarihi ‡ |
+| `PAYTYPE` | smallint |  | Ödeme türü ‡ |
+| `DEBIT` | float |  | Borç tutarı ‡ |
+| `CURRTYPE` | smallint |  | Döviz türü ‡ |
+| `NOTENUM` | smallint |  | Taksit sayısı ‡ |
+| `NOTEAMOUNT` | float |  | Taksit tutarı ‡ |
+| `REQAMOUNT` | float |  | Talep edilen tutar ‡ |
+| `APPAMOUNT` | float |  | Onaylanan tutar ‡ |
+| `STATUS` | smallint |  | Borcun durumu ‡ |
 
 ## LH_XXX_JOBDESC
 
 İş tanımları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `CODE` | varchar |  | İş tanımı kodu ‡ |
+| `NAME` | varchar |  | İş tanımının adı ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
+| `TYP` | smallint |  | İş tanımının tipi ‡ |
 
 ## LH_XXX_JOBDLINE
 
 İş tanımı satırları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TRTYP` | smallint |  | Satırın ait olduğu liste ‡ |
+| `TYP` | smallint |  | Niteliğin tipi ‡ |
+| `GROUP_` | varchar |  | Nitelik grubu ‡ |
+| `POINT` | float |  | Beklenen nitelik değeri ‡ |
+| `WEIGHT` | float |  | Değerlendirmedeki ağırlığı ‡ |
+| `PERFWEIGHT` | float |  | Performanstaki ağırlığı ‡ |
+| `IMPORTANT` | smallint |  | Niteliğin önemi ‡ |
+| `RISC` | float |  | Risk değeri ‡ |
+| `FREQ` | smallint |  | Tekrar sayısı ‡ |
+| `PERFNOTE` | smallint |  | Tam not değeri ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_POSJOBDL
 
@@ -639,7 +708,12 @@ Bu tablonun alanları henüz listelenmedi.
 
 Derece ve basamak tanımları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `CODE` | varchar |  | Derece ve basamak kodu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_STAFF
 
@@ -651,37 +725,101 @@ Bu tablonun alanları henüz listelenmedi.
 
 Kariyer planları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `CODE` | varchar |  | Kariyer planının kodu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
+| `STATUS` | smallint |  | Planın durumu ‡ |
+| `VALID` | smallint |  | Geçerli olup olmadığı ‡ |
 
 ## LH_XXX_PERFDEF
 
 Performans tanımları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TYP` | smallint |  | Tanım tipi: ölçüt veya ödül ‡ |
+| `CODE` | varchar |  | Tanım kodu ‡ |
+| `NAME` | varchar |  | Tanımın adı ‡ |
+| `GRPCODE` | varchar |  | Grup kodu ‡ |
+| `GRADETYPE` | smallint |  | Değerlendirme tipi ‡ |
+| `VALIDDATE` | datetime |  | Geçerlilik tarihi ‡ |
+| `EXP1` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_PERFPERD
 
 Dönemsel performans değerlendirmeleri ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `PERIOD1` | datetime |  | Dönemin başlangıç tarihi ‡ |
+| `PERIOD2` | datetime |  | Dönemin bitiş tarihi ‡ |
+| `EVALDATE` | datetime |  | Değerlendirme tarihi ‡ |
+| `RESULT` | float |  | Genel performans puanı ‡ |
+| `RESULTH` | float |  | Hedef değerlendirme sonucu ‡ |
+| `RESULTY` | float |  | Yetkinlik değerlendirme sonucu ‡ |
+| `RESULTG` | float |  | Görev ve sorumluluk sonucu ‡ |
+| `MODRESULT` | float |  | Düzeltilmiş genel puan ‡ |
+| `STATUS` | smallint |  | Değerlendirmenin durumu ‡ |
+| `AWARDSTAT` | smallint |  | Ödül veya ceza durumu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_PERFLN
 
 Performans değerlendirme satırları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `EVALDATE` | datetime |  | Değerlendirme tarihi ‡ |
+| `GROUP_` | varchar |  | Değerlendirme grubu ‡ |
+| `RESULT` | float |  | Değerlendirme sonucu ‡ |
+| `SUCCRATE` | float |  | Başarı oranı ‡ |
+| `WEIGHT` | smallint |  | Dönem içindeki ağırlığı ‡ |
+| `TARGET` | float |  | Hedeflenen değer ‡ |
+| `VALUE_` | float |  | Gerçekleşen değer ‡ |
+| `CURRENT_` | float |  | Mevcut düzey ‡ |
+| `EXPECT` | float |  | Beklenen düzey ‡ |
+| `STATUS` | smallint |  | Değerlendirmenin durumu ‡ |
+| `APPROVAL` | smallint |  | Onay durumu ‡ |
+| `AWARDSTAT` | smallint |  | Ödül veya ceza durumu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_EDUCDEF
 
 Eğitim tanımları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `CODE` | varchar |  | Eğitim tanımı kodu ‡ |
+| `NAME` | varchar |  | Eğitimin adı ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_EDUCPLAN
 
 Eğitim planı detay satırları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LNNR` | smallint |  | Plan satırının sıra numarası ‡ |
+| `TYP` | smallint |  | Satır tipi: tanım veya kayıt ‡ |
+| `DAYTIME` | smallint |  | Eğitim günü ‡ |
+| `ELAPSEDTIME` | smallint |  | Eğitimin süresi ‡ |
+| `TIMETYPE` | smallint |  | Sürenin birimi ‡ |
+| `STARTHOUR` | int |  | Başlangıç saati ‡ |
+| `ENDHOUR` | int |  | Bitiş saati ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_EDUCPRE
 
@@ -693,25 +831,62 @@ Bu tablonun alanları henüz listelenmedi.
 
 Eğitim kayıtları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `CODE` | varchar |  | Eğitim kaydının kodu ‡ |
+| `BEGDATE` | datetime |  | Eğitimin başlangıç tarihi ‡ |
+| `STATUS` | smallint |  | Eğitimin durumu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_PEREDUC
 
 Personelin eğitim kayıtları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `BEGDATE` | datetime |  | Eğitimin başlangıç tarihi ‡ |
+| `GRADE` | smallint |  | Personelin aldığı not ‡ |
+| `ATTENDTYPE` | smallint |  | Katılım türü ‡ |
+| `EDUCSTATUS` | smallint |  | Eğitime katılım durumu ‡ |
+| `EXAMSTATUS` | smallint |  | Sınava katılım durumu ‡ |
+| `RESULT` | smallint |  | Eğitimin sonucu ‡ |
+| `STATUS` | smallint |  | Kaydın durumu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_EDUCEVAL
 
 Eğitim değerlendirmeleri ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TYP` | smallint |  | Satır tipi ‡ |
+| `BEGDATE` | datetime |  | Kaydın başlangıç tarihi ‡ |
+| `GRADE` | smallint |  | Genel kanaat notu ‡ |
+| `TOTDAYS` | float |  | Toplam çalışma günü ‡ |
+| `TOTHOURS` | float |  | Toplam çalışma saati ‡ |
+| `TOTAL` | float |  | Toplam çalışma ücreti ‡ |
+| `CURRTYPE` | smallint |  | Döviz türü ‡ |
+| `COSTTYPE` | smallint |  | Ücretin tipi ‡ |
+| `STATUSTYPE` | smallint |  | Gerçekleşen veya planlanan kayıt ‡ |
+| `NOTES1` | varchar |  | Yorum ‡ |
 
 ## LH_XXX_INSTDEF
 
 Eğitmen tanımları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `CODE` | varchar |  | Eğitmen kodu ‡ |
+| `NAME` | varchar |  | Eğitmenin adı ‡ |
+| `SURNAME` | varchar |  | Eğitmenin soyadı ‡ |
 
 ## LH_XXX_EDUCPLC
 
@@ -723,7 +898,16 @@ Bu tablonun alanları henüz listelenmedi.
 
 Eğitim talepleri ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `PRIORITY` | smallint |  | Talebin öncelik sırası ‡ |
+| `APPROVE` | smallint |  | Onay durumu ‡ |
+| `STATUS` | smallint |  | Talebin durumu ‡ |
+| `SOURCE` | smallint |  | Talebin gerekçesi ‡ |
+| `BEGDATE` | datetime |  | Planlanan başlangıç tarihi ‡ |
+| `ENDDATE` | datetime |  | Planlanan bitiş tarihi ‡ |
 
 ## LH_XXX_EDUCQLF
 
@@ -783,7 +967,18 @@ Bu tablonun alanları henüz listelenmedi.
 
 Açık kadro talepleri ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `FIRMNR` | smallint |  | Firma numarası ‡ |
+| `CODE` | varchar |  | Açık pozisyon kodu ‡ |
+| `REQNUM` | smallint |  | İstenen kişi sayısı ‡ |
+| `PRJNUM` | smallint |  | Projeye atanan kişi sayısı ‡ |
+| `WORKINNUM` | smallint |  | İşe alınan kişi sayısı ‡ |
+| `EVALDATE` | datetime |  | İşlem tarihi ‡ |
+| `STATUS` | smallint |  | Talebin durumu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_APPRJREQ
 
@@ -831,7 +1026,16 @@ Bu tablonun alanları henüz listelenmedi.
 
 Performans değerlendirme dereceleri ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `FIRSTRANGE` | float |  | Aralığın alt sınırı ‡ |
+| `LASTRANGE` | float |  | Aralığın üst sınırı ‡ |
+| `GRADE` | varchar |  | Not değeri ‡ |
+| `GRADEDEF` | varchar |  | Notun tanımı ‡ |
+| `POINT` | float |  | Puan ‡ |
+| `FORMULA1` | varchar |  | Tutar veya formül ‡ |
 
 ## LH_XXX_FISERV
 
@@ -843,7 +1047,12 @@ Bu tablonun alanları henüz listelenmedi.
 
 Personel ödül ve cezaları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `CODE` | varchar |  | Ödül veya ceza kodu ‡ |
+| `NAME` | varchar |  | Ödül veya cezanın adı ‡ |
 
 ## LH_XXX_PERPAY
 
@@ -915,13 +1124,31 @@ Bu tablonun alanları henüz listelenmedi.
 
 Kariyer planındaki gelişim faaliyetleri ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `ACTDESC` | varchar |  | Faaliyetin açıklaması ‡ |
+| `PLANNEDDATE` | datetime |  | Planlanan tarih ‡ |
+| `ACTEDUCSTAT` | smallint |  | Faaliyetin durumu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_CPQLFLN
 
 Kariyer planındaki yetkinlik gelişimi ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TRGPOINT` | float |  | Hedeflenen düzey ‡ |
+| `REALPOINT` | float |  | Ulaşılan düzey ‡ |
+| `TRGRDPOINT` | float |  | Hedeflenen okuma düzeyi ‡ |
+| `TRGWRPOINT` | float |  | Hedeflenen yazma düzeyi ‡ |
+| `TRGSPPOINT` | float |  | Hedeflenen konuşma düzeyi ‡ |
+| `REALRDPOINT` | float |  | Ulaşılan okuma düzeyi ‡ |
+| `REALWRPOINT` | float |  | Ulaşılan yazma düzeyi ‡ |
+| `REALSPPOINT` | float |  | Ulaşılan konuşma düzeyi ‡ |
 
 ## LH_XXX_CPINTLN
 
@@ -982,7 +1209,13 @@ Bu tablonun alanları henüz listelenmedi.
 
 Zaman planlama kayıtları ‡
 
-Bu tablonun alanları henüz listelenmedi.
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `PLANDATE` | datetime |  | Planlama tarihi ‡ |
+| `STATUS` | smallint |  | Planın durumu ‡ |
+| `EXP` | varchar |  | Açıklama ‡ |
 
 ## LH_XXX_ACTPLNLN
 

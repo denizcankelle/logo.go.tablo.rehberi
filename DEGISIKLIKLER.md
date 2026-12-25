@@ -2,6 +2,10 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.6.0 (2026-12-25)
+
+- Bordro: yalnızca adı listelenen 25 tabloya 158 alan eklendi; eğitim, performans, kariyer, iş tanımı ve borç tabloları
+
 ## 1.5.0 (2026-12-23)
 
 - Bordro: izin hareketleri için `LH_XXX_ACTPLNLN` ve `LH_XXX_ACTIVITY` tablolarının alanları, personel kartına 4 alan eklendi

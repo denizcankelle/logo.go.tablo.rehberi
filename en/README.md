@@ -2,7 +2,7 @@
 
 # Logo GO Tables
 
-A reference to the tables of the Logo GO database, grouped by module. Logo GO is a Turkish ERP system for small and medium-sized businesses that runs on SQL Server. The guide is based on GO 3 and GO Wings; GO Plus users can also use it as a starting point. 373 tables and 11,179 fields (33 of the tables are `LV_` views) with their types, descriptions, relationships and indexes. 93 more payroll tables are listed by name and purpose.
+A reference to the tables of the Logo GO database, grouped by module. Logo GO is a Turkish ERP system for small and medium-sized businesses that runs on SQL Server. The guide is based on GO 3 and GO Wings; GO Plus users can also use it as a starting point. 398 tables and 11,337 fields (33 of the tables are `LV_` views) with their types, descriptions, relationships and indexes. 68 more payroll tables are listed by name and purpose.
 
 > **Note:** Some of the descriptions were prepared with the help of AI. This project is not official Logo Yazılım documentation and may contain errors. Tables can change by version; check them in your own database before use.
 
@@ -130,6 +130,7 @@ Content sources:
 - [denizcankelle/tiger.tablo.rehberi](https://github.com/denizcankelle/tiger.tablo.rehberi), Apache 2.0. The basis of the tables, fields and descriptions. Its sources: [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([license text](../lisanslar/Apache-2.0.txt)) and [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([license text](../lisanslar/MIT-logo-tiger-araclar.txt))
 - [wolcy97/logo-erp-rehberi](https://github.com/wolcy97/logo-erp-rehberi), Apache 2.0 ([license text](../lisanslar/Apache-2.0.txt)): column names and types of the `LV_` views. The descriptions were written here
 - [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: used to check field names and codes in the payroll tables; no text or code was taken
+- [Data transfer tables (November 2012)](https://www.sdmyazilim.com.tr/var/uploads/1500538501-aktarimlar.pdf), Logo: field names of 25 payroll tables only; descriptions were written here
 
 Sources used to check what exists in GO (no code or text was taken):
 
