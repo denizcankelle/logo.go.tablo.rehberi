@@ -621,7 +621,7 @@ Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları
 | `DEMPEGGEDAMNT` | float |  | Talep karşılamada kullanılan miktar |
 | `STDUNITCOST` | float |  | Standart malzeme maliyeti |
 | `STDRPUNITCOST` | float |  | Standart malzeme maliyeti (RD) |
-| `COSTDIFFACCREF` | int |  | Ayrıntılı Açıklama İçerir |
+| `COSTDIFFACCREF` | int |  | Maliyet farkı muhasebe hesabı referansı |
 | `COSTDIFFCENREF` | int |  | Maliyet farkı masraf merkezi referansı |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `ADDTAXDISCAMOUNT` | float |  | Ek Vergi İndirim Tutarı |

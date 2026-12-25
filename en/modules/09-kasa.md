@@ -173,7 +173,7 @@ G/L distribution details of cash desk transactions *
 | `LINENR` | smallint |  | Line number * |
 | `CSDISTTEMPLINE` | smallint |  | Cash desk account (0: Offset account; 1: Cash desk) * |
 | `ACCREF` | int |  | G/L account reference * |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `CENTERREF` | int |  | Cost center reference * |
 | `PROJECTREF` | int |  | Project reference * |
 | `DISTRATE` | float |  | Distribution rate * |
 | `DATE_` | datetime |  | Date * |

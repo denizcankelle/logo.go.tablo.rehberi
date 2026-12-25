@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.6.1 (2026-12-25)
+
+- The type or description of 25 fields was corrected, including the order line views
+- The relationship diagrams are now on the site too, with the linking field and a description of each table
+
 ## 1.6.0 (2026-12-25)
 
 - Payroll: 158 fields added to 25 tables that were listed by name only; training, performance, career, job description and loan tables

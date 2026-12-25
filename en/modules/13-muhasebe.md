@@ -346,7 +346,7 @@ G/L distribution template lines *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number * |
 | `DISTTEMPREF` | int |  | Account distribution template LOGICALREF * |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `CENTERREF` | int |  | Cost center reference * |
 | `PROJECTREF` | int |  | Project reference * |
 | `DISTFACT` | float |  | Distribution factor * |
 | `LINENR` | smallint |  | Line number * |
@@ -365,7 +365,7 @@ Distribution details of G/L slip lines ‡
 | `LINENR` | smallint |  | Line number * |
 | `ACCOUNTREF` | int |  | G/L account reference * |
 | `PREVLINEREF` | int |  | Project reference ‡ |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF * |
+| `CENTERREF` | int |  | Cost center reference * |
 | `PROJECTREF` | int |  | Project reference ‡ |
 | `BRANCH` | smallint |  | Division * |
 | `DISTRATE` | float |  | Distribution rate ‡ |
@@ -402,7 +402,7 @@ Inflation adjustment coefficients of G/L lines *
 | `FICHEREF` | int |  | Emfiche reference * |
 | `INVREF` | int |  | Invoice reference * |
 | `LINEREF` | int |  | Emfline reference * |
-| `FICHEDATE` | datetime |  | Account slip type * |
+| `FICHEDATE` | datetime |  | Slip date * |
 | `COEFARR0 … COEFARR13` | float |  | Inflation coefficient (14 fields) * |
 
 ## LG_XXX_XX_JOURNAL

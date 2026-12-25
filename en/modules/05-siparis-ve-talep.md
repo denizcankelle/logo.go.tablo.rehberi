@@ -165,7 +165,7 @@ Order slip lines
 | `DUEDATE` | datetime |  | Delivery date |
 | `PRCURR` | smallint |  | Pricing currency exchange rate |
 | `PRPRICE` | float |  | Price (pricing currency) * |
-| `REPORTRATE` | float |  | Price (reporting currency) * |
+| `REPORTRATE` | float |  | Reporting currency exchange rate * |
 | `BILLEDITEM` | int |  | Material to be invoiced * |
 | `PAYDEFREF` | int |  | Payment plan reference * |
 | `EXTENREF` | int |  | File extension reference * |
@@ -340,7 +340,7 @@ Demand slip lines *
 | `CLIENTREF` | int |  | Customer card reference * |
 | `AMOUNT` | float |  | Amount * |
 | `MEETAMNT` | float |  | Shipped quantity * |
-| `CANCAMOUNT` | float |  | Unit set logical reference * |
+| `CANCAMOUNT` | float |  | Cancelled quantity * |
 | `UOMREF` | int |  | Unit set logical reference * |
 | `USREF` | int |  | Unit set logical reference * |
 | `UINFO1 … UINFO8` | float |  | Conversion factor (8 fields) * |

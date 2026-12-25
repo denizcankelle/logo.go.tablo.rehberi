@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.6.1 (2026-12-25)
+
+- 25 alanın tipi veya açıklaması düzeltildi; sipariş satırı görünümlerinin alanları buna dahil
+- İlişki şemaları artık sitede de var: her bağlantının alanı ve tablonun açıklamasıyla
+
 ## 1.6.0 (2026-12-25)
 
 - Bordro: yalnızca adı listelenen 25 tabloya 158 alan eklendi; eğitim, performans, kariyer, iş tanımı ve borç tabloları

@@ -267,7 +267,7 @@ Belge numaralama şablonları
 | `EFFSDATE` | datetime |  | Atama başlangıç tarihi * |
 | `EFFEDATE` | datetime |  | Atama bitiş tarihi * |
 | `NUMFORM` | smallint |  | Numara formatı sayı/metin * |
-| `LASTASGND` | varchar |  | Son atama tarihi * |
+| `LASTASGND` | varchar |  | Son verilen belge numarası * |
 | `SEGMENTS1_SEGSTART` | varchar |  | Aralık başlangıcı * |
 | `SEGMENTS1_SEGEND` | varchar |  | Aralık bitişi * |
 | `SEGMENTS1_SEGLEN` | smallint |  | Karakter sayısı * |

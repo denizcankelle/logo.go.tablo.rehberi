@@ -31,7 +31,7 @@
 <tr><td><code>TOTAL</code></td><td>Total</td><td>float</td></tr>
 <tr><td><code>PAID</code></td><td>Amount paid</td><td>float</td></tr>
 <tr><td><code>EARLYINTRATE</code></td><td>Early payment interest *</td><td>float</td></tr>
-<tr><td><code>LATELYINTRATE</code></td><td>Late payment *</td><td>float</td></tr>
+<tr><td><code>LATELYINTRATE</code></td><td>Late payment interest *</td><td>float</td></tr>
 <tr><td><code>CROSSREF</code></td><td>Closed transaction reference</td><td>int</td></tr>
 <tr><td><code>PAIDINCASH</code></td><td>Paid</td><td>smallint</td></tr>
 <tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
@@ -46,7 +46,7 @@
 <tr><td><code>CROSSTOTAL</code></td><td>Closed transaction total *</td><td>float</td></tr>
 <tr><td><code>DISCFLAG</code></td><td>Discount line (yes / no) *</td><td>smallint</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Not in use *</td><td>int</td></tr>
-<tr><td><code>CLOSINGRATE</code></td><td>Debt tracking currency type *</td><td>float</td></tr>
+<tr><td><code>CLOSINGRATE</code></td><td>Debt tracking exchange rate *</td><td>float</td></tr>
 <tr><td><code>DISCDUEDATE</code></td><td>Not in use *</td><td>datetime</td></tr>
 <tr><td><code>OPSTAT</code></td><td>Transaction status *</td><td>smallint</td></tr>
 <tr><td><code>INFIDX</code></td><td>Inflation index *</td><td>float</td></tr>
@@ -55,12 +55,12 @@
 <tr><td><code>LASTSENDREMLEV</code></td><td>Sending level *</td><td>int</td></tr>
 <tr><td><code>POINTTRANS</code></td><td>Points transaction *</td><td>smallint</td></tr>
 <tr><td><code>BANKPAYDATE</code></td><td>Repayment date (bank) *</td><td>datetime</td></tr>
-<tr><td><code>POSCOMSN</code></td><td>Service *</td><td>float</td></tr>
-<tr><td><code>POINTCOMSN</code></td><td>Commission *</td><td>float</td></tr>
+<tr><td><code>POSCOMSN</code></td><td>POS service commission *</td><td>float</td></tr>
+<tr><td><code>POINTCOMSN</code></td><td>Points commission *</td><td>float</td></tr>
 <tr><td><code>BANKACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
 <tr><td><code>PAYMENTTYPE</code></td><td>Payment type (0: No action; 1: Cash; 2: Check; 3: Promissory note; 4: Credit card; 5: Store card) *</td><td>smallint</td></tr>
 <tr><td><code>CASHACCREF</code></td><td>Cash desk reference *</td><td>int</td></tr>
-<tr><td><code>TRNET</code></td><td>Material slip reference *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Net amount in transaction currency *</td><td>float</td></tr>
 <tr><td><code>REPAYPLANREF</code></td><td>Repayment plan reference *</td><td>int</td></tr>
 <tr><td><code>DUEDIFFCOMSN</code></td><td>Late charge *</td><td>float</td></tr>
 <tr><td><code>CALCTYPE</code></td><td>Amount calculation *</td><td>smallint</td></tr>

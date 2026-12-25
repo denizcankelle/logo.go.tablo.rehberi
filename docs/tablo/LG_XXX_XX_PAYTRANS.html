@@ -31,7 +31,7 @@
 <tr><td><code>TOTAL</code></td><td>Toplam</td><td>float</td></tr>
 <tr><td><code>PAID</code></td><td>Ödenen tutar</td><td>float</td></tr>
 <tr><td><code>EARLYINTRATE</code></td><td>Erken ödeme faizi *</td><td>float</td></tr>
-<tr><td><code>LATELYINTRATE</code></td><td>Geç Ödeme *</td><td>float</td></tr>
+<tr><td><code>LATELYINTRATE</code></td><td>Geç ödeme faizi *</td><td>float</td></tr>
 <tr><td><code>CROSSREF</code></td><td>Kapanmış İşlem referansı</td><td>int</td></tr>
 <tr><td><code>PAIDINCASH</code></td><td>Ödenmiş</td><td>smallint</td></tr>
 <tr><td><code>CANCELLED</code></td><td>İptal Edilmiş</td><td>smallint</td></tr>
@@ -46,7 +46,7 @@
 <tr><td><code>CROSSTOTAL</code></td><td>Kapanmış İşlem Toplamı *</td><td>float</td></tr>
 <tr><td><code>DISCFLAG</code></td><td>İndirim Satırı (Evet / Hayır) *</td><td>smallint</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil *</td><td>int</td></tr>
-<tr><td><code>CLOSINGRATE</code></td><td>Borç Takip Döviz Türü *</td><td>float</td></tr>
+<tr><td><code>CLOSINGRATE</code></td><td>Borç takip döviz kuru *</td><td>float</td></tr>
 <tr><td><code>DISCDUEDATE</code></td><td>Kullanımda Değil *</td><td>datetime</td></tr>
 <tr><td><code>OPSTAT</code></td><td>Hareket durumu *</td><td>smallint</td></tr>
 <tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi *</td><td>float</td></tr>
@@ -55,12 +55,12 @@
 <tr><td><code>LASTSENDREMLEV</code></td><td>Gönderim seviyesi *</td><td>int</td></tr>
 <tr><td><code>POINTTRANS</code></td><td>Puan hareketi *</td><td>smallint</td></tr>
 <tr><td><code>BANKPAYDATE</code></td><td>Geri Ödeme Tarihi (Banka) *</td><td>datetime</td></tr>
-<tr><td><code>POSCOMSN</code></td><td>Hizmet *</td><td>float</td></tr>
-<tr><td><code>POINTCOMSN</code></td><td>Komisyon *</td><td>float</td></tr>
+<tr><td><code>POSCOMSN</code></td><td>POS hizmet komisyonu *</td><td>float</td></tr>
+<tr><td><code>POINTCOMSN</code></td><td>Puan komisyonu *</td><td>float</td></tr>
 <tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı</td><td>int</td></tr>
 <tr><td><code>PAYMENTTYPE</code></td><td>Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı) *</td><td>smallint</td></tr>
 <tr><td><code>CASHACCREF</code></td><td>Kasa referansı *</td><td>int</td></tr>
-<tr><td><code>TRNET</code></td><td>Malzeme Fişleri Referansı *</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>İşlem dövizi net tutarı *</td><td>float</td></tr>
 <tr><td><code>REPAYPLANREF</code></td><td>Geri Ödeme Planları Referansı *</td><td>int</td></tr>
 <tr><td><code>DUEDIFFCOMSN</code></td><td>Vade Farkı *</td><td>float</td></tr>
 <tr><td><code>CALCTYPE</code></td><td>Tutar Hesabı *</td><td>smallint</td></tr>
